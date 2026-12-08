@@ -50,8 +50,18 @@ async function askNvidia(user) {
     }),
   });
   if (!res.ok) throw new Error(`NVIDIA HTTP ${res.status}: ${(await res.text()).slice(0, 200)}`);
-  const j = await res.json();
+  const j = await readJson(res);
   return j.choices[0].message.content;
+}
+
+/** Lit une réponse HTTP en JSON, avec un message clair si ce n'est pas du JSON. */
+async function readJson(res) {
+  const text = await res.text();
+  try {
+    return JSON.parse(text);
+  } catch {
+    throw new Error(`réponse inattendue (HTTP ${res.status}) : ${text.slice(0, 120)}`);
+  }
 }
 
 /** Extrait l'objet JSON d'une réponse (ignore un éventuel bloc <think> ou ```json). */
@@ -83,7 +93,7 @@ async function askGitHub(user) {
     }),
   });
   if (!res.ok) throw new Error(`GitHub Models HTTP ${res.status}: ${(await res.text()).slice(0, 200)}`);
-  const j = await res.json();
+  const j = await readJson(res);
   return j.choices[0].message.content;
 }
 
@@ -101,7 +111,7 @@ async function askGemini(user) {
     },
   );
   if (!res.ok) throw new Error(`Gemini HTTP ${res.status}`);
-  const j = await res.json();
+  const j = await readJson(res);
   return j.candidates[0].content.parts[0].text;
 }
 
