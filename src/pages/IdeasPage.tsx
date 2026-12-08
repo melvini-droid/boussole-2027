@@ -42,10 +42,8 @@ export default function IdeasPage({ nav, id }: { nav: Nav; id?: string }) {
           const pour = CANDIDATES.filter((c) => (c.issues[i.key] ?? 0) >= 1);
           return (
             <button key={i.key} className="idea-card" onClick={() => nav('idees', i.key)}>
-              <span className="tiny" style={{ textTransform: 'uppercase', fontWeight: 700, letterSpacing: '.05em' }}>
-                {i.theme}
-              </span>
-              <div style={{ fontWeight: 700, fontSize: 16.5 }}>{i.title}</div>
+              <span className="theme-tag">{i.theme}</span>
+              <h3 className="idea-title">{i.title}</h3>
               <div className="small muted" style={{ flex: 1 }}>
                 {i.summary.length > 170 ? i.summary.slice(0, 167).replace(/\s\S*$/, '') + '…' : i.summary}
               </div>

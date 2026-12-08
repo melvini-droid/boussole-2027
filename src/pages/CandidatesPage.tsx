@@ -29,7 +29,7 @@ export default function CandidatesPage({ nav, id }: { nav: Nav; id?: string }) {
               <div className="row">
                 <Avatar c={c} size={46} />
                 <div style={{ minWidth: 0 }}>
-                  <div style={{ fontWeight: 700, fontSize: 16 }}>{c.name}</div>
+                  <h3 className="cand-name">{c.name}</h3>
                   <div className="small muted">{c.partyShort}</div>
                 </div>
               </div>

@@ -90,10 +90,11 @@ export default function PollsPage({ nav }: { nav: Nav }) {
           <button
             key={s.name}
             className="kpi"
-            style={{ textAlign: 'left', borderLeft: `4px solid ${s.color}` }}
+            style={{ textAlign: 'left' }}
             onClick={() => (s.id ? nav('candidats', s.id) : undefined)}
           >
-            <span className="small" style={{ fontWeight: 600 }}>
+            <span className="small row" style={{ fontWeight: 600, gap: 8 }}>
+              <span aria-hidden style={{ width: 10, height: 10, borderRadius: '50%', background: s.color, flexShrink: 0 }} />
               {s.name}
             </span>
             <span className="value">{s.latest.toFixed(1)}%</span>

@@ -1,54 +1,59 @@
+/* Direction « Atlas éditorial » : papier, encre, rouge brique, serif Newsreader + Inter. */
 :root {
-  --bg: #f5f6fa;
-  --surface: #ffffff;
-  --surface-2: #f0f2f7;
-  --border: #e3e6ee;
-  --text: #141824;
-  --text-2: #4b5468;
-  --text-3: #8a92a6;
-  --accent: #2f5bea;
-  --accent-soft: #e6ecff;
-  --good: #1f9d55;
-  --good-soft: #e3f6eb;
-  --mid: #c98a04;
-  --mid-soft: #fff4d6;
-  --bad: #d64545;
-  --bad-soft: #fde8e8;
-  --info: #6b5bd6;
-  --info-soft: #eeebff;
-  --q1: rgba(214, 69, 69, 0.06);
-  --q2: rgba(47, 91, 234, 0.06);
-  --q3: rgba(31, 157, 85, 0.06);
-  --q4: rgba(201, 138, 4, 0.07);
-  --shadow: 0 1px 2px rgba(20, 24, 36, 0.04), 0 4px 16px rgba(20, 24, 36, 0.06);
-  --radius: 16px;
+  --serif: 'Newsreader', Georgia, 'Times New Roman', serif;
+  --sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --bg: #f6f2ea;
+  --surface: #fbf9f4;
+  --surface-2: #efe9dd;
+  --border: #d9d2c3;
+  --ink-rule: #16130f;
+  --text: #16130f;
+  --text-2: #5c554a;
+  --text-3: #6e665a;
+  --accent: #b2321e;
+  --accent-soft: #f3ded6;
+  --good: #1f6b3a;
+  --good-soft: #e1eadb;
+  --mid: #8a5a00;
+  --mid-soft: #f3e6c8;
+  --bad: #9b2c1b;
+  --bad-soft: #f2dcd5;
+  --info: #4b3f8f;
+  --info-soft: #e6e1ef;
+  --q1: rgba(155, 44, 27, 0.05);
+  --q2: rgba(22, 19, 15, 0.035);
+  --q3: rgba(31, 107, 58, 0.05);
+  --q4: rgba(138, 90, 0, 0.05);
+  --shadow: none;
+  --radius: 0px;
   color-scheme: light;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #0e1117;
-    --surface: #161a23;
-    --surface-2: #1d2230;
-    --border: #2a3040;
-    --text: #eef1f7;
-    --text-2: #b4bccd;
-    --text-3: #7d8699;
-    --accent: #7096ff;
-    --accent-soft: #1f2a4d;
-    --good: #4cc982;
-    --good-soft: #15301f;
-    --mid: #f0b93a;
-    --mid-soft: #33290f;
-    --bad: #ff7b7b;
-    --bad-soft: #3a1a1a;
-    --info: #a698ff;
-    --info-soft: #262046;
-    --q1: rgba(255, 123, 123, 0.07);
-    --q2: rgba(112, 150, 255, 0.07);
-    --q3: rgba(76, 201, 130, 0.07);
-    --q4: rgba(240, 185, 58, 0.07);
-    --shadow: 0 1px 2px rgba(0, 0, 0, 0.3), 0 4px 16px rgba(0, 0, 0, 0.25);
+    --bg: #15120e;
+    --surface: #1d1914;
+    --surface-2: #26211a;
+    --border: #3a332a;
+    --ink-rule: #f2ede3;
+    --text: #f2ede3;
+    --text-2: #c3b9a8;
+    --text-3: #a39885;
+    --accent: #e57a63;
+    --accent-soft: #3a1f18;
+    --good: #7cc795;
+    --good-soft: #17271c;
+    --mid: #e0b45a;
+    --mid-soft: #2e2512;
+    --bad: #ef8a77;
+    --bad-soft: #351a15;
+    --info: #b3a8f0;
+    --info-soft: #241f3a;
+    --q1: rgba(239, 138, 119, 0.06);
+    --q2: rgba(242, 237, 227, 0.03);
+    --q3: rgba(124, 199, 149, 0.06);
+    --q4: rgba(224, 180, 90, 0.06);
+    --shadow: none;
     color-scheme: dark;
   }
 }
@@ -821,4 +826,389 @@ h4 {
 }
 .news-item:last-child {
   border-bottom: none;
+}
+
+/* ═════════════ Atlas éditorial : surcharges de style ═════════════ */
+body {
+  font-family: var(--sans);
+}
+h1,
+h2,
+h3 {
+  font-family: var(--serif);
+  font-weight: 800;
+  letter-spacing: -0.015em;
+}
+::selection {
+  background: var(--accent-soft);
+}
+a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Header : bandeau de journal */
+.header {
+  background: var(--bg);
+  backdrop-filter: none;
+  border-bottom: 2px solid var(--ink-rule);
+}
+.header-inner {
+  padding: 16px 20px 6px;
+  align-items: baseline;
+}
+.brand {
+  font-family: var(--serif);
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  line-height: 1;
+}
+.brand .yr {
+  color: var(--accent);
+}
+.brand small {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: 14px;
+  color: var(--text-2);
+  margin-top: 4px;
+}
+.countdown {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 15px;
+  background: none;
+  border: none;
+  padding: 0;
+  border-radius: 0;
+}
+.countdown b {
+  font-style: normal;
+  font-weight: 700;
+}
+.tabs {
+  padding: 0 20px;
+  gap: 4px 28px;
+}
+.tab {
+  border-radius: 0;
+  padding: 0;
+  min-height: 44px;
+  font-weight: 500;
+  color: var(--text-2);
+  border-bottom: 2px solid transparent;
+}
+.tab:hover {
+  background: none;
+  color: var(--text);
+}
+.tab.active {
+  background: none;
+  color: var(--text);
+  font-weight: 600;
+  border-bottom-color: var(--accent);
+}
+
+/* Titres de page */
+.main {
+  padding: 40px 20px 72px;
+}
+.page-title {
+  font-size: clamp(34px, 5.5vw, 56px);
+  line-height: 1.04;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+.page-sub {
+  font-family: var(--serif);
+  font-size: clamp(17px, 2vw, 20px);
+  line-height: 1.5;
+  margin: 14px 0 32px;
+  text-wrap: pretty;
+}
+.section-title {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: var(--text-2);
+}
+
+/* Cartes : filets plutôt que boîtes */
+.card {
+  border-radius: 0;
+  box-shadow: none;
+  border: 1px solid var(--border);
+  border-top: 2px solid var(--ink-rule);
+}
+
+/* Contrôles */
+.chip {
+  border-radius: 0;
+  border-color: var(--ink-rule);
+  background: transparent;
+  color: var(--text);
+  min-height: 36px;
+}
+.chip.on {
+  background: var(--text);
+  border-color: var(--text);
+  color: var(--bg);
+}
+.btn {
+  border-radius: 0;
+  border: 1.5px solid var(--ink-rule);
+  background: transparent;
+  min-height: 44px;
+  padding: 10px 22px;
+}
+.btn:hover {
+  border-color: var(--ink-rule);
+  background: var(--surface-2);
+}
+.btn.primary {
+  background: var(--text);
+  border-color: var(--text);
+  color: var(--bg);
+}
+.btn.primary:hover {
+  filter: none;
+  background: var(--accent);
+  border-color: var(--accent);
+}
+.badge {
+  border-radius: 0;
+  letter-spacing: 0.08em;
+}
+.segmented {
+  border-radius: 0;
+  background: transparent;
+  border: 1.5px solid var(--ink-rule);
+  padding: 0;
+  gap: 0;
+}
+.segmented button {
+  border-radius: 0;
+  min-height: 36px;
+  padding: 6px 14px;
+}
+.segmented button.on {
+  background: var(--text);
+  color: var(--bg);
+  box-shadow: none;
+}
+.notice {
+  border-radius: 0;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 15px;
+}
+.search {
+  border-radius: 0;
+  border: 1.5px solid var(--ink-rule);
+  min-height: 44px;
+}
+.toggle {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 15px;
+}
+.toggle input {
+  accent-color: var(--text);
+}
+.back {
+  font-family: var(--serif);
+  font-style: italic;
+  font-weight: 400;
+  font-size: 15px;
+}
+
+/* Boussole & listes */
+.cand-row {
+  border-radius: 0;
+  border: none;
+  border-bottom: 1px solid var(--border);
+}
+.cand-row .name {
+  font-family: var(--serif);
+  font-size: 17px;
+}
+.cand-row.on {
+  background: var(--surface-2);
+  border-bottom-color: var(--ink-rule);
+}
+.bar,
+.bar > span,
+.axis-meter,
+.progress {
+  border-radius: 0;
+}
+.progress {
+  height: 4px;
+}
+.axis-meter .mark {
+  box-shadow: none;
+  border-color: var(--bg);
+}
+
+/* Candidats */
+.cand-grid {
+  gap: 0 32px;
+}
+.cand-card {
+  background: transparent;
+  border: none;
+  border-top: 1px solid var(--ink-rule);
+  border-radius: 0;
+  box-shadow: none;
+  padding: 20px 0 18px;
+}
+.cand-card:hover {
+  transform: none;
+  border-color: var(--ink-rule);
+}
+.cand-card:hover h3,
+.idea-card:hover h3 {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.cand-card .stripe {
+  display: none;
+}
+.proposal {
+  border-bottom-color: var(--border);
+}
+.theme-tag {
+  color: var(--accent);
+  letter-spacing: 0.1em;
+  font-weight: 600;
+}
+.stance {
+  border-radius: 0;
+  background: transparent;
+  border-bottom: 1px solid var(--border);
+}
+.stance-pill {
+  border-radius: 0;
+}
+
+/* Sondages */
+.tooltip {
+  border-radius: 0;
+  box-shadow: none;
+  border: 1.5px solid var(--ink-rule);
+}
+.poll-table th {
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-2);
+  border-bottom: 2px solid var(--ink-rule);
+}
+.kpi {
+  border-radius: 0;
+  background: transparent;
+  border: none;
+  border-top: 1px solid var(--ink-rule);
+  padding: 12px 0;
+}
+.kpi .value {
+  font-family: var(--serif);
+  font-size: 32px;
+}
+
+/* Quiz */
+.quiz-statement {
+  font-family: var(--serif);
+  font-size: clamp(26px, 4vw, 40px);
+  font-weight: 800;
+  line-height: 1.12;
+  text-wrap: balance;
+}
+.answer {
+  border-radius: 0;
+  border-color: var(--ink-rule);
+  background: transparent;
+  min-height: 56px;
+}
+.answer:hover {
+  border-color: var(--ink-rule);
+  background: var(--surface-2);
+}
+.answer.on {
+  border-color: var(--text);
+  background: var(--text);
+  color: var(--bg);
+}
+
+/* Idées */
+.idea-grid {
+  gap: 0 32px;
+}
+.idea-card {
+  background: transparent;
+  border: none;
+  border-top: 1px solid var(--ink-rule);
+  border-radius: 0;
+  box-shadow: none;
+  padding: 20px 0 18px;
+}
+.idea-card:hover {
+  transform: none;
+  border-color: var(--ink-rule);
+}
+.pros,
+.cons,
+.precedent {
+  border-radius: 0;
+}
+.precedent {
+  border: none;
+  border-top: 1px solid var(--ink-rule);
+  padding: 14px 0;
+}
+.footer {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 14px;
+  color: var(--text-2);
+  border-top: 2px solid var(--ink-rule);
+}
+a.brand,
+a.brand:hover {
+  color: var(--text);
+  text-decoration: none;
+}
+.cand-name {
+  font-size: 24px;
+  line-height: 1.1;
+}
+.idea-title {
+  font-size: 22px;
+  line-height: 1.15;
+  text-wrap: balance;
+}
+.cand-card .small.muted,
+.idea-card .small.muted {
+  font-family: var(--serif);
+  font-size: 15px;
+  line-height: 1.45;
+}
+@media (max-width: 520px) {
+  .header-inner {
+    flex-wrap: wrap;
+    gap: 4px 12px;
+    padding-top: 12px;
+  }
+  .brand {
+    font-size: 26px;
+  }
+  .countdown {
+    margin-left: 0;
+    font-size: 14px;
+  }
+  .tabs {
+    gap: 4px 20px;
+  }
 }

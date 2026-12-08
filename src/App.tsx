@@ -49,17 +49,12 @@ export default function App() {
     <>
       <header className="header">
         <div className="header-inner">
-          <div className="brand" onClick={() => nav('boussole')}>
-            <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden>
-              <circle cx="16" cy="16" r="14" fill="var(--accent)" />
-              <path d="M16 5l4 11-4 11-4-11z" fill="white" />
-              <circle cx="16" cy="16" r="2" fill="var(--accent)" />
-            </svg>
+          <a className="brand" href="#/boussole">
             <div>
-              Boussole 2027
+              Boussole <span className="yr">2027</span>
               <small>Présidentielle · comprendre et se situer</small>
             </div>
-          </div>
+          </a>
           <div className="countdown">
             1ᵉʳ tour dans <b>{days} jours</b>
           </div>
@@ -67,7 +62,7 @@ export default function App() {
         <nav className="tabs">
           {TABS.map((t) => (
             <button key={t.key} className={'tab' + (route === t.key ? ' active' : '')} onClick={() => nav(t.key)}>
-              <span aria-hidden>{t.icon}</span> {t.label}
+              {t.label}
             </button>
           ))}
         </nav>
