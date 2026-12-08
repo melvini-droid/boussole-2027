@@ -20,6 +20,7 @@ function flagships(c: Candidate): Proposal[] {
 export default function CandidatesPage({ nav, id }: { nav: Nav; id?: string }) {
   const stats = useMemo(() => computePollStats(), []);
   const [sort, setSort] = useState<Sort>('polls');
+  const [reversed, setReversed] = useState(false);
   if (id && CANDIDATE_BY_ID[id]) return <CandidateDetail id={id} nav={nav} stats={stats} />;
   const shareOf = (cid: string) => stats.find((s) => s.id === cid);
   const sorted = [...CANDIDATES].sort((a, b) => {
@@ -28,6 +29,29 @@ export default function CandidatesPage({ nav, id }: { nav: Nav; id?: string }) {
     if (sort === 'name') return a.name.split(' ').slice(-1)[0].localeCompare(b.name.split(' ').slice(-1)[0], 'fr');
     return (shareOf(b.id)?.latest ?? -1) - (shareOf(a.id)?.latest ?? -1);
   });
+  if (reversed) sorted.reverse();
+  // Ordre affiché, en clair : [début, fin] de la liste dans le sens par défaut.
+  const ends: Record<Sort, [string, string]> = {
+    polls: ['du plus haut', 'au plus bas dans les sondages'],
+    eco: ['du plus ' + AXES.eco.left.toLowerCase(), 'au plus ' + AXES.eco.right.toLowerCase()],
+    soc: ['du plus ' + AXES.soc.left.toLowerCase(), 'au plus ' + AXES.soc.right.toLowerCase()],
+    name: ['de A', 'à Z'],
+  };
+  const orderLabel = (() => {
+    const [from, to] = ends[sort];
+    if (!reversed) return `${from[0].toUpperCase()}${from.slice(1)} ${to}`;
+    // sens inverse : on échange les deux extrémités en gardant la fin de phrase (« dans les sondages »)
+    if (sort === 'polls') return 'Du plus bas au plus haut dans les sondages';
+    if (sort === 'name') return 'De Z à A';
+    return `Du plus ${to.replace('au plus ', '')} au plus ${from.replace('du plus ', '')}`;
+  })();
+  const pickSort = (k: Sort) => {
+    if (k === sort) setReversed((r) => !r);
+    else {
+      setSort(k);
+      setReversed(false);
+    }
+  };
 
   return (
     <>
@@ -50,14 +74,20 @@ export default function CandidatesPage({ nav, id }: { nav: Nav; id?: string }) {
               ['polls', 'Sondages'],
               ['eco', 'Économie ◀▶'],
               ['soc', 'Société ◀▶'],
-              ['name', 'A → Z'],
+              ['name', 'Nom'],
             ] as [Sort, string][]
           ).map(([k, l]) => (
-            <button key={k} className={sort === k ? 'on' : ''} onClick={() => setSort(k)}>
+            <button key={k} className={sort === k ? 'on' : ''} onClick={() => pickSort(k)} aria-pressed={sort === k}>
               {l}
             </button>
           ))}
         </div>
+        <button className="sort-reverse" onClick={() => setReversed((r) => !r)} aria-pressed={reversed} title="Inverser l’ordre de la liste">
+          <span aria-hidden="true">⇅</span> Inverser l’ordre
+        </button>
+        <span className="sort-order small muted" aria-live="polite">
+          {orderLabel}
+        </span>
       </div>
 
       <div className="profile-list">
