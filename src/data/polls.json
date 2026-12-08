@@ -1,10 +1,71 @@
 {
  "source": "Wikipédia — Liste de sondages sur la présidentielle 2027 (Commission des sondages)",
  "sourceUrl": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
- "revid": 242057563,
+ "revid": 242065178,
  "license": "Contenu Wikipédia sous licence CC BY-SA 4.0",
  "updatedAt": "2026-12-08",
  "firstRound": [
+  {
+   "institute": "Odoxa",
+   "fieldStart": "2026-12-02",
+   "fieldEnd": "2026-12-03",
+   "sample": 1032,
+   "scenario": "Hyp. 1/3 : Le Pen, Mélenchon, Lisnard, Glucksmann, Philippe, Zemmour, Riner, Tondelier, Dupont-Aignan, Roussel, Arthaud",
+   "results": {
+    "Nathalie Arthaud": 0.5,
+    "Jean-Luc Mélenchon": 19.5,
+    "Fabien Roussel": 1.0,
+    "Marine Tondelier": 2.0,
+    "Raphaël Glucksmann": 11.5,
+    "Édouard Philippe": 9.0,
+    "David Lisnard": 17.5,
+    "Nicolas Dupont-Aignan": 2.0,
+    "Marine Le Pen": 30.5,
+    "Éric Zemmour": 3.5,
+    "Teddy Riner": 3.0
+   },
+   "sourceUrl": "https://www.odoxa.fr/sondage/aujourdhui-david-lisnard-battrait-marine-le-pen-au-second-tour/"
+  },
+  {
+   "institute": "Odoxa",
+   "fieldStart": "2026-12-02",
+   "fieldEnd": "2026-12-03",
+   "sample": 1032,
+   "scenario": "Hyp. 2/3 : Le Pen, Mélenchon, Philippe, Glucksmann, Zemmour, Riner, Dupont-Aignan, Tondelier, Arthaud, Roussel",
+   "results": {
+    "Nathalie Arthaud": 1.0,
+    "Jean-Luc Mélenchon": 21.0,
+    "Fabien Roussel": 1.0,
+    "Marine Tondelier": 1.5,
+    "Raphaël Glucksmann": 13.0,
+    "Édouard Philippe": 15.5,
+    "Nicolas Dupont-Aignan": 2.0,
+    "Marine Le Pen": 37.0,
+    "Éric Zemmour": 5.0,
+    "Teddy Riner": 3.0
+   },
+   "sourceUrl": "https://www.odoxa.fr/sondage/aujourdhui-david-lisnard-battrait-marine-le-pen-au-second-tour/"
+  },
+  {
+   "institute": "Odoxa",
+   "fieldStart": "2026-12-02",
+   "fieldEnd": "2026-12-03",
+   "sample": 1032,
+   "scenario": "Hyp. 3/3 : Le Pen, Mélenchon, Lisnard, Glucksmann, Zemmour, Riner, Dupont-Aignan, Tondelier, Arthaud, Roussel",
+   "results": {
+    "Nathalie Arthaud": 1.0,
+    "Jean-Luc Mélenchon": 21.0,
+    "Fabien Roussel": 1.0,
+    "Marine Tondelier": 1.5,
+    "Raphaël Glucksmann": 14.0,
+    "David Lisnard": 20.0,
+    "Nicolas Dupont-Aignan": 2.0,
+    "Marine Le Pen": 31.5,
+    "Éric Zemmour": 4.5,
+    "Teddy Riner": 3.5
+   },
+   "sourceUrl": "https://www.odoxa.fr/sondage/aujourdhui-david-lisnard-battrait-marine-le-pen-au-second-tour/"
+  },
   {
    "institute": "Ipsos",
    "fieldStart": "2026-11-26",
@@ -6623,6 +6684,45 @@
   }
  ],
  "secondRound": [
+  {
+   "institute": "Odoxa",
+   "fieldEnd": "2026-12-03",
+   "matchup": [
+    "Raphaël Glucksmann",
+    "Marine Le Pen"
+   ],
+   "results": {
+    "Raphaël Glucksmann": 46.0,
+    "Marine Le Pen": 54.0
+   },
+   "sourceUrl": "https://www.odoxa.fr/sondage/aujourdhui-david-lisnard-battrait-marine-le-pen-au-second-tour/"
+  },
+  {
+   "institute": "Odoxa",
+   "fieldEnd": "2026-12-03",
+   "matchup": [
+    "Jean-Luc Mélenchon",
+    "Marine Le Pen"
+   ],
+   "results": {
+    "Jean-Luc Mélenchon": 36.0,
+    "Marine Le Pen": 64.0
+   },
+   "sourceUrl": "https://www.odoxa.fr/sondage/aujourdhui-david-lisnard-battrait-marine-le-pen-au-second-tour/"
+  },
+  {
+   "institute": "Odoxa",
+   "fieldEnd": "2026-12-03",
+   "matchup": [
+    "Édouard Philippe",
+    "Marine Le Pen"
+   ],
+   "results": {
+    "Édouard Philippe": 46.5,
+    "Marine Le Pen": 53.5
+   },
+   "sourceUrl": "https://www.odoxa.fr/sondage/aujourdhui-david-lisnard-battrait-marine-le-pen-au-second-tour/"
+  },
   {
    "institute": "Harris Interactive",
    "fieldEnd": "2026-12-03",
