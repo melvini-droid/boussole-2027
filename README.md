@@ -55,7 +55,7 @@ npm run update:news
 4. Adresse du site : `https://<votre-compte>.github.io/boussole-2027/`
 
 > **IA NVIDIA Nemotron (prioritaire)** : ajouter un secret `NVIDIA_API_KEY` (clé build.nvidia.com) — `gh secret set NVIDIA_API_KEY`.
-> Le modèle se change avec la variable `NVIDIA_MODEL` (défaut : `nvidia/llama-3.3-nemotron-super-49b-v1`).
+> Le modèle se change avec la variable `NVIDIA_MODEL` (défaut : `nvidia/nemotron-3.5-super-vl-120b-a12b`, Nemotron 3.5 Super VL).
 > En local : `$env:NVIDIA_API_KEY="..."; npm run update:positions`.
 >
 > **Dépôt privé** : la publication GitHub Pages est désactivée par défaut (variable `DEPLOY_PAGES=true` pour l'activer, compte payant requis pour un dépôt privé).

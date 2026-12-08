@@ -23,7 +23,7 @@ const GH_TOKEN = process.env.GITHUB_TOKEN || process.env.GH_MODELS_TOKEN;
 const GEMINI = process.env.GEMINI_API_KEY;
 const GH_MODEL = process.env.GH_MODEL || 'openai/gpt-4.1-mini';
 const NVIDIA = process.env.NVIDIA_API_KEY;
-const NVIDIA_MODEL = process.env.NVIDIA_MODEL || 'nvidia/llama-3.3-nemotron-super-49b-v1';
+const NVIDIA_MODEL = process.env.NVIDIA_MODEL || 'nvidia/nemotron-3.5-super-vl-120b-a12b';
 
 const PROVIDER = NVIDIA ? 'nvidia' : GH_TOKEN ? 'github' : GEMINI ? 'gemini' : null;
 const MODEL_NAME = { nvidia: NVIDIA_MODEL, github: GH_MODEL, gemini: 'gemini-2.0-flash' }[PROVIDER];
@@ -41,7 +41,7 @@ async function askNvidia(user) {
     body: JSON.stringify({
       model: NVIDIA_MODEL,
       temperature: 0.1,
-      max_tokens: 600,
+      max_tokens: 2500, // marge si le modèle raisonne avant de répondre
       messages: [
         // les modèles Nemotron à raisonnement acceptent cette consigne pour répondre directement
         { role: 'system', content: 'detailed thinking off\n\n' + SYSTEM },
