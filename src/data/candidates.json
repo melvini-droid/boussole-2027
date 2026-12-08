@@ -325,7 +325,14 @@
      "url": "https://www.dhnet.be/dernieres-depeches/2026/11/27/bardella-moutouh-face-aux-revelations-le-pen-attaque-la-presse-5HNQB5QTRVFG5AI4ST5MIT364A/",
      "paraphrase": true
     }
-   ]
+   ],
+   "drift": {
+    "eco": 0,
+    "soc": 0,
+    "note": "Aucune inflexion nette n'est observée : les titres récents concernent surtout des sondages, son contentieux judiciaire et des questions de politique étrangère ou institutionnelle, sans nouvelle proposition modifiant ses positions économique ou sociale.",
+    "updatedAt": "2026-12-08",
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+   }
   },
   {
    "id": "jordan-bardella",
@@ -456,7 +463,14 @@
      "url": "https://www.dhnet.be/dernieres-depeches/2026/11/27/bardella-moutouh-face-aux-revelations-le-pen-attaque-la-presse-5HNQB5QTRVFG5AI4ST5MIT364A/",
      "paraphrase": true
     }
-   ]
+   ],
+   "drift": {
+    "eco": 0,
+    "soc": 0,
+    "note": "Aucun titre récent ne contient de nouvelle proposition ou d'inflexion programmatique sur les axes économique ou sociétal ; les déclarations sur la censure relèvent de la tactique parlementaire, les autres items étant des polémiques, affaires judiciaires ou déplacements sans contenu programmatique.",
+    "updatedAt": "2026-12-08",
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+   }
   },
   {
    "id": "jean-luc-melenchon",
@@ -595,7 +609,14 @@
      "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-laccord-historique-conclu-entre-les-ecologistes-et-lfi",
      "paraphrase": false
     }
-   ]
+   ],
+   "drift": {
+    "eco": 0,
+    "soc": 0,
+    "note": "Aucune inflexion nette n'est observée : les récents articles portent sur les relations avec les médias, des sondages et des polémiques sans proposition nouvelle modifiant ses positions économiques ou sociétales.",
+    "updatedAt": "2026-12-08",
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+   }
   },
   {
    "id": "david-lisnard",
@@ -736,7 +757,14 @@
      "paraphrase": true,
      "approx": true
     }
-   ]
+   ],
+   "drift": {
+    "eco": 0,
+    "soc": 0,
+    "note": "Aucune inflexion nette n'est observée : les titres récents portent principalement sur des sondages, des soutiens politiques ou des polémiques sans contenu programmatique nouveau, et la mention isolée sur la taxe d'habitation ne suffit pas à établir un déplacement.",
+    "updatedAt": "2026-12-08",
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+   }
   },
   {
    "id": "raphael-glucksmann",
@@ -883,7 +911,14 @@
      "paraphrase": false,
      "approx": true
     }
-   ]
+   ],
+   "drift": {
+    "eco": 0,
+    "soc": 0,
+    "note": "Aucune inflexion nette n'est observée : les titres récents portent principalement sur la proportionnelle, le style de campagne et la position sur l'Ukraine, sans nouvelle proposition précise modifiant les axes économique ou social.",
+    "updatedAt": "2026-12-08",
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+   }
   },
   {
    "id": "edouard-philippe",
@@ -1020,7 +1055,14 @@
      "paraphrase": true,
      "approx": true
     }
-   ]
+   ],
+   "drift": {
+    "eco": 0,
+    "soc": 0,
+    "note": "Aucune inflexion nette n'est observée : les titres récents portent sur des sondages, l'organisation de débats, une affaire judiciaire et des critiques du bilan d'Emmanuel Macron, sans nouvelle proposition programmatique sur les axes économique ou sociétal.",
+    "updatedAt": "2026-12-08",
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+   }
   },
   {
    "id": "gabriel-attal",
@@ -1158,7 +1200,14 @@
      "url": "https://www.lagazettefrance.fr/article/presidentielle-la-pression-monte-pour-trouver-un-candidat-de-droite-et-du-centre-d-ici-janvier",
      "paraphrase": true
     }
-   ]
+   ],
+   "drift": {
+    "eco": 0,
+    "soc": 0,
+    "note": "Aucune inflexion nette n'est détectée : les récents titres concernent surtout l'organisation des primaires et des débats, et la proposition de fonds de capitalisation pour chaque enfant confirme l'orientation déjà annoncée sans modifier les axes eco ou soc.",
+    "updatedAt": "2026-12-08",
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+   }
   },
   {
    "id": "bruno-retailleau",
@@ -1296,7 +1345,14 @@
      "url": "https://www.lagazettefrance.fr/article/presidentielle-la-pression-monte-pour-trouver-un-candidat-de-droite-et-du-centre-d-ici-janvier",
      "paraphrase": false
     }
-   ]
+   ],
+   "drift": {
+    "eco": 0,
+    "soc": 0,
+    "note": "Aucune inflexion nette n'est observée : les titres récents concernent des réactions à l'actualité gouvernementale, des polémiques sans contenu programmatique ou des enjeux de campagne et de débat, sans nouvelle proposition modifiant ses axes économique ou sociétal.",
+    "updatedAt": "2026-12-08",
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+   }
   },
   {
    "id": "eric-zemmour",
@@ -1420,7 +1476,14 @@
      "url": "https://fr.euronews.com/2026/11/10/eric-zemmour-annonce-sa-candidature-a-la-presidentielle",
      "paraphrase": false
     }
-   ]
+   ],
+   "drift": {
+    "eco": 0,
+    "soc": 0,
+    "note": "Aucune inflexion nette n'est observée : les titres récents concernent des condamnations judiciaires, des incidents physiques lors de déplacements et des polémiques sans contenu programmatique nouveau.",
+    "updatedAt": "2026-12-08",
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+   }
   },
   {
    "id": "teddy-riner",
@@ -1517,7 +1580,14 @@
      "url": "https://www.parismatch.be/actualites/monde/2026/11/14/teddy-riner-candidat-a-lelysee-les-felicitations-demmanuel-macron-un-baiser-empoisonne-J5TWSNPCUVDZFGFCDNHBLZ4SXQ/",
      "paraphrase": true
     }
-   ]
+   ],
+   "drift": {
+    "eco": 0,
+    "soc": 0,
+    "note": "Aucune inflexion nette n'est observée : les titres récents portent uniquement sur le maintien de la candidature, des affaires judiciaires et des sondages, sans nouvelle proposition programmatique sur les axes économique ou social.",
+    "updatedAt": "2026-12-08",
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+   }
   },
   {
    "id": "dominique-de-villepin",
@@ -1637,7 +1707,14 @@
      "url": "https://lcp.fr/index%2ephp/actualites/presidentielle-2027-dominique-de-villepin-officiellement-candidat-a-l-elysee-445372",
      "paraphrase": true
     }
-   ]
+   ],
+   "drift": {
+    "eco": 0,
+    "soc": 0,
+    "note": "Aucune inflexion nette n'est observée : ses récentes déclarations (préférence pour l'ISF plutôt que la taxe Zucman, fin de l'âge pivot, critiques de l'ultralibéralisme de Lisnard) restent dans la continuité de son programme ; les affaires judiciaires et polémiques sans contenu programmatique sont ignorées.",
+    "updatedAt": "2026-12-08",
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+   }
   },
   {
    "id": "fabien-roussel",
@@ -1760,7 +1837,14 @@
      "url": "https://lcp.fr/actualites/fabien-roussel-officiellement-candidat-du-pcf-a-l-election-presidentielle-de-2027-441389",
      "paraphrase": false
     }
-   ]
+   ],
+   "drift": {
+    "eco": 0,
+    "soc": 0,
+    "note": "Aucune inflexion nette n'est observée : ses récentes déclarations (Smic à 2 200 euros, relance par les salaires, maintien du nucléaire, production de voitures électriques) restent cohérentes avec son programme interventionniste et redistributif, sans nouveau durcissement ou recentrage programmatique.",
+    "updatedAt": "2026-12-08",
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+   }
   },
   {
    "id": "nicolas-dupont-aignan",
@@ -1877,7 +1961,14 @@
      "paraphrase": true,
      "approx": true
     }
-   ]
+   ],
+   "drift": {
+    "eco": 0,
+    "soc": 0,
+    "note": "Aucune inflexion nette n'est observée : les titres récents concernent principalement des sondages, des parrainages, des affaires personnelles ou des annonces ponctuelles (logement, maisons à 1 euro) restant dans la continuité de son programme souverainiste et conservateur.",
+    "updatedAt": "2026-12-08",
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+   }
   },
   {
    "id": "xavier-bertrand",
@@ -1991,7 +2082,14 @@
      "paraphrase": true,
      "approx": true
     }
-   ]
+   ],
+   "drift": {
+    "eco": 0,
+    "soc": 0,
+    "note": "Aucune inflexion programmatique nette n'est observée : les titres récents portent principalement sur le timing de sa candidature, sa déclaration de patrimoine ou des sujets sans nouvelle proposition sur les axes économique et sociétal.",
+    "updatedAt": "2026-12-08",
+    "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
+   }
   }
  ]
 }
