@@ -39,6 +39,8 @@ jobs:
         run: node scripts/update-positions.mjs
         continue-on-error: true
         env:
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          NVIDIA_MODEL: ${{ vars.NVIDIA_MODEL }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       - name: Enregistrer les changements
@@ -49,9 +51,11 @@ jobs:
           git diff --cached --quiet || git commit -m "Données actualisées $(date -u +%F)"
           git push
 
+  # Publication sur GitHub Pages : désactivée par défaut (dépôt privé).
+  # Pour l'activer : Settings → Secrets and variables → Actions → Variables → DEPLOY_PAGES = true
   deploy:
     needs: [update]
-    if: always() && (needs.update.result == 'success' || needs.update.result == 'skipped')
+    if: always() && vars.DEPLOY_PAGES == 'true' && (needs.update.result == 'success' || needs.update.result == 'skipped')
     runs-on: ubuntu-latest
     environment:
       name: github-pages

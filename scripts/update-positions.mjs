@@ -1,8 +1,9 @@
 // Ajuste la position des candidats selon leurs déclarations récentes, grâce à une IA gratuite.
 //
-// Fournisseur par défaut : GitHub Models (gratuit, quota journalier), appelé avec le GITHUB_TOKEN
-// fourni automatiquement dans GitHub Actions (permission `models: read`). Aucune clé à créer.
-// Alternative : définir GEMINI_API_KEY (offre gratuite de Google AI Studio).
+// Fournisseurs, par ordre de priorité :
+//  1. NVIDIA (build.nvidia.com, modèles Nemotron) si NVIDIA_API_KEY est défini — modèle réglable via NVIDIA_MODEL ;
+//  2. GitHub Models (gratuit, quota journalier) avec le GITHUB_TOKEN fourni par GitHub Actions ;
+//  3. Google Gemini si GEMINI_API_KEY est défini.
 //
 // Garde-fous :
 //  - l'IA ne voit que les titres d'articles récents + la position « programme » ;
@@ -21,10 +22,44 @@ const SMOOTH = 0.3;
 const GH_TOKEN = process.env.GITHUB_TOKEN || process.env.GH_MODELS_TOKEN;
 const GEMINI = process.env.GEMINI_API_KEY;
 const GH_MODEL = process.env.GH_MODEL || 'openai/gpt-4.1-mini';
+const NVIDIA = process.env.NVIDIA_API_KEY;
+const NVIDIA_MODEL = process.env.NVIDIA_MODEL || 'nvidia/llama-3.3-nemotron-super-49b-v1';
 
-if (!GH_TOKEN && !GEMINI) {
-  console.log('Aucun jeton IA (GITHUB_TOKEN ou GEMINI_API_KEY) : positions inchangées.');
+const PROVIDER = NVIDIA ? 'nvidia' : GH_TOKEN ? 'github' : GEMINI ? 'gemini' : null;
+const MODEL_NAME = { nvidia: NVIDIA_MODEL, github: GH_MODEL, gemini: 'gemini-2.0-flash' }[PROVIDER];
+
+if (!PROVIDER) {
+  console.log('Aucun jeton IA (NVIDIA_API_KEY, GITHUB_TOKEN ou GEMINI_API_KEY) : positions inchangées.');
   process.exit(0);
+}
+console.log(`IA utilisée : ${PROVIDER} (${MODEL_NAME})`);
+
+async function askNvidia(user) {
+  const res = await fetch('https://integrate.api.nvidia.com/v1/chat/completions', {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${NVIDIA}`, 'Content-Type': 'application/json', Accept: 'application/json' },
+    body: JSON.stringify({
+      model: NVIDIA_MODEL,
+      temperature: 0.1,
+      max_tokens: 600,
+      messages: [
+        // les modèles Nemotron à raisonnement acceptent cette consigne pour répondre directement
+        { role: 'system', content: 'detailed thinking off\n\n' + SYSTEM },
+        { role: 'user', content: user },
+      ],
+    }),
+  });
+  if (!res.ok) throw new Error(`NVIDIA HTTP ${res.status}: ${(await res.text()).slice(0, 200)}`);
+  const j = await res.json();
+  return j.choices[0].message.content;
+}
+
+/** Extrait l'objet JSON d'une réponse (ignore un éventuel bloc <think> ou ```json). */
+function parseJson(raw) {
+  const s = String(raw).replace(/<think>[\s\S]*?<\/think>/g, '');
+  const m = s.match(/\{[\s\S]*\}/);
+  if (!m) throw new Error('réponse sans JSON : ' + s.slice(0, 120));
+  return JSON.parse(m[0]);
 }
 
 const SYSTEM = `Tu es un politologue rigoureux et strictement neutre. On te donne la position d'un candidat à la présidentielle française 2027 sur deux axes (de -10 à +10), établie à partir de son programme, et des titres d'articles de presse récents le concernant.
@@ -89,8 +124,8 @@ Justification : ${c.ecoWhy} ${c.socWhy}
 Titres récents :
 ${items.map((n) => `- [${n.date}] ${n.title} (${n.source || ''})`).join('\n')}`;
   try {
-    const raw = GH_TOKEN ? await askGitHub(user) : await askGemini(user);
-    const r = JSON.parse(raw.replace(/^```json|```$/g, '').trim());
+    const raw = PROVIDER === 'nvidia' ? await askNvidia(user) : PROVIDER === 'github' ? await askGitHub(user) : await askGemini(user);
+    const r = parseJson(raw);
     const prev = c.drift ?? { eco: 0, soc: 0 };
     const eco = round1(clamp((1 - SMOOTH) * prev.eco + SMOOTH * clamp(+r.eco || 0, MAX_DRIFT), MAX_DRIFT));
     const soc = round1(clamp((1 - SMOOTH) * prev.soc + SMOOTH * clamp(+r.soc || 0, MAX_DRIFT), MAX_DRIFT));
@@ -99,7 +134,7 @@ ${items.map((n) => `- [${n.date}] ${n.title} (${n.source || ''})`).join('\n')}`;
       soc,
       note: String(r.note || '').slice(0, 400),
       updatedAt: new Date().toISOString().slice(0, 10),
-      model: GH_TOKEN ? GH_MODEL : 'gemini-2.0-flash',
+      model: MODEL_NAME,
     };
     changed++;
     console.log(`✔ ${c.name} : dérive eco ${eco}, soc ${soc}`);
