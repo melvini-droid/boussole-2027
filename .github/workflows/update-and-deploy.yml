@@ -53,13 +53,12 @@ jobs:
 
   # Publication sur GitHub Pages : désactivée par défaut (dépôt privé).
   # Pour l'activer : Settings → Secrets and variables → Actions → Variables → DEPLOY_PAGES = true
-  deploy:
+  # Deux jobs séparés (modèle officiel GitHub) : le déploiement ne démarre qu'une fois
+  # l'artefact entièrement enregistré, sinon deploy-pages peut ne pas le trouver.
+  build:
     needs: [update]
     if: always() && vars.DEPLOY_PAGES == 'true' && (needs.update.result == 'success' || needs.update.result == 'skipped')
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -74,5 +73,13 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
+
+  deploy:
+    needs: [build]
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - id: deployment
         uses: actions/deploy-pages@v4
