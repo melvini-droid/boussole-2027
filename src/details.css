@@ -432,3 +432,6 @@
 }
 .install-btn:hover { background: var(--text); color: var(--bg); }
 .install-btn + .countdown { margin-left: 0; }
+
+/* Numéro de version (pied de page) */
+.app-version { margin-top: 8px; font-family: var(--sans); font-style: normal; font-size: 11.5px; color: var(--text-3); letter-spacing: 0.02em; }

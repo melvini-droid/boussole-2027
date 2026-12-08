@@ -86,6 +86,10 @@ export default function App() {
         Outil indépendant et non partisan, à but pédagogique. Positions estimées à partir des programmes et déclarations publiques ;
         sondages : {POLLS.source} (mis à jour le {formatDate(POLLS.updatedAt)}).{' '}
         <a href="#/methode">Méthode & sources</a>
+        <div className="app-version">
+          Version {__APP_VERSION__}
+          {__APP_COMMIT__ ? ` · ${__APP_COMMIT__}` : ''} · compilée le {formatDate(__APP_BUILD_DATE__)}
+        </div>
       </footer>
     </>
   );
