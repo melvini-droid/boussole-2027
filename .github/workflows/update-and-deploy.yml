@@ -1,0 +1,74 @@
+name: Actualiser les données et publier
+
+on:
+  schedule:
+    - cron: '0 5 * * *' # chaque jour à 5h UTC
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+
+permissions:
+  contents: write # pour enregistrer les données actualisées
+  pages: write # pour publier sur GitHub Pages
+  id-token: write
+  models: read # IA gratuite GitHub Models
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Sondages (Wikipédia)
+        run: python scripts/update_polls.py
+        continue-on-error: true
+      - name: Actualités (Google Actualités RSS)
+        run: node scripts/update-news.mjs
+        continue-on-error: true
+      - name: Positions selon les déclarations (IA gratuite)
+        run: node scripts/update-positions.mjs
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - name: Enregistrer les changements
+        run: |
+          git config user.name "boussole-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data
+          git diff --cached --quiet || git commit -m "Données actualisées $(date -u +%F)"
+          git push
+
+  deploy:
+    needs: [update]
+    if: always() && (needs.update.result == 'success' || needs.update.result == 'skipped')
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - id: deployment
+        uses: actions/deploy-pages@v4

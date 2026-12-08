@@ -1,0 +1,91 @@
+import { CONTEXT, formatDate, NEWS, POLLS } from '../lib/data';
+
+export default function MethodPage() {
+  return (
+    <div style={{ maxWidth: 820 }}>
+      <h1 className="page-title">Méthode & sources</h1>
+      <p className="page-sub">Comment sont construits les positionnements, les moyennes de sondages et le quiz.</p>
+
+      {CONTEXT && (
+        <div className="card" style={{ marginBottom: 20 }}>
+          <div className="section-title">Où en est la course ?</div>
+          <p style={{ marginTop: 0, whiteSpace: 'pre-line' }}>{CONTEXT.summary}</p>
+          {CONTEXT.sources && CONTEXT.sources.length > 0 && (
+            <div className="tiny">
+              Sources :{' '}
+              {CONTEXT.sources.map((s, i) => (
+                <a key={i} href={s} target="_blank" rel="noreferrer" style={{ marginRight: 8 }}>
+                  [{i + 1}]
+                </a>
+              ))}
+            </div>
+          )}
+        </div>
+      )}
+
+      {CONTEXT?.upcoming && CONTEXT.upcoming.length > 0 && (
+        <div className="card" style={{ marginBottom: 20 }}>
+          <div className="section-title">Calendrier à venir</div>
+          <div className="timeline">
+            {CONTEXT.upcoming.map((u, i) => (
+              <div key={i} className="item">
+                <div className="tiny">{u.date}</div>
+                <div className="small">
+                  {u.event}{' '}
+                  {u.source && (
+                    <a href={u.source} target="_blank" rel="noreferrer" className="tiny">
+                      [source]
+                    </a>
+                  )}
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
+
+      <div className="card">
+        <h3>🧭 La boussole</h3>
+        <p className="small">
+          Chaque candidat reçoit une note de −10 à +10 sur deux axes. <b>Économie</b> : −10 = forte intervention de l'État,
+          redistribution, protection sociale étendue ; +10 = libre marché, baisse des dépenses et des impôts, dérégulation.{' '}
+          <b>Société</b> : −10 = priorité aux libertés individuelles, progressisme sur les mœurs, ouverture migratoire ; +10 = priorité
+          à l'autorité, à l'ordre, à la fermeté pénale et migratoire, conservatisme sur les mœurs. La note de départ est établie à
+          partir du programme et des propositions publiques ; la justification est affichée pour chaque candidat.
+        </p>
+        <p className="small">
+          <b>Actualisation par les déclarations :</b> chaque jour, un script récupère les articles de presse récents mentionnant chaque
+          candidat (flux RSS publics). Une IA (via GitHub Models, gratuit) évalue si ces déclarations déplacent le candidat par rapport
+          à son programme. Ce déplacement est plafonné (± 2 points) et lissé dans le temps pour éviter les sauts liés à une seule
+          phrase ; il est affiché séparément (flèches pointillées) et toujours accompagné d'une explication.
+        </p>
+        <h3>📊 Les sondages</h3>
+        <p className="small">
+          Les sondages d'intentions de vote sont récupérés automatiquement depuis {POLLS.source}. La courbe est une moyenne
+          pondérée par un noyau gaussien (≈ 3 semaines), qui donne plus de poids aux sondages proches dans le temps. Les hypothèses
+          (ex. : Le Pen ou Bardella) sont toutes incluses. Un sondage n'est pas une prédiction : marge d'erreur de ± 2 à 3 points pour
+          1 000 personnes interrogées. Dernière mise à jour : {formatDate(POLLS.updatedAt)}.
+        </p>
+        <h3>✅ Le quiz</h3>
+        <p className="small">
+          Chaque réponse (de « pas du tout d'accord » à « tout à fait d'accord ») est comparée à la position estimée de chaque candidat
+          sur la même échelle. L'affinité est 100 % moins l'écart moyen, avec un poids triple pour les sujets marqués importants. Votre
+          position sur la boussole est calculée à partir des sujets liés à chaque axe. Les réponses sont stockées uniquement dans
+          votre navigateur.
+        </p>
+        <h3>📚 Les idées et précédents</h3>
+        <p className="small">
+          Les fiches présentent les arguments tels que les formulent leurs partisans et leurs opposants. Les précédents historiques
+          sont jugés au regard de l'objectif annoncé à l'époque, d'après les évaluations publiques (Cour des comptes, France
+          Stratégie, INSEE, DARES, OCDE, études académiques). Les chiffres sont des ordres de grandeur.
+        </p>
+        <h3>⚖️ Neutralité</h3>
+        <p className="small" style={{ marginBottom: 0 }}>
+          Cet outil ne soutient aucun candidat. Tout positionnement sur deux axes simplifie la réalité : des candidats proches sur la
+          carte peuvent diverger fortement sur un sujet précis (Europe, nucléaire, Ukraine…). Utilisez la fiche détaillée et le quiz
+          pour aller plus loin, et consultez les programmes officiels. Actualités récupérées le {formatDate(NEWS.updatedAt || POLLS.updatedAt)}.
+        </p>
+      </div>
+    </div>
+  );
+}

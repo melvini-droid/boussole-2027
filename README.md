@@ -1,0 +1,89 @@
+# 🧭 Boussole 2027
+
+Application web gratuite pour comprendre la présidentielle française de 2027 :
+
+| Onglet | Ce qu'on y trouve |
+|---|---|
+| **Boussole** | Carte 2D : axe économique (social ↔ libéral) × axe sociétal (progressiste ↔ ferme). Position « programme » et position actualisée selon les déclarations récentes (flèches). Taille des pastilles = sondages (option). |
+| **Candidats** | Fiche par candidat : bio, positionnement justifié, propositions par thème, position sur 22 sujets, déclarations marquantes, actualité récupérée automatiquement, dynamique dans les sondages. |
+| **Sondages** | Tous les sondages du 1ᵉʳ tour depuis 2025, moyenne lissée, dynamique à 1 et 3 mois, filtre par institut et période, tableau des derniers sondages, hypothèses de second tour. |
+| **Quiz** | 22 affirmations, réponses en 5 niveaux + « important pour moi ». Résultat : affinité en % avec chaque candidat, points d'accord / de désaccord, votre position sur la boussole. |
+| **Idées & histoire** | Pour chaque grande idée : explication, arguments pour / contre, chiffres clés, qui la porte, et **précédents historiques** (France et étranger) avec leur bilan : succès / mitigé / échec. |
+
+## 💸 Coût : 0 €
+
+| Brique | Solution gratuite |
+|---|---|
+| Hébergement | **GitHub Pages** (site statique) — ou Netlify / Cloudflare Pages |
+| Sondages | Page Wikipédia « Liste de sondages sur l'élection présidentielle française de 2027 », analysée chaque jour |
+| Actualités | Flux RSS publics de Google Actualités |
+| IA (actualisation des positions) | **GitHub Models** via le jeton fourni automatiquement par GitHub Actions — aucune clé, aucun compte payant. Option : clé gratuite Google Gemini |
+| Planification | GitHub Actions (cron quotidien, gratuit pour les dépôts publics) |
+| Données du quiz | Stockées uniquement dans le navigateur de l'utilisateur |
+
+## 🚀 Lancer en local
+
+```powershell
+npm install
+npm run dev
+```
+
+Puis ouvrir http://localhost:5173.
+
+Actualiser les données à la main :
+
+```powershell
+npm run update:polls
+```
+
+```powershell
+npm run update:news
+```
+
+## 🌍 Mettre en ligne (gratuit, ~5 minutes)
+
+1. Créer un dépôt **public** sur GitHub (ex. `boussole-2027`) et y pousser ce dossier :
+   ```powershell
+   git init; git add .; git commit -m "Boussole 2027"; git branch -M main
+   ```
+   ```powershell
+   git remote add origin https://github.com/<votre-compte>/boussole-2027.git; git push -u origin main
+   ```
+2. Sur GitHub : **Settings → Pages → Source : GitHub Actions**.
+3. Le site est publié à chaque push, puis **actualisé chaque jour à 5h UTC** (sondages, actualités, positions).
+   On peut aussi lancer la mise à jour à la main : **Actions → « Actualiser les données et publier » → Run workflow**.
+4. Adresse du site : `https://<votre-compte>.github.io/boussole-2027/`
+
+> L'IA GitHub Models nécessite que la fonctionnalité soit disponible sur votre compte (gratuite avec quota journalier).
+> Si elle ne l'est pas, ajoutez un secret `GEMINI_API_KEY` (clé gratuite sur aistudio.google.com) ; sans aucune des deux,
+> le site fonctionne normalement, seule la position « déclarations récentes » n'est pas recalculée.
+
+## 🗂️ Structure
+
+```
+src/
+  data/
+    candidates.json   ← candidats : programme, positions, déclarations (édité à la main + IA)
+    issues.ts         ← 22 thèmes : question du quiz, explication, pour/contre, précédents historiques
+    polls.json        ← sondages (généré par scripts/update_polls.py)
+    news.json         ← actualités (généré par scripts/update-news.mjs)
+  pages/              ← un fichier par onglet
+  components/         ← boussole (SVG), graphique des sondages (SVG), éléments d'interface
+scripts/
+  update_polls.py     ← Wikipédia → polls.json
+  polls_parser.py     ← analyse des tableaux Wikipédia
+  update-news.mjs     ← Google Actualités RSS → news.json
+  update-positions.mjs← IA → champ "drift" de chaque candidat
+.github/workflows/update-and-deploy.yml
+```
+
+## ✏️ Mettre à jour le contenu
+
+- **Ajouter / modifier un candidat** : éditer `src/data/candidates.json` (positions de −10 à +10, positions sur les sujets de −2 à +2).
+- **Ajouter une idée** : ajouter une entrée dans `src/data/issues.ts` ; elle apparaît automatiquement dans le quiz et l'onglet Idées.
+- Les positions sur la boussole sont des **estimations argumentées** : la justification est affichée pour chaque candidat.
+
+## ⚖️ Neutralité
+
+Outil pédagogique non partisan. Positions estimées à partir des programmes et déclarations publiques ; l'actualisation
+par IA est plafonnée (±2 points), lissée et toujours expliquée. Le quiz n'est pas une consigne de vote.

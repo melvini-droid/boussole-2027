@@ -1,0 +1,27 @@
+{
+  "name": "boussole-2027",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Boussole 2027 — comprendre la présidentielle française : positionnement des candidats, sondages, quiz d'affinité, idées et précédents historiques.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "update:polls": "python scripts/update_polls.py",
+    "update:news": "node scripts/update-news.mjs",
+    "update:positions": "node scripts/update-positions.mjs",
+    "update": "python scripts/update_polls.py && node scripts/update-news.mjs && node scripts/update-positions.mjs"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.7"
+  }
+}

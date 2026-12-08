@@ -1,0 +1,1997 @@
+{
+ "context": {
+  "summary": "Au 8 décembre 2026, la présidentielle de 2027 (1er tour attendu le 18 avril 2027, second tour le 2 mai 2027) se présente comme une course dominée par Marine Le Pen (RN, ~31-32 % de moyenne dans les sondages), suivie de Jean-Luc Mélenchon (LFI, ~17-18 %), qui vient d'obtenir le ralliement des Écologistes. La principale surprise de l'automne est la percée de David Lisnard (Nouvelle Énergie, ~12-15 %), désormais en tête du bloc droite/centre, où quatre candidats (Philippe, Attal, Retailleau, Lisnard) ne parviennent pas à s'accorder sur une méthode de départage. À gauche, Raphaël Glucksmann a remporté la primaire sociale-démocrate (66 %), mais l'accord LFI-Écologistes complique sa stratégie. Nouveaux entrants en novembre : Teddy Riner, Éric Zemmour (officialisation), Dominique de Villepin. Incertitude majeure : la Cour de cassation doit statuer sur le pourvoi de Marine Le Pen avant le 1er tour ; un rejet rendrait sa condamnation définitive, Jordan Bardella restant le « plan B » du RN.\n\nPrincipales incertitudes :\n• Décision de la Cour de cassation sur Marine Le Pen (QPC le 16/12/2026 ; fond au plus tard début avril 2027) : remplacement éventuel par Jordan Bardella, lui-même visé par la polémique Mediapart/Le Monde (qu'il conteste).\n• Départage à droite et au centre (Philippe, Attal, Retailleau, Lisnard, et Bertrand) : primaire en janvier, retraits ou candidatures multiples.\n• Validation par les adhérents écologistes de l'accord avec LFI (10-13 déc. 2026).\n• Candidature éventuelle de François Hollande (décision annoncée pour janvier) et d'autres figures (Lagarde, Breton).\n• Obtention des 500 parrainages pour les candidats sans grand parti (Riner, Villepin ~300 promesses revendiquées, Dupont-Aignan, Zemmour...).\n• Adoption du budget 2027 / censure éventuelle du gouvernement Lecornu.",
+  "updatedAt": "2026-12-08",
+  "firstRound": "2027-04-18",
+  "secondRound": "2027-05-02",
+  "sponsorshipDeadline": "2027-03-12T18:00",
+  "events": [
+   {
+    "date": "2026-02-02",
+    "text": "Adoption du budget 2026 (gouvernement Lecornu) après trois 49.3.",
+    "url": "https://www.bloomberg.com/news/articles/2026-02-02/france-set-to-adopt-budget-as-premier-survives-ouster-motion"
+   },
+   {
+    "date": "2026-02-12",
+    "text": "Bruno Retailleau lance sa candidature.",
+    "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-dernier-decompte-des-candidats-deja-sur-la-ligne-de-depart"
+   },
+   {
+    "date": "2026-03-22",
+    "text": "Municipales (15 et 22 mars) : Édouard Philippe réélu maire du Havre (~47-48 % au second tour). Date du second tour déduite (une semaine après le 1er tour du 15 mars).",
+    "url": "https://lcp.fr/actualites/municipales-edouard-philippe-reelu-maire-du-havre-434013"
+   },
+   {
+    "date": "2026-03-31",
+    "text": "David Lisnard quitte LR et se déclare candidat (Nouvelle Énergie).",
+    "url": "https://lcp.fr/actualites/je-suis-candidat-david-lisnard-quitte-lr-et-relance-le-debat-sur-une-primaire-a-droite"
+   },
+   {
+    "date": "2026-04-19",
+    "text": "Les adhérents LR désignent Bruno Retailleau (73,8 %) sans primaire.",
+    "url": "https://lcp.fr/actualites/presidentielle-bruno-retailleau-choisi-comme-candidat-officiel-des-republicains-435440"
+   },
+   {
+    "date": "2026-05-03",
+    "text": "Jean-Luc Mélenchon officialise sa 4e candidature (TF1).",
+    "url": "https://lcp.fr/actualites/presidentielle-jean-luc-melenchon-officialise-sa-candidature-pour-2027-435851"
+   },
+   {
+    "date": "2026-05-22",
+    "text": "Gabriel Attal officialise sa candidature (Mur-de-Barrez, Aveyron).",
+    "url": "https://lcp.fr/actualites/presidentielle-2027-gabriel-attal-officialise-sa-candidature-436721"
+   },
+   {
+    "date": "2026-07-07",
+    "text": "Cour d'appel de Paris (assistants parlementaires FN) : Marine Le Pen condamnée à 3 ans de prison dont 1 ferme sous bracelet, 100 000 € d'amende, 45 mois d'inéligibilité dont 30 avec sursis (15 mois fermes, déjà purgés depuis mars 2025). Elle reste éligible, se déclare candidate le soir même sur TF1 et se pourvoit en cassation.",
+    "url": "https://www.franceinfo.fr/politique/marine-le-pen/condamnation-reduite-de-marine-le-pen-en-appel-toujours-eligible-sera-t-elle-candidate-a-l-election-presidentielle_8098373.html"
+   },
+   {
+    "date": "2026-07-09",
+    "text": "Le PS adopte une primaire fermée « Choisir 2027 » (PS, Place publique, GRS) ; la primaire unitaire de toute la gauche est abandonnée.",
+    "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-dernier-decompte-des-candidats-deja-sur-la-ligne-de-depart"
+   },
+   {
+    "date": "2026-08-23",
+    "text": "Raphaël Glucksmann officialise sa candidature.",
+    "url": "https://www.lnc.nc/article/presidentielle-l-eurodepute-de-centre-gauche-glucksmann-officialise-sa-candidature"
+   },
+   {
+    "date": "2026-08-27",
+    "text": "Xavier Bertrand confirme au Medef qu'il sera candidat (« Je le serai »), sans déclaration formelle.",
+    "url": "https://www.lagazettefrance.fr/article/presidentielle-xavier-bertrand-confirme-qu-il-sera-bien-candidat"
+   },
+   {
+    "date": "2026-09-06",
+    "text": "Les militants PCF valident la candidature de Fabien Roussel (72 %).",
+    "url": "https://lcp.fr/actualites/fabien-roussel-officiellement-candidat-du-pcf-a-l-election-presidentielle-de-2027-441389"
+   },
+   {
+    "date": "2026-09-17",
+    "text": "Éric Zemmour confirme sur BFMTV qu'il sera candidat (officialisation formelle sur TF1 le 10 novembre).",
+    "url": "https://lcp.fr/index%2Ephp/actualites/presidentielle-2027-eric-zemmour-officialise-sa-candidature-441871"
+   },
+   {
+    "date": "2026-09-28",
+    "text": "Mediapart attribue à Jordan Bardella des messages antisémites datant de 2013 ; il conteste (« faux grossiers ») et porte plainte (diffamation, puis faux et usage de faux). Nouveaux éléments publiés par Mediapart et Le Monde le 26 novembre ; aucune décision judiciaire sur le fond à ce stade.",
+    "url": "https://fr.euronews.com/2026/09/28/mediapart-attribue-a-jordan-bardella-des-ecrits-antisemites-le-president-du-rn-denonce-des"
+   },
+   {
+    "date": "2026-10-11",
+    "text": "Primaire sociale-démocrate : Raphaël Glucksmann gagne dès le 1er tour (66,17 %), devant Olivier Faure (14,46 %), Ségolène Royal (7,62 %), Emmanuel Maurel (5,92 %), Jérôme Guedj (5,83 %). 120 787 votants.",
+    "url": "https://www.publicsenat.fr/actualites/politique/primaire-de-la-gauche-raphael-glucksmann-plie-le-match-et-remporte-le-scrutin-des-le-premier-tour-avec-66"
+   },
+   {
+    "date": "2026-10-25",
+    "text": "Meeting RN de lancement de campagne à Orléans ; Jordan Bardella réélu président du RN sans concurrent. Le Pen confirme qu'il serait son Premier ministre.",
+    "url": "https://lcp.fr/actualites/jordan-bardella-a-matignon-marine-le-pen-reaffirme-son-choix-les-militants-du-rn"
+   },
+   {
+    "date": "2026-10-28",
+    "text": "Gabriel Attal propose une « grande primaire des démocrates » ; Édouard Philippe refuse.",
+    "url": "https://lcp.fr/actualites/presidentielle-2027-gabriel-attal-veut-une-grande-primaire-des-democrates-444417"
+   },
+   {
+    "date": "2026-11-06",
+    "text": "LFI publie son programme « L'Avenir en commun » 2027 (meeting au Bourget le 7).",
+    "url": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841"
+   },
+   {
+    "date": "2026-11-09",
+    "text": "Le judoka Teddy Riner annonce sa candidature (mouvement « La France qu'on veut »).",
+    "url": "https://lcp.fr/actualites/le-judoka-teddy-riner-annonce-sa-candidature-a-l-election-presidentielle-de-2027-444920"
+   },
+   {
+    "date": "2026-11-10",
+    "text": "Éric Zemmour officialise sa candidature sur TF1.",
+    "url": "https://fr.euronews.com/2026/11/10/eric-zemmour-annonce-sa-candidature-a-la-presidentielle"
+   },
+   {
+    "date": "2026-11-17",
+    "text": "Marine Le Pen et Jordan Bardella présentent leur réforme des retraites (départ entre 60 et 62 ans selon l'âge d'entrée dans la vie active, pilier de capitalisation).",
+    "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen"
+   },
+   {
+    "date": "2026-11-20",
+    "text": "Dominique de Villepin se déclare candidat (programme « Réussir à nouveau », 258 propositions).",
+    "url": "https://lcp.fr/index%2ephp/actualites/presidentielle-2027-dominique-de-villepin-officiellement-candidat-a-l-elysee-445372"
+   },
+   {
+    "date": "2026-11-21",
+    "text": "François Ruffin retire sa candidature, constatant « l'impasse » faute de grande primaire de la gauche ; il ne soutient aucun candidat.",
+    "url": "https://lcp.fr/actualites/francois-ruffin-se-retire-de-la-presidentielle-2027-sans-soutenir-aucun-des-candidats-de"
+   },
+   {
+    "date": "2026-11-25",
+    "text": "David Lisnard réélu président de l'Association des maires de France (72,06 %).",
+    "url": "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-tres-largement-reelu-a-la-tete-de-l-association-des"
+   },
+   {
+    "date": "2026-11-30",
+    "text": "Marine Tondelier annonce un accord de coalition Écologistes-LFI : pas de candidat écologiste, soutien à Jean-Luc Mélenchon, 95 circonscriptions législatives pour les Écologistes. Vote des adhérents écologistes du 10 au 13 décembre.",
+    "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-laccord-historique-conclu-entre-les-ecologistes-et-lfi"
+   },
+   {
+    "date": "2026-11-30",
+    "text": "Dîner organisé par Gérard Larcher avec Attal, Lisnard, Philippe et Retailleau : aucun accord sur une méthode de départage. Larcher vise début janvier pour un candidat unique.",
+    "url": "https://lcp.fr/actualites/presidentielle-pourquoi-rien-n-a-avance-sur-le-mode-de-selection-d-un-candidat-de-la"
+   },
+   {
+    "date": "2026-12-01",
+    "text": "Sondage Ifop-Fiducial : Lisnard qualifié pour le second tour uniquement s'il est candidat unique de la droite et du centre (Le Pen 34 %, Lisnard 22 %, Mélenchon 20 %).",
+    "url": "https://fr.euronews.com/2026/12/02/presidentielle-david-lisnard-donne-au-second-tour-selon-un-sondage"
+   }
+  ],
+  "upcoming": [
+   {
+    "date": "2026-12-10/13",
+    "event": "Vote des adhérents des Écologistes sur l'accord avec LFI (retrait de Marine Tondelier si validé).",
+    "source": "https://lcp.fr/actualites/candidature-a-la-presidentielle-pas-de-choix-definitif-des-ecologistes-avant-la-mi"
+   },
+   {
+    "date": "2026-12-16",
+    "event": "Cour de cassation : examen des QPC soulevées par Marine Le Pen et ses co-prévenus (transmission ou non au Conseil constitutionnel). Décision sur le fond du pourvoi attendue « au plus tard début avril 2027 », avant le 1er tour selon le parquet général.",
+    "source": "https://lcp.fr/actualites/pourvoi-de-marine-le-pen-la-cour-de-cassation-pourrait-etre-en-mesure-de-se-prononcer"
+   },
+   {
+    "date": "2027-01",
+    "event": "Fenêtre visée pour un départage droite/centre (primaire ouverte électronique discutée par les équipes Attal, Retailleau, Lisnard pour les 17/24 ou 24/31 janvier ; Philippe refuse et évoque février). François Hollande dit attendre janvier pour se décider.",
+    "source": "https://www.publicsenat.fr/actualites/politique/primaire-les-equipes-dattal-retailleau-et-lisnard-salignent-sur-un-vote-en-janvier-moins-sur-le-cas-deric-zemmour"
+   },
+   {
+    "date": "2027-03-12",
+    "event": "Clôture du dépôt des parrainages (18h).",
+    "source": "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932"
+   }
+  ],
+  "sources": [
+   "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-dernier-decompte-des-candidats-deja-sur-la-ligne-de-depart",
+   "https://lcp.fr/actualites/presidentielle-2027-la-liste-des-candidats-declares-et-potentiels-444932",
+   "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-pret-a-recourir-au-493-446182",
+   "https://www.dhnet.be/dernieres-depeches/2026/12/02/lecornu-pret-a-risquer-la-censure-sur-les-budgets-BVBI2N5WXRDUVGMJOFCM66RGRA/"
+  ]
+ },
+ "candidates": [
+  {
+   "id": "marine-le-pen",
+   "name": "Marine Le Pen",
+   "party": "Rassemblement national",
+   "partyShort": "RN",
+   "color": "#0D378A",
+   "status": "déclaré",
+   "statusNote": "Candidate déclarée le soir de sa condamnation en appel (TF1). Éligible à ce jour, mais pourvoi en cassation pendant : une condamnation définitive avant le scrutin entraînerait notamment l'exécution de la peine (1 an ferme sous bracelet) ; Jordan Bardella est le remplaçant désigné.",
+   "born": 1968,
+   "role": "Députée du Pas-de-Calais, présidente du groupe RN à l'Assemblée nationale",
+   "bio": "Avocate de formation, présidente du FN/RN de 2011 à 2022, elle a été qualifiée au second tour des présidentielles de 2017 et 2022 et brigue l'Élysée pour la quatrième fois.",
+   "eco": -2,
+   "soc": 8,
+   "ecoWhy": "Programme hybride : retraite à 60-62 ans, baisse de la TVA sur l'énergie, taxation des superprofits et protection des petites pensions, mais aussi baisse de l'impôt sur les sociétés, 140 Md€ d'économies et pilier de capitalisation ; un discours décrit comme plus libéral qu'auparavant.",
+   "socWhy": "Priorité nationale, fin du droit du sol, référendum sur l'immigration, peines plancher et présomption de légitime défense ; opposée à la légalisation du cannabis et à l'aide active à mourir.",
+   "issues": {
+    "retraite_62": 2,
+    "smic_hausse": -1,
+    "isf_retour": 0,
+    "baisse_depenses": 1,
+    "baisse_impots_entreprises": 1,
+    "immigration_reduction": 2,
+    "referendum_immigration": 2,
+    "peines_plancher": 2,
+    "legalisation_cannabis": -2,
+    "fin_de_vie": -2,
+    "nucleaire": 2,
+    "sortie_ue_traites": 1,
+    "europe_federale": -2,
+    "ric": 2,
+    "proportionnelle": 2,
+    "aide_ukraine": -1,
+    "protectionnisme": 2,
+    "32h": -2,
+    "uniforme_ecole": 2,
+    "taxe_zucman": -1,
+    "service_public_renfort": 0,
+    "voiture_thermique_2035": -2
+   },
+   "issuesConfidence": {
+    "smic_hausse": "faible",
+    "isf_retour": "faible",
+    "fin_de_vie": "moyenne",
+    "taxe_zucman": "moyenne",
+    "service_public_renfort": "faible",
+    "voiture_thermique_2035": "moyenne"
+   },
+   "proposalsNote": "Plusieurs mesures listées par votons-2027.fr renvoient aux « 22 mesures » du RN (2022) ; le programme 2027 complet n'était pas publié intégralement à la date de collecte.",
+   "proposals": [
+    {
+     "text": "Abroger la réforme de 2023 au 1er janvier 2028 et permettre un départ entre 60 et 62 ans selon l'âge d'entrée dans la vie active (40 annuités si début avant 20 ans), avec un pilier de capitalisation obligatoire.",
+     "theme": "Retraites",
+     "issue": "retraite_62",
+     "source": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen"
+    },
+    {
+     "text": "Plan d'environ 140 milliards d'euros d'économies nettes d'ici 2032 (immigration, contribution à l'UE, agences de l'État, collectivités) et déficit sous 3 % en 2030.",
+     "theme": "Économie",
+     "issue": "immigration_reduction",
+     "source": "https://www.moneyvox.fr/impot/actualites/110673/140-milliards-economies-ce-quil-faut-retenir-de-intervention-de-marine-le-pen-a-assemblee-nationale"
+    },
+    {
+     "text": "Inscrire une « règle d'or » budgétaire dans la Constitution par référendum.",
+     "theme": "Institutions",
+     "source": "https://www.moneyvox.fr/impot/actualites/110673/140-milliards-economies-ce-quil-faut-retenir-de-intervention-de-marine-le-pen-a-assemblee-nationale"
+    },
+    {
+     "text": "Environ 30 milliards de baisses d'impôts ; baisse de l'impôt sur les sociétés et des impôts de production, taxation des « superprofits ».",
+     "theme": "Fiscalité",
+     "issue": "baisse_impots_entreprises",
+     "source": "https://www.franceinfo.fr/replay-radio/le-decryptage-eco/entre-defense-du-pouvoir-d-achat-et-seduction-des-entreprises-marine-le-pen-entretient-une-ligne-parfois-difficile-a-concilier_8065598.html"
+    },
+    {
+     "text": "Référendum sur l'immigration ; traitement des demandes d'asile depuis l'étranger ; fin du droit du sol ; prestations de solidarité réservées aux Français ou conditionnées à 5 ans de travail.",
+     "theme": "Immigration",
+     "issue": "referendum_immigration",
+     "source": "https://votons-2027.fr/candidats/le-pen/programme"
+    },
+    {
+     "text": "Rétablir les peines plancher, supprimer les réductions de peine automatiques, présomption de légitime défense pour les forces de l'ordre.",
+     "theme": "Sécurité",
+     "issue": "peines_plancher",
+     "source": "https://votons-2027.fr/candidats/le-pen/programme"
+    },
+    {
+     "text": "Relance du nucléaire et de l'hydroélectricité, moratoire puis démantèlement progressif de l'éolien, sortie du marché européen de l'électricité, TVA à 5,5 % sur l'énergie.",
+     "theme": "Énergie",
+     "issue": "nucleaire",
+     "source": "https://votons-2027.fr/candidats/le-pen/programme"
+    },
+    {
+     "text": "Instaurer le référendum d'initiative citoyenne et la proportionnelle.",
+     "theme": "Institutions",
+     "issue": "ric",
+     "source": "https://votons-2027.fr/candidats/le-pen/programme"
+    },
+    {
+     "text": "Réduire la contribution française au budget de l'UE (8,9 Md€ nets d'économies annoncés) et défendre la primauté de la souveraineté nationale, sans sortie de l'UE.",
+     "theme": "Europe",
+     "issue": "baisse_depenses",
+     "source": "https://www.moneyvox.fr/impot/actualites/110673/140-milliards-economies-ce-quil-faut-retenir-de-intervention-de-marine-le-pen-a-assemblee-nationale"
+    },
+    {
+     "text": "Uniforme à l'école primaire et au collège, recentrage sur français, mathématiques et histoire.",
+     "theme": "Éducation",
+     "issue": "uniforme_ecole",
+     "source": "https://votons-2027.fr/candidats/le-pen/programme"
+    }
+   ],
+   "statements": [
+    {
+     "date": "2026-07-07",
+     "text": "« Ce soir, je suis candidate à l'élection présidentielle. »",
+     "outlet": "TF1 (rapporté par LCP)",
+     "url": "https://lcp.fr/actualites/ce-soir-je-suis-candidate-a-l-election-presidentielle-annonce-marine-le-pen-438886",
+     "paraphrase": false
+    },
+    {
+     "date": "2026-09",
+     "text": "Sur l'aide à l'Ukraine : « Mais financièrement, nous ne pouvons plus », tout en estimant que la France peut continuer à former et équiper les soldats ukrainiens.",
+     "outlet": "LCI (rapporté par AFP/DH le 19/09/2026)",
+     "url": "https://www.dhnet.be/dernieres-depeches/2026/09/19/le-rn-hausse-le-ton-face-a-la-russie-mais-est-accuse-de-double-discours-D5MBKUCBQVAQLCMK5OZQKS2IIQ/",
+     "paraphrase": false,
+     "approx": true
+    },
+    {
+     "date": "2026-09-19",
+     "text": "Communiqué avec Jordan Bardella : la Russie ne doit pas pouvoir dicter la politique française ; « La politique étrangère de la France se décide à Paris, souverainement ».",
+     "outlet": "AFP (via DH)",
+     "url": "https://www.dhnet.be/dernieres-depeches/2026/09/19/le-rn-hausse-le-ton-face-a-la-russie-mais-est-accuse-de-double-discours-D5MBKUCBQVAQLCMK5OZQKS2IIQ/",
+     "paraphrase": false
+    },
+    {
+     "date": "2026-10-06",
+     "text": "Présente à l'Assemblée un plan de « 140 milliards d'euros nets » d'économies d'ici 2032 et estime que « la France devient l'objet de toutes les inquiétudes des investisseurs internationaux ».",
+     "outlet": "AFP (via MoneyVox)",
+     "url": "https://www.moneyvox.fr/impot/actualites/110673/140-milliards-economies-ce-quil-faut-retenir-de-intervention-de-marine-le-pen-a-assemblee-nationale",
+     "paraphrase": false
+    },
+    {
+     "date": "2026-11-17",
+     "text": "« Notre réforme des retraites est pleinement financée » ; à défaut de majorité absolue, « nous soumettrions cette réforme par référendum ».",
+     "outlet": "Conférence de presse (rapportée par Public Sénat)",
+     "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen",
+     "paraphrase": false
+    },
+    {
+     "date": "2026-11-27",
+     "text": "Dénonce la publication par la presse d'éléments d'enquêtes concernant le RN, promet d'alourdir les peines pour recel du secret de l'enquête, et confirme (« oui ») que Jordan Bardella serait son Premier ministre.",
+     "outlet": "AFP (via DH)",
+     "url": "https://www.dhnet.be/dernieres-depeches/2026/11/27/bardella-moutouh-face-aux-revelations-le-pen-attaque-la-presse-5HNQB5QTRVFG5AI4ST5MIT364A/",
+     "paraphrase": true
+    }
+   ]
+  },
+  {
+   "id": "jordan-bardella",
+   "name": "Jordan Bardella",
+   "party": "Rassemblement national",
+   "partyShort": "RN",
+   "color": "#0D378A",
+   "status": "incertain",
+   "statusNote": "Non candidat : soutient Marine Le Pen et serait son Premier ministre. Remplaçant désigné si la condamnation de Le Pen devient définitive avant le scrutin. Visé depuis le 28/09/2026 par des publications de Mediapart et du Monde lui attribuant des messages antisémites de 2013, qu'il conteste (plaintes en diffamation et pour faux).",
+   "born": 1995,
+   "role": "Président du Rassemblement national (réélu en octobre 2026), député européen",
+   "bio": "Président du RN depuis 2022 et tête de liste victorieuse aux européennes de 2024 (31,4 %), il a été testé comme candidat RN dans les sondages de mars à mai 2026, avant le verdict en appel de Marine Le Pen.",
+   "eco": -1,
+   "soc": 8,
+   "ecoWhy": "Même programme que Marine Le Pen (retraite 60-62 ans, baisse de TVA sur l'énergie) mais accent plus marqué sur les exonérations de cotisations et l'attractivité pour les entreprises.",
+   "socWhy": "Ligne RN : réduction forte de l'immigration, fin du droit du sol, peines plancher, majorité pénale à 16 ans.",
+   "issues": {
+    "retraite_62": 2,
+    "smic_hausse": -1,
+    "isf_retour": -1,
+    "baisse_depenses": 1,
+    "baisse_impots_entreprises": 1,
+    "immigration_reduction": 2,
+    "referendum_immigration": 2,
+    "peines_plancher": 2,
+    "legalisation_cannabis": -2,
+    "fin_de_vie": -2,
+    "nucleaire": 2,
+    "sortie_ue_traites": 1,
+    "europe_federale": -2,
+    "ric": 2,
+    "proportionnelle": 2,
+    "aide_ukraine": -1,
+    "protectionnisme": 2,
+    "32h": -2,
+    "uniforme_ecole": 2,
+    "taxe_zucman": -1,
+    "service_public_renfort": 0,
+    "voiture_thermique_2035": -2
+   },
+   "issuesConfidence": {
+    "smic_hausse": "faible",
+    "isf_retour": "faible",
+    "fin_de_vie": "moyenne",
+    "taxe_zucman": "faible",
+    "service_public_renfort": "faible"
+   },
+   "proposalsNote": "Programme commun du RN ; mesures en partie issues des documents RN 2022/2024 cités par votons-2027.fr.",
+   "proposals": [
+    {
+     "text": "Réforme présentée avec Marine Le Pen : cinq paliers de six mois entre 60 et 62 ans selon l'âge de début de carrière ; un trimestre validé par un travail au moins à mi-temps.",
+     "theme": "Retraites",
+     "source": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen"
+    },
+    {
+     "text": "Permettre aux entreprises d'augmenter les salaires de 10 % (jusqu'à 3 SMIC) sans cotisations patronales sur la hausse.",
+     "theme": "Travail",
+     "issue": "nucleaire",
+     "source": "https://votons-2027.fr/candidats/bardella/programme"
+    },
+    {
+     "text": "Exonérer d'impôt sur le revenu les actifs de moins de 30 ans ; TVA à 5,5 % sur l'énergie.",
+     "theme": "Fiscalité",
+     "source": "https://votons-2027.fr/candidats/bardella/programme"
+    },
+    {
+     "text": "Fin du droit du sol, dénonciation de l'accord franco-algérien de 1968, expulsion systématique des clandestins et délinquants étrangers.",
+     "theme": "Immigration",
+     "issue": "immigration_reduction",
+     "source": "https://votons-2027.fr/candidats/bardella/programme"
+    },
+    {
+     "text": "Peines plancher, majorité pénale à 16 ans, perpétuité réelle, doublement du nombre de magistrats.",
+     "theme": "Sécurité",
+     "issue": "peines_plancher",
+     "source": "https://votons-2027.fr/candidats/bardella/programme"
+    },
+    {
+     "text": "Demander à l'UE d'inscrire des groupes d'ultragauche sur la liste des organisations terroristes.",
+     "theme": "Sécurité",
+     "source": "https://www.lagazettefrance.fr/article/bardella-accuse-lfi-de-tentation-totalitaire-en-voulant-fermer-cnews"
+    },
+    {
+     "text": "Rétablir les contrôles aux frontières et limiter la libre circulation Schengen aux ressortissants de l'UE ; budget de la défense à 55 Md€.",
+     "theme": "Europe",
+     "source": "https://votons-2027.fr/candidats/bardella/programme"
+    },
+    {
+     "text": "Relance du nucléaire, arrêt de l'éolien, sortie du marché européen de l'électricité.",
+     "theme": "Énergie",
+     "issue": "nucleaire",
+     "source": "https://votons-2027.fr/candidats/bardella/programme"
+    }
+   ],
+   "statements": [
+    {
+     "date": "2026-09-19",
+     "text": "Dénonce la « démarche hostile » de la Russie, qui « sème la guerre » en Ukraine.",
+     "outlet": "AFP (via DH)",
+     "url": "https://www.dhnet.be/dernieres-depeches/2026/09/19/le-rn-hausse-le-ton-face-a-la-russie-mais-est-accuse-de-double-discours-D5MBKUCBQVAQLCMK5OZQKS2IIQ/",
+     "paraphrase": false
+    },
+    {
+     "date": "2026-09-28",
+     "text": "Nie être l'auteur des messages antisémites que lui attribue Mediapart et dénonce des « faux grossiers ».",
+     "outlet": "Euronews",
+     "url": "https://fr.euronews.com/2026/09/28/mediapart-attribue-a-jordan-bardella-des-ecrits-antisemites-le-president-du-rn-denonce-des",
+     "paraphrase": false
+    },
+    {
+     "date": "2026-11-06",
+     "text": "Accuse LFI de « tentation totalitaire » pour sa volonté de fermer CNews et propose de faire inscrire des groupes d'ultragauche sur la liste européenne des organisations terroristes.",
+     "outlet": "La Gazette France (AFP)",
+     "url": "https://www.lagazettefrance.fr/article/bardella-accuse-lfi-de-tentation-totalitaire-en-voulant-fermer-cnews",
+     "paraphrase": true
+    },
+    {
+     "date": "2026-11-17",
+     "text": "Présente le détail de la réforme des retraites du RN (paliers entre 60 et 62 ans, trimestre validé « au moins à mi-temps pendant un trimestre, sans critère de salaire »).",
+     "outlet": "Public Sénat",
+     "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen",
+     "paraphrase": true
+    },
+    {
+     "date": "2026-11-27",
+     "text": "Accuse les médias de méthodes contraires à la déontologie visant à « détruire sa carrière » après de nouvelles publications de Mediapart et du Monde.",
+     "outlet": "AFP (via DH)",
+     "url": "https://www.dhnet.be/dernieres-depeches/2026/11/27/bardella-moutouh-face-aux-revelations-le-pen-attaque-la-presse-5HNQB5QTRVFG5AI4ST5MIT364A/",
+     "paraphrase": true
+    }
+   ]
+  },
+  {
+   "id": "jean-luc-melenchon",
+   "name": "Jean-Luc Mélenchon",
+   "party": "La France insoumise",
+   "partyShort": "LFI",
+   "color": "#CC2443",
+   "status": "déclaré",
+   "statusNote": "Candidature officialisée sur TF1 (4e candidature). Soutenu depuis le 30/11/2026 par un accord de coalition avec Les Écologistes (sous réserve du vote des adhérents écologistes du 10 au 13 décembre).",
+   "born": 1951,
+   "role": "Fondateur et figure de La France insoumise (sans mandat électif national)",
+   "bio": "Ancien sénateur socialiste et ministre délégué à l'Enseignement professionnel (2000-2002), fondateur du Parti de gauche puis de LFI, il a obtenu près de 22 % au premier tour de 2022, manquant le second tour d'environ 420 000 voix.",
+   "eco": -9,
+   "soc": -8,
+   "ecoWhy": "SMIC à 1 700 € net, retraite à 60 ans, ISF et taxe Zucman, plafonnement des héritages, nationalisations (SNCF), blocage des prix : programme fortement redistributif et interventionniste.",
+   "socWhy": "Droit du sol intégral, régularisations, légalisation du cannabis, désarmement partiel de la police du quotidien, fin du « tout carcéral », VIe République.",
+   "issues": {
+    "retraite_62": 2,
+    "smic_hausse": 2,
+    "isf_retour": 2,
+    "baisse_depenses": -2,
+    "baisse_impots_entreprises": -2,
+    "immigration_reduction": -2,
+    "referendum_immigration": -2,
+    "peines_plancher": -2,
+    "legalisation_cannabis": 2,
+    "fin_de_vie": 2,
+    "nucleaire": -2,
+    "sortie_ue_traites": 2,
+    "europe_federale": -2,
+    "ric": 2,
+    "proportionnelle": 2,
+    "aide_ukraine": -1,
+    "protectionnisme": 2,
+    "32h": 1,
+    "uniforme_ecole": -2,
+    "taxe_zucman": 2,
+    "service_public_renfort": 2,
+    "voiture_thermique_2035": 2
+   },
+   "issuesConfidence": {
+    "aide_ukraine": "faible",
+    "referendum_immigration": "faible",
+    "uniforme_ecole": "moyenne",
+    "voiture_thermique_2035": "moyenne",
+    "fin_de_vie": "moyenne"
+   },
+   "proposals": [
+    {
+     "text": "Abroger la réforme à 64 ans (retour à 62 ans), puis rétablir la retraite à 60 ans à taux plein après 40 annuités au cours du mandat.",
+     "theme": "Retraites",
+     "issue": "retraite_62",
+     "source": "https://melenchon2027.fr/programme/livre/"
+    },
+    {
+     "text": "Porter immédiatement le SMIC à 1 700 € net ; « garantie d'autonomie » au niveau du seuil de pauvreté (1 337 €) ; hausse de 10 % du point d'indice et des APL.",
+     "theme": "Travail",
+     "issue": "smic_hausse",
+     "source": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841"
+    },
+    {
+     "text": "Rétablir l'ISF avec volet climatique, impôt sur le revenu à 14 tranches, suppression de la flat tax, taxe Zucman de 2 % sur les patrimoines supérieurs à 100 M€, héritage plafonné à 12 M€.",
+     "theme": "Fiscalité",
+     "issue": "taxe_zucman",
+     "source": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841"
+    },
+    {
+     "text": "Rétablir effectivement les 35 heures (majoration des heures supplémentaires) et passer aux 32 heures dans les métiers pénibles ou de nuit.",
+     "theme": "Travail",
+     "issue": "32h",
+     "source": "https://melenchon2027.fr/programme/livre/"
+    },
+    {
+     "text": "-65 % d'émissions de gaz à effet de serre d'ici 2033 ; 100 % renouvelables au plus tard en 2060 ; sortie progressive du nucléaire et arrêt de l'EPR2.",
+     "theme": "Environnement",
+     "issue": "nucleaire",
+     "source": "https://melenchon2027.fr/programme/livre/"
+    },
+    {
+     "text": "Convoquer une Constituante pour une VIe République (référendum article 11), RIC, proportionnelle, suppression du 49.3.",
+     "theme": "Institutions",
+     "issue": "ric",
+     "source": "https://melenchon2027.fr/programme/livre/"
+    },
+    {
+     "text": "Appliquer le programme même si les traités ne le permettent pas ; modifier le TFUE pour que la BCE puisse acheter directement la dette publique ; rester dans l'UE et l'euro.",
+     "theme": "Europe",
+     "issue": "sortie_ue_traites",
+     "source": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841"
+    },
+    {
+     "text": "Sortie immédiate du commandement intégré de l'OTAN puis de l'organisation par étapes ; Ukraine : cessez-le-feu, retrait russe et garanties de sécurité, toute modification de frontière soumise au vote des populations.",
+     "theme": "International",
+     "issue": "aide_ukraine",
+     "source": "https://melenchon2027.fr/programme/livre/"
+    },
+    {
+     "text": "Droit du sol intégral, carte de séjour de 10 ans comme titre de référence, régularisation des travailleurs, étudiants et parents d'enfants scolarisés, refus du pacte européen asile-migration.",
+     "theme": "Immigration",
+     "issue": "immigration_reduction",
+     "source": "https://melenchon2027.fr/programme/livre/"
+    },
+    {
+     "text": "« 100 % Sécu » (remboursement intégral des soins prescrits) ; légalisation encadrée du cannabis sous monopole d'État.",
+     "theme": "Santé",
+     "issue": "legalisation_cannabis",
+     "source": "https://melenchon2027.fr/programme/livre/"
+    }
+   ],
+   "statements": [
+    {
+     "date": "2026-05-03",
+     "text": "« Oui, je suis candidat » ; désigne le RN comme son « adversaire principal ».",
+     "outlet": "TF1 (rapporté par LCP)",
+     "url": "https://lcp.fr/actualites/presidentielle-jean-luc-melenchon-officialise-sa-candidature-pour-2027-435851",
+     "paraphrase": false
+    },
+    {
+     "date": "2026-11-07",
+     "text": "Au meeting du Bourget, estime que la population du Donbass doit pouvoir dire si elle veut être ukrainienne ou russe et que toute modification territoriale doit être soumise aux habitants ; la diplomatie ukrainienne lui répond sèchement, il dénonce une déformation de ses propos.",
+     "outlet": "Euronews",
+     "url": "https://fr.euronews.com/2026/11/09/statut-du-donbass-la-diplomatie-ukrainienne-recadre-jean-luc-melenchon",
+     "paraphrase": true
+    },
+    {
+     "date": "2026-11-09",
+     "text": "Accusé d'être le « porte-parole du Kremlin », réplique en accusant le ministre des Affaires étrangères de lui attribuer sa propre politique de cession du Donbass.",
+     "outlet": "LCP",
+     "url": "https://lcp.fr/actualites/accuse-de-se-faire-le-porte-parole-du-kremlin-jean-luc-melenchon-replique-sur-l-ukraine",
+     "paraphrase": true
+    },
+    {
+     "date": "2026-11-30",
+     "text": "Salue l'accord avec Les Écologistes comme « une très bonne nouvelle pour notre pays et notre peuple ».",
+     "outlet": "Public Sénat",
+     "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-laccord-historique-conclu-entre-les-ecologistes-et-lfi",
+     "paraphrase": false
+    }
+   ]
+  },
+  {
+   "id": "david-lisnard",
+   "name": "David Lisnard",
+   "party": "Nouvelle Énergie",
+   "partyShort": "NE",
+   "color": "#00A3E0",
+   "status": "déclaré",
+   "statusNote": "Déclaré sur France 2 en quittant LR ; favorable à une primaire ouverte de la droite et du centre. En forte progression dans les sondages depuis novembre 2026.",
+   "born": 1969,
+   "role": "Maire de Cannes, président de l'Association des maires de France (réélu le 25/11/2026), fondateur de Nouvelle Énergie",
+   "bio": "Maire de Cannes depuis 2014 et président de l'AMF depuis 2021, ancien membre de LR, il défend une ligne libérale et décentralisatrice inspirée en partie de Javier Milei.",
+   "eco": 8,
+   "soc": 6,
+   "ecoWhy": "Programme de réduction massive de l'État (non-remplacement des fonctionnaires, suppression d'agences), baisse des impôts de production, contrat unique, chèque-éducation, référence revendiquée à Javier Milei.",
+   "socWhy": "Forte réduction de l'immigration (titres de séjour divisés par huit), peines plancher, majorité pénale à 16 ans ; refuse de gouverner avec les extrêmes.",
+   "issues": {
+    "retraite_62": -2,
+    "smic_hausse": -1,
+    "isf_retour": -2,
+    "baisse_depenses": 2,
+    "baisse_impots_entreprises": 2,
+    "immigration_reduction": 2,
+    "referendum_immigration": 1,
+    "peines_plancher": 2,
+    "legalisation_cannabis": -1,
+    "nucleaire": 2,
+    "sortie_ue_traites": 1,
+    "europe_federale": -1,
+    "aide_ukraine": 1,
+    "protectionnisme": 0,
+    "32h": -2,
+    "uniforme_ecole": 1,
+    "taxe_zucman": -2,
+    "service_public_renfort": -2,
+    "voiture_thermique_2035": -1
+   },
+   "issuesConfidence": {
+    "smic_hausse": "faible",
+    "referendum_immigration": "faible",
+    "legalisation_cannabis": "faible",
+    "sortie_ue_traites": "faible",
+    "europe_federale": "faible",
+    "aide_ukraine": "faible",
+    "protectionnisme": "faible",
+    "uniforme_ecole": "faible",
+    "voiture_thermique_2035": "faible"
+   },
+   "proposalsNote": "Mesures relayées par votons-2027.fr depuis le site de Nouvelle Énergie ; le chiffre de non-remplacement des fonctionnaires varie selon les sources (400 000 à 500 000).",
+   "proposals": [
+    {
+     "text": "Ne plus remplacer l'ensemble des agents quittant chaque année la fonction publique (chiffre de 500 000 départs/an cité), en commençant par les fonctions administratives ; environ 200 Md€ d'économies annoncées.",
+     "theme": "Économie",
+     "issue": "baisse_depenses",
+     "source": "https://acteurspublics.fr/articles/reforme-de-letat-david-lisnard-defend-un-etat-moins-bureaucratique-et-plus-decentralise/"
+    },
+    {
+     "text": "Diviser par deux les impôts de production (suppression de la C3S et de la CVAE) et utiliser les économies pour augmenter le salaire net.",
+     "theme": "Fiscalité",
+     "issue": "baisse_impots_entreprises",
+     "source": "https://www.unenouvelleenergie.fr/notre-programme/"
+    },
+    {
+     "text": "Contrat de travail unique remplaçant CDI et CDD ; durée du travail fixée par accord d'entreprise ; charges patronales négatives pour l'embauche d'allocataires du RSA de longue durée.",
+     "theme": "Travail",
+     "issue": "nucleaire",
+     "source": "https://www.unenouvelleenergie.fr/notre-programme/"
+    },
+    {
+     "text": "Pension de base par répartition dès 65 ans complétée par un minimum vieillesse de 1 000 €/mois et une part de capitalisation.",
+     "theme": "Retraites",
+     "source": "https://www.unenouvelleenergie.fr/notre-programme/"
+    },
+    {
+     "text": "Diviser par huit la délivrance de titres de séjour, revenir sur l'accord franco-algérien de 1968, fin de l'automaticité du droit du sol, remplacer l'AME par une aide d'urgence.",
+     "theme": "Immigration",
+     "issue": "immigration_reduction",
+     "source": "https://www.unenouvelleenergie.fr/notre-programme/"
+    },
+    {
+     "text": "Supprimer les réductions de peine automatiques, rétablir les peines plancher, majorité pénale à 16 ans.",
+     "theme": "Sécurité",
+     "issue": "peines_plancher",
+     "source": "https://www.unenouvelleenergie.fr/notre-programme/"
+    },
+    {
+     "text": "Gouvernement de 12 ministres ; suppression par ordonnances de la moitié des 1 200 agences et opérateurs (dont ARS) ; transfert aux collectivités des compétences non régaliennes.",
+     "theme": "Institutions",
+     "source": "https://www.unenouvelleenergie.fr/notre-programme/"
+    },
+    {
+     "text": "Libre choix de l'école avec chèque-éducation, autonomie des chefs d'établissement, certificat de fin de primaire.",
+     "theme": "Éducation",
+     "source": "https://www.unenouvelleenergie.fr/notre-programme/"
+    },
+    {
+     "text": "Investir dans le nucléaire (prolongation des réacteurs jusqu'à 60 ans) et remplacer le principe de précaution par un principe de responsabilité.",
+     "theme": "Énergie",
+     "issue": "nucleaire",
+     "source": "https://www.unenouvelleenergie.fr/notre-programme/"
+    }
+   ],
+   "statements": [
+    {
+     "date": "2026-03-31",
+     "text": "« Je suis candidat » : annonce son départ de LR et plaide pour une « grande primaire ouverte à droite ».",
+     "outlet": "France 2 (rapporté par LCP)",
+     "url": "https://lcp.fr/actualites/je-suis-candidat-david-lisnard-quitte-lr-et-relance-le-debat-sur-une-primaire-a-droite",
+     "paraphrase": false
+    },
+    {
+     "date": "2026-11",
+     "text": "« Je ne soutiendrai pas Edouard Philippe s'il gagne la primaire, mais je respecterai s'il la gagnait. »",
+     "outlet": "LCP (article du 05/11/2026)",
+     "url": "https://lcp.fr/actualites/presidentielle-2027-quels-scenarios-pour-le-bloc-central-et-la-droite-444800",
+     "paraphrase": false,
+     "approx": true
+    },
+    {
+     "date": "2026-11-25",
+     "text": "Réélu à la tête de l'AMF, annonce qu'il se mettra en retrait de l'association pendant la campagne officielle, au profit d'une direction collégiale.",
+     "outlet": "LCP",
+     "url": "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-tres-largement-reelu-a-la-tete-de-l-association-des",
+     "paraphrase": true
+    },
+    {
+     "date": "2026-12-01",
+     "text": "Après le dîner chez Gérard Larcher : « Soucieux de ne pas perdre de temps, je me concentre sur ma démarche » ; refuse des débats à quatre non suivis d'un vote.",
+     "outlet": "LCP",
+     "url": "https://lcp.fr/actualites/presidentielle-pourquoi-rien-n-a-avance-sur-le-mode-de-selection-d-un-candidat-de-la",
+     "paraphrase": false
+    },
+    {
+     "date": "2026-12-02",
+     "text": "Promet de « couper le robinet de l'immigration » et fait de la lutte contre la bureaucratie et « l'impuissance publique » le cœur de sa campagne.",
+     "outlet": "Euronews",
+     "url": "https://fr.euronews.com/2026/12/02/presidentielle-david-lisnard-donne-au-second-tour-selon-un-sondage",
+     "paraphrase": true,
+     "approx": true
+    }
+   ]
+  },
+  {
+   "id": "raphael-glucksmann",
+   "name": "Raphaël Glucksmann",
+   "party": "Place publique (candidat de la primaire PS-Place publique-GRS)",
+   "partyShort": "PP-PS",
+   "color": "#E4007C",
+   "status": "déclaré",
+   "statusNote": "Déclaré le 23/08/2026, désigné candidat de la gauche sociale-démocrate en remportant la primaire « Choisir 2027 » dès le 1er tour (66,17 %) le 11/10/2026 ; refuse toute alliance avec LFI.",
+   "born": 1979,
+   "role": "Député européen, coprésident de Place publique",
+   "bio": "Essayiste et ancien documentariste, cofondateur de Place publique (2018), il a conduit la liste PS-Place publique aux européennes de 2024 (13,83 %).",
+   "eco": -4,
+   "soc": -5,
+   "ecoWhy": "Hausse du SMIC, taxation des gros héritages et des très grands patrimoines, investissement public massif, garantie d'emploi ; mais pas de retour à 60 ans et maintien d'une ligne pro-européenne et pro-entreprises européennes.",
+   "socWhy": "Abrogation de la loi immigration 2024, régularisations facilitées, convention citoyenne sur les drogues incluant la légalisation du cannabis ; mais accent sur la sécurité de proximité et le service civique obligatoire.",
+   "issues": {
+    "retraite_62": 1,
+    "smic_hausse": 1,
+    "isf_retour": 1,
+    "baisse_depenses": -1,
+    "baisse_impots_entreprises": -1,
+    "immigration_reduction": -1,
+    "referendum_immigration": -1,
+    "peines_plancher": -1,
+    "legalisation_cannabis": 1,
+    "fin_de_vie": 2,
+    "nucleaire": 1,
+    "sortie_ue_traites": -2,
+    "europe_federale": 2,
+    "ric": 1,
+    "proportionnelle": 2,
+    "aide_ukraine": 2,
+    "protectionnisme": 1,
+    "32h": -1,
+    "uniforme_ecole": -1,
+    "taxe_zucman": 1,
+    "service_public_renfort": 1,
+    "voiture_thermique_2035": 2
+   },
+   "issuesConfidence": {
+    "isf_retour": "faible",
+    "peines_plancher": "faible",
+    "fin_de_vie": "faible",
+    "32h": "faible",
+    "uniforme_ecole": "faible",
+    "voiture_thermique_2035": "faible",
+    "referendum_immigration": "faible"
+   },
+   "proposals": [
+    {
+     "text": "Porter le SMIC à 1 600 € net dans les deux ans suivant l'élection et créer une garantie d'emploi (extension des territoires zéro chômeur).",
+     "theme": "Travail",
+     "issue": "smic_hausse",
+     "source": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i"
+    },
+    {
+     "text": "Augmenter le salaire net des travailleurs, financé par une taxe sur le 1 % des plus gros héritages (15 Md€ attendus) ; contribution exceptionnelle de 5 % sur les patrimoines supérieurs à 100 M€ pour l'investissement climatique (Cepic).",
+     "theme": "Fiscalité",
+     "source": "https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann"
+    },
+    {
+     "text": "Abroger la réforme Macron de 2023, sans retour à 60 ans ; « réforme juste » où ceux dont l'espérance de vie en bonne santé est plus longue partiraient plus tard.",
+     "theme": "Retraites",
+     "source": "https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann"
+    },
+    {
+     "text": "Fonds européen de défense de 500 Md€ par emprunt commun, préférence européenne (« Buy European Act »), réforme des traités avec vote à la majorité qualifiée d'ici 2030.",
+     "theme": "Europe",
+     "issue": "protectionnisme",
+     "source": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i"
+    },
+    {
+     "text": "Augmenter fortement l'aide militaire à l'Ukraine et aux alliés (Moldavie, Arménie) ; proposer d'étendre la dissuasion nucléaire française à d'autres pays européens.",
+     "theme": "International",
+     "issue": "nucleaire",
+     "source": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i"
+    },
+    {
+     "text": "Convention citoyenne sur l'immigration, abrogation de la loi immigration de 2024, voies de migration légale liées aux accords de réadmission, régularisation facilitée des travailleurs sans papiers.",
+     "theme": "Immigration",
+     "issue": "immigration_reduction",
+     "source": "https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann"
+    },
+    {
+     "text": "Plan de sauvetage de l'école publique sur 5 ans : hausse des salaires des enseignants, baisse des effectifs en primaire, rénovation du bâti ; service civique obligatoire de 10 mois.",
+     "theme": "Éducation",
+     "source": "https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann"
+    },
+    {
+     "text": "Inscrire l'écologie à l'article 1er de la Constitution, 200 Md€ d'investissement public sur le quinquennat, maintien du nucléaire avec construction des nouvelles unités.",
+     "theme": "Environnement",
+     "issue": "nucleaire",
+     "source": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i"
+    },
+    {
+     "text": "Proportionnelle immédiate, droit d'initiative citoyenne pour des référendums locaux et nationaux, suppression de l'article 16.",
+     "theme": "Institutions",
+     "issue": "ric",
+     "source": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i"
+    },
+    {
+     "text": "Interdire les réseaux sociaux aux moins de 15 ans ; sortir de la dépendance aux géants américains de la tech en cinq ans.",
+     "theme": "Numérique",
+     "source": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i"
+    }
+   ],
+   "statements": [
+    {
+     "date": "2026-08-23",
+     "text": "Officialise sa candidature à l'élection présidentielle.",
+     "outlet": "AFP (via Les Nouvelles Calédoniennes)",
+     "url": "https://www.lnc.nc/article/presidentielle-l-eurodepute-de-centre-gauche-glucksmann-officialise-sa-candidature",
+     "paraphrase": true
+    },
+    {
+     "date": "2026-08-24",
+     "text": "« Au lieu de fuir le débat migratoire, nous l'assumerons et nous organiserons une convention citoyenne. »",
+     "outlet": "Public Sénat",
+     "url": "https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann",
+     "paraphrase": false,
+     "approx": true
+    },
+    {
+     "date": "2026-10-11",
+     "text": "« Ce soir, la bataille de France commence » ; exclut tout accord avec LFI.",
+     "outlet": "Public Sénat",
+     "url": "https://www.publicsenat.fr/actualites/politique/primaire-de-la-gauche-raphael-glucksmann-plie-le-match-et-remporte-le-scrutin-des-le-premier-tour-avec-66",
+     "paraphrase": false
+    },
+    {
+     "date": "2026-11-09",
+     "text": "Reproche à Jean-Luc Mélenchon de valider la propagande de Vladimir Poutine avec ses propos sur un vote au Donbass.",
+     "outlet": "Euronews",
+     "url": "https://fr.euronews.com/2026/11/09/statut-du-donbass-la-diplomatie-ukrainienne-recadre-jean-luc-melenchon",
+     "paraphrase": true,
+     "approx": true
+    },
+    {
+     "date": "2026-12-01",
+     "text": "Juge l'accord Écologistes-LFI une « clarification bienvenue » mais dénonce une « compromission » ; estime que des dirigeants « manquent de colonne vertébrale sur les principes ».",
+     "outlet": "LCI (rapporté par Public Sénat)",
+     "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-laccord-historique-conclu-entre-les-ecologistes-et-lfi",
+     "paraphrase": false,
+     "approx": true
+    }
+   ]
+  },
+  {
+   "id": "edouard-philippe",
+   "name": "Édouard Philippe",
+   "party": "Horizons",
+   "partyShort": "HOR",
+   "color": "#1C75BC",
+   "status": "déclaré",
+   "statusNote": "Candidat déclaré depuis septembre 2024 ; refuse toute primaire de la droite et du centre et renvoie à février 2027 le moment où « chacun prendra ses responsabilités ». En recul dans les sondages (~9 %).",
+   "born": 1970,
+   "role": "Maire du Havre (réélu en mars 2026), président d'Horizons",
+   "bio": "Ancien membre de LR, Premier ministre d'Emmanuel Macron de 2017 à 2020, il a fondé Horizons en 2021.",
+   "eco": 5,
+   "soc": 4,
+   "ecoWhy": "Retraite à 65 ans et 45 annuités, capitalisation, baisse des impôts de production, assouplissement du temps de travail, stabilisation des dépenses de santé ; mais compensation par suppression d'aides et pas de programme de démantèlement de l'État.",
+   "socWhy": "Immigration divisée par deux, suspension du regroupement familial, peines minimales et reconnaissance faciale ciblée ; positionnement plus modéré sur les sujets de mœurs.",
+   "issues": {
+    "retraite_62": -2,
+    "smic_hausse": -1,
+    "isf_retour": -2,
+    "baisse_depenses": 2,
+    "baisse_impots_entreprises": 2,
+    "immigration_reduction": 2,
+    "referendum_immigration": 0,
+    "peines_plancher": 1,
+    "legalisation_cannabis": -1,
+    "fin_de_vie": 1,
+    "nucleaire": 2,
+    "sortie_ue_traites": -2,
+    "europe_federale": 1,
+    "ric": -1,
+    "aide_ukraine": 2,
+    "protectionnisme": 1,
+    "32h": -2,
+    "uniforme_ecole": 1,
+    "taxe_zucman": -2,
+    "service_public_renfort": -1
+   },
+   "issuesConfidence": {
+    "smic_hausse": "faible",
+    "referendum_immigration": "faible",
+    "legalisation_cannabis": "faible",
+    "fin_de_vie": "faible",
+    "ric": "faible",
+    "aide_ukraine": "moyenne",
+    "uniforme_ecole": "moyenne",
+    "service_public_renfort": "faible"
+   },
+   "proposals": [
+    {
+     "text": "Porter l'âge de départ à 65 ans et la durée de cotisation à 45 ans en moins de dix ans ; généraliser la capitalisation collective avec un versement de 500 € de l'État au premier emploi.",
+     "theme": "Retraites",
+     "source": "https://www.edouardphilippe.fr/"
+    },
+    {
+     "text": "Pacte fiscal avec les entreprises : 50 Md€ de baisse des impôts de production contre 50 Md€ de suppression d'aides publiques jugées improductives.",
+     "theme": "Fiscalité",
+     "issue": "nucleaire",
+     "source": "https://www.edouardphilippe.fr/"
+    },
+    {
+     "text": "Liberté pour les entreprises de fixer le temps de travail au-delà des 35 heures, sans cotisations patronales au-delà de la 37e heure.",
+     "theme": "Travail",
+     "issue": "nucleaire",
+     "source": "https://www.edouardphilippe.fr/"
+    },
+    {
+     "text": "Diviser l'immigration par deux, dénoncer l'accord franco-algérien de 1968, suspendre le regroupement familial pendant le quinquennat, quotas d'immigration économique.",
+     "theme": "Immigration",
+     "issue": "immigration_reduction",
+     "source": "https://www.edouardphilippe.fr/"
+    },
+    {
+     "text": "Peines minimales pour les infractions les plus graves (notamment agressions d'agents publics et d'enseignants) ; régime d'« urgence narco » avec reconnaissance faciale ciblée.",
+     "theme": "Sécurité",
+     "source": "https://www.edouardphilippe.fr/"
+    },
+    {
+     "text": "Supprimer le juge d'application des peines, permettre au garde des Sceaux de donner des instructions individuelles au parquet.",
+     "theme": "Justice",
+     "source": "https://www.edouardphilippe.fr/"
+    },
+    {
+     "text": "Relancer le nucléaire avec 8 EPR supplémentaires en plus des 6 prévus, développer les renouvelables et l'électrification.",
+     "theme": "Énergie",
+     "issue": "nucleaire",
+     "source": "https://www.edouardphilippe.fr/"
+    },
+    {
+     "text": "Hausse moyenne de 20 % du salaire des enseignants sur le quinquennat ; autorité des chefs d'établissement (méthodes, uniformes, recrutement) ; interdiction du portable à l'école et au collège.",
+     "theme": "Éducation",
+     "issue": "uniforme_ecole",
+     "source": "https://www.edouardphilippe.fr/"
+    },
+    {
+     "text": "Union des marchés de capitaux, achèvement du marché unique, « Buy European Tech Act » et protection face à la concurrence chinoise.",
+     "theme": "Europe",
+     "source": "https://www.edouardphilippe.fr/"
+    },
+    {
+     "text": "Porter les réservistes de 45 000 à 250 000 et le service militaire volontaire de 3 000 à 50 000 places par an.",
+     "theme": "Sécurité",
+     "source": "https://www.edouardphilippe.fr/"
+    }
+   ],
+   "statements": [
+    {
+     "date": "2026-11-01",
+     "text": "Qualifie la primaire proposée par Gabriel Attal de « primaire de la division et de la confusion ».",
+     "outlet": "TF1 (rapporté par LCP/RFI)",
+     "url": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-ne-veut-pas-de-la-primaire-de-gabriel-attal-444599",
+     "paraphrase": false
+    },
+    {
+     "date": "2026-11",
+     "text": "« Je ne crois pas que cette primaire aura lieu » ; en février, « chacun prendra ses responsabilités ».",
+     "outlet": "LCP (article du 05/11/2026)",
+     "url": "https://lcp.fr/actualites/presidentielle-2027-quels-scenarios-pour-le-bloc-central-et-la-droite-444800",
+     "paraphrase": false,
+     "approx": true
+    },
+    {
+     "date": "2026-11-15",
+     "text": "« Cette primaire, je n'y participerai pas » ; se dit « enchanté » de participer à une discussion proposée par Gérard Larcher, « mais si c'est pour reparler d'une primaire, je ne vois pas l'intérêt ».",
+     "outlet": "Le Parisien (rapporté par LCP)",
+     "url": "https://lcp.fr/actualites/je-n-y-participerai-pas-edouard-philippe-accepte-une-discussion-a-droite-mais-ferme",
+     "paraphrase": false
+    },
+    {
+     "date": "2026-12-02",
+     "text": "Estime que la ligne de David Lisnard laisse une frontière « poreuse » avec l'extrême droite.",
+     "outlet": "Euronews",
+     "url": "https://fr.euronews.com/2026/12/02/presidentielle-david-lisnard-donne-au-second-tour-selon-un-sondage",
+     "paraphrase": true,
+     "approx": true
+    }
+   ]
+  },
+  {
+   "id": "gabriel-attal",
+   "name": "Gabriel Attal",
+   "party": "Renaissance",
+   "partyShort": "RE",
+   "color": "#FFC20E",
+   "status": "déclaré",
+   "statusNote": "Candidature officialisée le 22/05/2026 ; promoteur d'une « grande primaire des démocrates » excluant les alliés de Le Pen, Knafo/Zemmour et Mélenchon. Bas dans les sondages (~5 %).",
+   "born": 1989,
+   "role": "Secrétaire général de Renaissance, député des Hauts-de-Seine",
+   "bio": "Ancien ministre de l'Éducation nationale (2023-2024), il a été le plus jeune Premier ministre de la Ve République (janvier-septembre 2024) avant de prendre la tête de Renaissance.",
+   "eco": 4,
+   "soc": 2,
+   "ecoWhy": "Pas de hausse d'impôts, 150 Md€ d'économies, 100 000 postes publics en moins, capitalisation et baisse des impôts de production ; tempéré par un volontarisme industriel et énergétique (prix de l'électricité, droits de douane ciblés).",
+   "socWhy": "Durcissement pénal (perpétuité, mineurs récidivistes) et immigration choisie par quotas, mais positions libérales sur les sujets de société (vote favorable à l'aide à mourir en 2025).",
+   "issues": {
+    "retraite_62": -2,
+    "smic_hausse": -1,
+    "isf_retour": -2,
+    "baisse_depenses": 2,
+    "baisse_impots_entreprises": 1,
+    "immigration_reduction": 1,
+    "referendum_immigration": 0,
+    "peines_plancher": 1,
+    "legalisation_cannabis": -1,
+    "fin_de_vie": 2,
+    "nucleaire": 2,
+    "sortie_ue_traites": -2,
+    "europe_federale": 2,
+    "ric": -1,
+    "aide_ukraine": 2,
+    "protectionnisme": 1,
+    "32h": -2,
+    "uniforme_ecole": 2,
+    "taxe_zucman": -2,
+    "service_public_renfort": -2,
+    "voiture_thermique_2035": 1
+   },
+   "issuesConfidence": {
+    "smic_hausse": "faible",
+    "referendum_immigration": "faible",
+    "peines_plancher": "faible",
+    "legalisation_cannabis": "faible",
+    "fin_de_vie": "moyenne",
+    "ric": "faible",
+    "voiture_thermique_2035": "faible"
+   },
+   "proposals": [
+    {
+     "text": "Aucune hausse d'impôts durant le quinquennat, 150 Md€ d'économies et poursuite de la baisse des impôts de production.",
+     "theme": "Fiscalité",
+     "issue": "baisse_impots_entreprises",
+     "source": "https://attalpresident.fr/programme"
+    },
+    {
+     "text": "Supprimer 100 000 postes publics (départs volontaires, non-remplacement partiel) ; réduire à 350 députés et 200 sénateurs ; supprimer un échelon local ; journée annuelle de référendums.",
+     "theme": "Institutions",
+     "source": "https://attalpresident.fr/programme"
+    },
+    {
+     "text": "Ajouter un pilier de capitalisation au système de retraites.",
+     "theme": "Retraites",
+     "issue": "retraite_62",
+     "source": "https://attalpresident.fr/programme"
+    },
+    {
+     "text": "Immigration choisie à points (modèle canadien), quotas biennaux par métier et nationalité, durcissement du regroupement familial, « préférence travail » dans la Constitution.",
+     "theme": "Immigration",
+     "issue": "immigration_reduction",
+     "source": "https://attalpresident.fr/programme"
+    },
+    {
+     "text": "Perpétuité pour les violeurs en série ; comparution immédiate des mineurs récidivistes ; délit d'occupation illicite avec expulsion sous 48h.",
+     "theme": "Sécurité",
+     "source": "https://attalpresident.fr/programme"
+    },
+    {
+     "text": "Référendum simultané à l'échelle européenne pour créer des « États-Unis d'Europe » ; bouclier européen anti-missiles et anti-drones.",
+     "theme": "Europe",
+     "source": "https://attalpresident.fr/programme"
+    },
+    {
+     "text": "Moins de 20 élèves par classe, certificat de fin de CM2, groupes de niveau au collège, référendum sur l'interdiction des réseaux sociaux avant 15 ans.",
+     "theme": "Éducation",
+     "source": "https://attalpresident.fr/programme"
+    },
+    {
+     "text": "Plan « Messmer II » : sécuriser 14 EPR (un réacteur par an), électricité autour de 75 €/MWh, neutralité carbone en 2050.",
+     "theme": "Énergie",
+     "issue": "nucleaire",
+     "source": "https://attalpresident.fr/programme"
+    },
+    {
+     "text": "Droits de douane ciblés sur les produits chinois vendus à perte et contrôle des investissements chinois dans les infrastructures sensibles.",
+     "theme": "Économie",
+     "issue": "protectionnisme",
+     "source": "https://attalpresident.fr/programme"
+    }
+   ],
+   "statements": [
+    {
+     "date": "2026-05-22",
+     "text": "Officialise sa candidature lors d'un déplacement à Mur-de-Barrez (Aveyron).",
+     "outlet": "LCP",
+     "url": "https://lcp.fr/actualites/presidentielle-2027-gabriel-attal-officialise-sa-candidature-436721",
+     "paraphrase": true
+    },
+    {
+     "date": "2026-09-19",
+     "text": "Dénonce un « double discours insupportable et irresponsable » du RN sur la Russie et l'Ukraine.",
+     "outlet": "AFP (via DH)",
+     "url": "https://www.dhnet.be/dernieres-depeches/2026/09/19/le-rn-hausse-le-ton-face-a-la-russie-mais-est-accuse-de-double-discours-D5MBKUCBQVAQLCMK5OZQKS2IIQ/",
+     "paraphrase": false
+    },
+    {
+     "date": "2026-10-28",
+     "text": "Appelle à une « grande primaire des démocrates » pour éviter un second tour RN-LFI dont le pays « ne se relèverait pas ».",
+     "outlet": "TF1 (rapporté par LCP)",
+     "url": "https://lcp.fr/actualites/presidentielle-2027-gabriel-attal-veut-une-grande-primaire-des-democrates-444417",
+     "paraphrase": true
+    },
+    {
+     "date": "2026-11",
+     "text": "Juge la primaire « inéluctable » et fixe comme ligne rouge l'absence d'alliance avec les extrêmes.",
+     "outlet": "LCP",
+     "url": "https://lcp.fr/actualites/presidentielle-2027-quels-scenarios-pour-le-bloc-central-et-la-droite-444800",
+     "paraphrase": true,
+     "approx": true
+    },
+    {
+     "date": "2026-12-02",
+     "text": "Se dit favorable à une primaire ou, à défaut, à une série de débats avant un arbitrage par les sondages.",
+     "outlet": "AFP (via La Gazette France)",
+     "url": "https://www.lagazettefrance.fr/article/presidentielle-la-pression-monte-pour-trouver-un-candidat-de-droite-et-du-centre-d-ici-janvier",
+     "paraphrase": true
+    }
+   ]
+  },
+  {
+   "id": "bruno-retailleau",
+   "name": "Bruno Retailleau",
+   "party": "Les Républicains",
+   "partyShort": "LR",
+   "color": "#0066CC",
+   "status": "déclaré",
+   "statusNote": "Candidature lancée le 12/02/2026, désigné candidat officiel par 73,8 % des adhérents LR (18-19 avril 2026). Favorable à une primaire de départage ; faible dans les sondages (~5 %).",
+   "born": 1960,
+   "role": "Président des Républicains, sénateur de la Vendée (réélu en septembre 2026)",
+   "bio": "Longtemps président du groupe LR au Sénat, il a été ministre de l'Intérieur de septembre 2024 à octobre 2025 et préside LR depuis 2025.",
+   "eco": 5,
+   "soc": 8,
+   "ecoWhy": "Baisse des cotisations, plafonnement des aides sociales, conditionnalité des allocations au travail, réduction de l'État ; libéral sur le travail mais moins radical que Lisnard sur la fonction publique.",
+   "socWhy": "Fin du droit du sol, référendums sur tous sujets, primauté nationale sur le droit européen, laïcité étendue aux usagers ; opposant déclaré à l'aide active à mourir.",
+   "issues": {
+    "retraite_62": -2,
+    "smic_hausse": -1,
+    "isf_retour": -2,
+    "baisse_depenses": 2,
+    "baisse_impots_entreprises": 2,
+    "immigration_reduction": 2,
+    "referendum_immigration": 2,
+    "peines_plancher": 2,
+    "legalisation_cannabis": -2,
+    "fin_de_vie": -2,
+    "nucleaire": 2,
+    "sortie_ue_traites": 1,
+    "europe_federale": -2,
+    "ric": 0,
+    "proportionnelle": -1,
+    "aide_ukraine": 2,
+    "protectionnisme": 1,
+    "32h": -2,
+    "uniforme_ecole": 2,
+    "taxe_zucman": -2,
+    "service_public_renfort": -2,
+    "voiture_thermique_2035": -2
+   },
+   "issuesConfidence": {
+    "smic_hausse": "faible",
+    "peines_plancher": "moyenne",
+    "ric": "faible",
+    "proportionnelle": "faible",
+    "aide_ukraine": "moyenne",
+    "uniforme_ecole": "faible",
+    "voiture_thermique_2035": "moyenne"
+   },
+   "proposals": [
+    {
+     "text": "Fin du droit du sol, naturalisation par décret après 10 ans de résidence, délai de 5 ans pour les prestations non contributives, suppression de l'AME, rétention jusqu'à 24 mois.",
+     "theme": "Immigration",
+     "issue": "immigration_reduction",
+     "source": "https://www.avecretailleau.fr/projet"
+    },
+    {
+     "text": "Ouvrir le référendum législatif à tous les sujets (y compris l'immigration) ; « dernier mot démocratique » permettant de soumettre au peuple une décision du Conseil constitutionnel ; clause de sauvegarde nationale face aux traités.",
+     "theme": "Institutions",
+     "issue": "referendum_immigration",
+     "source": "https://www.avecretailleau.fr/projet"
+    },
+    {
+     "text": "Baisser les cotisations de 30 Md€ par an, dont la moitié reversée aux salariés (environ 500 € net/an au salaire médian).",
+     "theme": "Fiscalité",
+     "source": "https://www.avecretailleau.fr/projet"
+    },
+    {
+     "text": "Compte social unique plafonné à 70 % du SMIC net par adulte (hors handicap, dépendance, vieillesse) ; allocation familiale unique de 240 €/mois par enfant conditionnée à 5 ans de travail.",
+     "theme": "Économie",
+     "issue": "smic_hausse",
+     "source": "https://www.avecretailleau.fr/projet"
+    },
+    {
+     "text": "Inscrire un droit constitutionnel à la sécurité.",
+     "theme": "Sécurité",
+     "source": "https://www.avecretailleau.fr/projet"
+    },
+    {
+     "text": "Définir la laïcité dans la Constitution en étendant la neutralité aux usagers du service public.",
+     "theme": "Société",
+     "source": "https://www.avecretailleau.fr/projet"
+    },
+    {
+     "text": "Écarter les règles issues de la CJUE contraires à la Constitution ou excédant les compétences de l'UE ; clauses de réciprocité dans les accords commerciaux.",
+     "theme": "Europe",
+     "source": "https://www.avecretailleau.fr/projet"
+    },
+    {
+     "text": "Achever 6 EPR2 (premier en 2038), commander éventuellement 8 de plus ; retirer le principe de précaution de la Charte de l'environnement par référendum.",
+     "theme": "Énergie",
+     "issue": "nucleaire",
+     "source": "https://www.avecretailleau.fr/projet"
+    },
+    {
+     "text": "Supprimer la carte scolaire, créer 1 000 écoles publiques autonomes d'ici 2032, aligner le salaire des enseignants débutants sur la moyenne européenne.",
+     "theme": "Éducation",
+     "source": "https://www.avecretailleau.fr/projet"
+    }
+   ],
+   "statements": [
+    {
+     "date": "2026-04-19",
+     "text": "Désigné candidat des Républicains par 73,8 % des adhérents votants (participation d'environ 60 %).",
+     "outlet": "LCP",
+     "url": "https://lcp.fr/actualites/presidentielle-bruno-retailleau-choisi-comme-candidat-officiel-des-republicains-435440",
+     "paraphrase": true
+    },
+    {
+     "date": "2026-11",
+     "text": "« La règle d'une primaire, c'est au moins que quand on la perd, on ne se présente pas. »",
+     "outlet": "LCP (article du 05/11/2026)",
+     "url": "https://lcp.fr/actualites/presidentielle-2027-quels-scenarios-pour-le-bloc-central-et-la-droite-444800",
+     "paraphrase": false,
+     "approx": true
+    },
+    {
+     "date": "2026-12-01",
+     "text": "« Malheureusement, c'est un dîner qui n'a débouché sur rien du tout » ; « 2027, c'est l'élection vraiment de la dernière chance ».",
+     "outlet": "Public Sénat",
+     "url": "https://www.publicsenat.fr/actualites/politique/malheureusement-cest-un-diner-qui-na-debouche-sur-rien-du-tout-bruno-retailleau-met-en-garde-apres-sa-rencontre-avec-edouard-philippe-david-lisnard",
+     "paraphrase": false
+    },
+    {
+     "date": "2026-12-01",
+     "text": "« J'ai plaidé inlassablement, et sans aucune condition, soit pour une primaire, soit au moins pour des débats. »",
+     "outlet": "Public Sénat",
+     "url": "https://www.publicsenat.fr/actualites/politique/malheureusement-cest-un-diner-qui-na-debouche-sur-rien-du-tout-bruno-retailleau-met-en-garde-apres-sa-rencontre-avec-edouard-philippe-david-lisnard",
+     "paraphrase": false
+    },
+    {
+     "date": "2026-12-02",
+     "text": "Relativise la percée de David Lisnard : « les sondages de l'automne ne sont pas ceux du printemps ».",
+     "outlet": "AFP (via La Gazette France)",
+     "url": "https://www.lagazettefrance.fr/article/presidentielle-la-pression-monte-pour-trouver-un-candidat-de-droite-et-du-centre-d-ici-janvier",
+     "paraphrase": false
+    }
+   ]
+  },
+  {
+   "id": "eric-zemmour",
+   "name": "Éric Zemmour",
+   "party": "Reconquête",
+   "partyShort": "REC",
+   "color": "#1B1F3B",
+   "status": "déclaré",
+   "statusNote": "Candidature confirmée sur BFMTV le 17/09/2026 puis officialisée sur TF1 le 10/11/2026 (c'est lui, et non Sarah Knafo, qui porte Reconquête). Sondages ~3-4 %.",
+   "born": 1958,
+   "role": "Président de Reconquête",
+   "bio": "Journaliste et essayiste, fondateur de Reconquête en 2021, il a obtenu 7,07 % au premier tour de 2022.",
+   "eco": 5,
+   "soc": 10,
+   "ecoWhy": "Baisse des normes et des dépenses, jours de carence, hostilité à la fiscalité redistributive ; tempéré par un protectionnisme commercial (droits de douane, moratoire sur le libre-échange).",
+   "socWhy": "Objectif de « remigration » (réduction de deux millions d'immigrés), sortie de la CEDH, combat contre le « wokisme », opposition à la GPA.",
+   "issues": {
+    "retraite_62": -1,
+    "smic_hausse": -1,
+    "isf_retour": -2,
+    "baisse_depenses": 2,
+    "baisse_impots_entreprises": 2,
+    "immigration_reduction": 2,
+    "referendum_immigration": 2,
+    "peines_plancher": 2,
+    "legalisation_cannabis": -2,
+    "fin_de_vie": -2,
+    "nucleaire": 2,
+    "sortie_ue_traites": 1,
+    "europe_federale": -2,
+    "ric": 0,
+    "proportionnelle": 1,
+    "aide_ukraine": -1,
+    "protectionnisme": 1,
+    "32h": -2,
+    "uniforme_ecole": 2,
+    "taxe_zucman": -2,
+    "service_public_renfort": -1,
+    "voiture_thermique_2035": -2
+   },
+   "issuesConfidence": {
+    "retraite_62": "faible",
+    "smic_hausse": "faible",
+    "baisse_impots_entreprises": "faible",
+    "peines_plancher": "faible",
+    "fin_de_vie": "faible",
+    "ric": "faible",
+    "proportionnelle": "faible",
+    "aide_ukraine": "faible",
+    "uniforme_ecole": "faible",
+    "service_public_renfort": "faible"
+   },
+   "proposalsNote": "Hors immigration/référendum (annonces 2026), les mesures proviennent du programme européen 2024 de Reconquête ; le programme présidentiel 2027 complet n'a pas été trouvé.",
+   "proposals": [
+    {
+     "text": "Réduire de deux millions le nombre d'immigrés au cours du quinquennat (« immigration négative »), notamment en expulsant les étrangers au chômage depuis plus de six mois.",
+     "theme": "Immigration",
+     "issue": "immigration_reduction",
+     "source": "https://fr.euronews.com/2026/11/10/eric-zemmour-annonce-sa-candidature-a-la-presidentielle"
+    },
+    {
+     "text": "Référendum sur « la politique migratoire globalement ».",
+     "theme": "Institutions",
+     "source": "https://www.lnc.nc/article/presidentielle-eric-zemmour-confirme-qu-il-sera-candidat-et-durcit-encore-son-discours-sur-l-immigration"
+    },
+    {
+     "text": "Quitter la CEDH ; modifier l'article 55 de la Constitution pour garantir la primauté du droit national ; refuser tout nouvel élargissement et toute armée européenne.",
+     "theme": "Europe",
+     "issue": "sortie_ue_traites",
+     "source": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf"
+    },
+    {
+     "text": "Plan de relance du nucléaire de 500 Md€, arrêt du financement de l'éolien.",
+     "theme": "Énergie",
+     "issue": "nucleaire",
+     "source": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf"
+    },
+    {
+     "text": "Supprimer l'interdiction de vente des véhicules thermiques en 2035.",
+     "theme": "Environnement",
+     "issue": "voiture_thermique_2035",
+     "source": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf"
+    },
+    {
+     "text": "Droits de douane de 50 % sur les véhicules électriques chinois, moratoire sur les accords de libre-échange, « une norme créée pour deux supprimées ».",
+     "theme": "Économie",
+     "issue": "protectionnisme",
+     "source": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf"
+    },
+    {
+     "text": "Limiter l'AME à l'urgence ; rétablir trois jours de carence pour les fonctionnaires.",
+     "theme": "Santé",
+     "issue": "service_public_renfort",
+     "source": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf"
+    },
+    {
+     "text": "Supprimer les financements publics aux associations jugées « wokistes » ; obtenir l'abolition de la GPA dans l'UE ; mesures natalistes.",
+     "theme": "Société",
+     "source": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf"
+    }
+   ],
+   "statements": [
+    {
+     "date": "2026-09-17",
+     "text": "Confirme qu'il sera candidat à la présidentielle ; promet un référendum sur la politique migratoire.",
+     "outlet": "BFMTV (rapporté par LCP / LNC)",
+     "url": "https://lcp.fr/index%2Ephp/actualites/presidentielle-2027-eric-zemmour-officialise-sa-candidature-441871",
+     "paraphrase": true
+    },
+    {
+     "date": "2026-11-10",
+     "text": "« Je me présente pour conserver une France française et que notre avenir soit français. »",
+     "outlet": "TF1 (rapporté par Euronews)",
+     "url": "https://fr.euronews.com/2026/11/10/eric-zemmour-annonce-sa-candidature-a-la-presidentielle",
+     "paraphrase": false
+    },
+    {
+     "date": "2026-11-10",
+     "text": "Veut réduire de « deux millions » le nombre d'immigrés d'ici la fin du mandat, notamment en expulsant « les chômeurs étrangers de plus de six mois ».",
+     "outlet": "TF1 (rapporté par Euronews)",
+     "url": "https://fr.euronews.com/2026/11/10/eric-zemmour-annonce-sa-candidature-a-la-presidentielle",
+     "paraphrase": false
+    }
+   ]
+  },
+  {
+   "id": "teddy-riner",
+   "name": "Teddy Riner",
+   "party": "La France qu'on veut (mouvement)",
+   "partyShort": "LFQV",
+   "color": "#2BB3A3",
+   "status": "déclaré",
+   "statusNote": "Candidature annoncée par vidéo et entretien au Parisien ; se dit « ni de droite ni de gauche ». Doit encore réunir 500 parrainages. Programme d'environ 600 mesures annoncé mais non publié à la date de collecte.",
+   "born": 1989,
+   "role": "Judoka (sans mandat politique)",
+   "bio": "Né aux Abymes (Guadeloupe), multiple champion du monde et champion olympique (trois titres individuels et deux par équipes), il entre en politique sans expérience élective.",
+   "eco": 2,
+   "soc": 1,
+   "ecoWhy": "Discours centré sur la maîtrise de la dette, l'allègement des charges et l'assouplissement des 35 heures, tout en défendant la répartition ; positionnement centriste, peu précis faute de programme publié.",
+   "socWhy": "Insiste sur l'autorité de l'État et la sanction des violences, mais aussi sur l'antiracisme, l'égalité et le « vivre-ensemble » ; rejette RN et LFI. Estimation très incertaine.",
+   "issues": {
+    "retraite_62": -1,
+    "baisse_depenses": 1,
+    "baisse_impots_entreprises": 1,
+    "32h": -1
+   },
+   "issuesConfidence": {
+    "retraite_62": "faible",
+    "baisse_depenses": "faible",
+    "baisse_impots_entreprises": "faible",
+    "32h": "faible"
+   },
+   "proposalsNote": "Grandes orientations tirées de ses entretiens ; aucun programme chiffré publié au 08/12/2026.",
+   "proposals": [
+    {
+     "text": "Réduire la dette sans fatalisme : « savoir dépenser moins et réinjecter mieux ».",
+     "theme": "Économie",
+     "source": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935"
+    },
+    {
+     "text": "Réduire l'écart entre salaire brut et net en allégeant les cotisations.",
+     "theme": "Travail",
+     "source": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935"
+    },
+    {
+     "text": "« Sortir du carcan figé des 35 heures, mais sans le remettre en question » pour permettre de gagner plus en travaillant plus.",
+     "theme": "Travail",
+     "source": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935"
+    },
+    {
+     "text": "Réforme jugée « incontournable » : maintien de la répartition avec possiblement une part de capitalisation.",
+     "theme": "Retraites",
+     "source": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935"
+    },
+    {
+     "text": "Alléger la fiscalité et les charges pesant sur les entreprises.",
+     "theme": "Fiscalité",
+     "issue": "nucleaire",
+     "source": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935"
+    },
+    {
+     "text": "Restaurer l'autorité de l'État ; identifier et sanctionner les responsables de blocages violents d'établissements scolaires.",
+     "theme": "Sécurité",
+     "source": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935"
+    },
+    {
+     "text": "Égalité de traitement des Outre-mer face à la vie chère.",
+     "theme": "Société",
+     "source": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935"
+    }
+   ],
+   "statements": [
+    {
+     "date": "2026-11-09",
+     "text": "« Je m'appelle Teddy Riner et aujourd'hui, je vous le dis les yeux dans les yeux, je suis candidat à l'élection présidentielle de 2027. »",
+     "outlet": "Vidéo / Le Parisien (rapporté par LCP)",
+     "url": "https://lcp.fr/actualites/le-judoka-teddy-riner-annonce-sa-candidature-a-l-election-presidentielle-de-2027-444920",
+     "paraphrase": false
+    },
+    {
+     "date": "2026-11-09",
+     "text": "« La France est un pays riche qui se raconte pauvre » ; déplore que « l'autorité de l'État a disparu ».",
+     "outlet": "Le Parisien (rapporté par LCP)",
+     "url": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935",
+     "paraphrase": false
+    },
+    {
+     "date": "2026-11-13",
+     "text": "Lance sa campagne par une visite d'un hôpital de Saint-Denis : « j'ai écouté, j'ai noté, le temps de la réflexion va venir ».",
+     "outlet": "Paris Match Belgique",
+     "url": "https://www.parismatch.be/actualites/monde/2026/11/13/teddy-riner-debute-sa-campagne-presidentielle-dans-un-hopital-jai-ecoute-jai-note-le-temps-de-la-reflexion-va-venir-ZX2IYQKNZZAEJD72XUF2ZVSDTQ",
+     "paraphrase": true
+    },
+    {
+     "date": "2026-11-14",
+     "text": "Récuse l'étiquette macroniste et qualifie les félicitations d'Emmanuel Macron de « baiser empoisonné ».",
+     "outlet": "Paris Match Belgique / AFP",
+     "url": "https://www.parismatch.be/actualites/monde/2026/11/14/teddy-riner-candidat-a-lelysee-les-felicitations-demmanuel-macron-un-baiser-empoisonne-J5TWSNPCUVDZFGFCDNHBLZ4SXQ/",
+     "paraphrase": true
+    }
+   ]
+  },
+  {
+   "id": "dominique-de-villepin",
+   "name": "Dominique de Villepin",
+   "party": "La France humaniste",
+   "partyShort": "LFH",
+   "color": "#6C3483",
+   "status": "déclaré",
+   "statusNote": "Candidature annoncée en conférence de presse à Paris avec un programme de 258 propositions ; son équipe revendique environ 300 promesses de parrainage sur 500.",
+   "born": 1953,
+   "role": "Président du mouvement La France humaniste (fondé en 2025)",
+   "bio": "Diplomate, ministre des Affaires étrangères (2002-2004) connu pour son discours à l'ONU contre la guerre en Irak, puis Premier ministre de Jacques Chirac (2005-2007).",
+   "eco": -1,
+   "soc": -2,
+   "ecoWhy": "Rigueur budgétaire (déficit sous 3 % en 2031) combinée à une fiscalité plus redistributive (niches, taxe Zucman et ISF adaptés) et à une méthode de concertation sociale ; positionnement gaulliste-social au centre.",
+   "socWhy": "Démocratie délibérative, vote à 16 ans, reconnaissance de la Palestine, approche concertée de l'immigration (livre blanc) mais insistance sur les réadmissions et le « retour de l'État ».",
+   "issues": {
+    "retraite_62": 0,
+    "isf_retour": 1,
+    "baisse_depenses": 1,
+    "immigration_reduction": 0,
+    "nucleaire": 1,
+    "sortie_ue_traites": -2,
+    "europe_federale": 1,
+    "ric": 1,
+    "aide_ukraine": 1,
+    "taxe_zucman": 1,
+    "service_public_renfort": 1
+   },
+   "issuesConfidence": {
+    "isf_retour": "moyenne",
+    "baisse_depenses": "moyenne",
+    "europe_federale": "faible",
+    "ric": "faible",
+    "aide_ukraine": "faible",
+    "taxe_zucman": "moyenne",
+    "service_public_renfort": "faible"
+   },
+   "proposals": [
+    {
+     "text": "Loi organique fixant une trajectoire pluriannuelle de réduction des déficits (sous 3 % en 2031), déviation soumise à une majorité des 3/5 ; commission d'enquête sur une décennie de dégradation des comptes.",
+     "theme": "Économie",
+     "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/"
+    },
+    {
+     "text": "« Ouvrir les boîtes noires » des niches fiscales et sociales (suppression progressive) ; favorable à une taxe Zucman et à un retour de l'ISF, à condition de les adapter.",
+     "theme": "Fiscalité",
+     "issue": "taxe_zucman",
+     "source": "https://www.moneyvox.fr/votre-argent/actualites/105217/taxe-zucman-ou-retour-de-isf-les-deux-pour-villepin-mais-a-condition-de-les-adapter"
+    },
+    {
+     "text": "Pas de réforme imposée : commission experts-citoyens, conférence sociale et convention citoyenne, débat parlementaire jusqu'en avril 2028 puis référendum.",
+     "theme": "Retraites",
+     "source": "https://lcp.fr/actualites/presidentielle-2027-que-retenir-des-258-propositions-du-programme-de-dominique-de"
+    },
+    {
+     "text": "Livre blanc de l'immigration après un an de concertation, puis loi de programmation pluriannuelle ; accords bilatéraux pour augmenter les réadmissions des personnes sous OQTF.",
+     "theme": "Immigration",
+     "issue": "immigration_reduction",
+     "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/"
+    },
+    {
+     "text": "Présidence « arbitre », référendums réguliers après délibération, droit de vote à 16 ans, devoir de vote avec reconnaissance du vote blanc.",
+     "theme": "Institutions",
+     "source": "https://lcp.fr/actualites/presidentielle-2027-que-retenir-des-258-propositions-du-programme-de-dominique-de"
+    },
+    {
+     "text": "Recruter des magistrats jusqu'à la moyenne européenne en dix ans ; renvoyer les viols devant les cours d'assises avec jurés populaires.",
+     "theme": "Justice",
+     "issue": "service_public_renfort",
+     "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/"
+    },
+    {
+     "text": "Reconnaître l'État de Palestine à la prochaine Assemblée générale de l'ONU et lancer une opération humanitaire internationale vers Gaza ; moratoire sur les élargissements de l'UE sauf procédure accélérée pour l'Ukraine.",
+     "theme": "International",
+     "issue": "aide_ukraine",
+     "source": "https://votons-2027.fr/candidats/villepin/programme"
+    },
+    {
+     "text": "Conseil de sécurité européen avec des États volontaires, pilier européen au sein de l'OTAN, « DARPA européenne ».",
+     "theme": "Europe",
+     "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/"
+    },
+    {
+     "text": "Achever 6 EPR2 et réévaluer les coûts avant toute nouvelle tranche ; neutralité carbone 2050 inscrite dans la Constitution.",
+     "theme": "Énergie",
+     "issue": "nucleaire",
+     "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/"
+    }
+   ],
+   "statements": [
+    {
+     "date": "2026-11-20",
+     "text": "Annonce sa candidature, « une décision lourde » ; se positionne contre les deux extrêmes (RN et LFI, décrits comme des adversaires « complémentaires ») et qualifie le macronisme de pouvoir « zombie ».",
+     "outlet": "Conférence de presse (rapportée par Public Sénat / Le Temps)",
+     "url": "https://www.publicsenat.fr/actualites/politique/dominique-de-villepin-annonce-sa-candidature-a-lelection-presidentielle-une-decision-lourde-et-difficile-declare-t-il",
+     "paraphrase": true
+    },
+    {
+     "date": "2026-11-20",
+     "text": "« La première mesure concrète, c'est de mettre de l'ordre dans les comptes publics. »",
+     "outlet": "LCP",
+     "url": "https://lcp.fr/index%2ephp/actualites/presidentielle-2027-dominique-de-villepin-officiellement-candidat-a-l-elysee-445372",
+     "paraphrase": false
+    },
+    {
+     "date": "2026-11-20",
+     "text": "« Il n'y aura pas de réforme des retraites qui sortira toute crue du chapeau d'un candidat. »",
+     "outlet": "LCP",
+     "url": "https://lcp.fr/index%2ephp/actualites/presidentielle-2027-dominique-de-villepin-officiellement-candidat-a-l-elysee-445372",
+     "paraphrase": false
+    },
+    {
+     "date": "2026-11-20",
+     "text": "Exclut toute primaire avec les « héritiers du macronisme » ou avec des alliés de l'extrême droite.",
+     "outlet": "LCP",
+     "url": "https://lcp.fr/index%2ephp/actualites/presidentielle-2027-dominique-de-villepin-officiellement-candidat-a-l-elysee-445372",
+     "paraphrase": true
+    }
+   ]
+  },
+  {
+   "id": "fabien-roussel",
+   "name": "Fabien Roussel",
+   "party": "Parti communiste français",
+   "partyShort": "PCF",
+   "color": "#DD0000",
+   "status": "déclaré",
+   "statusNote": "Candidature validée par 72 % des militants (consultation du 3 au 6 septembre 2026) ; ligne d'autonomie vis-à-vis de LFI. Sondages ~1-1,5 %.",
+   "born": 1969,
+   "role": "Secrétaire national du PCF",
+   "bio": "Ancien journaliste et député du Nord (2017-2024), secrétaire national du PCF depuis 2018, il a obtenu 2,28 % à la présidentielle de 2022.",
+   "eco": -8,
+   "soc": -3,
+   "ecoWhy": "Retraite à 60 ans, 32 heures, ISF, nationalisations de banques et de l'énergie, 500 000 emplois publics : programme très interventionniste.",
+   "socWhy": "Positions progressistes (accueil des migrants, IVG constitutionnelle, abrogation de lois sécuritaires) mais discours sur l'ordre républicain et réserves connues sur la légalisation du cannabis.",
+   "issues": {
+    "retraite_62": 2,
+    "smic_hausse": 2,
+    "isf_retour": 2,
+    "baisse_depenses": -2,
+    "baisse_impots_entreprises": -1,
+    "immigration_reduction": -1,
+    "referendum_immigration": -2,
+    "peines_plancher": -1,
+    "legalisation_cannabis": -1,
+    "fin_de_vie": 1,
+    "nucleaire": 2,
+    "sortie_ue_traites": 1,
+    "europe_federale": -1,
+    "ric": 1,
+    "proportionnelle": 2,
+    "aide_ukraine": -1,
+    "protectionnisme": 1,
+    "32h": 2,
+    "taxe_zucman": 2,
+    "service_public_renfort": 2
+   },
+   "issuesConfidence": {
+    "baisse_impots_entreprises": "faible",
+    "immigration_reduction": "faible",
+    "referendum_immigration": "faible",
+    "peines_plancher": "faible",
+    "legalisation_cannabis": "faible",
+    "fin_de_vie": "faible",
+    "sortie_ue_traites": "faible",
+    "europe_federale": "faible",
+    "ric": "faible",
+    "aide_ukraine": "faible",
+    "protectionnisme": "faible",
+    "taxe_zucman": "moyenne"
+   },
+   "proposalsNote": "Mesures issues du programme « La France des jours heureux » (2022) ; aucun programme 2027 détaillé n'a été trouvé à la date de collecte. À mettre à jour.",
+   "proposals": [
+    {
+     "text": "Retraite à 60 ans à taux plein.",
+     "theme": "Retraites",
+     "issue": "retraite_62",
+     "source": "https://www.publicsenat.fr/actualites/politique/presidentielle-fabien-roussel-presente-180-propositions-pour-une-france-des-jours"
+    },
+    {
+     "text": "Semaine de 32 heures sans baisse de salaire ; hausse des salaires et du SMIC.",
+     "theme": "Travail",
+     "issue": "32h",
+     "source": "https://www.publicsenat.fr/actualites/politique/presidentielle-fabien-roussel-presente-180-propositions-pour-une-france-des-jours"
+    },
+    {
+     "text": "Rétablir un ISF plus progressif et supprimer des niches fiscales.",
+     "theme": "Fiscalité",
+     "issue": "isf_retour",
+     "source": "https://votons-2027.fr/candidats/roussel/programme"
+    },
+    {
+     "text": "Pôle financier public par la nationalisation de grandes banques et assurances ; pôle public de l'énergie (EDF, Engie, TotalEnergies).",
+     "theme": "Économie",
+     "source": "https://votons-2027.fr/candidats/roussel/programme"
+    },
+    {
+     "text": "Conforter le nucléaire dans le mix énergétique (au moins six nouveaux EPR dans le programme 2022) ; baisse de 30 % des prix de l'électricité et du gaz.",
+     "theme": "Énergie",
+     "issue": "nucleaire",
+     "source": "https://www.publicsenat.fr/actualites/politique/presidentielle-fabien-roussel-presente-180-propositions-pour-une-france-des-jours"
+    },
+    {
+     "text": "Créer 500 000 emplois dans la fonction publique et les services publics ; fin du recours aux cabinets de conseil.",
+     "theme": "Institutions",
+     "source": "https://votons-2027.fr/candidats/roussel/programme"
+    },
+    {
+     "text": "Fin de la règle des 3 % et du pacte de stabilité ; BCE placée sous contrôle démocratique.",
+     "theme": "Europe",
+     "source": "https://votons-2027.fr/candidats/roussel/programme"
+    },
+    {
+     "text": "18 000 postes d'enseignants par an et allocation étudiante de 850 €/mois.",
+     "theme": "Éducation",
+     "issue": "service_public_renfort",
+     "source": "https://votons-2027.fr/candidats/roussel/programme"
+    }
+   ],
+   "statements": [
+    {
+     "date": "2026-07-05",
+     "text": "Au congrès du PCF, s'engage vers une nouvelle candidature en assumant une ligne autonome vis-à-vis de LFI.",
+     "outlet": "Euronews",
+     "url": "https://fr.euronews.com/2026/07/05/fabien-roussel-en-route-vers-une-nouvelle-candidature-a-la-presidentielle",
+     "paraphrase": true
+    },
+    {
+     "date": "2026-09-06",
+     "text": "Défend « un programme, un projet de rupture pour notre pays ».",
+     "outlet": "TF1 (rapporté par LCP)",
+     "url": "https://lcp.fr/actualites/fabien-roussel-officiellement-candidat-du-pcf-a-l-election-presidentielle-de-2027-441389",
+     "paraphrase": false
+    },
+    {
+     "date": "2026-09-06",
+     "text": "Sur le budget, à l'adresse du gouvernement Lecornu : « Il faut arrêter de nous mettre un pistolet sur la tempe ».",
+     "outlet": "TF1 (rapporté par LCP)",
+     "url": "https://lcp.fr/actualites/fabien-roussel-officiellement-candidat-du-pcf-a-l-election-presidentielle-de-2027-441389",
+     "paraphrase": false
+    }
+   ]
+  },
+  {
+   "id": "nicolas-dupont-aignan",
+   "name": "Nicolas Dupont-Aignan",
+   "party": "Debout la France",
+   "partyShort": "DLF",
+   "color": "#00387B",
+   "status": "déclaré",
+   "statusNote": "Candidat déclaré (4e candidature ; déclaration en mars 2025 selon votons-2027.fr) sur quatre axes : sortie de l'UE, protectionnisme, paix en Ukraine, démocratie directe. Sondages ~1,5-2 %.",
+   "born": 1961,
+   "role": "Président de Debout la France, ancien député de l'Essonne",
+   "bio": "Ancien maire de Yerres et député gaulliste souverainiste, il a fondé Debout la République (devenu DLF) en 2008 et a été candidat en 2012, 2017 et 2022.",
+   "eco": -1,
+   "soc": 8,
+   "ecoWhy": "Souverainisme économique (préférence nationale dans la commande publique, protectionnisme, baisse des taxes sur les carburants) mêlé à des mesures libérales (défiscalisation des heures sup, suppression d'agences).",
+   "socWhy": "Sortie de Schengen, restriction forte de l'immigration, majorité pénale à 16 ans, référendum sur la peine de mort pour les meurtres d'enfants, uniforme et vouvoiement à l'école.",
+   "issues": {
+    "retraite_62": 1,
+    "baisse_depenses": 1,
+    "baisse_impots_entreprises": 1,
+    "immigration_reduction": 2,
+    "referendum_immigration": 2,
+    "peines_plancher": 2,
+    "legalisation_cannabis": -2,
+    "nucleaire": 2,
+    "sortie_ue_traites": 2,
+    "europe_federale": -2,
+    "ric": 2,
+    "proportionnelle": 1,
+    "aide_ukraine": -2,
+    "protectionnisme": 2,
+    "32h": -1,
+    "uniforme_ecole": 2,
+    "service_public_renfort": 1,
+    "voiture_thermique_2035": -2
+   },
+   "issuesConfidence": {
+    "retraite_62": "faible",
+    "baisse_impots_entreprises": "faible",
+    "peines_plancher": "faible",
+    "legalisation_cannabis": "faible",
+    "proportionnelle": "faible",
+    "32h": "faible",
+    "service_public_renfort": "faible",
+    "voiture_thermique_2035": "faible"
+   },
+   "proposals": [
+    {
+     "text": "Sortir de l'Union européenne (référendum sur un nouveau traité intergouvernemental ou une sortie définitive), sortir du marché européen de l'électricité et de l'espace Schengen.",
+     "theme": "Europe",
+     "source": "https://www.debout-la-france.fr/notre-projet/"
+    },
+    {
+     "text": "Arrêter immédiatement l'aide à l'Ukraine, rechercher une paix négociée (Ukraine neutre) et sortir du commandement intégré de l'OTAN.",
+     "theme": "International",
+     "issue": "aide_ukraine",
+     "source": "https://news.liga.net/en/politics/news/a-french-presidential-candidate-promised-to-stop-aid-to-ukraine-on-his-first-day-in-office"
+    },
+    {
+     "text": "RIC constituant, septennat non renouvelable avec référendum révocatoire à mi-mandat, Assemblée réduite à 500 députés, « démocratie directe à la Suisse ».",
+     "theme": "Institutions",
+     "issue": "ric",
+     "source": "https://www.debout-la-france.fr/notre-projet/"
+    },
+    {
+     "text": "Réserver 75 % de la commande publique aux produits français ; heures supplémentaires défiscalisées jusqu'à 300 h/an ; baisse de 40 centimes du litre de carburant.",
+     "theme": "Économie",
+     "source": "https://www.debout-la-france.fr/notre-projet/"
+    },
+    {
+     "text": "Limiter strictement le regroupement familial, demandes d'asile uniquement à la frontière, suppression de l'AME, fin du régime spécial algérien.",
+     "theme": "Immigration",
+     "issue": "immigration_reduction",
+     "source": "https://www.debout-la-france.fr/notre-projet/"
+    },
+    {
+     "text": "10 000 policiers et gendarmes supplémentaires, présomption de légitime défense, majorité pénale à 16 ans, perpétuité réelle.",
+     "theme": "Sécurité",
+     "source": "https://www.debout-la-france.fr/notre-projet/"
+    },
+    {
+     "text": "Maintenir le nucléaire à au moins 70 % de l'électricité, supprimer les aides à l'éolien et au solaire.",
+     "theme": "Énergie",
+     "issue": "nucleaire",
+     "source": "https://www.debout-la-france.fr/notre-projet/"
+    },
+    {
+     "text": "Uniforme obligatoire, vouvoiement, +30 % d'heures de français et de mathématiques, méthode syllabique.",
+     "theme": "Éducation",
+     "issue": "uniforme_ecole",
+     "source": "https://www.debout-la-france.fr/notre-projet/"
+    }
+   ],
+   "statements": [
+    {
+     "date": "2026-09-20",
+     "text": "Veut « offrir un choix » sur la sortie de l'UE, le protectionnisme, la paix en Ukraine et la démocratie directe ; juge la position du RN sur l'Ukraine « incompréhensible ».",
+     "outlet": "Sud Radio",
+     "url": "https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-la-position-du-rn-est-incomprehensible",
+     "paraphrase": true
+    },
+    {
+     "date": "2026-09-20",
+     "text": "Propose une paix négociée avec retrait des troupes russes en échange d'une Ukraine neutre, hors OTAN et UE.",
+     "outlet": "Sud Radio",
+     "url": "https://www.sudradio.fr/linvite-politique/nicolas-dupont-aignan-la-position-du-rn-est-incomprehensible",
+     "paraphrase": true
+    },
+    {
+     "date": "2026-11-22",
+     "text": "Affirme qu'il stopperait l'aide à l'Ukraine « dès le premier jour » et que la Russie ne menace ni la France ni l'Europe.",
+     "outlet": "franceinfo (rapporté et traduit par LIGA.net)",
+     "url": "https://news.liga.net/en/politics/news/a-french-presidential-candidate-promised-to-stop-aid-to-ukraine-on-his-first-day-in-office",
+     "paraphrase": true,
+     "approx": true
+    }
+   ]
+  },
+  {
+   "id": "xavier-bertrand",
+   "name": "Xavier Bertrand",
+   "party": "Nous France (associé à LR)",
+   "partyShort": "NF",
+   "color": "#2E5E8C",
+   "status": "pressenti",
+   "statusNote": "A confirmé au Medef qu'il serait candidat (« Je le serai ») et annoncé une déclaration officielle « à la fin de l'année, pas avant » ; aucune déclaration formelle trouvée au 08/12/2026. Refuse toute primaire ; absent du dîner Larcher du 30/11. Peu ou pas testé dans les sondages récents.",
+   "born": 1965,
+   "role": "Président de la région Hauts-de-France",
+   "bio": "Ancien ministre de la Santé et du Travail sous Jacques Chirac et Nicolas Sarkozy, président des Hauts-de-France depuis 2016, il avait échoué au congrès LR de 2021 pour la présidentielle de 2022.",
+   "eco": 2,
+   "soc": 6,
+   "ecoWhy": "Droite sociale : relèvement de l'âge de retraite, défiscalisation des heures supplémentaires, mais partage obligatoire de la valeur (dividendes/intéressement) et défense des classes moyennes.",
+   "socWhy": "Responsabilité pénale à 15 ans, peines obligatoires, quotas d'immigration et fin de l'AME pour les adultes ; opposé à l'aide active à mourir (priorité aux soins palliatifs).",
+   "issues": {
+    "retraite_62": -2,
+    "isf_retour": -1,
+    "baisse_depenses": 1,
+    "baisse_impots_entreprises": 1,
+    "immigration_reduction": 2,
+    "peines_plancher": 2,
+    "legalisation_cannabis": -2,
+    "fin_de_vie": -1,
+    "nucleaire": 2,
+    "sortie_ue_traites": -1,
+    "europe_federale": -1,
+    "aide_ukraine": 0,
+    "protectionnisme": 1,
+    "32h": -2,
+    "taxe_zucman": -1,
+    "service_public_renfort": 0
+   },
+   "issuesConfidence": {
+    "isf_retour": "faible",
+    "baisse_depenses": "faible",
+    "baisse_impots_entreprises": "faible",
+    "legalisation_cannabis": "faible",
+    "fin_de_vie": "moyenne",
+    "sortie_ue_traites": "faible",
+    "europe_federale": "faible",
+    "aide_ukraine": "faible",
+    "protectionnisme": "faible",
+    "taxe_zucman": "faible",
+    "service_public_renfort": "faible"
+   },
+   "proposalsNote": "Aucun programme publié ; mesures issues de déclarations et du site nousfrance.fr relayées par votons-2027.fr (mise à jour du 30/06/2026).",
+   "proposals": [
+    {
+     "text": "Relever l'âge légal de départ : « Si on vit plus longtemps, il faut accepter de travailler plus longtemps ».",
+     "theme": "Retraites",
+     "issue": "retraite_62",
+     "source": "https://votons-2027.fr/candidats/bertrand/programme"
+    },
+    {
+     "text": "Heures au-delà de 35 h sans impôt ni charges ; pas de dividendes sans partage avec les salariés dans les entreprises de plus de 250 salariés ; prime d'intéressement obligatoire de 11 à 50 salariés.",
+     "theme": "Travail",
+     "issue": "nucleaire",
+     "source": "https://nousfrance.fr/vision/"
+    },
+    {
+     "text": "Responsabilité pénale dès 15 ans ; peines de prison obligatoires pour les agressions de policiers, gendarmes, pompiers et maires ; au moins 80 000 places de prison.",
+     "theme": "Sécurité",
+     "source": "https://nousfrance.fr/vision/"
+    },
+    {
+     "text": "Quotas annuels votés par le Parlement, examen « passeport républicain » avant regroupement familial, fin de l'AME pour les adultes hors urgences vitales.",
+     "theme": "Immigration",
+     "issue": "immigration_reduction",
+     "source": "https://nousfrance.fr/vision/"
+    },
+    {
+     "text": "Mandat présidentiel unique de cinq ans ; « République des territoires » recentrant l'État sur le régalien.",
+     "theme": "Institutions",
+     "source": "https://nousfrance.fr/vision/"
+    },
+    {
+     "text": "Nouveaux EPR, priorité au solaire sur l'éolien terrestre (limité).",
+     "theme": "Énergie",
+     "issue": "nucleaire",
+     "source": "https://votons-2027.fr/candidats/bertrand/programme"
+    },
+    {
+     "text": "Appliquer pleinement la loi Leonetti et développer les soins palliatifs partout.",
+     "theme": "Santé",
+     "source": "https://nousfrance.fr/vision/"
+    }
+   ],
+   "statements": [
+    {
+     "date": "2026-08",
+     "text": "Annonce qu'il se déclarera officiellement « à la fin de l'année, pas avant ».",
+     "outlet": "Ouest-France (rapporté par LCP)",
+     "url": "https://lcp.fr/actualites/2027-figure-de-la-droite-xavier-bertrand-confirme-qu-il-sera-candidat-a-l-election",
+     "paraphrase": false,
+     "approx": true
+    },
+    {
+     "date": "2026-08-27",
+     "text": "« Je le serai » ; « Je serai un candidat à la place, pas un candidat de plus, et avec un projet. »",
+     "outlet": "Université d'été du Medef (rapporté par AFP/La Gazette France)",
+     "url": "https://www.lagazettefrance.fr/article/presidentielle-xavier-bertrand-confirme-qu-il-sera-bien-candidat",
+     "paraphrase": false
+    },
+    {
+     "date": "2026-09-18",
+     "text": "Refuse toute primaire et se présente comme candidat indépendant, refusant l'alternative RN/LFI.",
+     "outlet": "Public Sénat",
+     "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-le-dernier-decompte-des-candidats-deja-sur-la-ligne-de-depart",
+     "paraphrase": true,
+     "approx": true
+    }
+   ]
+  }
+ ]
+}
