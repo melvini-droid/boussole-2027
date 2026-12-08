@@ -54,6 +54,13 @@ npm run update:news
    On peut aussi lancer la mise à jour à la main : **Actions → « Actualiser les données et publier » → Run workflow**.
 4. Adresse du site : `https://<votre-compte>.github.io/boussole-2027/`
 
+> **IA NVIDIA Nemotron (prioritaire)** : ajouter un secret `NVIDIA_API_KEY` (clé build.nvidia.com) — `gh secret set NVIDIA_API_KEY`.
+> Le modèle se change avec la variable `NVIDIA_MODEL` (défaut : `nvidia/llama-3.3-nemotron-super-49b-v1`).
+> En local : `$env:NVIDIA_API_KEY="..."; npm run update:positions`.
+>
+> **Dépôt privé** : la publication GitHub Pages est désactivée par défaut (variable `DEPLOY_PAGES=true` pour l'activer, compte payant requis pour un dépôt privé).
+> La mise à jour quotidienne des données fonctionne quand même (GitHub Actions gratuit sur dépôt privé : 2 000 min/mois, ce script en utilise ~2 par jour).
+>
 > L'IA GitHub Models nécessite que la fonctionnalité soit disponible sur votre compte (gratuite avec quota journalier).
 > Si elle ne l'est pas, ajoutez un secret `GEMINI_API_KEY` (clé gratuite sur aistudio.google.com) ; sans aucune des deux,
 > le site fonctionne normalement, seule la position « déclarations récentes » n'est pas recalculée.
