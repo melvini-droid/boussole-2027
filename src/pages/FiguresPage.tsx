@@ -1,5 +1,7 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import DonutChart from '../components/DonutChart';
+import DecadeCompare from '../components/DecadeCompare';
+import { HISTORY } from '../data/france-history';
 import {
   DEBT,
   ECONOMY,
@@ -130,6 +132,11 @@ function Sources({ list }: { list: Source[] }) {
   );
 }
 
+function History({ k, intro }: { k: keyof typeof HISTORY; intro: string }) {
+  if (HISTORY[k].length === 0) return null;
+  return <DecadeCompare key={k} series={HISTORY[k]} intro={intro} />;
+}
+
 /* ───────── 1. Dette ───────── */
 function DebtScreen() {
   const opened = useRef(Date.now());
@@ -175,6 +182,8 @@ function DebtScreen() {
         <Stat label="Intérêts payés en 2025" value={md(PUBLIC_FINANCES_2025.interestApu)} sub={`${pctS(PUBLIC_FINANCES_2025.interestPctGdp)} du PIB, toutes administrations`} />
       </div>
 
+      <div className="spacer" />
+      <History k="dette" intro="Dette et déficit des années 60 à aujourd’hui, en part de la richesse produite (PIB) pour pouvoir comparer les époques." />
       <div className="spacer" />
       <Understand>
         <p>
@@ -283,6 +292,8 @@ function BudgetScreen() {
       )}
 
       <div className="spacer" />
+      <History k="budget" intro="Le poids des dépenses publiques et des impôts dans l’économie, décennie par décennie." />
+      <div className="spacer" />
       <Understand>
         <p>
           <b>Deux camemberts, deux réponses.</b> Le <i>budget de l’État</i> (voté chaque année par le Parlement dans la loi de finances)
@@ -335,6 +346,8 @@ function EconomyScreen() {
         />
       </div>
 
+      <div className="spacer" />
+      <History k="economie" intro="Croissance, niveau de vie et population depuis les années 60." />
       <div className="spacer" />
       <Understand>
         <p>
@@ -422,6 +435,8 @@ function WorkScreen() {
       </div>
 
       <div className="spacer" />
+      <History k="travail" intro="Chômage, retraites et espérance de vie depuis les années 60." />
+      <div className="spacer" />
       <Understand>
         <p>
           <b>Actifs = personnes en emploi + chômeurs.</b> Les étudiants, retraités, parents au foyer ou personnes qui ne cherchent pas
@@ -481,6 +496,8 @@ function SecurityScreen() {
         <CrimeTable items={delits} />
       </div>
 
+      <div className="spacer" />
+      <History k="securite" intro="Les mêmes infractions, décennie par décennie. Attention aux changements de méthode signalés sous le graphique." />
       <div className="spacer" />
       <Understand>
         <p>
@@ -566,6 +583,8 @@ function ImmigrationScreen() {
         <Stat label="Accès à la nationalité" value={nf(I.nationalityAcquisitions)} sub={`dont ${nf(I.naturalizationsByDecree)} naturalisations par décret · ${chg(I.nationalityChange)}`} />
       </div>
 
+      <div className="spacer" />
+      <History k="immigration" intro="Part des immigrés, asile et naturalisations depuis les années 60." />
       <div className="spacer" />
       <Understand>
         <p>

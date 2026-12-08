@@ -193,3 +193,50 @@
   .crime-table td:first-child { grid-column: 1 / -1; min-width: 0; }
   .crime-table td:last-child { text-align: right !important; }
 }
+
+/* Comparer dans le temps (décennies) */
+.decade-card { margin-top: 0; }
+.decade-pick { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+.decade-pick .chip { font-size: 13px; padding: 5px 11px; }
+.decade-headline {
+  font-family: var(--serif);
+  font-size: 18px;
+  line-height: 1.45;
+  margin: 0 0 14px;
+  text-wrap: pretty;
+}
+.decade-delta { font-weight: 700; white-space: nowrap; }
+.decade-delta.worse { color: var(--bad); }
+.decade-delta.better { color: var(--good); }
+.decade-rows { display: grid; gap: 2px; max-width: 760px; }
+.decade-row {
+  display: grid;
+  grid-template-columns: 92px minmax(0, 1fr) 6.5em 6.5em;
+  gap: 12px;
+  align-items: center;
+  background: none;
+  border: none;
+  border-left: 3px solid transparent;
+  padding: 6px 6px 6px 8px;
+  text-align: left;
+  font-variant-numeric: tabular-nums;
+}
+.decade-row:hover:not(:disabled) { background: var(--surface-2); }
+.decade-row:disabled { cursor: default; color: var(--text); }
+.decade-row.ref { border-left-color: var(--text-3); background: var(--surface-2); }
+.decade-row.now { border-left-color: var(--accent); }
+.decade-year { display: flex; flex-direction: column; line-height: 1.15; }
+.decade-track { height: 16px; background: var(--surface-2); position: relative; }
+.decade-row.ref .decade-track { background: var(--bg); }
+.decade-fill { position: absolute; inset: 0 auto 0 0; background: var(--text-3); }
+.decade-row.now .decade-fill { background: var(--accent); }
+.decade-val { text-align: right; font-weight: 600; }
+.decade-vs { text-align: right; white-space: nowrap; }
+.decade-caveat { margin-top: 14px; }
+@media (max-width: 600px) {
+  .decade-row { grid-template-columns: 80px minmax(0, 1fr) 5.6em; gap: 8px; }
+  .decade-year .tiny { white-space: nowrap; }
+  .decade-vs { grid-column: 2 / -1; text-align: left; margin-top: -2px; }
+}
+.decade-fill.neg { background: var(--bad); opacity: 0.75; }
+.decade-row.now .decade-fill.neg { background: var(--bad); opacity: 1; }

@@ -203,7 +203,7 @@ export const IMMIGRATION = {
   immigrants: 7.97e6,
   immigrantsPct: 11.6,
   foreigners: 6.3e6,
-  foreignersPct: 9.2,
+  foreignersPct: 9.1,
   naturalizedShare: 33,
   stockLabel: '2025 (estimation provisoire)',
   immigrantsPct1999: 7.3,
