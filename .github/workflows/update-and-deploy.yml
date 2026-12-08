@@ -76,6 +76,8 @@ jobs:
 
   deploy:
     needs: [build]
+    # always() : sinon le job « update » sauté (push) fait sauter aussi celui-ci.
+    if: always() && needs.build.result == 'success'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
