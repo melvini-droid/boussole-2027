@@ -1,6 +1,6 @@
 import { useMemo } from 'react';
 import type { Candidate } from '../types';
-import { initials, position } from '../lib/data';
+import { initials, photoUrl, position } from '../lib/data';
 
 interface Props {
   candidates: Candidate[];
@@ -229,9 +229,28 @@ export default function Compass({ candidates, withDrift, selected, hovered, onSe
                   {c.name} ({c.partyShort}){c.status !== 'déclaré' ? ` — ${c.status}` : ''}
                 </title>
               </circle>
-              <text x={cx} y={cy + r * 0.32} textAnchor="middle" fontSize={r * 0.82} fontWeight="800" fill="white" style={{ pointerEvents: 'none' }}>
-                {initials(c.name)}
-              </text>
+              {photoUrl(c.id) ? (
+                <>
+                  <clipPath id={'ph-' + c.id}>
+                    <circle cx={cx} cy={cy} r={r - 2.5} />
+                  </clipPath>
+                  <image
+                    href={photoUrl(c.id)}
+                    x={cx - (r - 2.5)}
+                    y={cy - (r - 2.5)}
+                    width={(r - 2.5) * 2}
+                    height={(r - 2.5) * 2}
+                    preserveAspectRatio="xMidYMin slice"
+                    clipPath={`url(#ph-${c.id})`}
+                    opacity={c.status === 'incertain' ? 0.55 : 1}
+                    style={{ pointerEvents: 'none' }}
+                  />
+                </>
+              ) : (
+                <text x={cx} y={cy + r * 0.32} textAnchor="middle" fontSize={r * 0.82} fontWeight="800" fill="white" style={{ pointerEvents: 'none' }}>
+                  {initials(c.name)}
+                </text>
+              )}
               {l && (
                 <text
                   x={l.lx}

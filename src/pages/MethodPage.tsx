@@ -1,4 +1,4 @@
-import { CONTEXT, formatDate, NEWS, POLLS } from '../lib/data';
+import { CANDIDATES, CONTEXT, formatDate, NEWS, PHOTOS, POLLS } from '../lib/data';
 
 export default function MethodPage() {
   return (
@@ -88,6 +88,23 @@ export default function MethodPage() {
           Les fiches présentent les arguments tels que les formulent leurs partisans et leurs opposants. Les précédents historiques
           sont jugés au regard de l'objectif annoncé à l'époque, d'après les évaluations publiques (Cour des comptes, France
           Stratégie, INSEE, DARES, OCDE, études académiques). Les chiffres sont des ordres de grandeur.
+        </p>
+        <h3>📷 Crédits photos</h3>
+        <p className="small">
+          Les portraits proviennent de Wikimedia Commons, sous licence libre :{' '}
+          {CANDIDATES.filter((c) => PHOTOS[c.id]).map((c, i, all) => {
+            const p = PHOTOS[c.id];
+            return (
+              <span key={c.id}>
+                <b>{c.name}</b> —{' '}
+                <a href={p.source} target="_blank" rel="noreferrer">
+                  {p.author}
+                </a>{' '}
+                ({p.licenseUrl ? <a href={p.licenseUrl} target="_blank" rel="noreferrer">{p.license}</a> : p.license})
+                {i < all.length - 1 ? ' ; ' : '.'}
+              </span>
+            );
+          })}
         </p>
         <h3>⚖️ Neutralité</h3>
         <p className="small" style={{ marginBottom: 0 }}>

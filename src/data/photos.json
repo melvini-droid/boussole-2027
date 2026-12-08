@@ -1,0 +1,100 @@
+{
+  "marine-le-pen": {
+    "file": "candidats/marine-le-pen.jpg",
+    "author": "Vox España",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_2025_(cropped).jpg"
+  },
+  "jordan-bardella": {
+    "file": "candidats/jordan-bardella.jpg",
+    "author": "European Union",
+    "license": "European Parliament",
+    "licenseUrl": "https://www.europarl.europa.eu/legal-notice/",
+    "source": "https://commons.wikimedia.org/wiki/File:MEP_Jordan_Bardella.jpg"
+  },
+  "jean-luc-melenchon": {
+    "file": "candidats/jean-luc-melenchon.jpg",
+    "author": "jlm2017.fr",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jean_Luc_M%C3%A9lenchon_en_mai_2026-_55261894422_(cropped).jpg"
+  },
+  "david-lisnard": {
+    "file": "candidats/david-lisnard.jpg",
+    "author": "Grégor Sauvagère",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:David_Lisnard_en_2026.jpg"
+  },
+  "raphael-glucksmann": {
+    "file": "candidats/raphael-glucksmann.jpg",
+    "author": "European Union 2024 - Source : EP",
+    "license": "European Parliament",
+    "licenseUrl": "https://www.europarl.europa.eu/legal-notice/",
+    "source": "https://commons.wikimedia.org/wiki/File:1720448398743_20240708_GLUCKSMANN_Raphael_FR_006.jpg"
+  },
+  "edouard-philippe": {
+    "file": "candidats/edouard-philippe.jpg",
+    "author": "Wasasaq8",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Edouard_Philippe_3x4_crop.jpg"
+  },
+  "gabriel-attal": {
+    "file": "candidats/gabriel-attal.jpg",
+    "author": "Ismail Aissoub",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gabriel_Attal_2025_(close_crop).jpg"
+  },
+  "bruno-retailleau": {
+    "file": "candidats/bruno-retailleau.jpg",
+    "author": "Anthonymontardyfr",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Bruno_Retailleau_-_Ministre_de_l%27Int%C3%A9rieur_fran%C3%A7ais_(cropped).jpg"
+  },
+  "eric-zemmour": {
+    "file": "candidats/eric-zemmour.jpg",
+    "author": "Anh De France",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_d%27%C3%89ric_Zemmour,_avril_2022.jpg"
+  },
+  "teddy-riner": {
+    "file": "candidats/teddy-riner.jpg",
+    "author": "Georges Biard",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Teddy_Riner_Cannes_2016.jpg"
+  },
+  "dominique-de-villepin": {
+    "file": "candidats/dominique-de-villepin.jpg",
+    "author": "Georges Seguin (Okki)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_2_cropped.jpg"
+  },
+  "fabien-roussel": {
+    "file": "candidats/fabien-roussel.jpg",
+    "author": "Zouhair NAKARA",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Roussel_Fabien_1.jpg"
+  },
+  "nicolas-dupont-aignan": {
+    "file": "candidats/nicolas-dupont-aignan.jpg",
+    "author": "Debout la France",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nicolas_Dupont-Aignan,_homme_politique_fran%C3%A7ais.jpg"
+  },
+  "xavier-bertrand": {
+    "file": "candidats/xavier-bertrand.jpg",
+    "author": "Claudio Centonze / European Union, 2025 / EC - Audiovisual Service",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Xavier_Bertrand_-_2025_(cropped).jpg"
+  }
+}

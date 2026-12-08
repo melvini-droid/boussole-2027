@@ -1,6 +1,7 @@
 import candidatesJson from '../data/candidates.json';
 import pollsJson from '../data/polls.json';
 import newsJson from '../data/news.json';
+import photosJson from '../data/photos.json';
 import type { Candidate, NewsItem, PollsData } from '../types';
 
 /** Tous les profils suivis, y compris les personnalités non déclarées (non affichées). */
@@ -47,6 +48,20 @@ export function colorFor(name: string): string {
   let h = 0;
   for (const ch of name) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
   return FALLBACK_COLORS[h % FALLBACK_COLORS.length];
+}
+
+export interface PhotoCredit {
+  file: string;
+  author: string;
+  license: string;
+  licenseUrl?: string;
+  source: string;
+}
+/** Portraits sous licence libre (Wikimedia Commons), récupérés par scripts/fetch-photos.mjs. */
+export const PHOTOS = photosJson as Record<string, PhotoCredit>;
+export function photoUrl(id: string | undefined) {
+  const p = id ? PHOTOS[id] : undefined;
+  return p ? import.meta.env.BASE_URL + p.file : undefined;
 }
 
 export function initials(name: string) {
