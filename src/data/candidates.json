@@ -694,7 +694,7 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Aucune inflexion nette n'est observée : les récents articles portent sur les relations avec les médias, des sondages et des polémiques sans proposition nouvelle modifiant ses positions économiques ou sociétales.",
+    "note": "Récemment, Jean-Luc Mélenchon a réaffirmé vouloir « briser » les grands groupes médiatiques et qualifié CNews de « scandale public », des déclarations cohérentes avec son programme déjà très interventionniste et critique des concentrations de capital. Aucun signal récent ne modifie son positionnement sur l’immigration, le cannabis, l’aide à mourir ou l’autorité de l’État, qui restent conformes à s",
     "updatedAt": "2026-12-08",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
@@ -882,9 +882,9 @@
     }
    ],
    "drift": {
-    "eco": 0,
+    "eco": -0.2,
     "soc": 0,
-    "note": "Aucune inflexion nette n'est observée : les titres récents portent principalement sur des sondages, des soutiens politiques ou des polémiques sans contenu programmatique nouveau, et la mention isolée sur la taxe d'habitation ne suffit pas à établir un déplacement.",
+    "note": "Sa proposition de rétablir la taxe d’habitation (L’Opinion, 7 décembre 2026) constitue une nouvelle mesure fiscale qui adoucit légèrement son orientation libérale sur l’axe économique. Aucun récent positionnement sur l’immigration, la sécurité ou l’identité ne vient infléchir son axe sociétal.",
     "updatedAt": "2026-12-08",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
@@ -1080,7 +1080,7 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Aucune inflexion nette n'est observée : les titres récents portent principalement sur la proportionnelle, le style de campagne et la position sur l'Ukraine, sans nouvelle proposition précise modifiant les axes économique ou social.",
+    "note": "Ses récentes interventions portent sur la proportionnelle, l'Europe puissante et la politique étrangère (Ukraine), sans nouvelle mesure fiscale, migratoire ou sociétale ; elles restent conformes à son programme.",
     "updatedAt": "2026-12-08",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
@@ -1266,7 +1266,7 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Aucune inflexion nette n'est observée : les titres récents portent sur des sondages, l'organisation de débats, une affaire judiciaire et des critiques du bilan d'Emmanuel Macron, sans nouvelle proposition programmatique sur les axes économique ou sociétal.",
+    "note": "Ses récentes interventions portent sur le calendrier de décision, le refus d'une campagne polémique et une critique générale du second mandat d'Emmanuel Macron, sans nouvelle mesure fiscale, sociale ou sociétale. Elles ne modifient donc ni son positionnement économique libéral, ni son positionnement sociétal conservateur modéré.",
     "updatedAt": "2026-12-08",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
@@ -1449,9 +1449,9 @@
     }
    ],
    "drift": {
-    "eco": 0,
+    "eco": 0.3,
     "soc": 0,
-    "note": "Aucune inflexion nette n'est détectée : les récents titres concernent surtout l'organisation des primaires et des débats, et la proposition de fonds de capitalisation pour chaque enfant confirme l'orientation déjà annoncée sans modifier les axes eco ou soc.",
+    "note": "Gabriel Attal a récemment proposé de verser 1 000 euros sur un fonds pour chaque enfant afin de financer la retraite par capitalisation (5 décembre 2026), une mesure qui décline et accentue le pilier de capitalisation déjà prévu dans son programme sans en modifier le cap libéral ; aucun récent marqueur sociétal ne fait évoluer son positionnement sur l'axe soc.",
     "updatedAt": "2026-12-08",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
@@ -1807,7 +1807,7 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Aucune inflexion nette n'est observée : les titres récents concernent des condamnations judiciaires, des incidents physiques lors de déplacements et des polémiques sans contenu programmatique nouveau.",
+    "note": "Les récents titres concernent des condamnations judiciaires et des incidents de campagne à Amiens, sans nouvelle mesure économique ou sociétale ; Zemmour n'a pas infléchi son programme libéral-conservateur (éco=5, soc=10).",
     "updatedAt": "2026-12-08",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
@@ -1946,7 +1946,7 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Aucune inflexion nette n'est observée : les titres récents portent uniquement sur le maintien de la candidature, des affaires judiciaires et des sondages, sans nouvelle proposition programmatique sur les axes économique ou social.",
+    "note": "Aucune proposition programmatique récente n'apparaît dans les titres fournis, qui portent principalement sur le maintien de sa candidature, des sondages et des affaires judiciaires exclues de l'analyse ; aucune inflexion n'est donc détectable sur les axes économique ou sociétal.",
     "updatedAt": "2026-12-08",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
@@ -2103,7 +2103,7 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Aucune inflexion nette n'est observée : ses récentes déclarations (préférence pour l'ISF plutôt que la taxe Zucman, fin de l'âge pivot, critiques de l'ultralibéralisme de Lisnard) restent dans la continuité de son programme ; les affaires judiciaires et polémiques sans contenu programmatique sont ignorées.",
+    "note": "Ses récentes déclarations — préférence pour le rétablissement de l'ISF plutôt que la taxe Zucman et critique de l'« ultralibéralisme » de David Lisnard — restent dans la lignée de son programme légèrement interventionniste et redistributif. Aucune nouvelle mesure sociétale récente ne fait bouger son curseur progressiste sur les libertés individuelles ou l'immigration.",
     "updatedAt": "2026-12-08",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
@@ -2274,7 +2274,7 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Aucune inflexion nette n'est observée : ses récentes déclarations (Smic à 2 200 euros, relance par les salaires, maintien du nucléaire, production de voitures électriques) restent cohérentes avec son programme interventionniste et redistributif, sans nouveau durcissement ou recentrage programmatique.",
+    "note": "Ses récentes propositions — porter le Smic à 2 200 € brut, maintenir les investissements nucléaires et relancer l'économie par les salaires — prolongent son programme interventionniste sans en infléchir l'orientation ; ses rencontres avec des responsables religieux ne constituent pas un nouveau marqueur sociétal.",
     "updatedAt": "2026-12-08",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
@@ -2433,7 +2433,7 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Aucune inflexion nette n'est observée : les titres récents concernent principalement des sondages, des parrainages, des affaires personnelles ou des annonces ponctuelles (logement, maisons à 1 euro) restant dans la continuité de son programme souverainiste et conservateur.",
+    "note": "Ses récentes propositions sur le logement (maisons à 1 euro pour rénover les biens abandonnés et axes programmatiques construction) s'inscrivent dans la continuité de son programme souverainiste sans modifier son équilibre interventionniste modéré ni son positionnement conservateur sur l'autorité et l'immigration.",
     "updatedAt": "2026-12-08",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
