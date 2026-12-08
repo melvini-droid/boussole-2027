@@ -6,6 +6,7 @@ import QuizPage from './pages/QuizPage';
 import IdeasPage from './pages/IdeasPage';
 import MethodPage from './pages/MethodPage';
 import { CONTEXT, formatDate, POLLS } from './lib/data';
+import { useInstallPrompt } from './lib/pwa';
 
 export type Route = 'boussole' | 'candidats' | 'sondages' | 'quiz' | 'idees' | 'methode';
 export type Nav = (route: Route, id?: string) => void;
@@ -29,6 +30,7 @@ function parseHash(): { route: Route; id?: string } {
 
 export default function App() {
   const [{ route, id }, setLoc] = useState(parseHash);
+  const { canInstall, install } = useInstallPrompt();
 
   useEffect(() => {
     const on = () => {
@@ -55,6 +57,11 @@ export default function App() {
               <small>Présidentielle · comprendre et se situer</small>
             </div>
           </a>
+          {canInstall && (
+            <button className="install-btn" onClick={install} title="Installer Boussole 2027 sur cet appareil (fonctionne hors ligne)">
+              Installer l'application
+            </button>
+          )}
           <div className="countdown">
             1ᵉʳ tour dans <b>{days} jours</b>
           </div>

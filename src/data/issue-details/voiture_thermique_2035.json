@@ -1,0 +1,64 @@
+{
+  "key": "voiture_thermique_2035",
+  "stakes": "Le transport est le premier secteur émetteur de gaz à effet de serre en France (≈ 30 % des émissions selon le Citepa), dont environ la moitié provient des voitures particulières. Le règlement européen 2023/851 impose qu'à partir de 2035 les voitures neuves vendues dans l'UE n'émettent plus de CO₂ à l'échappement, ce qui revient à interdire les thermiques neuves. Face aux difficultés des constructeurs européens et à la concurrence chinoise, la Commission a proposé en décembre 2025 de ramener l'objectif à – 90 %, avec compensation par des carburants bas carbone ; la commission environnement du Parlement européen a voté le 4 novembre 2026 un objectif de – 87,5 %, et le vote en plénière puis la négociation avec les États membres restent à venir. En France, les voitures électriques représentent ≈ 20 % des ventes de voitures neuves en 2025.",
+  "variants": [
+    {
+      "label": "Maintien de l'objectif de 100 % zéro émission en 2035",
+      "candidates": ["jean-luc-melenchon", "raphael-glucksmann"],
+      "text": "Conserver l'interdiction des ventes de thermiques neuves en 2035, en l'accompagnant d'aides publiques massives à l'achat ou à la location pour les ménages modestes, d'une politique industrielle européenne des batteries et du développement des transports collectifs."
+    },
+    {
+      "label": "Objectif maintenu avec des flexibilités",
+      "candidates": ["gabriel-attal"],
+      "text": "Garder le cap de l'électrification en 2035 tout en acceptant des assouplissements du type de ceux en discussion à Bruxelles (objectif ramené à ≈ 90 %, place pour les hybrides rechargeables et les carburants de synthèse), afin de laisser du temps aux constructeurs. Position favorable au maintien, sans proposition détaillée publiée à ce stade."
+    },
+    {
+      "label": "Report ou assouplissement important",
+      "candidates": ["david-lisnard"],
+      "text": "Revenir sur le caractère couperet de l'échéance de 2035 au profit d'une approche plus souple laissant une place aux hybrides et aux carburants alternatifs. Position modérément hostile à l'interdiction, sans proposition détaillée publiée à ce stade."
+    },
+    {
+      "label": "Abrogation de l'interdiction",
+      "candidates": ["marine-le-pen", "eric-zemmour", "bruno-retailleau", "nicolas-dupont-aignan"],
+      "text": "Supprimer purement et simplement l'interdiction de vente des véhicules thermiques neufs en 2035, au nom du pouvoir d'achat, de l'emploi dans la filière et de la dépendance aux batteries chinoises."
+    }
+  ],
+  "cost": "L'enjeu est d'abord industriel et social plus que budgétaire. Selon le rapport Pisani-Ferry et Mahfouz pour France Stratégie (2023), la voiture électrique est déjà compétitive en coût total d'usage pour de nombreux ménages, mais son prix d'achat reste plus élevé, ce qui justifie des aides ciblées. La bascule fera aussi fondre les recettes de la TICPE (≈ 30 Md€ par an pour l'État et les collectivités), qu'il faudra remplacer à terme. À l'inverse, un abandon de l'objectif retarderait la baisse des émissions du transport et pourrait réduire les investissements des constructeurs européens dans l'électrique, au risque, selon ses opposants, d'accroître leur retard sur les constructeurs chinois.",
+  "winners": [
+    "Ménages roulant beaucoup, notamment en zone périurbaine, qui économisent sur le carburant une fois équipés.",
+    "Filières des batteries et de la recharge (gigafactories des Hauts-de-France, installateurs de bornes).",
+    "Riverains des grands axes et habitants des villes, grâce à la baisse de la pollution de l'air et du bruit.",
+    "Balance commerciale, grâce à la baisse des importations de pétrole (≈ 50 à 70 Md€ par an de facture énergétique selon les années)."
+  ],
+  "losers": [
+    "Ménages modestes et ruraux, pour qui le prix d'achat d'un véhicule électrique neuf reste un frein.",
+    "Sous-traitants spécialisés dans les moteurs, boîtes de vitesses et échappements, dont l'activité disparaît en partie.",
+    "Distributeurs de carburant et garages, dont l'activité d'entretien diminue.",
+    "Finances publiques, qui perdent progressivement les recettes de la fiscalité sur les carburants."
+  ],
+  "implementation": {
+    "vehicle": "Règlement européen (UE) 2023/851, procédure législative ordinaire",
+    "difficulty": "moyenne",
+    "text": "La France ne peut ni maintenir ni abroger seule l'interdiction : elle découle d'un règlement européen directement applicable, qui ne peut être modifié que par la procédure législative ordinaire (proposition de la Commission, vote du Parlement européen et majorité qualifiée au Conseil). Une révision est déjà en cours en 2026 ; le prochain président pèsera sur son issue au Conseil, mais une suppression complète supposerait de réunir une majorité qualifiée d'États et une majorité au Parlement européen. Au niveau national, le levier principal est budgétaire et fiscal (bonus, leasing social, malus, fiscalité des véhicules de société), adopté en loi de finances. Les règles fixées en 2026-2027 devraient s'appliquer jusqu'en 2035, avec des clauses de révision intermédiaires."
+  },
+  "takeaway": "La Norvège montre qu'une bascule quasi complète vers l'électrique est possible en une dizaine d'années, mais grâce à des avantages fiscaux très coûteux financés par la rente pétrolière, et dans un pays sans industrie automobile à reconvertir. Le leasing social français montre qu'il existe une forte demande des ménages modestes lorsque le coût mensuel devient comparable à celui d'une voiture thermique, mais que l'offre publique est restée limitée par son budget. La France de 2027 cumule les contraintes : finances publiques tendues, filière automobile en restructuration, concurrence chinoise sur les prix et réseau de recharge encore inégal sur le territoire. Le débat porte donc moins sur la direction, l'électrification, que sur le rythme et sur qui en supporte le coût.",
+  "precedents": [
+    {
+      "objective": "Atteindre 100 % de ventes de voitures neuves zéro émission en 2025, objectif inscrit au plan national des transports de 2017.",
+      "verdictWhy": "Les voitures électriques représentaient ≈ 89 % des immatriculations neuves en 2024 et ≈ 96 % en 2025 selon la fédération routière norvégienne (OFV), ce qui atteint quasiment l'objectif. Ce résultat repose sur des exonérations de TVA et de taxes à l'immatriculation coûtant plusieurs milliards d'euros par an au budget norvégien, financées par la rente pétrolière, d'où le verdict « Objectif atteint » assorti d'une réserve sur sa transposabilité.",
+      "lesson": "Une incitation fiscale massive et stable dans la durée produit une bascule rapide du marché, mais la France n'a ni les marges budgétaires de la Norvège ni le même revenu moyen par habitant."
+    },
+    {
+      "objective": "Permettre aux ménages modestes qui dépendent de leur voiture pour travailler d'accéder à une voiture électrique neuve pour ≈ 100 € par mois, tout en soutenant les modèles produits en Europe.",
+      "verdictWhy": "La première édition (2024) a attiré plus de 90 000 demandes pour ≈ 50 000 véhicules et a été close en quelques semaines ; la seconde, ouverte fin septembre 2025 et financée par les certificats d'économies d'énergie, a aussi été rapidement épuisée. L'objectif d'accès est atteint pour les bénéficiaires, mais à une échelle très réduite au regard d'un marché d'≈ 1,6 à 1,7 million de voitures neuves par an, d'où le verdict « Résultats partiels ».",
+      "lesson": "La demande existe quand le coût mensuel est bas ; la question pour 2027 est de financer un dispositif de plus grande ampleur ou d'orienter le marché de l'occasion électrique vers les ménages modestes."
+    }
+  ],
+  "sources": [
+    { "label": "Parlement européen — Zéro émission de CO₂ pour les voitures neuves en 2035 (2023)", "url": "https://www.europarl.europa.eu/news/en/press-room/20230210IPR74715/fit-for-55-zero-co2-emissions-for-new-cars-and-vans-in-2035" },
+    { "label": "Euronews — Les eurodéputés assouplissent les objectifs d'émissions des voitures (novembre 2026)", "url": "https://www.euronews.com/2026/11/04/meps-deal-another-blow-to-green-deal-with-softer-car-emissions-targets" },
+    { "label": "France Stratégie — Les incidences économiques de l'action pour le climat (2023)", "url": "https://www.strategie.gouv.fr/" },
+    { "label": "Citepa — Inventaire des émissions de gaz à effet de serre", "url": "https://www.citepa.org/" },
+    { "label": "OFV — Statistiques d'immatriculation en Norvège", "url": "https://ofv.no/" }
+  ]
+}

@@ -4,11 +4,12 @@ Application web gratuite pour comprendre la présidentielle française de 2027 :
 
 | Onglet | Ce qu'on y trouve |
 |---|---|
+| **Application installable (PWA)** | Bouton « Installer l'application » (Chrome, Edge, Android) ou « Sur l'écran d'accueil » (iOS). Fonctionne hors ligne grâce au service worker `public/sw.js`. |
 | **Boussole** | Carte 2D : axe économique (social ↔ libéral) × axe sociétal (progressiste ↔ ferme). Position « programme » et position actualisée selon les déclarations récentes (flèches). Taille des pastilles = sondages (option). |
-| **Candidats** | Fiche par candidat : bio, positionnement justifié, propositions par thème, position sur 22 sujets, déclarations marquantes, actualité récupérée automatiquement, dynamique dans les sondages. |
+| **Candidats** | Candidats **déclarés uniquement**. Vue d'ensemble sur les deux axes, puis fiche par candidat : ligne politique, mesures phares, **pourquoi ce positionnement** (mesures qui le fondent et le nuancent), programme par thème, position sur 22 sujets, déclarations, actualité, sondages. |
 | **Sondages** | Tous les sondages du 1ᵉʳ tour depuis 2025, moyenne lissée, dynamique à 1 et 3 mois, filtre par institut et période, tableau des derniers sondages, hypothèses de second tour. |
 | **Quiz** | 22 affirmations, réponses en 5 niveaux + « important pour moi ». Résultat : affinité en % avec chaque candidat, points d'accord / de désaccord, votre position sur la boussole. |
-| **Idées & histoire** | Pour chaque grande idée : explication, arguments pour / contre, chiffres clés, qui la porte, et **précédents historiques** (France et étranger) avec leur bilan : succès / mitigé / échec. |
+| **Idées & histoire** | Pour chaque grande idée, un dossier : enjeu, variantes proposées par les candidats, débat, coût, gagnants / perdants, faisabilité juridique, **précédents** (objectif affiché, résultat, justification du verdict, leçon pour 2027) et synthèse. |
 
 ## 💸 Coût : 0 €
 
@@ -72,10 +73,13 @@ src/
   data/
     candidates.json   ← candidats : programme, positions, déclarations (édité à la main + IA)
     issues.ts         ← 22 thèmes : question du quiz, explication, pour/contre, précédents historiques
+    issue-details/    ← un JSON par idée : enjeu, variantes, coût, faisabilité, analyse des précédents
     polls.json        ← sondages (généré par scripts/update_polls.py)
     news.json         ← actualités (généré par scripts/update-news.mjs)
   pages/              ← un fichier par onglet
   components/         ← boussole (SVG), graphique des sondages (SVG), éléments d'interface
+public/
+  manifest.webmanifest, sw.js, icons/   ← PWA (icônes générées par scripts/make-icons.mjs)
 scripts/
   update_polls.py     ← Wikipédia → polls.json
   polls_parser.py     ← analyse des tableaux Wikipédia
@@ -86,7 +90,9 @@ scripts/
 
 ## ✏️ Mettre à jour le contenu
 
-- **Ajouter / modifier un candidat** : éditer `src/data/candidates.json` (positions de −10 à +10, positions sur les sujets de −2 à +2).
+- **Ajouter / modifier un candidat** : éditer `src/data/candidates.json` (positions de −10 à +10, positions sur les sujets de −2 à +2). Seuls les candidats `"status": "déclaré"` sont affichés. Chaque mesure peut porter `eco` / `soc` (−2…+2), `why` (justification) et `flagship` (mesure phare).
+- **Compléter une idée** : `src/data/issue-details/<clé>.json` (le tableau `precedents` suit l'ordre de `issues.ts`).
+- **Nouvelle version de l'application installée** : changer `VERSION` dans `public/sw.js` pour vider les anciens caches.
 - **Ajouter une idée** : ajouter une entrée dans `src/data/issues.ts` ; elle apparaît automatiquement dans le quiz et l'onglet Idées.
 - Les positions sur la boussole sont des **estimations argumentées** : la justification est affichée pour chaque candidat.
 

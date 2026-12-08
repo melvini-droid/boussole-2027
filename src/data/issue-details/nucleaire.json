@@ -1,0 +1,68 @@
+{
+  "key": "nucleaire",
+  "stakes": "Le parc de 57 réacteurs, dont l'EPR de Flamanville raccordé fin 2024, a produit ≈ 67 % de l'électricité française en 2024 et permis un record d'exportations nettes d'≈ 89 TWh (RTE). Mais ce parc vieillit (≈ 40 ans d'âge moyen) et la consommation d'électricité doit augmenter avec l'électrification des transports, du chauffage et de l'industrie. Le programme de six EPR2 (Penly, Gravelines, Bugey) est désormais chiffré par EDF à 72,8 Md€ (euros 2020), et sa décision finale d'investissement, attendue fin 2026, reste suspendue au feu vert de la Commission européenne sur l'aide d'État. Le prochain quinquennat devra donc trancher le nombre de réacteurs, leur financement et la place des renouvelables.",
+  "variants": [
+    {
+      "label": "Relance massive et arrêt du soutien à l'éolien",
+      "candidates": ["marine-le-pen", "eric-zemmour", "nicolas-dupont-aignan"],
+      "text": "Priorité quasi exclusive au nucléaire (au moins 70 % de l'électricité chez Nicolas Dupont-Aignan, plan de 500 Md€ chez Éric Zemmour), relance de l'hydroélectricité, moratoire voire démantèlement de l'éolien et fin des aides aux renouvelables intermittents."
+    },
+    {
+      "label": "Relance massive avec renouvelables : 14 EPR et prolongation du parc",
+      "candidates": ["gabriel-attal", "edouard-philippe", "bruno-retailleau", "david-lisnard"],
+      "text": "Six EPR2 plus huit supplémentaires, soit un « plan Messmer II » d'environ un réacteur par an (Gabriel Attal, Édouard Philippe, Bruno Retailleau sous réserve), prolongation des réacteurs existants jusqu'à 60 ans (David Lisnard), tout en poursuivant le développement des renouvelables et l'électrification."
+    },
+    {
+      "label": "Six EPR2 puis réévaluation, nucléaire et renouvelables",
+      "candidates": ["dominique-de-villepin", "raphael-glucksmann", "fabien-roussel"],
+      "text": "Achever le programme de six EPR2 et réévaluer les coûts avant toute nouvelle tranche (Dominique de Villepin), maintenir le nucléaire aux côtés d'un fort investissement public dans les renouvelables (Raphaël Glucksmann), ou conforter le nucléaire au sein d'un pôle public de l'énergie (Fabien Roussel)."
+    },
+    {
+      "label": "Sortie progressive du nucléaire",
+      "candidates": ["jean-luc-melenchon"],
+      "text": "Arrêt du programme EPR2 et sortie progressive du nucléaire au profit d'un mix 100 % renouvelable au plus tard en 2060, accompagné d'une planification de la sobriété énergétique."
+    }
+  ],
+  "cost": "EDF chiffre les six EPR2 à 72,8 Md€ en euros 2020 (hors frais financiers), contre 51,7 Md€ estimés en 2022, soit une hausse d'≈ 40 % avant même le début du chantier. Avec les frais financiers, le coût total pourrait dépasser 100 Md€ ; le financement envisagé repose sur un prêt de l'État adossé au Livret A couvrant ≈ 60 % du programme et sur un contrat pour différence garantissant un prix à EDF. À l'échelle du système électrique, RTE (Futurs énergétiques 2050, 2021) estime que les scénarios combinant nouveau nucléaire et renouvelables sont moins coûteux que les scénarios 100 % renouvelables, sous réserve que les coûts et délais des nouveaux réacteurs soient tenus. La sortie du nucléaire exigerait à l'inverse un rythme de déploiement des renouvelables, du stockage et des réseaux nettement supérieur à celui observé jusqu'ici.",
+  "winners": [
+    "Filière nucléaire et ses sous-traitants (≈ 220 000 emplois selon le GIFEN), concentrés dans quelques bassins industriels.",
+    "Industries électro-intensives, qui recherchent une électricité décarbonée à prix stable sur longue période.",
+    "Consommateurs, si les coûts sont maîtrisés et l'électricité reste moins chère et moins volatile que celle produite à partir de gaz.",
+    "Territoires d'accueil des nouveaux réacteurs (Normandie, Hauts-de-France, Auvergne-Rhône-Alpes), pour l'activité et la fiscalité locale."
+  ],
+  "losers": [
+    "Contribuables et consommateurs, qui supporteront les dépassements de coûts éventuels via le budget de l'État ou les tarifs.",
+    "Filière éolienne et solaire, en cas de moratoire ou de réduction des soutiens publics.",
+    "Épargnants du Livret A et financements du logement social, en concurrence pour les mêmes ressources.",
+    "Générations futures, qui hériteront de la gestion des déchets à vie longue (projet Cigéo)."
+  ],
+  "implementation": {
+    "vehicle": "Loi de programmation énergie-climat et décret PPE ; aide d'État validée par Bruxelles",
+    "difficulty": "élevée",
+    "text": "La loi d'accélération du nucléaire de juin 2023 a supprimé le plafond de 63,2 GW et simplifié les procédures pour les sites existants ; le nombre de réacteurs relève ensuite de la programmation pluriannuelle de l'énergie (PPE), adoptée par décret. Le financement public (prêt bonifié, contrat pour différence) doit être autorisé par la Commission européenne au titre des aides d'État, ce qui conditionne la décision d'investissement. Chaque réacteur requiert une autorisation de création instruite par l'autorité de sûreté nucléaire (ASNR), une enquête publique et un débat public. Avec une première mise en service visée vers 2038, aucun nouveau réacteur ne produira d'électricité pendant le prochain quinquennat : l'enjeu de 2027 est de sécuriser les décisions, la chaîne industrielle et les compétences."
+  },
+  "takeaway": "Le plan Messmer montre qu'un programme nucléaire peut réussir lorsqu'il s'appuie sur un modèle standardisé construit en série, un opérateur intégré et une volonté politique continue sur quinze ans. Flamanville montre à l'inverse ce que coûte la perte de compétences industrielles et une conception non stabilisée avant le lancement du chantier. L'Allemagne illustre qu'une sortie rapide du nucléaire, sans capacités pilotables bas carbone de remplacement, prolonge le recours aux énergies fossiles. En 2027, la question ne porte plus sur le principe de la relance, largement partagé, mais sur la capacité d'EDF et de sa filière à tenir les coûts et un rythme d'environ un réacteur par an, ce que personne n'a fait en France depuis les années 1990.",
+  "precedents": [
+    {
+      "objective": "Après le choc pétrolier de 1973, assurer l'indépendance énergétique de la France en produisant l'essentiel de son électricité avec le nucléaire.",
+      "verdictWhy": "Le programme a permis de mettre en service plus de 50 réacteurs standardisés en une quinzaine d'années, portant la part du nucléaire au-delà de 75 % de l'électricité dans les années 1990 et réduisant fortement les importations de pétrole et de charbon pour la production électrique. La Cour des comptes (2012) évalue le coût de construction des 58 réacteurs à ≈ 73 Md€ (euros 2010), un coût par réacteur bien inférieur à celui des EPR actuels, d'où le verdict « Objectif atteint ».",
+      "lesson": "La réussite reposait sur la construction en série d'un modèle unique, une filière industrielle intégrée et une planification de long terme, des conditions à reconstituer pour les EPR2."
+    },
+    {
+      "objective": "Construire en cinq ans, pour ≈ 3,3 Md€, un réacteur de troisième génération destiné à servir de vitrine et de tête de série au renouvellement du parc.",
+      "verdictWhy": "Lancé en 2007, le réacteur n'a été raccordé au réseau qu'en décembre 2024, avec douze ans de retard. La Cour des comptes (2025) évalue son coût de construction à ≈ 13 Md€ hors frais financiers et à ≈ 23,7 Md€ en les incluant, soit quatre à sept fois le budget initial, d'où le verdict « Objectif non atteint ».",
+      "lesson": "Les EPR2 ont été conçus pour tirer les leçons de Flamanville (conception simplifiée, études plus avancées avant chantier), mais leurs coûts ont déjà augmenté d'≈ 40 % depuis 2022, ce qui appelle une vigilance particulière sur la maîtrise du devis."
+    },
+    {
+      "objective": "Sortir du nucléaire après Fukushima tout en réduisant les émissions de gaz à effet de serre grâce au développement massif des renouvelables.",
+      "verdictWhy": "Les renouvelables dépassent la moitié de la consommation d'électricité allemande depuis 2023 et les derniers réacteurs ont fermé en avril 2023. Mais la production nucléaire perdue a été largement compensée par le charbon pendant une décennie : Jarvis, Deschenes et Jha (Journal of the European Economic Association, 2022) estiment ce coût social à ≈ 12 Md$ par an, surtout lié à la pollution de l'air. Les prix de l'électricité pour les ménages restent parmi les plus élevés d'Europe (Eurostat), d'où le verdict « Résultats partiels ».",
+      "lesson": "Fermer des capacités pilotables bas carbone avant d'avoir développé suffisamment de renouvelables, de réseaux et de stockage retarde la décarbonation et renchérit l'électricité."
+    }
+  ],
+  "sources": [
+    { "label": "EDF — Devis prévisionnel du programme EPR2 (72,8 Md€)", "url": "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/edf-presente-son-devis-previsionnel-du-programme-epr2-a-hauteur-de-728-mdeu" },
+    { "label": "Cour des comptes — Rapports sur la filière EPR et le coût du nucléaire", "url": "https://www.ccomptes.fr/" },
+    { "label": "RTE — Futurs énergétiques 2050 et bilans électriques", "url": "https://www.rte-france.com/" },
+    { "label": "Fraunhofer ISE — Energy-Charts (production électrique allemande)", "url": "https://www.energy-charts.info/" }
+  ]
+}

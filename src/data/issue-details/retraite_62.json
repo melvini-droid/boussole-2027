@@ -1,0 +1,69 @@
+{
+  "key": "retraite_62",
+  "stakes": "La réforme de 2023 devait porter progressivement l'âge légal de 62 à 64 ans ; la loi de financement de la Sécurité sociale pour 2026 a gelé ce recul jusqu'au 1er janvier 2028 (âge bloqué à 62 ans et 9 mois pour la génération 1964). Le prochain président héritera donc directement de la décision : reprendre la hausse, s'arrêter ou revenir en arrière. Les retraites représentent ≈ 14 % du PIB, premier poste de dépense publique, et le ratio cotisants/retraités est tombé à ≈ 1,7. Selon la Cour des comptes (février 2025), le système reste déficitaire même avec la réforme : ≈ 6,6 Md€ en 2025, ≈ 15 Md€ en 2035 et ≈ 30 Md€ en 2045.",
+  "variants": [
+    {
+      "label": "Retour à 60 ans à taux plein",
+      "candidates": ["jean-luc-melenchon", "fabien-roussel"],
+      "text": "Abrogation de la réforme de 2023 (retour immédiat à 62 ans), puis rétablissement d'un départ à 60 ans à taux plein après 40 annuités au cours du mandat. Le financement avancé repose sur des hausses de cotisations et une mise à contribution des revenus du capital."
+    },
+    {
+      "label": "Départ modulé entre 60 et 62 ans",
+      "candidates": ["marine-le-pen"],
+      "text": "Abrogation de la réforme de 2023 au 1er janvier 2028, avec un départ à 60 ans et 40 annuités pour ceux qui ont commencé à travailler avant 20 ans, l'âge légal remontant ensuite jusqu'à 62 ans selon l'âge d'entrée dans la vie active. Ajout d'un pilier de capitalisation obligatoire."
+    },
+    {
+      "label": "Abrogation de la réforme de 2023 (retour à 62 ans)",
+      "candidates": ["raphael-glucksmann", "nicolas-dupont-aignan"],
+      "text": "Revenir sur le passage à 64 ans sans redescendre sous 62 ans, en finançant le coût par d'autres leviers (recettes, prise en compte de la pénibilité, emploi des seniors)."
+    },
+    {
+      "label": "Maintien du recul, voire 65 ans, avec capitalisation",
+      "candidates": ["edouard-philippe", "david-lisnard", "bruno-retailleau", "gabriel-attal", "eric-zemmour", "teddy-riner"],
+      "text": "Reprise de la hausse de l'âge après 2028 et ajout d'une part de capitalisation. Édouard Philippe propose 65 ans et 45 ans de cotisation en moins de dix ans ; David Lisnard une pension de base à 65 ans complétée par la capitalisation ; Gabriel Attal et Teddy Riner insistent surtout sur le pilier par capitalisation."
+    }
+  ],
+  "cost": "L'abrogation de la réforme de 2023 représente un manque à gagner de l'ordre de 10 à 15 Md€ par an à l'horizon 2030-2035 (Cour des comptes 2025, Institut Montaigne 2024). Le seul passage de 62 à 60 ans ajouterait ≈ 27 Md€ par an supplémentaires selon l'Institut Montaigne (chiffrage 2022), soit un coût total de plusieurs dizaines de milliards d'euros pour un retour à 60 ans. La suspension votée fin 2025 coûte ≈ 0,4 Md€ en 2026 et ≈ 1,9 Md€ en 2027 selon le gouvernement. À l'inverse, un relèvement à 65 ans améliorerait le solde de plusieurs milliards par an, mais avec des effets reports vers l'assurance chômage, l'invalidité et les minima sociaux.",
+  "winners": [
+    "Les actifs nés après 1964, qui partiraient plus tôt ou au même âge que leurs aînés.",
+    "Les salariés aux carrières longues ou pénibles, dont l'espérance de vie en bonne santé est plus courte.",
+    "Les seniors sans emploi entre 60 et 64 ans, qui basculeraient plus tôt du chômage ou du RSA vers la retraite.",
+    "En cas de maintien du recul : les jeunes générations, qui supporteraient une dette sociale moins lourde."
+  ],
+  "losers": [
+    "Les actifs et les entreprises, si le retour à 62 ou 60 ans est financé par des hausses de cotisations (salaire net ou coût du travail).",
+    "Les retraités, si l'équilibre passe par une moindre revalorisation des pensions.",
+    "Les finances publiques et les générations futures, si le coût est financé par la dette.",
+    "En cas de recul à 65 ans : les salariés usés physiquement et les seniors peu employables, qui attendraient plus longtemps leur pension."
+  ],
+  "implementation": {
+    "vehicle": "Loi ordinaire (PLFSS ou loi spécifique)",
+    "difficulty": "moyenne",
+    "text": "L'âge légal relève de la loi ordinaire (article L. 161-17-2 du Code de la sécurité sociale) : une majorité simple à l'Assemblée suffit, généralement via la loi de financement de la Sécurité sociale. Aucun obstacle constitutionnel ou européen direct, mais Bruxelles suit la trajectoire de déficit française dans le cadre de la procédure pour déficit excessif. La difficulté est surtout financière et politique : trouver ≈ 10 à 40 Md€ par an de recettes ou d'économies, et obtenir une majorité dans une Assemblée fragmentée. Les régimes complémentaires (Agirc-Arrco), gérés par les partenaires sociaux, devraient aussi adapter leurs règles. Mise en œuvre réaliste : à partir de 2028."
+  },
+  "takeaway": "Les baisses d'âge (France 1982, Italie 2019) ont amélioré la situation des carrières longues mais ont coûté cher et n'ont pas produit l'effet espéré sur l'emploi des jeunes, ce qui a conduit à des corrections ultérieures. Elles sont soutenables lorsque la démographie est favorable et que d'autres leviers (cotisations, niveau des pensions) sont mobilisés explicitement. La France de 2027 cumule un ratio démographique dégradé, un déficit public ≈ 5 % du PIB et une procédure européenne pour déficit excessif : tout retour en arrière devra être financé de façon visible. À l'inverse, les reculs d'âge se heurtent à une forte opposition sociale et à la faiblesse de l'emploi des 60-64 ans (de l'ordre de 40 % selon l'Insee), ce qui limite leur rendement net.",
+  "precedents": [
+    {
+      "objective": "Permettre aux salariés de partir à 60 ans à taux plein avec 37,5 annuités, au nom du progrès social et du partage du travail face au chômage montant.",
+      "verdictWhy": "Résultats partiels : l'objectif social a été atteint (l'âge moyen de départ a nettement baissé dans les années 1980), mais le partage du travail n'a pas produit de baisse durable du chômage et le coût a creusé les déficits. Dès 1991, le Livre blanc de Michel Rocard alertait sur l'impasse financière, conduisant aux réformes de 1993, 2003, 2010, 2014 et 2023.",
+      "lesson": "Un abaissement de l'âge sans financement pérenne a été corrigé par toutes les majorités suivantes ; c'est la question du financement qui décide de sa durabilité."
+    },
+    {
+      "objective": "Permettre un départ anticipé dès 62 ans avec 38 ans de cotisations et libérer des postes pour les jeunes, le gouvernement Conte I présentant chaque départ comme une embauche à venir.",
+      "verdictWhy": "Objectif non atteint : selon la note conjointe INPS-UPB (juin 2022), environ 380 000 personnes en ont bénéficié, soit à peu près la moitié des prévisions, pour un coût total estimé à ≈ 23 Md€. L'Observatoire des comptes publics italiens (Université catholique) estime qu'environ 0,4 embauche a suivi chaque départ, loin du remplacement promis ; le dispositif n'a pas été reconduit après 2021.",
+      "lesson": "L'argument « un départ = un emploi pour un jeune » n'est pas confirmé par l'expérience italienne : un abaissement de l'âge se justifie par l'équité, pas par l'emploi des jeunes."
+    },
+    {
+      "objective": "Rétablir l'équilibre du système à l'horizon 2030 en portant l'âge légal à 64 ans et en accélérant le passage à 43 annuités (réforme Borne).",
+      "verdictWhy": "Trop tôt pour conclure : l'âge effectif a commencé à remonter, mais la réforme n'était qu'à mi-parcours lorsqu'elle a été suspendue par la LFSS 2026. La Cour des comptes (2025) jugeait déjà qu'elle ne suffirait pas à équilibrer le système au-delà de 2030, et son sort dépend désormais de l'élection de 2027.",
+      "lesson": "Une réforme adoptée sans majorité claire (49.3) reste politiquement réversible ; le prochain président devra soit la consolider, soit en financer l'abandon."
+    }
+  ],
+  "sources": [
+    { "label": "Cour des comptes — Situation financière et perspectives du système de retraites (2025)", "url": "https://www.ccomptes.fr/" },
+    { "label": "Conseil d'orientation des retraites — Rapports annuels", "url": "https://www.cor-retraites.fr/" },
+    { "label": "Vie publique — Retraites : un déficit de 30 milliards d'euros en 2045", "url": "https://www.vie-publique.fr/en-bref/297429-retraites-un-deficit-de-30-milliards-deuros-en-2045-cour-des-comptes" },
+    { "label": "UPB — Synthèse de la note INPS-UPB sur Quota 100 (2022)", "url": "https://www.upbilancio.it/wp-content/uploads/2022/06/Sintesi-Nota-INPS_UPB_per-sito-UPB.pdf" },
+    { "label": "Institut Montaigne — Chiffrage : retraite à 60 ans (NFP, 2024)", "url": "https://www.institutmontaigne.org/legislatives-2024/nouveau-front-populaire/abroger-la-reforme-des-retraites-restaurer-la-retraite-a-60-ans-en-prenant-en-compte-le-rsa-en-portant-le-minimum-contributif-au-smic" }
+  ]
+}

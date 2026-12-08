@@ -55,9 +55,19 @@ export default function MethodPage() {
         </p>
         <p className="small">
           <b>Actualisation par les déclarations :</b> chaque jour, un script récupère les articles de presse récents mentionnant chaque
-          candidat (flux RSS publics). Une IA (via GitHub Models, gratuit) évalue si ces déclarations déplacent le candidat par rapport
-          à son programme. Ce déplacement est plafonné (± 2 points) et lissé dans le temps pour éviter les sauts liés à une seule
-          phrase ; il est affiché séparément (flèches pointillées) et toujours accompagné d'une explication.
+          candidat déclaré (flux RSS publics) et ses déclarations datées des 60 derniers jours. Une IA (NVIDIA Nemotron, à défaut GitHub
+          Models ou Gemini) évalue si ces prises de position le déplacent par rapport à son programme. Ce déplacement est plafonné
+          (± 2 points) et lissé dans le temps ; il est affiché dans le mode « Déclarations récentes » de la boussole (flèche du programme
+          vers la position actuelle), toujours accompagné d'une explication. Quand aucune inflexion n'est mesurée, la boussole le dit
+          explicitement.
+        </p>
+        <p className="small">
+          <b>Explication du placement :</b> chaque mesure du programme est annotée selon son effet sur chaque axe (de −2 à +2) avec une
+          phrase de justification. La fiche candidat présente les mesures qui fondent le placement et celles qui le nuancent.
+        </p>
+        <p className="small">
+          <b>Candidats retenus :</b> seuls les candidats ayant officiellement déclaré leur candidature sont affichés (boussole, fiches,
+          sondages, quiz). Les personnalités pressenties ou testées dans certaines hypothèses de sondage ne sont pas prises en compte.
         </p>
         <h3>📊 Les sondages</h3>
         <p className="small">

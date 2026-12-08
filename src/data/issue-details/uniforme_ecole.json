@@ -1,0 +1,58 @@
+{
+  "key": "uniforme_ecole",
+  "stakes": "Lancée par Gabriel Attal alors ministre de l'Éducation, l'expérimentation d'une « tenue commune » a démarré à la rentrée 2024 dans 115 établissements volontaires (97 écoles, 14 collèges, 4 lycées), soit bien moins que les quelque 12 millions d'élèves du pays et que les objectifs initiaux, plusieurs collectivités ayant renoncé faute d'adhésion ou de financement. L'évaluation de la DEPP publiée en mai 2026 fait état de résultats contrastés : une amélioration perçue du sentiment d'appartenance, des effets limités sur le climat scolaire et les apprentissages. Aucune généralisation n'a été décidée et plusieurs départements ont arrêté à la rentrée 2026, faute de financement de l'État, tandis que quelques communes poursuivent seules. Le sujet cristallise un débat plus large sur l'autorité à l'école, la laïcité (après l'interdiction de l'abaya en 2023) et l'égalité entre élèves, que ses détracteurs jugent secondaire face au niveau scolaire et à la crise du recrutement des enseignants.",
+  "variants": [
+    {
+      "label": "Généralisation obligatoire",
+      "candidates": ["marine-le-pen", "bruno-retailleau", "eric-zemmour", "nicolas-dupont-aignan", "gabriel-attal"],
+      "text": "Imposer une tenue unique au niveau national, au moins à l'école primaire et au collège (Marine Le Pen), souvent dans un ensemble de mesures sur l'autorité (vouvoiement, renforcement du français et des mathématiques chez Nicolas Dupont-Aignan)."
+    },
+    {
+      "label": "Liberté laissée aux établissements",
+      "candidates": ["edouard-philippe", "david-lisnard"],
+      "text": "Renforcer l'autonomie des chefs d'établissement, qui pourraient décider d'instaurer un uniforme avec leur communauté éducative, sans obligation nationale."
+    },
+    {
+      "label": "Opposition à l'uniforme",
+      "candidates": ["jean-luc-melenchon", "raphael-glucksmann"],
+      "text": "Refus d'une mesure jugée symbolique et coûteuse pour les collectivités ; priorité aux salaires des enseignants, à la baisse des effectifs par classe et à la rénovation du bâti scolaire."
+    }
+  ],
+  "cost": "Dans l'expérimentation, un trousseau coûtait de l'ordre de 200 € par élève, financé à parts égales par l'État et les collectivités. À titre indicatif, équiper les ≈ 10 millions d'élèves du primaire et du collège représenterait ≈ 2 milliards d'euros la première année, puis un coût de renouvellement annuel, à répartir entre l'État, les communes et départements, ou les familles. C'est un montant modeste à l'échelle du budget de l'Éducation nationale (≈ 64 milliards d'euros de crédits en 2025), mais significatif pour les communes qui financent les écoles. L'impact attendu est surtout qualitatif (climat scolaire, sentiment d'appartenance), domaine où les preuves restent limitées.",
+  "winners": [
+    "Les familles modestes, si la tenue est fournie gratuitement et réduit la pression des marques et les moqueries liées aux vêtements.",
+    "Les chefs d'établissement, qui disposent d'un outil supplémentaire pour faire respecter les règles vestimentaires, y compris la loi de 2004 sur les signes religieux.",
+    "Les fabricants textiles, notamment français, sélectionnés par les marchés publics."
+  ],
+  "losers": [
+    "Les communes et départements, appelés à cofinancer l'achat et le renouvellement des tenues sans garantie de compensation durable par l'État.",
+    "Les familles, si le coût leur est transféré, comme c'est le cas au Royaume-Uni.",
+    "Les élèves et parents attachés à la liberté vestimentaire, qui y voient une contrainte sans bénéfice démontré.",
+    "Les autres priorités éducatives (recrutement et salaires des enseignants), si l'uniforme mobilise l'attention politique et les crédits."
+  ],
+  "implementation": {
+    "vehicle": "Loi ordinaire (Code de l'éducation) et financement",
+    "difficulty": "moyenne",
+    "text": "L'expérimentation reposait sur le règlement intérieur de chaque établissement, sur une base volontaire. Une généralisation obligatoire supposerait une loi modifiant le Code de l'éducation, ou au minimum un décret solidement fondé, pour imposer la tenue dans le règlement intérieur de toutes les écoles et de tous les établissements. La difficulté principale est financière : imposer une dépense aux collectivités appelle une compensation en vertu de l'article 72-2 de la Constitution, et la gratuité de l'enseignement public interdit de faire peser un coût élevé sur les familles sans aide. Délai réaliste : une à deux rentrées scolaires, le temps de passer les marchés publics."
+  },
+  "takeaway": "Les études internationales ne montrent pas d'effet net de l'uniforme sur les résultats scolaires, et les effets sur le comportement ou le climat scolaire sont modestes et inégaux ; l'uniforme fonctionne surtout comme marqueur d'identité de l'établissement lorsqu'il est porté par la communauté éducative. L'expérience britannique montre aussi que le coût, s'il repose sur les familles, devient un enjeu social. En France, l'expérimentation de 2024-2026 a peiné à recruter des volontaires et n'a pas apporté la preuve d'un effet fort, ce qui fragilise l'argument d'une généralisation fondée sur les résultats ; le débat de 2027 porte donc davantage sur la symbolique de l'autorité que sur une efficacité démontrée.",
+  "precedents": [
+    {
+      "objective": "Au Royaume-Uni, l'uniforme vise traditionnellement à forger l'identité de l'établissement, à soutenir la discipline et à atténuer les différences sociales visibles entre élèves.",
+      "verdictWhy": "Selon la synthèse de l'Education Endowment Foundation, il n'existe pas de preuve solide d'un effet de l'uniforme sur les résultats scolaires, et les effets sur le comportement et l'assiduité sont faibles ou non concluants. Ses partisans mettent en avant le sentiment d'appartenance, mais l'association The Children's Society estime que les familles dépensent plusieurs centaines de livres par enfant et par an, au point qu'une loi de 2021 a obligé les écoles à limiter ces coûts. Les évaluations divergent selon les objectifs retenus, d'où un bilan contesté.",
+      "lesson": "Même dans un pays où il est culturellement ancré, l'uniforme n'améliore pas les résultats et son coût pour les familles doit être encadré."
+    },
+    {
+      "objective": "L'expérimentation française visait à évaluer si une tenue commune améliorait le climat scolaire, le sentiment d'appartenance et l'égalité entre élèves, en vue d'une éventuelle généralisation.",
+      "verdictWhy": "L'évaluation de la DEPP (mai 2026) relève que 75 % des directeurs d'école répondants observent un meilleur sentiment d'appartenance, mais des effets limités sur le climat scolaire et les apprentissages. L'expérimentation n'a concerné que 115 établissements, plusieurs collectivités se sont retirées en raison du coût, et l'État n'a pas reconduit son financement à la rentrée 2026 selon plusieurs collectivités. Les objectifs ne sont donc atteints qu'en partie, sur la base de données principalement déclaratives.",
+      "lesson": "Une généralisation ne pourrait pas s'appuyer sur un effet démontré : elle relèverait d'un choix politique et devrait résoudre la question du financement.",
+      "outcome": "mitigé"
+    }
+  ],
+  "sources": [
+    { "label": "DEPP — Évaluation des expérimentations du port de la tenue commune à l'École (2026)", "url": "https://www.education.gouv.fr/depp/evaluation-des-experimentations-du-port-de-la-tenue-commune-l-ecole-504773" },
+    { "label": "Ministère de l'Éducation nationale — Tout savoir sur l'expérimentation d'une tenue commune", "url": "https://www.education.gouv.fr/tout-savoir-sur-l-experimentation-d-une-tenue-vestimentaire-commune-l-ecole-461898" },
+    { "label": "Banque des Territoires — L'Éducation nationale range l'uniforme au placard", "url": "https://www.banquedesterritoires.fr/leducation-nationale-range-luniforme-au-placard" },
+    { "label": "Education Endowment Foundation — Teaching and Learning Toolkit", "url": "https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit" }
+  ]
+}

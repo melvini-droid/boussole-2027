@@ -1,0 +1,63 @@
+{
+  "key": "proportionnelle",
+  "stakes": "Les 577 députés sont élus au scrutin majoritaire uninominal à deux tours, qui amplifie l'avantage des formations capables de gagner des duels de second tour. En juillet 2024, le RN et ses alliés ont recueilli ≈ 33 % des voix au premier tour pour ≈ 25 % des sièges, tandis que des forces mieux placées dans les reports obtenaient une part de sièges supérieure à leur part de voix. Depuis 2022, ce mode de scrutin ne produit plus de majorité absolue, ce qui affaiblit l'argument historique de la stabilité et explique que la réforme, promise par Emmanuel Macron en 2017 puis relancée par François Bayrou en 2025, revienne dans la campagne. La quasi-totalité des pays de l'UE élisent leur chambre basse avec une composante proportionnelle.",
+  "variants": [
+    {
+      "label": "Proportionnelle intégrale",
+      "candidates": ["jean-luc-melenchon", "fabien-roussel"],
+      "text": "Tous les députés élus à la proportionnelle sur des listes (nationales ou par grandes circonscriptions), sans prime au parti arrivé en tête, pour que la répartition des sièges reflète au plus près celle des voix. Pour LFI, la réforme s'inscrit dans le passage à une VIᵉ République."
+    },
+    {
+      "label": "Proportionnelle avec prime majoritaire",
+      "candidates": ["marine-le-pen", "eric-zemmour", "nicolas-dupont-aignan"],
+      "text": "Scrutin de liste départemental ou régional assorti d'une prime en sièges à la liste arrivée en tête (le RN évoquait en 2022 une prime de l'ordre de 30 % des sièges, sur le modèle des régionales), afin de combiner représentativité et majorité de gouvernement."
+    },
+    {
+      "label": "Proportionnelle « immédiate » de type départemental ou mixte",
+      "candidates": ["raphael-glucksmann"],
+      "text": "Adoption rapide, dès le début du quinquennat, d'un scrutin proportionnel dans le cadre départemental ou d'un système mixte, pour que les élections législatives suivantes se tiennent selon les nouvelles règles."
+    },
+    {
+      "label": "Maintien du scrutin majoritaire",
+      "candidates": ["bruno-retailleau"],
+      "text": "Conserver le scrutin majoritaire par circonscription, au nom du lien entre le député et son territoire et du risque d'instabilité gouvernementale ; tout au plus une dose limitée de proportionnelle."
+    }
+  ],
+  "cost": "La réforme n'a pas de coût budgétaire significatif. Son impact principal est politique : une recomposition de l'Assemblée où, selon les simulations publiées après 2022 et 2024 (presse, Fondation Jean-Jaurès, Institut Montaigne), aucun bloc n'obtiendrait seul la majorité absolue sans prime majoritaire, ce qui rendrait les coalitions incontournables. L'effet économique indirect dépend de la stabilité gouvernementale obtenue : les agences de notation et la Banque de France ont souligné en 2024-2025 le coût de l'incertitude politique sur la dette française, que la proportionnelle peut soit accroître soit réduire selon la culture de coalition qui s'installe.",
+  "winners": [
+    "Les partis dont l'électorat est dispersé et qui gagnent peu de duels de second tour (selon les cas RN, LFI, écologistes, Reconquête).",
+    "Les électeurs des circonscriptions « perdues d'avance », dont la voix compterait pour l'attribution des sièges.",
+    "Les petits partis charnières (centre, MoDem, régionalistes), qui deviendraient indispensables aux coalitions.",
+    "La parité, plus facile à imposer sur des listes alternées que par des candidatures uninominales."
+  ],
+  "losers": [
+    "Les députés sortants à fort ancrage local, qui dépendraient davantage de leur place sur la liste.",
+    "Les partis de gouvernement bénéficiant des reports de second tour, qui perdraient leur prime implicite en sièges.",
+    "Les électeurs attachés à un député identifié par circonscription, en particulier dans les territoires ruraux.",
+    "La lisibilité de la majorité, désormais négociée après le vote plutôt que tranchée par les électeurs."
+  ],
+  "implementation": {
+    "vehicle": "Loi ordinaire (Code électoral)",
+    "difficulty": "moyenne",
+    "text": "Le mode de scrutin relève de la loi ordinaire (art. 34 de la Constitution), comme en 1985 ; seul un changement du nombre de députés exige une loi organique, et le plafond de 577 figure à l'article 24. Une proportionnelle départementale peut être adoptée vite car elle ne nécessite pas de redécoupage ; un système mixte impose en revanche de redessiner les circonscriptions sous le contrôle du Conseil constitutionnel, qui veille à l'égalité devant le suffrage. Une prime majoritaire n'a jamais été examinée par le Conseil pour l'Assemblée nationale. Le président élu en 2027 n'a pas de majorité garantie pour faire voter le texte, et la Commission de Venise recommande de ne pas modifier les règles électorales dans l'année précédant un scrutin."
+  },
+  "takeaway": "La proportionnelle produit des gouvernements stables quand elle s'accompagne d'une culture du contrat de coalition, d'un seuil d'accès (5 % en Allemagne) et d'outils de stabilisation comme la motion de censure constructive. Elle déstabilise quand elle est adoptée par opportunisme électoral et sans ces garde-fous, comme sous la IVᵉ République ou en 1986. La France de 2027 présente une situation inédite : l'argument majoritaire est affaibli puisque le scrutin actuel ne produit plus de majorité depuis 2022, mais la culture politique reste celle de l'affrontement plutôt que de la négociation de coalitions.",
+  "precedents": [
+    {
+      "objective": "Selon le gouvernement Fabius, mieux représenter la diversité des opinions (proposition 47 du programme de 1981) ; selon ses opposants, limiter la défaite annoncée du PS.",
+      "verdictWhy": "La représentativité s'est améliorée (le FN obtient 35 sièges avec ≈ 9,7 % des voix) et une majorité RPR-UDF s'est tout de même dégagée, mais de deux sièges seulement. Le bilan reste contesté : la réforme a été abrogée dès juillet 1986 par la nouvelle majorité, et l'épisode reste invoqué à la fois comme preuve de la faisabilité et du risque de « faire entrer les extrêmes ».",
+      "lesson": "Une réforme du mode de scrutin perçue comme partisane est fragile : son adoption par consensus transpartisan conditionne sa durabilité."
+    },
+    {
+      "objective": "Garantir une représentation proportionnelle tout en conservant un député par circonscription et en évitant l'éparpillement de la République de Weimar.",
+      "verdictWhy": "Avec dix chanceliers depuis 1949 (la France a connu plus de vingt-cinq Premiers ministres depuis 1959), l'Allemagne a connu une forte stabilité gouvernementale ; les élections anticipées sont rares (1972, 1983, 2005, 2025). Les limites existent : 171 jours de négociation en 2017-2018, rupture de la coalition « feu tricolore » en novembre 2024, et un Bundestag gonflé à 736 sièges en 2021, ramené à 630 par la réforme de 2023.",
+      "lesson": "Le système mixte ne garantit pas la stabilité par lui-même : le seuil de 5 %, la défiance constructive et les contrats de coalition détaillés sont autant que le mode de scrutin à l'origine de la réussite allemande."
+    }
+  ],
+  "sources": [
+    { "label": "Ministère de l'Intérieur — Résultats des élections législatives 2024", "url": "https://www.resultats-elections.interieur.gouv.fr/" },
+    { "label": "Die Bundeswahlleiterin — Système électoral allemand", "url": "https://www.bundeswahlleiterin.de/" },
+    { "label": "Commission de Venise — Code de bonne conduite en matière électorale", "url": "https://www.venice.coe.int/" },
+    { "label": "Conseil constitutionnel — Jurisprudence électorale", "url": "https://www.conseil-constitutionnel.fr/" }
+  ]
+}

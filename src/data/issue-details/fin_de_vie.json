@@ -1,0 +1,63 @@
+{
+  "key": "fin_de_vie",
+  "stakes": "Après trois ans de débats (convention citoyenne de 2023, adoption en première lecture à l'Assemblée en mai 2025 par 305 voix contre 199, triple rejet par le Sénat), le Parlement a définitivement adopté le 15 juillet 2026 la loi créant un « droit à l'aide à mourir », par 291 voix contre 241. Le Conseil constitutionnel l'a validée le 14 août 2026 avec trois réserves d'interprétation, après avoir écarté en juin une demande de référendum d'initiative partagée, et la loi a été promulguée le 18 août. Elle ouvre l'aide à mourir aux majeurs français ou résidant en France, atteints d'une affection grave et incurable en phase avancée ou terminale et de souffrances réfractaires, avec une procédure collégiale et un délai de réflexion d'au moins deux jours ; le gouvernement annonce les décrets et une entrée en application en janvier 2027. L'enjeu de la présidentielle n'est donc plus de légaliser, mais de dire si la loi sera appliquée telle quelle, élargie, ou remise en cause, et comment seront développés des soins palliatifs encore absents d'une vingtaine de départements.",
+  "variants": [
+    {
+      "label": "Application de la loi de 2026 et soins palliatifs",
+      "candidates": ["gabriel-attal", "edouard-philippe", "raphael-glucksmann", "fabien-roussel"],
+      "text": "Mettre en œuvre la loi telle qu'adoptée, avec ses garde-fous (procédure collégiale, clause de conscience, commission de contrôle), et poursuivre la stratégie décennale des soins palliatifs (2024-2034), dotée de ≈ 1,1 milliard d'euros supplémentaires sur dix ans."
+    },
+    {
+      "label": "Élargissement des critères",
+      "candidates": ["jean-luc-melenchon"],
+      "text": "Aller au-delà du texte voté, par exemple en prenant en compte les directives anticipées pour les personnes ayant perdu leur discernement, comme le demandaient certains amendements de gauche lors des débats parlementaires."
+    },
+    {
+      "label": "Opposition à la loi, priorité aux soins palliatifs",
+      "candidates": ["marine-le-pen", "bruno-retailleau", "eric-zemmour"],
+      "text": "Opposés au texte voté, ces candidats privilégient l'accès universel aux soins palliatifs et l'application de la loi Claeys-Leonetti ; aucun ne s'était formellement engagé, à la date de rédaction, à abroger la loi de 2026, mais Bruno Retailleau prône un « moratoire » sur les réformes sociétales."
+    }
+  ],
+  "cost": "L'enjeu est d'abord éthique et sanitaire, le coût direct de l'aide à mourir étant faible (actes médicaux, substances, fonctionnement d'une commission de contrôle). Le principal sujet budgétaire est celui des soins palliatifs : la stratégie décennale 2024-2034 prévoit ≈ 1,1 milliard d'euros de crédits supplémentaires, que les fédérations de soins palliatifs jugent insuffisants pour couvrir les départements dépourvus d'unité dédiée. À l'étranger, l'aide à mourir représente entre ≈ 1 % des décès (Oregon) et ≈ 5 % (Pays-Bas, Canada), ce qui donne un ordre de grandeur des situations concernées une fois le dispositif installé.",
+  "winners": [
+    "Les patients atteints d'une maladie grave et incurable en phase avancée, qui pourront choisir le moment de leur mort sans devoir se rendre en Belgique ou en Suisse.",
+    "Les familles, qui n'auront plus à organiser un départ à l'étranger, coûteux et juridiquement incertain pour les accompagnants.",
+    "Les soignants favorables à l'aide à mourir, qui disposent désormais d'un cadre légal clair."
+  ],
+  "losers": [
+    "Les personnes âgées, handicapées ou isolées, si, comme le craignent les opposants, l'existence de l'aide à mourir crée une pression implicite à y recourir.",
+    "Les soignants opposés à la mesure, malgré la clause de conscience étendue aux pharmaciens par le Conseil constitutionnel.",
+    "Les établissements privés, notamment confessionnels, qui peuvent refuser l'acte dans leurs locaux mais doivent garantir l'accès au droit.",
+    "Les patients des départements sans soins palliatifs, si le développement de ces derniers ne suit pas."
+  ],
+  "implementation": {
+    "vehicle": "Décrets d'application (ou nouvelle loi pour modifier)",
+    "difficulty": "moyenne",
+    "text": "La loi étant promulguée, son application dépend des décrets (procédure, contrôle, clause de conscience, protocole médical), annoncés pour janvier 2027, et des recommandations de la Haute Autorité de santé. L'élargir ou l'abroger exigerait une nouvelle loi votée par les deux chambres : le Sénat, majoritairement opposé, faciliterait une restriction mais bloquerait un élargissement, l'Assemblée ayant le dernier mot en cas de désaccord. Une abrogation pure et simple ne se heurterait pas à un obstacle constitutionnel, mais à la difficulté de trouver une majorité. Un référendum est exclu à droit constant : le Conseil constitutionnel a jugé en juin 2026 que les questions éthiques relatives à la fin de vie n'entrent pas dans le champ de l'article 11."
+  },
+  "takeaway": "Les pays pionniers montrent que l'aide à mourir peut fonctionner durablement avec un contrôle a posteriori et un soutien majoritaire de la population, et que les dérives individuelles graves restent rares dans les rapports officiels. Mais là où les critères sont larges (Belgique, Pays-Bas, Canada), le nombre de cas augmente régulièrement et le champ s'étend à des situations non terminales, ce qui nourrit le débat sur la « pente glissante » ; là où le critère est strict (pronostic vital à six mois, comme en Oregon), la pratique reste limitée. La loi française se situe entre les deux : critère de phase avancée ou terminale sans délai chiffré, auto-administration en principe. Son application concrète dans les premières années, et la capacité à développer en parallèle les soins palliatifs, seront décisives.",
+  "precedents": [
+    {
+      "objective": "La Belgique et les Pays-Bas voulaient, en 2002, encadrer et dépénaliser une pratique de l'euthanasie qui existait de manière clandestine, en garantissant le respect de la volonté du patient.",
+      "verdictWhy": "La pratique est sortie de la clandestinité et est contrôlée par des commissions qui ne transmettent que de très rares dossiers à la justice ; elle représentait en 2024 de l'ordre de 3,5 % des décès en Belgique et près de 6 % aux Pays-Bas, avec un fort soutien de l'opinion. Mais le nombre de cas augmente chaque année et le champ s'est étendu aux mineurs (Belgique, 2014), aux souffrances psychiques et aux polypathologies liées à l'âge, ce que les opposants considèrent comme une dérive. Les évaluations divergent selon que l'on juge la sécurité du cadre ou son extension, d'où un bilan contesté.",
+      "lesson": "Un cadre légal permet de contrôler une pratique, mais ses critères tendent à être réinterprétés ou élargis avec le temps : la précision du texte initial est déterminante."
+    },
+    {
+      "objective": "L'Oregon voulait, en 1997, permettre aux malades en phase terminale (moins de six mois à vivre) d'obtenir un produit létal qu'ils s'administrent eux-mêmes, avec de fortes garanties.",
+      "verdictWhy": "Le dispositif est resté stable et limité, de l'ordre de 1 % des décès de l'État, et les rapports annuels de l'Oregon Health Authority ne font pas apparaître d'abus systématiques ; environ un tiers des patients qui obtiennent le produit ne l'utilisent pas, ce que ses partisans lisent comme un gage de liberté de choix. Ses critiques relèvent que la crainte d'être « un fardeau » figure parmi les motifs les plus cités et que la condition de résidence dans l'État a été levée en 2022-2023. D'où un bilan contesté, plutôt favorable sur la stabilité du cadre.",
+      "lesson": "Un critère de pronostic vital court et l'auto-administration contiennent fortement le nombre de cas, mais ne suffisent pas à clore le débat sur les motivations sociales des demandes."
+    },
+    {
+      "objective": "Le Canada voulait, en 2016, ouvrir l'aide médicale à mourir aux personnes dont la mort naturelle était « raisonnablement prévisible », avant de l'étendre en 2021 aux souffrances non terminales à la suite d'une décision de justice.",
+      "verdictWhy": "Selon Santé Canada, l'aide médicale à mourir a représenté ≈ 4,7 % des décès en 2023 (plus de 15 000 personnes), l'un des taux les plus élevés au monde, avec une croissance rapide. Des cas impliquant des personnes handicapées ou en situation de précarité ont suscité des critiques, notamment de rapporteurs de l'ONU, et l'extension aux seules maladies mentales a été reportée à 2027. Les avis divergent entre ceux qui y voient un droit pleinement exercé et ceux qui y voient un élargissement mal maîtrisé.",
+      "lesson": "Lorsque les critères sont élargis par les juges ou le législateur, le recours peut croître très vite ; le cadre français, plus restrictif, se rapproche de la version initiale de 2016."
+    }
+  ],
+  "sources": [
+    { "label": "Vie publique — Fin de vie : droit à l'aide à mourir (loi du 18 août 2026)", "url": "https://www.vie-publique.fr/loi/298544-fin-de-vie-droit-laide-mourir-proposition-de-loi-falorni" },
+    { "label": "Vidal — Le Conseil constitutionnel valide la loi, avec quelques réserves", "url": "https://www.vidal.fr/actualites/38193-aide-a-mourir-le-conseil-constitutionnel-valide-la-loi-avec-quelques-reserves.html" },
+    { "label": "Le Quotidien du médecin — Entrée en vigueur annoncée en janvier 2027", "url": "https://www.lequotidiendumedecin.fr/sante-societe/aide-mourir-stephanie-rist-confirme-une-entree-en-vigueur-en-janvier-2027" },
+    { "label": "Oregon Health Authority — Death with Dignity Act, rapports annuels", "url": "https://www.oregon.gov/oha/ph/providerpartnerresources/evaluationresearch/deathwithdignityact/pages/index.aspx" },
+    { "label": "Santé Canada — Aide médicale à mourir (rapports annuels)", "url": "https://www.canada.ca/en/health-canada/services/medical-assistance-dying.html" }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "key": "legalisation_cannabis",
+  "stakes": "La France combine l'une des législations les plus répressives d'Europe et l'un des niveaux de consommation les plus élevés : selon l'OFDT, environ 5 millions de personnes en ont consommé dans l'année et de l'ordre de 1,3 million en font un usage régulier. Depuis 2020, l'usage est sanctionné par une amende forfaitaire délictuelle (200 €), qui a fortement accru le nombre de verbalisations sans faire baisser durablement la consommation. Le sujet est désormais indissociable de la lutte contre le narcotrafic, dont les règlements de comptes ont fait plusieurs dizaines de morts par an à Marseille et ailleurs ces dernières années : les partisans de la légalisation y voient un moyen d'assécher les réseaux, ses opposants un signal de banalisation qui ne ferait que déplacer le trafic vers d'autres drogues. Plusieurs pays proches (Allemagne, Malte, Luxembourg) et le Canada ont changé de modèle depuis 2018.",
+  "variants": [
+    {
+      "label": "Légalisation sous monopole d'État",
+      "candidates": ["jean-luc-melenchon"],
+      "text": "Production et vente encadrées par un monopole public, interdiction aux mineurs et de la publicité, recettes fléchées vers la prévention et la santé ; un modèle proche de celui recommandé en 2019 par le Conseil d'analyse économique (prix de vente d'environ 9 € le gramme pour concurrencer le marché noir)."
+    },
+    {
+      "label": "Ouverture encadrée, approche de santé publique",
+      "candidates": ["raphael-glucksmann"],
+      "text": "Favorable à une évolution vers une légalisation ou une régulation encadrée, sous un angle de santé publique et de prévention, sans calendrier ni modèle précis arrêté à ce stade."
+    },
+    {
+      "label": "Statu quo et priorité à la lutte contre le narcotrafic",
+      "candidates": ["edouard-philippe", "gabriel-attal", "david-lisnard", "fabien-roussel"],
+      "text": "Maintien de l'interdiction et de l'amende forfaitaire, avec un effort concentré sur les réseaux (« urgence narco » et reconnaissance faciale ciblée chez Édouard Philippe) plutôt que sur un changement de statut du produit."
+    },
+    {
+      "label": "Durcissement de la répression",
+      "candidates": ["marine-le-pen", "bruno-retailleau", "eric-zemmour", "nicolas-dupont-aignan"],
+      "text": "Opposition ferme à toute légalisation, sanctions renforcées contre les consommateurs considérés comme le premier maillon du trafic, et moyens accrus pour la police et les douanes."
+    }
+  ],
+  "cost": "Le Conseil d'analyse économique (note n° 52, juin 2019) estimait qu'une filière légale sous monopole pourrait rapporter 2 à 2,8 milliards d'euros de recettes fiscales par an et créer 27 000 à 80 000 emplois, selon le niveau de consommation retenu, auxquels s'ajouteraient des économies de temps de police et de justice. Ces estimations reposent sur l'hypothèse d'un basculement important du marché noir vers le marché légal, qui n'est que partiel au Canada. À l'inverse, la répression de l'usage mobilise une part notable de l'activité des forces de l'ordre et des tribunaux, selon la mission d'information de l'Assemblée nationale sur la réglementation du cannabis (2021). Les coûts sanitaires d'une éventuelle hausse de la consommation (troubles psychiatriques, accidents de la route) sont plus difficiles à chiffrer.",
+  "winners": [
+    "Les consommateurs adultes, qui accéderaient à un produit contrôlé (teneur en THC, absence de produits de coupe) sans risque pénal.",
+    "Les finances publiques, avec de l'ordre de 2 milliards d'euros de recettes par an selon le CAE, en cas de forte captation du marché.",
+    "La police et la justice, qui pourraient redéployer des moyens consacrés aujourd'hui aux infractions d'usage.",
+    "Les filières agricoles et commerciales autorisées à produire et distribuer."
+  ],
+  "losers": [
+    "Les réseaux de trafic, privés d'une partie de leur chiffre d'affaires, mais susceptibles de se reporter vers d'autres drogues (cocaïne, drogues de synthèse).",
+    "Les adolescents et les personnes vulnérables, si la banalisation entraîne une hausse de la consommation précoce, plus nocive pour le cerveau en développement.",
+    "Les services de santé, en cas de hausse des urgences liées aux produits comestibles ou très concentrés, comme observé au Canada.",
+    "Les quartiers où l'économie parallèle fait vivre une partie des habitants, sans alternative économique immédiate."
+  ],
+  "implementation": {
+    "vehicle": "Loi ordinaire (Code de la santé publique) et notification européenne",
+    "difficulty": "élevée",
+    "text": "Une loi ordinaire suffit en droit interne pour modifier le Code de la santé publique et créer un monopole ou un régime de licences ; il faudrait une majorité parlementaire aujourd'hui introuvable, la plupart des groupes y étant opposés. La principale contrainte est internationale : la Convention unique de l'ONU de 1961 et la décision-cadre européenne de 2004 sur le trafic de stupéfiants imposent d'incriminer le commerce, ce qui a conduit l'Allemagne en 2024 à renoncer à la vente en magasins et à se limiter à l'autoconsommation et aux clubs. Une légalisation commerciale complète supposerait donc une réserve, une réinterprétation ou une renégociation de ces engagements. Délai réaliste : 2 à 3 ans entre la loi et l'ouverture d'un réseau de vente."
+  },
+  "takeaway": "Les expériences étrangères montrent qu'une légalisation ne fait disparaître ni le marché noir ni la consommation, mais qu'elle peut en capter une large part si le prix, l'accessibilité et l'offre légale sont compétitifs ; à l'inverse, une offre trop chère ou trop restreinte laisse prospérer le trafic. La dépénalisation portugaise, plus ancienne, a donné de bons résultats sanitaires tant qu'elle s'est accompagnée de moyens de soin conséquents, ce qui souligne que le cadre juridique compte moins que les politiques qui l'accompagnent. La France de 2027 se distingue par l'ampleur du narcotrafic et par une opinion divisée, et le débat porte autant sur la sécurité publique que sur la santé.",
+  "precedents": [
+    {
+      "objective": "Le Canada voulait, en 2018, protéger les jeunes, réduire le marché illégal et garantir la qualité des produits par une vente encadrée par les provinces.",
+      "verdictWhy": "Selon l'Enquête canadienne sur le cannabis de Santé Canada, la consommation des adultes a augmenté (de l'ordre de 22 % en 2018 à 27 % en 2023), tandis que celle des adolescents est restée globalement stable ; une large majorité des usagers déclare désormais s'approvisionner principalement auprès de sources légales. En revanche, un marché noir subsiste (de l'ordre d'un quart à un tiers des achats selon les estimations) et les hospitalisations d'enfants liées aux produits comestibles ont augmenté, notamment en Ontario. Les objectifs sont donc atteints en partie seulement.",
+      "lesson": "Une légalisation commerciale capte la majorité du marché en quelques années, mais ne protège les jeunes qu'avec un encadrement strict des produits (comestibles, concentrations) et de la publicité."
+    },
+    {
+      "objective": "Le Portugal voulait, en 2001, traiter l'usage de toutes les drogues comme un problème sanitaire pour réduire les overdoses, les contaminations au VIH et l'engorgement des prisons.",
+      "verdictWhy": "Les nouveaux diagnostics de VIH chez les usagers de drogues injectables sont passés de plus d'un millier par an au début des années 2000 à quelques dizaines à la fin des années 2010, et les décès par overdose sont restés parmi les plus bas d'Europe, selon l'Agence de l'Union européenne sur les drogues (EUDA). La part des détenus incarcérés pour des infractions liées aux drogues a fortement diminué, sans hausse marquée de la consommation. Ces objectifs sanitaires ont été atteints, même si des signes de dégradation sont observés depuis le début des années 2020, attribués en partie à la baisse des moyens de prise en charge.",
+      "lesson": "La dépénalisation de l'usage n'est efficace que si elle s'accompagne d'un dispositif de soins et de réduction des risques durablement financé ; elle ne règle pas, en revanche, la question du trafic."
+    },
+    {
+      "objective": "L'Allemagne voulait, en 2024, mieux protéger la santé et la jeunesse, réduire le marché noir et décharger la police et la justice, en autorisant la possession, la culture personnelle et les clubs associatifs.",
+      "verdictWhy": "Le rapport intermédiaire du consortium EKOCAN publié en avril 2026 ne constitue pas une évaluation définitive, attendue d'ici 2028, et ses coordinateurs le soulignent ; il relève que la police et la justice n'ont pas été soulagées autant que prévu. La ministre de la Santé du gouvernement Merz a qualifié la loi d'échec, mais aucun texte d'abrogation n'avait été adopté à la date de rédaction. Il est donc trop tôt pour conclure.",
+      "lesson": "Une légalisation limitée à l'autoculture et aux clubs, imposée par le droit européen, peine à concurrencer rapidement le marché noir ; le modèle reste politiquement réversible."
+    }
+  ],
+  "sources": [
+    { "label": "Conseil d'analyse économique — Note n° 52 : Cannabis, comment reprendre le contrôle ? (2019)", "url": "https://cae-eco.fr/static/pdf/cae-note052.pdf" },
+    { "label": "OFDT — Observatoire français des drogues et des tendances addictives", "url": "https://www.ofdt.fr/" },
+    { "label": "Santé Canada — Cannabis : données et enquêtes", "url": "https://www.canada.ca/en/health-canada/services/drugs-medication/cannabis.html" },
+    { "label": "Ministère fédéral allemand de la Santé — Deuxième évaluation de la légalisation partielle (avril 2026)", "url": "https://www.bundesgesundheitsministerium.de/presse/pressemitteilungen/zweite-evaluation-zur-cannabis-teillegalisierung-01-04-26" },
+    { "label": "EUDA — Agence de l'Union européenne sur les drogues", "url": "https://www.euda.europa.eu/" }
+  ]
+}

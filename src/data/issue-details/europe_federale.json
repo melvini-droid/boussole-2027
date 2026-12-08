@@ -1,0 +1,69 @@
+{
+  "key": "europe_federale",
+  "stakes": "La guerre en Ukraine, le désengagement américain et la concurrence chinoise ont relancé la question d'une Europe plus intégrée en matière de défense, d'industrie et de financement. Le rapport Draghi (2024) chiffre le besoin d'investissement supplémentaire de l'UE à 750-800 Md€ par an (≈ 4,5 % du PIB européen) et plaide pour un endettement commun ; l'UE a déjà emprunté 750 Md€ (prix 2018) pour NextGenerationEU, puis lancé le prêt de défense SAFE (150 Md€) en 2025 et un prêt de 90 Md€ à l'Ukraine pour 2026-2027. Côté France, la contribution au budget européen passe de 23,0 Md€ exécutés en 2025 à ≈ 28,8 Md€ prévus en 2026 et ≈ 30,9 Md€ au PLF 2027 (Sénat), notamment sous l'effet du remboursement de l'emprunt commun. La négociation du cadre financier 2028-2034 (proposition de la Commission de ≈ 2 000 Md€) tombe en plein quinquennat.",
+  "variants": [
+    {
+      "label": "Saut fédéral : « États-Unis d'Europe » et vote à la majorité",
+      "candidates": ["gabriel-attal", "raphael-glucksmann"],
+      "text": "Gabriel Attal propose un référendum simultané dans les pays volontaires pour créer des « États-Unis d'Europe » ; Raphaël Glucksmann une réforme des traités généralisant la majorité qualifiée d'ici 2030 et un fonds européen de défense de 500 Md€ financé par emprunt commun, avec une préférence européenne dans les achats (« Buy European Act »)."
+    },
+    {
+      "label": "Intégration ciblée : marché des capitaux, industrie, pilier européen de l'OTAN",
+      "candidates": ["edouard-philippe", "dominique-de-villepin"],
+      "text": "Approfondir sans changement de traité majeur : union des marchés de capitaux, achèvement du marché unique, préférence européenne dans la tech (Édouard Philippe) ; Conseil de sécurité européen d'États volontaires, pilier européen au sein de l'OTAN et « DARPA européenne » (Dominique de Villepin)."
+    },
+    {
+      "label": "« Europe des nations » : coopérations intergouvernementales",
+      "candidates": ["marine-le-pen", "bruno-retailleau", "eric-zemmour", "david-lisnard"],
+      "text": "Refus de nouveaux transferts de compétences et de tout emprunt commun pérenne ; retour de compétences aux États et coopérations à la carte. Marine Le Pen veut réduire la contribution française (8,9 Md€ d'économies nettes annoncées), Éric Zemmour refuse toute armée européenne et tout nouvel élargissement."
+    },
+    {
+      "label": "Rupture avec les traités actuels ou sortie",
+      "candidates": ["jean-luc-melenchon", "fabien-roussel", "nicolas-dupont-aignan"],
+      "text": "Jean-Luc Mélenchon et Fabien Roussel rejettent l'intégration sur une base jugée libérale (fin du pacte de stabilité, BCE sous contrôle démocratique, rachat direct de dette publique) sans quitter l'UE ; Nicolas Dupont-Aignan propose un référendum sur un traité intergouvernemental ou une sortie."
+    }
+  ],
+  "cost": "L'intégration change surtout la structure du financement : un emprunt commun mutualise la signature de l'UE (taux en général inférieurs à ceux de la France, supérieurs à ceux de l'Allemagne), mais doit être remboursé par de nouvelles ressources propres ou des contributions nationales. Le remboursement de NextGenerationEU, prévu de 2028 à 2058, représente de l'ordre de 25 Md€ par an pour l'UE selon la proposition de cadre financier de la Commission (2025), dont la France paierait ≈ 17-18 % en l'absence de ressources propres nouvelles. La France est contributrice nette au budget européen à hauteur de ≈ 9 à 10 Md€ par an selon les rapports parlementaires ; à l'inverse, le rapport Draghi estime que la fragmentation des marchés (défense, capitaux, énergie) coûte bien davantage en compétitivité.",
+  "winners": [
+    "L'industrie de défense et les filières stratégiques européennes, bénéficiaires de commandes groupées et d'une préférence européenne.",
+    "Les États à dette élevée, dont la France, qui profitent de financements communs à taux plus bas que leur propre signature.",
+    "Les régions et secteurs aidés par les fonds européens (agriculture, cohésion, recherche).",
+    "Les entreprises exportatrices, gagnantes d'un marché unique approfondi (capitaux, services, énergie)."
+  ],
+  "losers": [
+    "Les Parlements nationaux, qui perdent une part de contrôle sur des décisions prises à la majorité qualifiée.",
+    "Les contribuables nets, si les emprunts communs sont remboursés par des contributions nationales plutôt que par des ressources propres.",
+    "Les secteurs exposés à la concurrence intra-européenne accrue (services, défense nationale protégée jusqu'ici).",
+    "Les États favorables au statu quo ou à l'achat d'équipements américains, contraints par une préférence européenne."
+  ],
+  "implementation": {
+    "vehicle": "Révision des traités (art. 48 TUE) ou décisions à l'unanimité",
+    "difficulty": "élevée",
+    "text": "Tout nouveau transfert de compétence ou toute généralisation de la majorité qualifiée suppose une révision des traités (art. 48 TUE), adoptée à l'unanimité des 27 et ratifiée par chaque État, parfois par référendum (Irlande). En France, le Conseil constitutionnel peut imposer une révision constitutionnelle préalable (art. 54), puis la ratification passe par une loi ou un référendum. Certaines avancées sont possibles à traités constants : emprunt commun (accord unanime sur la décision ressources propres), coopérations renforcées (9 États minimum), « passerelles » vers la majorité qualifiée (unanimité du Conseil européen). Un projet comme les « États-Unis d'Europe » relève d'un horizon d'au moins une décennie."
+  },
+  "takeaway": "L'intégration européenne progresse surtout en période de crise et quand elle reste réversible ou ciblée : l'emprunt commun de 2020 a été accepté parce qu'il était présenté comme exceptionnel. Elle échoue quand elle touche au cœur de la souveraineté sans soutien populaire ou parlementaire national (CED en 1954, traité constitutionnel en 2005) et elle reste incomplète quand l'union monétaire n'est pas accompagnée d'union budgétaire (crise de l'euro). En 2027, la menace russe et l'incertitude américaine créent un contexte favorable à des avancées en défense, mais la montée des partis favorables à l'« Europe des nations », y compris en France, rend toute révision des traités incertaine.",
+  "precedents": [
+    {
+      "objective": "Financer la relance après le Covid et éviter une fragmentation de la zone euro entre pays à forte et faible marge budgétaire.",
+      "verdictWhy": "L'objectif de stabilisation est atteint : l'annonce de mai-juillet 2020 a réduit les écarts de taux des pays du Sud et la France a reçu ≈ 40 Md€ de subventions pour France Relance. La Cour des comptes européenne a toutefois relevé des retards d'absorption et la difficulté de mesurer l'impact réel des réformes financées, et le remboursement (2028-2058) n'a toujours pas de ressources propres dédiées suffisantes.",
+      "lesson": "La mutualisation de la dette est faisable quand elle est temporaire et conditionnée ; sa pérennisation, défendue pour la défense, butera sur la question du remboursement."
+    },
+    {
+      "objective": "Permettre le réarmement de l'Allemagne de l'Ouest au sein d'une armée européenne placée sous autorité supranationale.",
+      "verdictWhy": "Le traité de 1952 a été rejeté par l'Assemblée nationale le 30 août 1954 par une question préalable (319 voix contre 264), gaullistes et communistes votant contre. L'objectif supranational a échoué ; le réarmement allemand s'est fait dès 1955 dans le cadre de l'OTAN, et la défense européenne est restée nationale pendant soixante-dix ans.",
+      "lesson": "Un projet de défense intégrée qui touche à la souveraineté militaire sans adhésion politique nationale peut être bloqué par le pays même qui l'a proposé."
+    },
+    {
+      "objective": "Achever le marché unique, garantir la stabilité des prix et favoriser la convergence des économies membres.",
+      "verdictWhy": "La stabilité des prix a été globalement assurée (inflation moyenne proche de 2 % de 1999 à 2020, avant le choc de 2022) et l'euro compte 21 membres depuis l'entrée de la Bulgarie en 2026. Mais la convergence n'a pas eu lieu : la crise de 2010-2012 a contraint plusieurs pays à des plans d'aide, le PIB grec a reculé d'environ un quart, et la zone n'a été stabilisée que par l'intervention de la BCE en 2012.",
+      "lesson": "Une intégration monétaire sans budget ni mécanismes de solidarité suffisants expose aux crises asymétriques : c'est l'argument central des partisans d'une union budgétaire."
+    }
+  ],
+  "sources": [
+    { "label": "Commission européenne — Rapport Draghi sur la compétitivité (2024)", "url": "https://commission.europa.eu/topics/eu-competitiveness/draghi-report_en" },
+    { "label": "Commission européenne — Plan de relance pour l'Europe (NextGenerationEU)", "url": "https://commission.europa.eu/strategy-and-policy/recovery-plan-europe_fr" },
+    { "label": "Sénat — Prélèvement sur recettes au profit de l'UE (PLF 2026 et 2027)", "url": "https://www.senat.fr/" },
+    { "label": "Cour des comptes européenne — Rapports sur la Facilité pour la reprise et la résilience", "url": "https://www.eca.europa.eu/" },
+    { "label": "Banque centrale européenne — Statistiques d'inflation de la zone euro", "url": "https://www.ecb.europa.eu/" }
+  ]
+}

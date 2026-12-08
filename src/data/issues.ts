@@ -835,11 +835,11 @@ export const ISSUES: Issue[] = [
     key: 'fin_de_vie',
     theme: 'Société',
     title: 'Aide active à mourir',
-    statement: "Il faut légaliser l'aide active à mourir, sous conditions strictes.",
+    statement: "Il faut maintenir la loi qui autorise l'aide active à mourir, sous conditions strictes.",
     eco: 0,
     soc: -1,
     summary:
-      "Aujourd'hui, la loi Claeys-Leonetti (2016) autorise la « sédation profonde et continue » en toute fin de vie, mais pas l'euthanasie ni le suicide assisté. Une proposition de loi créant une « aide à mourir » a été adoptée en première lecture à l'Assemblée en mai 2025. Le sujet traverse les partis.",
+      "Jusqu'ici, la loi Claeys-Leonetti (2016) n'autorisait que la « sédation profonde et continue » en toute fin de vie, ni l'euthanasie ni le suicide assisté. La loi créant un « droit à l'aide à mourir » a été définitivement adoptée le 15 juillet 2026 (291 voix contre 241), validée avec réserves par le Conseil constitutionnel et promulguée en août 2026, pour une entrée en application annoncée en janvier 2027. La question devient : l'appliquer telle quelle, l'élargir ou la remettre en cause. Le sujet traverse les partis.",
     how:
       "Deux modèles : le suicide assisté (le patient s'administre lui-même le produit) et l'euthanasie (un soignant l'administre). Les conditions habituelles : majeur, maladie grave et incurable, souffrances réfractaires, demande libre et répétée, avis médical collégial.",
     pros: [
@@ -854,7 +854,10 @@ export const ISSUES: Issue[] = [
       "Élargissement progressif des critères observé dans certains pays (Belgique, Canada).",
       "Opposition d'une partie des soignants (clause de conscience).",
     ],
-    figures: [{ label: 'Proposition de loi « aide à mourir »', value: 'Adoptée à l’Assemblée en 1ʳᵉ lecture (305 voix contre 199, mai 2025)' }],
+    figures: [
+      { label: 'Loi « aide à mourir »', value: 'Adoptée définitivement le 15 juillet 2026 (291 voix contre 241), promulguée le 18 août 2026' },
+      { label: '1ʳᵉ lecture à l’Assemblée', value: '305 voix contre 199 (mai 2025)' },
+    ],
     precedents: [
       {
         title: 'Loi sur l’euthanasie',

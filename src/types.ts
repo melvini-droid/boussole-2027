@@ -33,6 +33,14 @@ export interface Proposal {
   theme: string;
   issue?: string;
   source?: string;
+  /** Effet de la mesure sur l'axe économique (−2 interventionniste … +2 libéral). */
+  eco?: number;
+  /** Effet de la mesure sur l'axe sociétal (−2 progressiste … +2 conservateur). */
+  soc?: number;
+  /** En quoi la mesure situe le candidat. */
+  why?: string;
+  /** Mesure phare (3-4 par candidat). */
+  flagship?: boolean;
 }
 
 export interface Statement {
@@ -62,6 +70,9 @@ export interface Candidate {
   born?: number;
   role: string;
   bio: string;
+  /** La ligne politique en une phrase. */
+  summary?: string;
+  keyFacts?: { label: string; value: string }[];
   /** Position issue du programme (-10..10). */
   eco: number;
   soc: number;
@@ -98,4 +109,18 @@ export interface PollsData {
   updatedAt: string;
   firstRound: Poll[];
   secondRound: SecondRoundPoll[];
+}
+
+/** Compléments d'analyse d'une idée (src/data/issue-details/<key>.json). */
+export interface IssueDetail {
+  key: string;
+  stakes: string;
+  variants: { label: string; candidates: string[]; text: string }[];
+  cost: string;
+  winners: string[];
+  losers: string[];
+  implementation: { vehicle: string; difficulty: 'faible' | 'moyenne' | 'élevée'; text: string };
+  takeaway: string;
+  precedents: { objective: string; verdictWhy: string; lesson: string; outcome?: Outcome }[];
+  sources?: { label: string; url: string }[];
 }

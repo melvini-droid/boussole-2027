@@ -1,0 +1,69 @@
+{
+  "key": "baisse_depenses",
+  "stakes": "La France affiche la dépense publique la plus élevée de l'OCDE, ≈ 57 % du PIB en 2024 (Insee), dont plus de la moitié pour la protection sociale (retraites, santé). Le déficit public a atteint 5,8 % du PIB en 2024, l'objectif était ≈ 5,4 % en 2025, et la dette dépasse 115 % du PIB (≈ 3 400 Md€). Placée en procédure pour déficit excessif par l'Union européenne depuis 2024, la France s'est engagée à repasser sous 3 % en 2029 ; en 2025, Fitch et S&P ont abaissé sa note à A+. La charge d'intérêts (≈ 60 Md€ en 2025) pourrait dépasser 100 Md€ avant 2030 selon la Cour des comptes : le débat porte sur l'ampleur des économies, leur calendrier et la part de l'effort demandée aux recettes.",
+  "variants": [
+    {
+      "label": "Choc d'économies sur l'État et la fonction publique",
+      "candidates": ["david-lisnard", "gabriel-attal", "edouard-philippe", "bruno-retailleau", "eric-zemmour"],
+      "text": "Réduction massive et rapide de la dépense : David Lisnard annonce ≈ 200 Md€ d'économies et le non-remplacement des agents partant en retraite, en commençant par les fonctions administratives ; Gabriel Attal ≈ 150 Md€ d'économies, 100 000 postes publics en moins et aucune hausse d'impôts ; Édouard Philippe propose notamment de supprimer 50 Md€ d'aides publiques aux entreprises jugées improductives, en contrepartie d'une baisse équivalente des impôts de production."
+    },
+    {
+      "label": "Économies ciblées (immigration, Union européenne, agences)",
+      "candidates": ["marine-le-pen"],
+      "text": "Plan d'≈ 140 Md€ d'économies nettes d'ici 2032, concentrées sur les dépenses liées à l'immigration, la contribution française au budget de l'UE (8,9 Md€ annoncés), les agences de l'État et les collectivités, avec un déficit sous 3 % en 2030 et une « règle d'or » budgétaire inscrite dans la Constitution par référendum."
+    },
+    {
+      "label": "Trajectoire encadrée et revue des niches",
+      "candidates": ["dominique-de-villepin", "teddy-riner"],
+      "text": "Dominique de Villepin propose une loi organique fixant une trajectoire de déficit sous 3 % en 2031, toute déviation exigeant une majorité des 3/5, et la suppression progressive des niches fiscales et sociales. Teddy Riner défend une approche consistant à « dépenser moins et réinjecter mieux », sans programme chiffré à ce jour."
+    },
+    {
+      "label": "Refus de l'austérité, redressement par les recettes",
+      "candidates": ["jean-luc-melenchon", "fabien-roussel", "raphael-glucksmann"],
+      "text": "Rejet des baisses de dépenses jugées récessives : la gauche propose de réduire le déficit par de nouvelles recettes (ISF, taxe Zucman, suppression de niches) et par la croissance, tout en augmentant certaines dépenses ; Fabien Roussel prévoit 500 000 emplois publics supplémentaires et la fin de la règle des 3 %."
+    }
+  ],
+  "cost": "Ramener le déficit sous 3 % du PIB d'ici 2029-2030 suppose un effort structurel de l'ordre de 100 à 120 Md€ en cumulé (≈ 0,6 point de PIB par an), selon la Cour des comptes et le plan budgétaire et structurel transmis à Bruxelles en 2024. Une baisse de dépense pèse à court terme sur l'activité : l'OFCE et le FMI retiennent un multiplicateur budgétaire de l'ordre de 0,5 à 1, soit une perte de croissance de 0,5 à 1 point pour un ajustement de 1 point de PIB la même année, l'effet étant plus faible si l'ajustement est graduel et crédible. À l'inverse, l'absence d'ajustement exposerait à une hausse des taux d'intérêt : chaque point de taux supplémentaire coûte, une fois la dette entièrement refinancée (≈ dix ans), de l'ordre de 30 Md€ par an en charge de la dette.",
+  "winners": [
+    "Les générations futures, qui hériteraient d'une dette et d'une charge d'intérêts moins lourdes.",
+    "Les contribuables, si les économies évitent ou permettent des baisses d'impôts.",
+    "Les emprunteurs (ménages, entreprises), si une trajectoire crédible fait baisser la prime de risque sur la dette française.",
+    "Les services publics « régaliens » ou prioritaires, si les économies sont redéployées vers eux."
+  ],
+  "losers": [
+    "Les agents publics, en cas de gel des rémunérations ou de non-remplacement des départs.",
+    "Les bénéficiaires de prestations sociales (retraites, allocations, aides au logement), en cas de sous-indexation.",
+    "Les usagers des services publics (hôpital, école, justice), si les coupes réduisent la qualité du service.",
+    "Les entreprises et collectivités qui dépendent des aides et dotations de l'État."
+  ],
+  "implementation": {
+    "vehicle": "Lois de finances et de financement de la Sécurité sociale",
+    "difficulty": "élevée",
+    "text": "Les économies se votent chaque année en loi de finances et en loi de financement de la Sécurité sociale, à la majorité simple, ce qui suppose une majorité stable, absente depuis 2024. Une partie des dépenses relève de règles légales (indexation des pensions, statut de la fonction publique) ou de la libre administration des collectivités, protégée par la Constitution, ce qui limite l'action directe de l'État. Une « règle d'or » ou une loi organique de trajectoire (propositions RN et Villepin) exige respectivement une révision constitutionnelle (Congrès aux 3/5 ou référendum) ou une loi organique contrôlée par le Conseil constitutionnel. Le cadre européen (procédure pour déficit excessif, règles révisées en 2024) fixe la trajectoire de dépense nette que la France doit respecter."
+  },
+  "takeaway": "Les consolidations réussies, comme au Canada dans les années 1990, ont combiné revue systématique des programmes, consensus politique, baisse des taux d'intérêt et croissance forte chez les partenaires commerciaux. Les échecs, comme en Grèce, ont résulté d'un ajustement trop brutal dans une économie sans politique monétaire propre, avec des multiplicateurs sous-estimés. Les plans français fondés sur des règles uniformes (RGPP) ont produit des économies réelles mais modestes au regard de la dette. En 2027, la France n'est pas en crise de financement, mais sa marge de manœuvre se réduit avec la remontée des taux : le calendrier, la répartition entre dépenses et recettes et la crédibilité de la trajectoire comptent autant que le montant affiché.",
+  "precedents": [
+    {
+      "objective": "Éliminer un déficit fédéral de ≈ 5 % du PIB et enrayer la hausse de la dette, jugée insoutenable après un avertissement des marchés en 1994-1995.",
+      "verdictWhy": "Objectif atteint : la « revue des programmes » a réduit les dépenses de programmes fédérales d'environ 10 % en deux ans et supprimé ≈ 45 000 postes publics ; le budget fédéral est excédentaire dès 1997-1998 et la dette fédérale passe d'≈ 67 % à ≈ 30 % du PIB en dix ans. Ce succès a été favorisé par un contexte exceptionnel (croissance américaine, baisse des taux, dollar canadien faible) et en partie reporté sur les provinces via la baisse des transferts.",
+      "lesson": "Une consolidation par la dépense peut réussir si elle est rapide, ciblée et soutenue par la croissance externe et la baisse des taux ; ces conditions ne sont pas toutes réunies en 2027."
+    },
+    {
+      "objective": "Restaurer la soutenabilité de la dette grecque et permettre un retour rapide sur les marchés en échange de prêts européens et du FMI.",
+      "verdictWhy": "Objectif non atteint dans les délais prévus : le PIB a reculé d'environ 25 %, le chômage a culminé à ≈ 27 % en 2013 et la dette est passée d'≈ 127 % du PIB en 2009 à plus de 175 % en 2014, imposant une restructuration en 2012. Le FMI a reconnu (Blanchard et Leigh, 2013) avoir sous-estimé les multiplicateurs budgétaires, compris entre 0,9 et 1,7 au lieu de ≈ 0,5.",
+      "lesson": "Une austérité brutale dans une économie en récession et sans politique monétaire autonome peut faire monter le ratio de dette au lieu de le réduire."
+    },
+    {
+      "objective": "Moderniser l'État et réduire sa masse salariale en ne remplaçant qu'un fonctionnaire de l'État sur deux partant à la retraite.",
+      "verdictWhy": "Résultats partiels : ≈ 150 000 emplois d'État ont été supprimés et le bilan des inspections générales (2012) chiffre les économies à ≈ 12 Md€ sur 2009-2012, mais environ la moitié des économies sur la masse salariale a été reversée aux agents en mesures catégorielles. Les inspections ont aussi relevé une méthode jugée trop uniforme, sans revue des missions, et une dégradation ressentie dans certains services.",
+      "lesson": "Une règle de non-remplacement uniforme produit des économies limitées si elle ne s'accompagne pas d'une révision des missions et si les gains sont redistribués aux agents."
+    }
+  ],
+  "sources": [
+    { "label": "Cour des comptes — Situation et perspectives des finances publiques", "url": "https://www.ccomptes.fr/" },
+    { "label": "Insee — Comptes de la Nation et dette publique", "url": "https://www.insee.fr/" },
+    { "label": "FMI — Blanchard et Leigh, Growth Forecast Errors and Fiscal Multipliers (2013)", "url": "https://www.imf.org/external/pubs/ft/wp/2013/wp1301.pdf" },
+    { "label": "OFCE — Analyses des politiques budgétaires", "url": "https://www.ofce.sciences-po.fr/" },
+    { "label": "Vie publique — Finances publiques", "url": "https://www.vie-publique.fr/" }
+  ]
+}

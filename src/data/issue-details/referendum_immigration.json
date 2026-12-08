@@ -1,0 +1,63 @@
+{
+  "key": "referendum_immigration",
+  "stakes": "L'immigration figure parmi les trois premières préoccupations des électeurs dans la plupart des enquêtes, et une partie de la droite et de l'extrême droite estime que les lois successives (dont celle de janvier 2024, partiellement censurée par le Conseil constitutionnel) n'ont pas permis de répondre à la demande de l'opinion. D'où l'idée de « rendre la parole au peuple ». Mais le référendum législatif de l'article 11 ne couvre que l'organisation des pouvoirs publics, les réformes économiques, sociales ou environnementales et la ratification de traités : l'immigration n'y figure pas en tant que telle. Le Conseil constitutionnel a confirmé cette lecture restrictive en avril 2024, en jugeant non conforme une proposition de référendum d'initiative partagée (RIP) des Républicains sur l'accès des étrangers aux prestations sociales, puis en juin 2026 en écartant un RIP sur la fin de vie au motif que les questions « éthiques » sortent du champ de l'article 11. Le dernier référendum national remonte à 2005.",
+  "variants": [
+    {
+      "label": "Référendum direct par l'article 11",
+      "candidates": ["marine-le-pen", "eric-zemmour"],
+      "text": "Soumettre directement aux Français, dès le début du quinquennat, un projet de loi sur la politique migratoire (en 2022, le RN proposait un projet « citoyenneté-identité-immigration » inscrivant la « priorité nationale » dans la Constitution). Ses partisans s'appuient sur le précédent de 1962, où le général de Gaulle avait révisé la Constitution par l'article 11."
+    },
+    {
+      "label": "Réviser d'abord la Constitution pour élargir le référendum",
+      "candidates": ["bruno-retailleau", "david-lisnard", "nicolas-dupont-aignan"],
+      "text": "Ouvrir le référendum de l'article 11 à tous les sujets, immigration comprise, par une révision constitutionnelle préalable (article 89), éventuellement complétée d'un « dernier mot » populaire face aux décisions du Conseil constitutionnel ou d'une démocratie directe « à la suisse »."
+    },
+    {
+      "label": "Voie parlementaire, sans référendum dédié",
+      "candidates": ["edouard-philippe", "gabriel-attal", "dominique-de-villepin"],
+      "text": "Durcir ou réorganiser la politique migratoire par la loi ordinaire : quotas et immigration « à points » (Gabriel Attal), livre blanc puis loi de programmation pluriannuelle (Dominique de Villepin), sans faire d'un référendum migratoire la clé de voûte du programme."
+    },
+    {
+      "label": "Opposition au référendum migratoire",
+      "candidates": ["jean-luc-melenchon", "fabien-roussel", "raphael-glucksmann"],
+      "text": "Refus d'un référendum jugé contraire aux droits fondamentaux et susceptible de se transformer en plébiscite ; Raphaël Glucksmann propose à la place une convention citoyenne sur l'immigration et l'abrogation de la loi de 2024."
+    }
+  ],
+  "cost": "L'organisation d'un référendum national (impression et acheminement de la propagande, tenue des bureaux de vote) coûte de l'ordre de 100 à 200 millions d'euros, ordre de grandeur comparable à un tour de scrutin national ; le coût direct est donc modeste au regard du budget de l'État. L'impact principal n'est pas budgétaire mais juridique et diplomatique : selon la plupart des constitutionnalistes, des mesures comme la « priorité nationale » pour les prestations sociales heurteraient le principe d'égalité, la Convention européenne des droits de l'homme et le droit de l'UE (libre circulation, directive « retour », règlement Dublin), ce qui pourrait conduire à des contentieux en série, voire à un débat sur la sortie de certains engagements internationaux.",
+  "winners": [
+    "Les électeurs favorables à une baisse de l'immigration, qui obtiendraient un vote direct sur un sujet où ils s'estiment peu entendus.",
+    "Le président élu, s'il l'emporte : un « oui » lui conférerait une légitimité forte pour imposer ses mesures au Parlement et aux juges.",
+    "Les partisans de la démocratie directe, si la révision ouvre durablement le référendum à de nouveaux sujets."
+  ],
+  "losers": [
+    "Les étrangers en situation régulière et leurs familles, directement visés par les mesures de « priorité nationale » ou de restriction du regroupement familial.",
+    "Le Conseil constitutionnel et les juridictions européennes, placés en situation de conflit ouvert avec un vote populaire.",
+    "Le président lui-même en cas de « non », comme de Gaulle en 1969 : un échec référendaire fragilise durablement l'exécutif.",
+    "Les secteurs qui recrutent beaucoup de main-d'œuvre étrangère (BTP, hôtellerie-restauration, aide à domicile, agriculture), en cas de restriction forte."
+  ],
+  "implementation": {
+    "vehicle": "Révision constitutionnelle (art. 89) puis référendum (art. 11)",
+    "difficulty": "élevée",
+    "text": "La voie juridiquement sûre est une révision de l'article 11 par l'article 89 : texte voté en termes identiques par l'Assemblée et le Sénat, puis approuvé par référendum ou par le Congrès à la majorité des 3/5. Cela suppose une majorité dans les deux chambres, ce qu'aucun candidat n'est assuré d'obtenir. Le recours direct à l'article 11 pour réviser la Constitution, comme en 1962, est contesté par la majorité de la doctrine ; le Conseil constitutionnel contrôle désormais les décrets de convocation (jurisprudence Hauchemaille, 2000), même s'il refuse de contrôler la loi adoptée par le peuple (décision de 1962). Enfin, même approuvées, les mesures resteraient exposées à la CEDH et au droit de l'UE, sauf renégociation ou dénonciation des traités. Délai réaliste : au moins 6 à 12 mois pour une révision, davantage en cas de blocage parlementaire."
+  },
+  "takeaway": "Les référendums migratoires étrangers montrent qu'un vote populaire peut fixer un cap, mais que son application se heurte ensuite aux engagements internationaux : la Suisse a appliqué a minima son vote de 2014 pour préserver ses accords avec l'UE, et le Royaume-Uni a dû quitter l'UE pour reprendre la main sur la libre circulation, sans pour autant réduire l'immigration totale. Le résultat dépend aussi fortement du contexte et peut s'inverser : les Suisses ont rejeté en 2020 puis en juin 2026 (54,8 % de « non ») des initiatives plus radicales. La France de 2027 se distingue par l'absence de tradition référendaire régulière, par l'obstacle constitutionnel préalable et par son appartenance à l'espace Schengen et à l'UE, qui limitent ce qu'un vote national peut décider seul.",
+  "precedents": [
+    {
+      "objective": "L'UDC voulait que la Suisse « gère de manière autonome » l'immigration, y compris européenne, par des plafonds et contingents annuels.",
+      "verdictWhy": "Le vote a été acquis (50,3 % de « oui » en février 2014), mais la loi d'application de décembre 2016 s'est limitée à une « préférence indigène light » : obligation d'annoncer les postes vacants aux offices de l'emploi dans les métiers à fort chômage, sans quotas pour les Européens, afin de ne pas déclencher la « clause guillotine » des accords bilatéraux. L'objectif de contingentement n'a donc pas été atteint, tandis que le principe d'un encadrement a été partiellement mis en œuvre, d'où des résultats partiels ; les initiatives plus dures de 2020 (61,7 % de « non ») et de 2026 (54,8 % de « non ») ont été rejetées.",
+      "lesson": "Même dans une démocratie directe rodée, un vote populaire ne permet pas de s'affranchir des traités : le choix réel porte sur l'arbitrage entre résultat du vote et maintien des accords internationaux."
+    },
+    {
+      "objective": "Les partisans du « Leave » voulaient « reprendre le contrôle » des frontières, en particulier mettre fin à la libre circulation des Européens et réduire l'immigration nette.",
+      "verdictWhy": "La libre circulation a bien pris fin en 2021 et l'immigration nette en provenance de l'UE est devenue négative ; mais l'immigration extra-européenne a fortement augmenté, portant le solde migratoire total à un record de l'ordre de 900 000 personnes sur un an mi-2023 selon l'ONS. Le Royaume-Uni a aussi connu quatre ans de crise politique avant l'application du vote. Les évaluations divergent selon que l'on retient l'objectif de souveraineté (atteint) ou de baisse des flux (non atteint), d'où un bilan contesté.",
+      "lesson": "Un référendum peut changer le cadre juridique, mais le niveau effectif de l'immigration dépend ensuite des besoins de l'économie et des choix des gouvernements successifs."
+    }
+  ],
+  "sources": [
+    { "label": "Conseil constitutionnel — Texte intégral de la Constitution de 1958", "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur" },
+    { "label": "Conseil constitutionnel — Décision n° 2024-6 RIP du 11 avril 2024", "url": "https://www.conseil-constitutionnel.fr/decision/2024/20246RIP.htm" },
+    { "label": "Le Club des juristes — Fin de vie : pourquoi la voie du référendum a été écartée", "url": "https://www.leclubdesjuristes.com/?p=16726" },
+    { "label": "Swissinfo — Résultats de la votation du 14 juin 2026 « Pas de Suisse à 10 millions »", "url": "https://www.swissinfo.ch/fre/politique-suisse/resultats-votation-du-14-juin-pas-de-suisse-a-10-millions/91552392" },
+    { "label": "Office for National Statistics — International migration", "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration" }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "key": "peines_plancher",
+  "stakes": "Les violences contre les forces de l'ordre, les élus et les enseignants, ainsi que l'essor du narcotrafic, ont relancé la demande de sanctions « certaines » et uniformes. Les peines plancher, créées par la loi Dati de 2007 et abrogées par la loi Taubira de 2014, sont revenues dans le débat : une proposition de loi RN-UDR a été rejetée en commission au Sénat, et la loi sur la justice criminelle adoptée en juillet 2026 n'en a pas réintroduit. Dans le même temps, les prisons atteignent des niveaux inédits : ≈ 91 000 détenus à l'automne 2026 pour ≈ 63 000 places opérationnelles, soit une densité supérieure à 140 % selon le ministère de la Justice, et plus de 200 % dans 25 établissements début 2026. Le débat oppose donc l'objectif de fermeté et de prévisibilité des peines à la capacité matérielle du système pénitentiaire.",
+  "variants": [
+    {
+      "label": "Rétablissement général pour la récidive",
+      "candidates": ["marine-le-pen", "bruno-retailleau", "david-lisnard", "eric-zemmour", "nicolas-dupont-aignan"],
+      "text": "Rétablir des peines minimales pour les récidivistes sur le modèle de 2007, souvent couplées à la suppression des réductions de peine automatiques, à l'abaissement de la majorité pénale à 16 ans (David Lisnard) et à la construction massive de places de prison."
+    },
+    {
+      "label": "Peines minimales ciblées",
+      "candidates": ["edouard-philippe", "gabriel-attal"],
+      "text": "Limiter les peines minimales aux infractions les plus graves, notamment les agressions d'agents publics, de policiers ou d'enseignants (Édouard Philippe), ou privilégier des procédures accélérées comme la comparution immédiate des mineurs récidivistes (Gabriel Attal)."
+    },
+    {
+      "label": "Maintien de l'individualisation des peines",
+      "candidates": ["jean-luc-melenchon", "raphael-glucksmann", "fabien-roussel"],
+      "text": "Refuser tout automatisme et privilégier les moyens de la justice (magistrats, greffiers, suivi en milieu ouvert), les alternatives à l'incarcération et un mécanisme de régulation carcérale pour lutter contre la surpopulation."
+    }
+  ],
+  "cost": "Le coût principal est carcéral : une journée de détention coûte de l'ordre de 100 à 120 € (données de l'administration pénitentiaire et de la Cour des comptes), et chaque place nouvelle exige plusieurs centaines de milliers d'euros d'investissement ; le plan de 15 000 places lancé en 2018 est en retard et en dépassement selon la Cour des comptes. Entre 2007 et 2011, la loi Dati a contribué à l'allongement des peines d'emprisonnement ferme prononcées en récidive selon le ministère de la Justice (Infostat n° 118), dans un contexte de hausse de la population carcérale. Un rétablissement sans nouvelles places aggraverait la surpopulation, qui a valu à la France une condamnation de la CEDH (arrêt J.M.B. c. France, janvier 2020).",
+  "winners": [
+    "Les victimes et les professions exposées (policiers, gendarmes, enseignants, élus), qui obtiendraient une réponse pénale plus prévisible.",
+    "Les électeurs attachés à la fermeté pénale, pour qui la mesure répond à un sentiment d'impunité.",
+    "Le secteur de la construction pénitentiaire, si la mesure s'accompagne d'un programme de places."
+  ],
+  "losers": [
+    "Les détenus et les personnels pénitentiaires, confrontés à une surpopulation accrue (matelas au sol, violences, conditions jugées indignes par la CEDH).",
+    "Les contribuables, qui financent les journées de détention supplémentaires et les places à construire.",
+    "Les magistrats, dont la marge d'appréciation est réduite et qui doivent motiver spécialement chaque dérogation.",
+    "Les condamnés pour des délits mineurs en récidive, qui risquent des peines plus longues sans accompagnement à la réinsertion."
+  ],
+  "implementation": {
+    "vehicle": "Loi ordinaire (Code pénal)",
+    "difficulty": "moyenne",
+    "text": "Une loi ordinaire suffit, à la majorité simple des deux chambres, ce qui reste incertain sans majorité absolue à l'Assemblée. Le Conseil constitutionnel a validé la loi de 2007 (décision n° 2007-554 DC) parce que le juge pouvait déroger à la peine minimale par une décision spécialement motivée : un dispositif réellement automatique, sans échappatoire, serait très probablement censuré au nom du principe d'individualisation des peines. Le texte doit aussi respecter la Convention européenne des droits de l'homme, notamment en matière de conditions de détention. Délai réaliste : 6 à 12 mois pour la loi, mais plusieurs années pour créer les places nécessaires."
+  },
+  "takeaway": "Les expériences française et californienne montrent que les peines minimales allongent les peines et augmentent la population carcérale, mais que leur effet sur la récidive et la criminalité est faible ou non démontré : la dissuasion dépend davantage de la certitude et de la rapidité de la sanction que de sa durée, selon la littérature criminologique. Lorsque le juge garde une possibilité de dérogation, comme en France, il l'utilise massivement, ce qui limite à la fois l'effet recherché et les coûts. La France de 2027 aborde le sujet avec une densité carcérale record, nettement supérieure à celle de 2007, ce qui rend le coût d'un rétablissement plus immédiat qu'à l'époque.",
+  "precedents": [
+    {
+      "objective": "La loi du 10 août 2007 visait à lutter contre la récidive en imposant des peines minimales aux récidivistes, sauf décision spécialement motivée du juge.",
+      "verdictWhy": "Selon l'évaluation du ministère de la Justice (Infostat n° 118, 2012), seules 38,6 % des condamnations éligibles ont abouti à une peine au moins égale au plancher : les juges ont dérogé dans environ 60 % des cas, et ce taux a augmenté de 2007 à 2011. La loi a allongé les peines prononcées et contribué à la hausse de la population carcérale, sans qu'aucune baisse mesurable de la récidive n'ait été établie, conclusion reprise par la conférence de consensus sur la prévention de la récidive de 2013. L'objectif affiché de réduction de la récidive n'est donc pas atteint.",
+      "lesson": "Une peine plancher assortie de dérogations, seule forme compatible avec la Constitution, produit surtout un allongement des peines et de la détention, pas une baisse démontrée de la récidive."
+    },
+    {
+      "objective": "La loi californienne de 1994 entendait neutraliser et dissuader les délinquants multirécidivistes par une peine de 25 ans à perpétuité dès la troisième condamnation.",
+      "verdictWhy": "La population carcérale de Californie a fortement augmenté jusqu'en 2007, au point que la Cour suprême des États-Unis a ordonné en 2011 (Brown v. Plata) de réduire la surpopulation ; la loi s'appliquait aussi à des délits non violents mineurs. La plupart des études concluent à un effet faible sur la criminalité, la baisse des années 1990 ayant été comparable dans des États sans loi équivalente ; quelques travaux (Helland et Tabarrok, 2007) mesurent un effet dissuasif réel mais à un coût très élevé par crime évité. En 2012, 69 % des électeurs ont approuvé la Proposition 36 limitant la troisième sanction aux crimes graves ou violents.",
+      "lesson": "Un automatisme sévère frappe aussi des délits mineurs et génère des coûts carcéraux durables, que les électeurs finissent par remettre en cause."
+    }
+  ],
+  "sources": [
+    { "label": "Ministère de la Justice — Infostat Justice n° 118 : les peines plancher (2012)", "url": "https://www.justice.gouv.fr/sites/default/files/migrations/portail/art_pix/stat_infostat_118_20121017.pdf" },
+    { "label": "Conseil constitutionnel — Décision n° 2007-554 DC du 9 août 2007", "url": "https://www.conseil-constitutionnel.fr/decision/2007/2007554DC.htm" },
+    { "label": "Le Club des juristes — 90 937 détenus au 1er octobre 2026", "url": "https://www.leclubdesjuristes.com/en-bref/surpopulation-carcerale-en-france-90-937-detenus-au-1er-octobre-2026-18197/" },
+    { "label": "Public Sénat — La proposition de loi RN-UDR sur les peines planchers rejetée en commission", "url": "https://www.publicsenat.fr/actualites/societe/la-proposition-de-loi-rn-udr-sur-les-peines-planchers-rejetee-en-commission-au-senat" }
+  ]
+}

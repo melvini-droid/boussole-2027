@@ -3,7 +3,10 @@ import pollsJson from '../data/polls.json';
 import newsJson from '../data/news.json';
 import type { Candidate, NewsItem, PollsData } from '../types';
 
-export const CANDIDATES = (candidatesJson as unknown as { candidates: Candidate[] }).candidates;
+/** Tous les profils suivis, y compris les personnalités non déclarées (non affichées). */
+export const ALL_CANDIDATES = (candidatesJson as unknown as { candidates: Candidate[] }).candidates;
+/** Seuls les candidats officiellement déclarés sont affichés dans l'application. */
+export const CANDIDATES = ALL_CANDIDATES.filter((c) => c.status === 'déclaré');
 export interface RaceContext {
   summary: string;
   updatedAt: string;
@@ -66,19 +69,52 @@ export function formatDate(iso: string, opts: Intl.DateTimeFormatOptions = { day
   return d.toLocaleDateString('fr-FR', opts);
 }
 
+/** Définition des deux axes, affichée partout où une étiquette apparaît. */
+export const AXES = {
+  eco: {
+    name: 'Économie',
+    question: "Quel rôle pour l'État dans l'économie ?",
+    left: 'Interventionniste',
+    right: 'Libéral',
+    leftDef: "Plus d'État : dépense publique, redistribution, hausse des salaires et des impôts sur le capital, protection sociale étendue, nationalisations.",
+    rightDef: "Plus de marché : baisse des dépenses publiques et des impôts, allègement des règles et des cotisations, recul de l'âge de la retraite, capitalisation.",
+  },
+  soc: {
+    name: 'Société',
+    question: "Priorité aux libertés individuelles ou à l'autorité ?",
+    left: 'Progressiste',
+    right: 'Conservateur',
+    leftDef: 'Priorité aux libertés individuelles et aux droits nouveaux : ouverture migratoire, approche préventive de la délinquance, évolution des mœurs (cannabis, fin de vie).',
+    rightDef: "Priorité à l'ordre et à la tradition : restriction de l'immigration, sévérité pénale, autorité à l'école, souveraineté nationale, prudence sur les mœurs.",
+  },
+} as const;
+
+function band(v: number, words: [string, string, string, string, string]) {
+  if (v <= -7) return words[0];
+  if (v <= -2) return words[1];
+  if (v < 2) return words[2];
+  if (v < 7) return words[3];
+  return words[4];
+}
 export function ecoLabel(v: number) {
-  if (v <= -7) return 'Très social / interventionniste';
-  if (v <= -2) return 'Plutôt social';
-  if (v < 2) return 'Centre';
-  if (v < 7) return 'Plutôt libéral';
-  return 'Très libéral';
+  return band(v, ['Très interventionniste', 'Interventionniste', 'Centre', 'Libéral', 'Très libéral']);
 }
 export function socLabel(v: number) {
-  if (v <= -7) return 'Très progressiste / permissif';
-  if (v <= -2) return 'Plutôt progressiste';
-  if (v < 2) return 'Centre';
-  if (v < 7) return 'Plutôt ferme / conservateur';
-  return 'Très ferme / autoritaire';
+  return band(v, ['Très progressiste', 'Progressiste', 'Centre', 'Conservateur', 'Très conservateur']);
+}
+/** Score lisible : « +8 / 10 ». */
+export function fmtScore(v: number) {
+  const r = Math.round(v * 10) / 10;
+  return (r > 0 ? '+' : r < 0 ? '−' : '') + Math.abs(r).toLocaleString('fr-FR') + ' / 10';
+}
+
+/** Ce qu'a mesuré l'analyse des déclarations récentes, en clair. */
+export function driftSummary(c: Candidate): { moved: boolean; text: string } {
+  if (!c.drift) return { moved: false, text: 'Pas encore analysé.' };
+  const parts: string[] = [];
+  if (Math.abs(c.drift.eco) >= 0.15) parts.push(`${c.drift.eco > 0 ? 'plus libéral' : 'plus interventionniste'} (${c.drift.eco > 0 ? '+' : '−'}${Math.abs(c.drift.eco).toLocaleString('fr-FR')})`);
+  if (Math.abs(c.drift.soc) >= 0.15) parts.push(`${c.drift.soc > 0 ? 'plus conservateur' : 'plus progressiste'} (${c.drift.soc > 0 ? '+' : '−'}${Math.abs(c.drift.soc).toLocaleString('fr-FR')})`);
+  return parts.length ? { moved: true, text: 'Inflexion : ' + parts.join(', ') } : { moved: false, text: 'Aucune inflexion : ligne conforme au programme' };
 }
 
 // ───────── Sondages : moyenne lissée ─────────

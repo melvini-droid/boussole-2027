@@ -183,10 +183,29 @@
    "born": 1968,
    "role": "Députée du Pas-de-Calais, présidente du groupe RN à l'Assemblée nationale",
    "bio": "Avocate de formation, présidente du FN/RN de 2011 à 2022, elle a été qualifiée au second tour des présidentielles de 2017 et 2022 et brigue l'Élysée pour la quatrième fois.",
+   "summary": "Ligne nationale et souverainiste : priorité nationale, forte réduction de l'immigration et fermeté pénale, avec un volet économique mêlant protection sociale (retraites, énergie) et maîtrise budgétaire.",
+   "keyFacts": [
+    {
+     "label": "Parti",
+     "value": "Rassemblement national (présidente du FN/RN de 2011 à 2022)"
+    },
+    {
+     "label": "Mandat actuel",
+     "value": "Députée du Pas-de-Calais"
+    },
+    {
+     "label": "Score en 2022",
+     "value": "23,15 % au 1er tour, 41,45 % au 2nd tour"
+    },
+    {
+     "label": "Candidatures",
+     "value": "4e candidature (2012, 2017, 2022)"
+    }
+   ],
    "eco": -2,
    "soc": 8,
-   "ecoWhy": "Programme hybride : retraite à 60-62 ans, baisse de la TVA sur l'énergie, taxation des superprofits et protection des petites pensions, mais aussi baisse de l'impôt sur les sociétés, 140 Md€ d'économies et pilier de capitalisation ; un discours décrit comme plus libéral qu'auparavant.",
-   "socWhy": "Priorité nationale, fin du droit du sol, référendum sur l'immigration, peines plancher et présomption de légitime défense ; opposée à la légalisation du cannabis et à l'aide active à mourir.",
+   "ecoWhy": "Son programme comporte plusieurs marqueurs sociaux : abrogation de la réforme des retraites de 2023 avec un départ possible entre 60 et 62 ans, TVA à 5,5 % sur l'énergie et sortie du marché européen de l'électricité. Il est toutefois tiré vers le centre par des mesures plus libérales : baisse de l'impôt sur les sociétés et des impôts de production, 140 Md€ d'économies, règle d'or budgétaire et pilier de capitalisation. D'où une position légèrement à gauche du centre, jugée plus libérale qu'en 2017 et 2022.",
+   "socWhy": "L'immigration est au cœur du projet : référendum, fin du droit du sol, prestations de solidarité réservées aux Français ou conditionnées à 5 ans de travail, demandes d'asile traitées depuis l'étranger. S'y ajoutent une ligne pénale ferme (peines plancher, fin des réductions de peine automatiques, présomption de légitime défense pour les forces de l'ordre), l'uniforme à l'école et l'opposition à la légalisation du cannabis comme à l'aide active à mourir.",
    "issues": {
     "retraite_62": 2,
     "smic_hausse": -1,
@@ -225,42 +244,60 @@
      "text": "Abroger la réforme de 2023 au 1er janvier 2028 et permettre un départ entre 60 et 62 ans selon l'âge d'entrée dans la vie active (40 annuités si début avant 20 ans), avec un pilier de capitalisation obligatoire.",
      "theme": "Retraites",
      "issue": "retraite_62",
-     "source": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen"
+     "source": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-que-contient-la-reforme-des-retraites-presentee-par-marine-le-pen",
+     "eco": -1,
+     "why": "Abroger la réforme de 2023 avec un départ possible dès 60 ans est une mesure sociale, nuancée par un pilier de capitalisation obligatoire.",
+     "flagship": true
     },
     {
      "text": "Plan d'environ 140 milliards d'euros d'économies nettes d'ici 2032 (immigration, contribution à l'UE, agences de l'État, collectivités) et déficit sous 3 % en 2030.",
      "theme": "Économie",
-     "issue": "immigration_reduction",
-     "source": "https://www.moneyvox.fr/impot/actualites/110673/140-milliards-economies-ce-quil-faut-retenir-de-intervention-de-marine-le-pen-a-assemblee-nationale"
+     "issue": "baisse_depenses",
+     "source": "https://www.moneyvox.fr/impot/actualites/110673/140-milliards-economies-ce-quil-faut-retenir-de-intervention-de-marine-le-pen-a-assemblee-nationale",
+     "eco": 1,
+     "why": "Viser 140 Md€ d'économies et un déficit sous 3 % relève de la rigueur budgétaire, même si les économies ciblent surtout l'immigration et l'UE."
     },
     {
      "text": "Inscrire une « règle d'or » budgétaire dans la Constitution par référendum.",
      "theme": "Institutions",
-     "source": "https://www.moneyvox.fr/impot/actualites/110673/140-milliards-economies-ce-quil-faut-retenir-de-intervention-de-marine-le-pen-a-assemblee-nationale"
+     "source": "https://www.moneyvox.fr/impot/actualites/110673/140-milliards-economies-ce-quil-faut-retenir-de-intervention-de-marine-le-pen-a-assemblee-nationale",
+     "eco": 1,
+     "why": "Inscrire une règle d'or budgétaire dans la Constitution traduit une orthodoxie budgétaire, plutôt associée à une approche libérale."
     },
     {
      "text": "Environ 30 milliards de baisses d'impôts ; baisse de l'impôt sur les sociétés et des impôts de production, taxation des « superprofits ».",
      "theme": "Fiscalité",
      "issue": "baisse_impots_entreprises",
-     "source": "https://www.franceinfo.fr/replay-radio/le-decryptage-eco/entre-defense-du-pouvoir-d-achat-et-seduction-des-entreprises-marine-le-pen-entretient-une-ligne-parfois-difficile-a-concilier_8065598.html"
+     "source": "https://www.franceinfo.fr/replay-radio/le-decryptage-eco/entre-defense-du-pouvoir-d-achat-et-seduction-des-entreprises-marine-le-pen-entretient-une-ligne-parfois-difficile-a-concilier_8065598.html",
+     "eco": 1,
+     "why": "Baisser l'impôt sur les sociétés et les impôts de production est un marqueur pro-entreprises, tempéré par la taxation des « superprofits »."
     },
     {
      "text": "Référendum sur l'immigration ; traitement des demandes d'asile depuis l'étranger ; fin du droit du sol ; prestations de solidarité réservées aux Français ou conditionnées à 5 ans de travail.",
      "theme": "Immigration",
      "issue": "referendum_immigration",
-     "source": "https://votons-2027.fr/candidats/le-pen/programme"
+     "source": "https://votons-2027.fr/candidats/le-pen/programme",
+     "soc": 2,
+     "why": "Fin du droit du sol, prestations réservées aux Français et référendum sur l'immigration : marqueur fort de fermeté migratoire.",
+     "flagship": true
     },
     {
      "text": "Rétablir les peines plancher, supprimer les réductions de peine automatiques, présomption de légitime défense pour les forces de l'ordre.",
      "theme": "Sécurité",
      "issue": "peines_plancher",
-     "source": "https://votons-2027.fr/candidats/le-pen/programme"
+     "source": "https://votons-2027.fr/candidats/le-pen/programme",
+     "soc": 2,
+     "why": "Peines plancher, fin des réductions de peine automatiques et présomption de légitime défense traduisent une ligne pénale de fermeté.",
+     "flagship": true
     },
     {
      "text": "Relance du nucléaire et de l'hydroélectricité, moratoire puis démantèlement progressif de l'éolien, sortie du marché européen de l'électricité, TVA à 5,5 % sur l'énergie.",
      "theme": "Énergie",
      "issue": "nucleaire",
-     "source": "https://votons-2027.fr/candidats/le-pen/programme"
+     "source": "https://votons-2027.fr/candidats/le-pen/programme",
+     "eco": -1,
+     "why": "Sortir du marché européen de l'électricité et baisser la TVA sur l'énergie relève d'un pilotage public des prix : marqueur interventionniste.",
+     "flagship": true
     },
     {
      "text": "Instaurer le référendum d'initiative citoyenne et la proportionnelle.",
@@ -271,14 +308,18 @@
     {
      "text": "Réduire la contribution française au budget de l'UE (8,9 Md€ nets d'économies annoncés) et défendre la primauté de la souveraineté nationale, sans sortie de l'UE.",
      "theme": "Europe",
-     "issue": "baisse_depenses",
-     "source": "https://www.moneyvox.fr/impot/actualites/110673/140-milliards-economies-ce-quil-faut-retenir-de-intervention-de-marine-le-pen-a-assemblee-nationale"
+     "issue": "sortie_ue_traites",
+     "source": "https://www.moneyvox.fr/impot/actualites/110673/140-milliards-economies-ce-quil-faut-retenir-de-intervention-de-marine-le-pen-a-assemblee-nationale",
+     "soc": 1,
+     "why": "Réduire la contribution à l'UE et affirmer la primauté de la souveraineté nationale relève d'une ligne souverainiste, sans sortie de l'Union."
     },
     {
      "text": "Uniforme à l'école primaire et au collège, recentrage sur français, mathématiques et histoire.",
      "theme": "Éducation",
      "issue": "uniforme_ecole",
-     "source": "https://votons-2027.fr/candidats/le-pen/programme"
+     "source": "https://votons-2027.fr/candidats/le-pen/programme",
+     "soc": 1,
+     "why": "L'uniforme et le recentrage sur les fondamentaux renvoient à une conception traditionnelle et disciplinée de l'école."
     }
    ],
    "statements": [
@@ -483,10 +524,29 @@
    "born": 1951,
    "role": "Fondateur et figure de La France insoumise (sans mandat électif national)",
    "bio": "Ancien sénateur socialiste et ministre délégué à l'Enseignement professionnel (2000-2002), fondateur du Parti de gauche puis de LFI, il a obtenu près de 22 % au premier tour de 2022, manquant le second tour d'environ 420 000 voix.",
+   "summary": "Gauche radicale : forte redistribution (SMIC, retraite à 60 ans, fiscalité du patrimoine), planification écologique, VIe République, politique d'immigration ouverte et prise de distance avec l'OTAN.",
+   "keyFacts": [
+    {
+     "label": "Parti",
+     "value": "La France insoumise (fondateur)"
+    },
+    {
+     "label": "Score en 2022",
+     "value": "21,95 % au 1er tour (3e)"
+    },
+    {
+     "label": "Candidatures",
+     "value": "4e candidature (2012, 2017, 2022)"
+    },
+    {
+     "label": "Mandat actuel",
+     "value": "Aucun mandat électif national"
+    }
+   ],
    "eco": -9,
    "soc": -8,
-   "ecoWhy": "SMIC à 1 700 € net, retraite à 60 ans, ISF et taxe Zucman, plafonnement des héritages, nationalisations (SNCF), blocage des prix : programme fortement redistributif et interventionniste.",
-   "socWhy": "Droit du sol intégral, régularisations, légalisation du cannabis, désarmement partiel de la police du quotidien, fin du « tout carcéral », VIe République.",
+   "ecoWhy": "C'est l'un des programmes les plus redistributifs : SMIC à 1 700 € net, retraite à 60 ans après 40 annuités, rétablissement de l'ISF, taxe Zucman, impôt sur le revenu à 14 tranches et héritage plafonné à 12 M€. Il prévoit aussi une forte intervention de l'État : planification écologique, blocage des prix, nationalisations (dont la SNCF) et « 100 % Sécu ». Il assume de passer outre les règles budgétaires européennes pour financer ce programme.",
+   "socWhy": "Sur l'immigration, il défend la position la plus ouverte du débat : droit du sol intégral, carte de séjour de 10 ans comme titre de référence, régularisation des travailleurs, étudiants et parents d'enfants scolarisés. Il propose la légalisation encadrée du cannabis, soutient l'aide active à mourir, rejette le « tout carcéral » et les peines plancher et prône un désarmement partiel de la police du quotidien. Sa VIe République et le RIC relèvent de la réforme institutionnelle plus que de l'axe sociétal.",
    "issues": {
     "retraite_62": 2,
     "smic_hausse": 2,
@@ -523,43 +583,58 @@
      "text": "Abroger la réforme à 64 ans (retour à 62 ans), puis rétablir la retraite à 60 ans à taux plein après 40 annuités au cours du mandat.",
      "theme": "Retraites",
      "issue": "retraite_62",
-     "source": "https://melenchon2027.fr/programme/livre/"
+     "source": "https://melenchon2027.fr/programme/livre/",
+     "eco": -2,
+     "why": "Revenir à 62 puis 60 ans à taux plein est l'une des mesures les plus redistributives du débat : marqueur social fort.",
+     "flagship": true
     },
     {
      "text": "Porter immédiatement le SMIC à 1 700 € net ; « garantie d'autonomie » au niveau du seuil de pauvreté (1 337 €) ; hausse de 10 % du point d'indice et des APL.",
      "theme": "Travail",
      "issue": "smic_hausse",
-     "source": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841"
+     "source": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+     "eco": -2,
+     "why": "SMIC porté immédiatement à 1 700 € net, garantie d'autonomie et hausse du point d'indice : forte intervention publique sur les revenus.",
+     "flagship": true
     },
     {
      "text": "Rétablir l'ISF avec volet climatique, impôt sur le revenu à 14 tranches, suppression de la flat tax, taxe Zucman de 2 % sur les patrimoines supérieurs à 100 M€, héritage plafonné à 12 M€.",
      "theme": "Fiscalité",
      "issue": "taxe_zucman",
-     "source": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841"
+     "source": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+     "eco": -2,
+     "why": "ISF, impôt sur le revenu à 14 tranches, taxe Zucman et plafonnement des héritages : fiscalité très redistributive."
     },
     {
      "text": "Rétablir effectivement les 35 heures (majoration des heures supplémentaires) et passer aux 32 heures dans les métiers pénibles ou de nuit.",
      "theme": "Travail",
      "issue": "32h",
-     "source": "https://melenchon2027.fr/programme/livre/"
+     "source": "https://melenchon2027.fr/programme/livre/",
+     "eco": -1,
+     "why": "Renforcer les 35 heures et passer aux 32 heures dans les métiers pénibles ou de nuit relève d'une régulation accrue du temps de travail."
     },
     {
      "text": "-65 % d'émissions de gaz à effet de serre d'ici 2033 ; 100 % renouvelables au plus tard en 2060 ; sortie progressive du nucléaire et arrêt de l'EPR2.",
      "theme": "Environnement",
      "issue": "nucleaire",
-     "source": "https://melenchon2027.fr/programme/livre/"
+     "source": "https://melenchon2027.fr/programme/livre/",
+     "eco": -1,
+     "why": "Planifier la sortie du nucléaire et le 100 % renouvelables suppose un fort pilotage de l'État : approche de planification écologique."
     },
     {
      "text": "Convoquer une Constituante pour une VIe République (référendum article 11), RIC, proportionnelle, suppression du 49.3.",
      "theme": "Institutions",
      "issue": "ric",
-     "source": "https://melenchon2027.fr/programme/livre/"
+     "source": "https://melenchon2027.fr/programme/livre/",
+     "flagship": true
     },
     {
      "text": "Appliquer le programme même si les traités ne le permettent pas ; modifier le TFUE pour que la BCE puisse acheter directement la dette publique ; rester dans l'UE et l'euro.",
      "theme": "Europe",
      "issue": "sortie_ue_traites",
-     "source": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841"
+     "source": "https://lcp.fr/actualites/presidentielle-2027-ce-qui-change-dans-le-nouveau-programme-de-jean-luc-melenchon-444841",
+     "eco": -1,
+     "why": "Désobéir aux traités et permettre à la BCE de financer directement les États vise à lever les contraintes budgétaires : marqueur interventionniste."
     },
     {
      "text": "Sortie immédiate du commandement intégré de l'OTAN puis de l'organisation par étapes ; Ukraine : cessez-le-feu, retrait russe et garanties de sécurité, toute modification de frontière soumise au vote des populations.",
@@ -571,13 +646,19 @@
      "text": "Droit du sol intégral, carte de séjour de 10 ans comme titre de référence, régularisation des travailleurs, étudiants et parents d'enfants scolarisés, refus du pacte européen asile-migration.",
      "theme": "Immigration",
      "issue": "immigration_reduction",
-     "source": "https://melenchon2027.fr/programme/livre/"
+     "source": "https://melenchon2027.fr/programme/livre/",
+     "soc": -2,
+     "why": "Droit du sol intégral, titre de séjour de 10 ans et régularisations larges : l'une des lignes les plus ouvertes sur l'immigration.",
+     "flagship": true
     },
     {
      "text": "« 100 % Sécu » (remboursement intégral des soins prescrits) ; légalisation encadrée du cannabis sous monopole d'État.",
      "theme": "Santé",
      "issue": "legalisation_cannabis",
-     "source": "https://melenchon2027.fr/programme/livre/"
+     "source": "https://melenchon2027.fr/programme/livre/",
+     "eco": -1,
+     "soc": -2,
+     "why": "Le « 100 % Sécu » étend la protection sociale ; légaliser le cannabis est un marqueur progressiste en matière de libertés."
     }
    ],
    "statements": [
@@ -629,10 +710,29 @@
    "born": 1969,
    "role": "Maire de Cannes, président de l'Association des maires de France (réélu le 25/11/2026), fondateur de Nouvelle Énergie",
    "bio": "Maire de Cannes depuis 2014 et président de l'AMF depuis 2021, ancien membre de LR, il défend une ligne libérale et décentralisatrice inspirée en partie de Javier Milei.",
+   "summary": "Libéral-conservateur inspiré de Javier Milei : réduction drastique de l'État et de l'emploi public, baisse des impôts, flexibilisation du travail, fermeté migratoire et pénale.",
+   "keyFacts": [
+    {
+     "label": "Parti",
+     "value": "Nouvelle Énergie (fondateur, après avoir quitté LR)"
+    },
+    {
+     "label": "Mandat actuel",
+     "value": "Maire de Cannes depuis 2014"
+    },
+    {
+     "label": "Autre fonction",
+     "value": "Président de l'Association des maires de France depuis 2021"
+    },
+    {
+     "label": "Candidatures",
+     "value": "Première candidature présidentielle"
+    }
+   ],
    "eco": 8,
    "soc": 6,
-   "ecoWhy": "Programme de réduction massive de l'État (non-remplacement des fonctionnaires, suppression d'agences), baisse des impôts de production, contrat unique, chèque-éducation, référence revendiquée à Javier Milei.",
-   "socWhy": "Forte réduction de l'immigration (titres de séjour divisés par huit), peines plancher, majorité pénale à 16 ans ; refuse de gouverner avec les extrêmes.",
+   "ecoWhy": "Il propose une réduction très forte de l'État : non-remplacement des agents quittant la fonction publique (en commençant par les fonctions administratives), suppression de la moitié des agences et opérateurs, gouvernement de 12 ministres, pour environ 200 Md€ d'économies. S'y ajoutent la division par deux des impôts de production, un contrat de travail unique, une durée du travail fixée par accord d'entreprise, le chèque-éducation et une retraite de base à 65 ans complétée par la capitalisation. Seul un minimum vieillesse de 1 000 € par mois nuance cette ligne libérale revendiquée.",
+   "socWhy": "Il veut diviser par huit la délivrance de titres de séjour, revenir sur l'accord franco-algérien de 1968, mettre fin à l'automaticité du droit du sol et remplacer l'AME par une aide d'urgence. Sur la sécurité, il propose peines plancher, fin des réductions de peine automatiques et majorité pénale à 16 ans. Il reste en deçà des candidats les plus à droite sur les questions identitaires et refuse de gouverner avec les extrêmes.",
    "issues": {
     "retraite_62": -2,
     "smic_hausse": -1,
@@ -671,52 +771,75 @@
      "text": "Ne plus remplacer l'ensemble des agents quittant chaque année la fonction publique (chiffre de 500 000 départs/an cité), en commençant par les fonctions administratives ; environ 200 Md€ d'économies annoncées.",
      "theme": "Économie",
      "issue": "baisse_depenses",
-     "source": "https://acteurspublics.fr/articles/reforme-de-letat-david-lisnard-defend-un-etat-moins-bureaucratique-et-plus-decentralise/"
+     "source": "https://acteurspublics.fr/articles/reforme-de-letat-david-lisnard-defend-un-etat-moins-bureaucratique-et-plus-decentralise/",
+     "eco": 2,
+     "why": "Ne remplacer aucun agent partant et viser environ 200 Md€ d'économies traduit une réduction massive de l'État : marqueur très libéral.",
+     "flagship": true
     },
     {
      "text": "Diviser par deux les impôts de production (suppression de la C3S et de la CVAE) et utiliser les économies pour augmenter le salaire net.",
      "theme": "Fiscalité",
      "issue": "baisse_impots_entreprises",
-     "source": "https://www.unenouvelleenergie.fr/notre-programme/"
+     "source": "https://www.unenouvelleenergie.fr/notre-programme/",
+     "eco": 2,
+     "why": "Diviser par deux les impôts de production (suppression de la C3S et de la CVAE) allège fortement la fiscalité des entreprises : marqueur pro-marché."
     },
     {
      "text": "Contrat de travail unique remplaçant CDI et CDD ; durée du travail fixée par accord d'entreprise ; charges patronales négatives pour l'embauche d'allocataires du RSA de longue durée.",
      "theme": "Travail",
-     "issue": "nucleaire",
-     "source": "https://www.unenouvelleenergie.fr/notre-programme/"
+     "source": "https://www.unenouvelleenergie.fr/notre-programme/",
+     "eco": 2,
+     "why": "Contrat unique remplaçant CDI et CDD et temps de travail fixé par accord d'entreprise : forte flexibilisation du marché du travail.",
+     "flagship": true
     },
     {
      "text": "Pension de base par répartition dès 65 ans complétée par un minimum vieillesse de 1 000 €/mois et une part de capitalisation.",
      "theme": "Retraites",
-     "source": "https://www.unenouvelleenergie.fr/notre-programme/"
+     "issue": "retraite_62",
+     "source": "https://www.unenouvelleenergie.fr/notre-programme/",
+     "eco": 2,
+     "why": "Une pension de base à 65 ans complétée par la capitalisation éloigne du modèle par répartition : marqueur libéral, nuancé par un minimum vieillesse."
     },
     {
      "text": "Diviser par huit la délivrance de titres de séjour, revenir sur l'accord franco-algérien de 1968, fin de l'automaticité du droit du sol, remplacer l'AME par une aide d'urgence.",
      "theme": "Immigration",
      "issue": "immigration_reduction",
-     "source": "https://www.unenouvelleenergie.fr/notre-programme/"
+     "source": "https://www.unenouvelleenergie.fr/notre-programme/",
+     "soc": 2,
+     "why": "Diviser par huit les titres de séjour, remplacer l'AME et revenir sur le droit du sol : ligne très restrictive sur l'immigration.",
+     "flagship": true
     },
     {
      "text": "Supprimer les réductions de peine automatiques, rétablir les peines plancher, majorité pénale à 16 ans.",
      "theme": "Sécurité",
      "issue": "peines_plancher",
-     "source": "https://www.unenouvelleenergie.fr/notre-programme/"
+     "source": "https://www.unenouvelleenergie.fr/notre-programme/",
+     "soc": 2,
+     "why": "Peines plancher, fin des réductions de peine automatiques et majorité pénale à 16 ans : ligne pénale de fermeté."
     },
     {
      "text": "Gouvernement de 12 ministres ; suppression par ordonnances de la moitié des 1 200 agences et opérateurs (dont ARS) ; transfert aux collectivités des compétences non régaliennes.",
      "theme": "Institutions",
-     "source": "https://www.unenouvelleenergie.fr/notre-programme/"
+     "issue": "baisse_depenses",
+     "source": "https://www.unenouvelleenergie.fr/notre-programme/",
+     "eco": 2,
+     "why": "Supprimer par ordonnances la moitié des agences de l'État et réduire le gouvernement à 12 ministres traduit la conception d'un État resserré.",
+     "flagship": true
     },
     {
      "text": "Libre choix de l'école avec chèque-éducation, autonomie des chefs d'établissement, certificat de fin de primaire.",
      "theme": "Éducation",
-     "source": "https://www.unenouvelleenergie.fr/notre-programme/"
+     "source": "https://www.unenouvelleenergie.fr/notre-programme/",
+     "eco": 1,
+     "why": "Le chèque-éducation introduit une logique de libre choix et de concurrence entre écoles : approche libérale de l'éducation."
     },
     {
      "text": "Investir dans le nucléaire (prolongation des réacteurs jusqu'à 60 ans) et remplacer le principe de précaution par un principe de responsabilité.",
      "theme": "Énergie",
      "issue": "nucleaire",
-     "source": "https://www.unenouvelleenergie.fr/notre-programme/"
+     "source": "https://www.unenouvelleenergie.fr/notre-programme/",
+     "eco": 1,
+     "why": "Remplacer le principe de précaution par un principe de responsabilité vise à alléger les contraintes réglementaires : marqueur libéral."
     }
    ],
    "statements": [
@@ -777,10 +900,29 @@
    "born": 1979,
    "role": "Député européen, coprésident de Place publique",
    "bio": "Essayiste et ancien documentariste, cofondateur de Place publique (2018), il a conduit la liste PS-Place publique aux européennes de 2024 (13,83 %).",
+   "summary": "Social-démocrate pro-européen : hausse du SMIC et taxation des plus hauts patrimoines, investissement public dans l'écologie, intégration européenne renforcée et soutien militaire appuyé à l'Ukraine.",
+   "keyFacts": [
+    {
+     "label": "Parti",
+     "value": "Place publique (cofondateur en 2018), candidat commun avec le PS"
+    },
+    {
+     "label": "Mandat actuel",
+     "value": "Député européen"
+    },
+    {
+     "label": "Européennes 2024",
+     "value": "13,83 % (liste PS-Place publique)"
+    },
+    {
+     "label": "Primaire « Choisir 2027 »",
+     "value": "66,17 % dès le 1er tour (11/10/2026)"
+    }
+   ],
    "eco": -4,
    "soc": -5,
-   "ecoWhy": "Hausse du SMIC, taxation des gros héritages et des très grands patrimoines, investissement public massif, garantie d'emploi ; mais pas de retour à 60 ans et maintien d'une ligne pro-européenne et pro-entreprises européennes.",
-   "socWhy": "Abrogation de la loi immigration 2024, régularisations facilitées, convention citoyenne sur les drogues incluant la légalisation du cannabis ; mais accent sur la sécurité de proximité et le service civique obligatoire.",
+   "ecoWhy": "Il défend une redistribution affirmée : SMIC à 1 600 € net en deux ans, garantie d'emploi, taxe sur le 1 % des plus gros héritages, contribution exceptionnelle sur les patrimoines de plus de 100 M€ et 200 Md€ d'investissement public sur le quinquennat. Il se tient cependant à distance de la gauche radicale : pas de retour à la retraite à 60 ans, attachement aux règles européennes et politique industrielle conçue à l'échelle de l'UE (préférence européenne, emprunt commun).",
+   "socWhy": "Il propose d'abroger la loi immigration de 2024, de faciliter la régularisation des travailleurs sans papiers et une convention citoyenne sur les drogues pouvant inclure la légalisation du cannabis ; il soutient l'aide active à mourir et une intégration européenne plus poussée. Cette ligne progressiste est nuancée par un service civique obligatoire de 10 mois, l'interdiction des réseaux sociaux aux moins de 15 ans et des voies de migration légale liées aux accords de réadmission.",
    "issues": {
     "retraite_62": 1,
     "smic_hausse": 1,
@@ -819,51 +961,74 @@
      "text": "Porter le SMIC à 1 600 € net dans les deux ans suivant l'élection et créer une garantie d'emploi (extension des territoires zéro chômeur).",
      "theme": "Travail",
      "issue": "smic_hausse",
-     "source": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i"
+     "source": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+     "eco": -1,
+     "why": "SMIC à 1 600 € net en deux ans et garantie d'emploi : politique de redistribution, d'ampleur plus graduelle qu'une hausse immédiate.",
+     "flagship": true
     },
     {
      "text": "Augmenter le salaire net des travailleurs, financé par une taxe sur le 1 % des plus gros héritages (15 Md€ attendus) ; contribution exceptionnelle de 5 % sur les patrimoines supérieurs à 100 M€ pour l'investissement climatique (Cepic).",
      "theme": "Fiscalité",
-     "source": "https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann"
+     "issue": "taxe_zucman",
+     "source": "https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann",
+     "eco": -1,
+     "why": "Taxer les plus gros héritages et les patrimoines de plus de 100 M€ : fiscalité redistributive ciblée sur les plus aisés.",
+     "flagship": true
     },
     {
      "text": "Abroger la réforme Macron de 2023, sans retour à 60 ans ; « réforme juste » où ceux dont l'espérance de vie en bonne santé est plus longue partiraient plus tard.",
      "theme": "Retraites",
-     "source": "https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann"
+     "issue": "retraite_62",
+     "source": "https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann",
+     "eco": -1,
+     "why": "Abroger la réforme de 2023 sans revenir à 60 ans et moduler selon l'espérance de vie : position sociale mais modérée sur les retraites."
     },
     {
      "text": "Fonds européen de défense de 500 Md€ par emprunt commun, préférence européenne (« Buy European Act »), réforme des traités avec vote à la majorité qualifiée d'ici 2030.",
      "theme": "Europe",
-     "issue": "protectionnisme",
-     "source": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i"
+     "issue": "europe_federale",
+     "source": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+     "eco": -1,
+     "soc": -1,
+     "why": "Emprunt commun, préférence européenne et vote à la majorité qualifiée : approfondissement de l'intégration européenne, avec une dose de protection commerciale.",
+     "flagship": true
     },
     {
      "text": "Augmenter fortement l'aide militaire à l'Ukraine et aux alliés (Moldavie, Arménie) ; proposer d'étendre la dissuasion nucléaire française à d'autres pays européens.",
      "theme": "International",
-     "issue": "nucleaire",
-     "source": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i"
+     "issue": "aide_ukraine",
+     "source": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+     "flagship": true
     },
     {
      "text": "Convention citoyenne sur l'immigration, abrogation de la loi immigration de 2024, voies de migration légale liées aux accords de réadmission, régularisation facilitée des travailleurs sans papiers.",
      "theme": "Immigration",
      "issue": "immigration_reduction",
-     "source": "https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann"
+     "source": "https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann",
+     "soc": -1,
+     "why": "Abroger la loi immigration de 2024 et faciliter les régularisations de travailleurs : ligne d'ouverture, assortie d'accords de réadmission."
     },
     {
      "text": "Plan de sauvetage de l'école publique sur 5 ans : hausse des salaires des enseignants, baisse des effectifs en primaire, rénovation du bâti ; service civique obligatoire de 10 mois.",
      "theme": "Éducation",
-     "source": "https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann"
+     "issue": "service_public_renfort",
+     "source": "https://www.publicsenat.fr/actualites/politique/fiscalite-ecole-immigration-ce-que-propose-raphael-glucksmann",
+     "eco": -1,
+     "soc": 1,
+     "why": "Investir massivement dans l'école publique relève de l'État social ; le service civique obligatoire ajoute une dimension d'engagement imposé."
     },
     {
      "text": "Inscrire l'écologie à l'article 1er de la Constitution, 200 Md€ d'investissement public sur le quinquennat, maintien du nucléaire avec construction des nouvelles unités.",
      "theme": "Environnement",
      "issue": "nucleaire",
-     "source": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i"
+     "source": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i",
+     "eco": -1,
+     "why": "Un investissement public de 200 Md€ pour la transition écologique traduit une approche volontariste de l'État dans l'économie."
     },
     {
      "text": "Proportionnelle immédiate, droit d'initiative citoyenne pour des référendums locaux et nationaux, suppression de l'article 16.",
      "theme": "Institutions",
-     "issue": "ric",
+     "issue": "proportionnelle",
      "source": "https://place-publique.eu/pages/6mRSwq5tuSrSi68Cw1IADX/l-acte-i"
     },
     {
@@ -931,10 +1096,29 @@
    "born": 1970,
    "role": "Maire du Havre (réélu en mars 2026), président d'Horizons",
    "bio": "Ancien membre de LR, Premier ministre d'Emmanuel Macron de 2017 à 2020, il a fondé Horizons en 2021.",
+   "summary": "Centre droit libéral : retraite à 65 ans, baisse des impôts de production et assouplissement du temps de travail, réduction de l'immigration et renforcement pénal, ligne pro-européenne.",
+   "keyFacts": [
+    {
+     "label": "Parti",
+     "value": "Horizons (fondateur, 2021)"
+    },
+    {
+     "label": "Mandat actuel",
+     "value": "Maire du Havre"
+    },
+    {
+     "label": "Ancienne fonction",
+     "value": "Premier ministre d'Emmanuel Macron (2017-2020)"
+    },
+    {
+     "label": "Candidatures",
+     "value": "Première candidature présidentielle"
+    }
+   ],
    "eco": 5,
    "soc": 4,
-   "ecoWhy": "Retraite à 65 ans et 45 annuités, capitalisation, baisse des impôts de production, assouplissement du temps de travail, stabilisation des dépenses de santé ; mais compensation par suppression d'aides et pas de programme de démantèlement de l'État.",
-   "socWhy": "Immigration divisée par deux, suspension du regroupement familial, peines minimales et reconnaissance faciale ciblée ; positionnement plus modéré sur les sujets de mœurs.",
+   "ecoWhy": "Il porte des réformes libérales structurantes : retraite à 65 ans avec 45 annuités et capitalisation généralisée, 50 Md€ de baisse des impôts de production, liberté pour les entreprises de dépasser les 35 heures. Il reste moins radical que les candidats les plus libéraux : la baisse d'impôts est compensée par la suppression d'aides publiques plutôt que par un démantèlement de l'État, et il prévoit une hausse de 20 % du salaire des enseignants ainsi qu'une protection européenne face à la concurrence chinoise.",
+   "socWhy": "Il veut diviser l'immigration par deux, suspendre le regroupement familial pendant le quinquennat et dénoncer l'accord franco-algérien de 1968. Il propose des peines minimales pour les infractions les plus graves, la reconnaissance faciale ciblée contre le narcotrafic et la suppression du juge d'application des peines. Il se montre plus modéré sur les sujets de mœurs (plutôt favorable à l'aide à mourir) et nettement pro-européen, ce qui le situe en deçà de la droite conservatrice.",
    "issues": {
     "retraite_62": -2,
     "smic_hausse": -1,
@@ -971,35 +1155,53 @@
     {
      "text": "Porter l'âge de départ à 65 ans et la durée de cotisation à 45 ans en moins de dix ans ; généraliser la capitalisation collective avec un versement de 500 € de l'État au premier emploi.",
      "theme": "Retraites",
-     "source": "https://www.edouardphilippe.fr/"
+     "issue": "retraite_62",
+     "source": "https://www.edouardphilippe.fr/",
+     "eco": 2,
+     "why": "Retraite à 65 ans, 45 annuités et capitalisation généralisée : l'une des positions les plus libérales du débat sur les retraites.",
+     "flagship": true
     },
     {
      "text": "Pacte fiscal avec les entreprises : 50 Md€ de baisse des impôts de production contre 50 Md€ de suppression d'aides publiques jugées improductives.",
      "theme": "Fiscalité",
-     "issue": "nucleaire",
-     "source": "https://www.edouardphilippe.fr/"
+     "issue": "baisse_impots_entreprises",
+     "source": "https://www.edouardphilippe.fr/",
+     "eco": 2,
+     "why": "Baisser de 50 Md€ les impôts de production en supprimant autant d'aides publiques : moins d'impôts et moins d'intervention, logique libérale.",
+     "flagship": true
     },
     {
      "text": "Liberté pour les entreprises de fixer le temps de travail au-delà des 35 heures, sans cotisations patronales au-delà de la 37e heure.",
      "theme": "Travail",
-     "issue": "nucleaire",
-     "source": "https://www.edouardphilippe.fr/"
+     "issue": "32h",
+     "source": "https://www.edouardphilippe.fr/",
+     "eco": 1,
+     "why": "Laisser les entreprises fixer la durée du travail au-delà de 35 heures assouplit le cadre légal du travail : marqueur libéral."
     },
     {
      "text": "Diviser l'immigration par deux, dénoncer l'accord franco-algérien de 1968, suspendre le regroupement familial pendant le quinquennat, quotas d'immigration économique.",
      "theme": "Immigration",
      "issue": "immigration_reduction",
-     "source": "https://www.edouardphilippe.fr/"
+     "source": "https://www.edouardphilippe.fr/",
+     "soc": 2,
+     "why": "Diviser l'immigration par deux et suspendre le regroupement familial pendant cinq ans : restriction migratoire de grande ampleur.",
+     "flagship": true
     },
     {
      "text": "Peines minimales pour les infractions les plus graves (notamment agressions d'agents publics et d'enseignants) ; régime d'« urgence narco » avec reconnaissance faciale ciblée.",
      "theme": "Sécurité",
-     "source": "https://www.edouardphilippe.fr/"
+     "issue": "peines_plancher",
+     "source": "https://www.edouardphilippe.fr/",
+     "soc": 1,
+     "why": "Peines minimales pour les infractions les plus graves et reconnaissance faciale ciblée : renforcement de l'arsenal répressif sur un périmètre délimité.",
+     "flagship": true
     },
     {
      "text": "Supprimer le juge d'application des peines, permettre au garde des Sceaux de donner des instructions individuelles au parquet.",
      "theme": "Justice",
-     "source": "https://www.edouardphilippe.fr/"
+     "source": "https://www.edouardphilippe.fr/",
+     "soc": 1,
+     "why": "Supprimer le juge d'application des peines et autoriser des instructions individuelles au parquet renforce l'exécutif dans la chaîne pénale."
     },
     {
      "text": "Relancer le nucléaire avec 8 EPR supplémentaires en plus des 6 prévus, développer les renouvelables et l'électrification.",
@@ -1011,12 +1213,17 @@
      "text": "Hausse moyenne de 20 % du salaire des enseignants sur le quinquennat ; autorité des chefs d'établissement (méthodes, uniformes, recrutement) ; interdiction du portable à l'école et au collège.",
      "theme": "Éducation",
      "issue": "uniforme_ecole",
-     "source": "https://www.edouardphilippe.fr/"
+     "source": "https://www.edouardphilippe.fr/",
+     "soc": 1,
+     "why": "Autorité des chefs d'établissement (uniformes, méthodes) et interdiction du portable : logique d'ordre scolaire, avec une revalorisation des enseignants."
     },
     {
      "text": "Union des marchés de capitaux, achèvement du marché unique, « Buy European Tech Act » et protection face à la concurrence chinoise.",
      "theme": "Europe",
-     "source": "https://www.edouardphilippe.fr/"
+     "issue": "europe_federale",
+     "source": "https://www.edouardphilippe.fr/",
+     "eco": 1,
+     "why": "Achever le marché unique et unifier les marchés de capitaux : intégration européenne d'inspiration libérale, avec une protection ciblée face à la Chine."
     },
     {
      "text": "Porter les réservistes de 45 000 à 250 000 et le service militaire volontaire de 3 000 à 50 000 places par an.",
@@ -1075,10 +1282,29 @@
    "born": 1989,
    "role": "Secrétaire général de Renaissance, député des Hauts-de-Seine",
    "bio": "Ancien ministre de l'Éducation nationale (2023-2024), il a été le plus jeune Premier ministre de la Ve République (janvier-septembre 2024) avant de prendre la tête de Renaissance.",
+   "summary": "Centriste réformateur : pas de hausse d'impôts et réduction des dépenses, immigration choisie et durcissement pénal ciblé, fédéralisme européen et positions libérales sur les questions de société.",
+   "keyFacts": [
+    {
+     "label": "Parti",
+     "value": "Renaissance (secrétaire général)"
+    },
+    {
+     "label": "Mandat actuel",
+     "value": "Député des Hauts-de-Seine"
+    },
+    {
+     "label": "Ancienne fonction",
+     "value": "Premier ministre (janvier-septembre 2024)"
+    },
+    {
+     "label": "Candidatures",
+     "value": "Première candidature présidentielle"
+    }
+   ],
    "eco": 4,
    "soc": 2,
-   "ecoWhy": "Pas de hausse d'impôts, 150 Md€ d'économies, 100 000 postes publics en moins, capitalisation et baisse des impôts de production ; tempéré par un volontarisme industriel et énergétique (prix de l'électricité, droits de douane ciblés).",
-   "socWhy": "Durcissement pénal (perpétuité, mineurs récidivistes) et immigration choisie par quotas, mais positions libérales sur les sujets de société (vote favorable à l'aide à mourir en 2025).",
+   "ecoWhy": "Il s'engage à ne pas augmenter les impôts, à réaliser 150 Md€ d'économies, à supprimer 100 000 postes publics et à poursuivre la baisse des impôts de production ; il ajoute un pilier de capitalisation aux retraites. Ce cap libéral est tempéré par un volontarisme industriel : plan nucléaire « Messmer II » avec un objectif de prix de l'électricité, droits de douane ciblés sur les produits chinois et contrôle des investissements étrangers.",
+   "socWhy": "Il propose un durcissement pénal ciblé (perpétuité pour les violeurs en série, comparution immédiate des mineurs récidivistes, expulsion des squatteurs sous 48 h), une immigration choisie par quotas et un regroupement familial plus strict. Mais il est libéral sur les questions de société (vote favorable à l'aide à mourir en 2025) et très fédéraliste en Europe (« États-Unis d'Europe »), ce qui le maintient près du centre.",
    "issues": {
     "retraite_62": -2,
     "smic_hausse": -1,
@@ -1116,39 +1342,58 @@
      "text": "Aucune hausse d'impôts durant le quinquennat, 150 Md€ d'économies et poursuite de la baisse des impôts de production.",
      "theme": "Fiscalité",
      "issue": "baisse_impots_entreprises",
-     "source": "https://attalpresident.fr/programme"
+     "source": "https://attalpresident.fr/programme",
+     "eco": 2,
+     "why": "Aucune hausse d'impôts, 150 Md€ d'économies et baisse des impôts de production : redressement par la baisse des dépenses, marqueur libéral.",
+     "flagship": true
     },
     {
      "text": "Supprimer 100 000 postes publics (départs volontaires, non-remplacement partiel) ; réduire à 350 députés et 200 sénateurs ; supprimer un échelon local ; journée annuelle de référendums.",
      "theme": "Institutions",
-     "source": "https://attalpresident.fr/programme"
+     "issue": "baisse_depenses",
+     "source": "https://attalpresident.fr/programme",
+     "eco": 1,
+     "why": "Supprimer 100 000 postes publics et un échelon local traduit une volonté d'alléger l'État, à un rythme plus modéré qu'un non-remplacement massif."
     },
     {
      "text": "Ajouter un pilier de capitalisation au système de retraites.",
      "theme": "Retraites",
-     "issue": "retraite_62",
-     "source": "https://attalpresident.fr/programme"
+     "source": "https://attalpresident.fr/programme",
+     "eco": 1,
+     "why": "Ajouter un pilier de capitalisation introduit une part de logique de marché dans le système par répartition."
     },
     {
      "text": "Immigration choisie à points (modèle canadien), quotas biennaux par métier et nationalité, durcissement du regroupement familial, « préférence travail » dans la Constitution.",
      "theme": "Immigration",
      "issue": "immigration_reduction",
-     "source": "https://attalpresident.fr/programme"
+     "source": "https://attalpresident.fr/programme",
+     "soc": 1,
+     "why": "Immigration choisie à points, quotas par métier et regroupement familial durci : régulation plus stricte, sans objectif de forte baisse globale.",
+     "flagship": true
     },
     {
      "text": "Perpétuité pour les violeurs en série ; comparution immédiate des mineurs récidivistes ; délit d'occupation illicite avec expulsion sous 48h.",
      "theme": "Sécurité",
-     "source": "https://attalpresident.fr/programme"
+     "source": "https://attalpresident.fr/programme",
+     "soc": 1,
+     "why": "Perpétuité pour les violeurs en série, comparution immédiate des mineurs récidivistes, expulsion des squatteurs sous 48 h : durcissement pénal ciblé.",
+     "flagship": true
     },
     {
      "text": "Référendum simultané à l'échelle européenne pour créer des « États-Unis d'Europe » ; bouclier européen anti-missiles et anti-drones.",
      "theme": "Europe",
-     "source": "https://attalpresident.fr/programme"
+     "issue": "europe_federale",
+     "source": "https://attalpresident.fr/programme",
+     "soc": -1,
+     "why": "Proposer des « États-Unis d'Europe » par référendum européen est l'une des positions les plus fédéralistes du débat.",
+     "flagship": true
     },
     {
      "text": "Moins de 20 élèves par classe, certificat de fin de CM2, groupes de niveau au collège, référendum sur l'interdiction des réseaux sociaux avant 15 ans.",
      "theme": "Éducation",
-     "source": "https://attalpresident.fr/programme"
+     "source": "https://attalpresident.fr/programme",
+     "soc": 1,
+     "why": "Groupes de niveau et certificat de fin de CM2 renvoient à une école plus exigeante et sélective, plutôt du côté de l'autorité."
     },
     {
      "text": "Plan « Messmer II » : sécuriser 14 EPR (un réacteur par an), électricité autour de 75 €/MWh, neutralité carbone en 2050.",
@@ -1160,7 +1405,9 @@
      "text": "Droits de douane ciblés sur les produits chinois vendus à perte et contrôle des investissements chinois dans les infrastructures sensibles.",
      "theme": "Économie",
      "issue": "protectionnisme",
-     "source": "https://attalpresident.fr/programme"
+     "source": "https://attalpresident.fr/programme",
+     "eco": -1,
+     "why": "Droits de douane ciblés et contrôle des investissements chinois : une dose de protection commerciale qui tempère un programme par ailleurs libéral."
     }
    ],
    "statements": [
@@ -1220,10 +1467,29 @@
    "born": 1960,
    "role": "Président des Républicains, sénateur de la Vendée (réélu en septembre 2026)",
    "bio": "Longtemps président du groupe LR au Sénat, il a été ministre de l'Intérieur de septembre 2024 à octobre 2025 et préside LR depuis 2025.",
+   "summary": "Droite conservatrice : priorité à la réduction de l'immigration, à l'ordre et à une laïcité plus stricte, avec une politique économique libérale centrée sur le travail et la baisse des prélèvements.",
+   "keyFacts": [
+    {
+     "label": "Parti",
+     "value": "Les Républicains (président depuis 2025)"
+    },
+    {
+     "label": "Mandat actuel",
+     "value": "Sénateur de la Vendée"
+    },
+    {
+     "label": "Ancienne fonction",
+     "value": "Ministre de l'Intérieur (2024-2025)"
+    },
+    {
+     "label": "Désignation",
+     "value": "73,8 % des adhérents LR (avril 2026)"
+    }
+   ],
    "eco": 5,
    "soc": 8,
-   "ecoWhy": "Baisse des cotisations, plafonnement des aides sociales, conditionnalité des allocations au travail, réduction de l'État ; libéral sur le travail mais moins radical que Lisnard sur la fonction publique.",
-   "socWhy": "Fin du droit du sol, référendums sur tous sujets, primauté nationale sur le droit européen, laïcité étendue aux usagers ; opposant déclaré à l'aide active à mourir.",
+   "ecoWhy": "Il veut baisser les cotisations de 30 Md€ par an, plafonner le cumul des aides sociales à 70 % du SMIC, conditionner l'allocation familiale unique à cinq ans de travail et réduire le poids de l'État. Il favorise aussi le libre choix scolaire (fin de la carte scolaire, écoles publiques autonomes). Sa ligne est libérale sur le travail mais moins radicale que d'autres à droite sur la fonction publique, et il soutient un programme nucléaire public et des clauses de réciprocité commerciale.",
+   "socWhy": "L'immigration et l'autorité dominent son projet : fin du droit du sol, suppression de l'AME, rétention jusqu'à 24 mois, délai de 5 ans pour les prestations non contributives. Il veut ouvrir le référendum à l'immigration, permettre au peuple d'avoir le « dernier mot » face au Conseil constitutionnel, écarter certaines règles européennes et étendre la neutralité religieuse aux usagers du service public. Il est aussi opposant déclaré à l'aide active à mourir.",
    "issues": {
     "retraite_62": -2,
     "smic_hausse": -1,
@@ -1262,50 +1528,73 @@
      "text": "Fin du droit du sol, naturalisation par décret après 10 ans de résidence, délai de 5 ans pour les prestations non contributives, suppression de l'AME, rétention jusqu'à 24 mois.",
      "theme": "Immigration",
      "issue": "immigration_reduction",
-     "source": "https://www.avecretailleau.fr/projet"
+     "source": "https://www.avecretailleau.fr/projet",
+     "soc": 2,
+     "why": "Fin du droit du sol, suppression de l'AME, rétention jusqu'à 24 mois : ligne très restrictive sur l'immigration.",
+     "flagship": true
     },
     {
      "text": "Ouvrir le référendum législatif à tous les sujets (y compris l'immigration) ; « dernier mot démocratique » permettant de soumettre au peuple une décision du Conseil constitutionnel ; clause de sauvegarde nationale face aux traités.",
      "theme": "Institutions",
      "issue": "referendum_immigration",
-     "source": "https://www.avecretailleau.fr/projet"
+     "source": "https://www.avecretailleau.fr/projet",
+     "soc": 1,
+     "why": "Soumettre l'immigration au référendum et donner au peuple le dernier mot face au Conseil constitutionnel : volonté de reprendre la main face aux juges.",
+     "flagship": true
     },
     {
      "text": "Baisser les cotisations de 30 Md€ par an, dont la moitié reversée aux salariés (environ 500 € net/an au salaire médian).",
      "theme": "Fiscalité",
-     "source": "https://www.avecretailleau.fr/projet"
+     "issue": "baisse_impots_entreprises",
+     "source": "https://www.avecretailleau.fr/projet",
+     "eco": 1,
+     "why": "Baisser les cotisations de 30 Md€ par an pour augmenter le salaire net : allègement des prélèvements sur le travail, marqueur libéral."
     },
     {
      "text": "Compte social unique plafonné à 70 % du SMIC net par adulte (hors handicap, dépendance, vieillesse) ; allocation familiale unique de 240 €/mois par enfant conditionnée à 5 ans de travail.",
      "theme": "Économie",
-     "issue": "smic_hausse",
-     "source": "https://www.avecretailleau.fr/projet"
+     "source": "https://www.avecretailleau.fr/projet",
+     "eco": 2,
+     "why": "Plafonner les aides sociales à 70 % du SMIC et conditionner les allocations familiales au travail : logique d'incitation au travail, marqueur libéral.",
+     "flagship": true
     },
     {
      "text": "Inscrire un droit constitutionnel à la sécurité.",
      "theme": "Sécurité",
-     "source": "https://www.avecretailleau.fr/projet"
+     "source": "https://www.avecretailleau.fr/projet",
+     "soc": 1,
+     "why": "Inscrire un droit constitutionnel à la sécurité place l'ordre public au premier rang des missions de l'État."
     },
     {
      "text": "Définir la laïcité dans la Constitution en étendant la neutralité aux usagers du service public.",
      "theme": "Société",
-     "source": "https://www.avecretailleau.fr/projet"
+     "source": "https://www.avecretailleau.fr/projet",
+     "soc": 2,
+     "why": "Étendre la neutralité religieuse aux usagers du service public durcirait nettement la laïcité : marqueur d'une conception plus stricte.",
+     "flagship": true
     },
     {
      "text": "Écarter les règles issues de la CJUE contraires à la Constitution ou excédant les compétences de l'UE ; clauses de réciprocité dans les accords commerciaux.",
      "theme": "Europe",
-     "source": "https://www.avecretailleau.fr/projet"
+     "issue": "sortie_ue_traites",
+     "source": "https://www.avecretailleau.fr/projet",
+     "soc": 1,
+     "why": "Écarter les règles de la Cour de justice de l'UE jugées contraires à la Constitution relève d'une ligne souverainiste, sans sortie de l'UE."
     },
     {
      "text": "Achever 6 EPR2 (premier en 2038), commander éventuellement 8 de plus ; retirer le principe de précaution de la Charte de l'environnement par référendum.",
      "theme": "Énergie",
      "issue": "nucleaire",
-     "source": "https://www.avecretailleau.fr/projet"
+     "source": "https://www.avecretailleau.fr/projet",
+     "eco": 1,
+     "why": "Retirer le principe de précaution de la Charte de l'environnement vise à alléger les contraintes réglementaires : marqueur libéral."
     },
     {
      "text": "Supprimer la carte scolaire, créer 1 000 écoles publiques autonomes d'ici 2032, aligner le salaire des enseignants débutants sur la moyenne européenne.",
      "theme": "Éducation",
-     "source": "https://www.avecretailleau.fr/projet"
+     "source": "https://www.avecretailleau.fr/projet",
+     "eco": 1,
+     "why": "Supprimer la carte scolaire et créer des écoles publiques autonomes introduit davantage de libre choix entre établissements."
     }
    ],
    "statements": [
@@ -1365,10 +1654,29 @@
    "born": 1958,
    "role": "Président de Reconquête",
    "bio": "Journaliste et essayiste, fondateur de Reconquête en 2021, il a obtenu 7,07 % au premier tour de 2022.",
+   "summary": "Droite nationale conservatrice : réduction drastique de l'immigration (« remigration »), primauté du droit national sur le droit européen, défense des valeurs traditionnelles, libéralisme intérieur tempéré par le protectionnisme.",
+   "keyFacts": [
+    {
+     "label": "Parti",
+     "value": "Reconquête (fondateur, 2021)"
+    },
+    {
+     "label": "Score en 2022",
+     "value": "7,07 % au 1er tour"
+    },
+    {
+     "label": "Profession",
+     "value": "Journaliste et essayiste"
+    },
+    {
+     "label": "Candidatures",
+     "value": "2e candidature (après 2022)"
+    }
+   ],
    "eco": 5,
    "soc": 10,
-   "ecoWhy": "Baisse des normes et des dépenses, jours de carence, hostilité à la fiscalité redistributive ; tempéré par un protectionnisme commercial (droits de douane, moratoire sur le libre-échange).",
-   "socWhy": "Objectif de « remigration » (réduction de deux millions d'immigrés), sortie de la CEDH, combat contre le « wokisme », opposition à la GPA.",
+   "ecoWhy": "Il défend une ligne libérale sur le plan intérieur : baisse des normes (« une créée pour deux supprimées »), réduction des dépenses (jours de carence pour les fonctionnaires), hostilité à la fiscalité redistributive (ISF, taxe Zucman) et suppression de l'interdiction des voitures thermiques neuves en 2035. Elle est tempérée par un protectionnisme commercial assumé : droits de douane de 50 % sur les voitures électriques chinoises, moratoire sur les accords de libre-échange et plan de 500 Md€ pour le nucléaire.",
+   "socWhy": "C'est la position la plus à droite sur l'axe sociétal : objectif de réduire de deux millions le nombre d'immigrés (« remigration »), expulsion des étrangers au chômage depuis plus de six mois, référendum sur la politique migratoire et sortie de la CEDH. Il y ajoute la lutte contre le « wokisme » (fin des subventions à certaines associations), l'abolition de la GPA dans l'UE, des mesures natalistes et l'opposition à l'aide active à mourir comme à la légalisation du cannabis.",
    "issues": {
     "retraite_62": -1,
     "smic_hausse": -1,
@@ -1411,18 +1719,27 @@
      "text": "Réduire de deux millions le nombre d'immigrés au cours du quinquennat (« immigration négative »), notamment en expulsant les étrangers au chômage depuis plus de six mois.",
      "theme": "Immigration",
      "issue": "immigration_reduction",
-     "source": "https://fr.euronews.com/2026/11/10/eric-zemmour-annonce-sa-candidature-a-la-presidentielle"
+     "source": "https://fr.euronews.com/2026/11/10/eric-zemmour-annonce-sa-candidature-a-la-presidentielle",
+     "soc": 2,
+     "why": "Réduire de deux millions le nombre d'immigrés et expulser les étrangers au chômage : objectif migratoire le plus restrictif du débat.",
+     "flagship": true
     },
     {
      "text": "Référendum sur « la politique migratoire globalement ».",
      "theme": "Institutions",
-     "source": "https://www.lnc.nc/article/presidentielle-eric-zemmour-confirme-qu-il-sera-candidat-et-durcit-encore-son-discours-sur-l-immigration"
+     "issue": "referendum_immigration",
+     "source": "https://www.lnc.nc/article/presidentielle-eric-zemmour-confirme-qu-il-sera-candidat-et-durcit-encore-son-discours-sur-l-immigration",
+     "soc": 1,
+     "why": "Soumettre la politique migratoire dans son ensemble à référendum vise à s'affranchir des contraintes juridiques sur ce sujet."
     },
     {
      "text": "Quitter la CEDH ; modifier l'article 55 de la Constitution pour garantir la primauté du droit national ; refuser tout nouvel élargissement et toute armée européenne.",
      "theme": "Europe",
      "issue": "sortie_ue_traites",
-     "source": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf"
+     "source": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf",
+     "soc": 2,
+     "why": "Quitter la CEDH et affirmer la primauté du droit national sur les traités : rupture souverainiste avec les engagements européens.",
+     "flagship": true
     },
     {
      "text": "Plan de relance du nucléaire de 500 Md€, arrêt du financement de l'éolien.",
@@ -1434,24 +1751,34 @@
      "text": "Supprimer l'interdiction de vente des véhicules thermiques en 2035.",
      "theme": "Environnement",
      "issue": "voiture_thermique_2035",
-     "source": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf"
+     "source": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf",
+     "eco": 1,
+     "why": "Supprimer l'interdiction des voitures thermiques neuves en 2035 traduit un refus de la contrainte réglementaire en matière climatique."
     },
     {
      "text": "Droits de douane de 50 % sur les véhicules électriques chinois, moratoire sur les accords de libre-échange, « une norme créée pour deux supprimées ».",
      "theme": "Économie",
      "issue": "protectionnisme",
-     "source": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf"
+     "source": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf",
+     "eco": -1,
+     "why": "Droits de douane de 50 % et moratoire sur le libre-échange : protectionnisme assumé, qui tire le programme vers l'interventionnisme.",
+     "flagship": true
     },
     {
      "text": "Limiter l'AME à l'urgence ; rétablir trois jours de carence pour les fonctionnaires.",
      "theme": "Santé",
-     "issue": "service_public_renfort",
-     "source": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf"
+     "source": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf",
+     "eco": 1,
+     "soc": 1,
+     "why": "Rétablir trois jours de carence pour les fonctionnaires vise la dépense publique ; limiter l'AME à l'urgence restreint l'accès des étrangers aux soins."
     },
     {
      "text": "Supprimer les financements publics aux associations jugées « wokistes » ; obtenir l'abolition de la GPA dans l'UE ; mesures natalistes.",
      "theme": "Société",
-     "source": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf"
+     "source": "https://assets.ericzemmour.fr/document/Programme%20Reconqu%C3%AAte%20Europ%C3%A9ennes%202024.pdf",
+     "soc": 2,
+     "why": "Couper les financements d'associations jugées « wokistes », abolir la GPA et encourager la natalité : défense revendiquée de valeurs traditionnelles.",
+     "flagship": true
     }
    ],
    "statements": [
@@ -1496,10 +1823,29 @@
    "born": 1989,
    "role": "Judoka (sans mandat politique)",
    "bio": "Né aux Abymes (Guadeloupe), multiple champion du monde et champion olympique (trois titres individuels et deux par équipes), il entre en politique sans expérience élective.",
+   "summary": "Candidat issu de la société civile, « ni de droite ni de gauche » : maîtrise de la dette, allègement des charges, assouplissement des 35 heures et accent sur l'autorité ; programme non publié.",
+   "keyFacts": [
+    {
+     "label": "Mouvement",
+     "value": "La France qu'on veut"
+    },
+    {
+     "label": "Expérience politique",
+     "value": "Aucun mandat électif"
+    },
+    {
+     "label": "Palmarès",
+     "value": "5 titres olympiques (3 individuels, 2 par équipes)"
+    },
+    {
+     "label": "Parrainages",
+     "value": "Doit encore réunir les 500 signatures requises"
+    }
+   ],
    "eco": 2,
    "soc": 1,
-   "ecoWhy": "Discours centré sur la maîtrise de la dette, l'allègement des charges et l'assouplissement des 35 heures, tout en défendant la répartition ; positionnement centriste, peu précis faute de programme publié.",
-   "socWhy": "Insiste sur l'autorité de l'État et la sanction des violences, mais aussi sur l'antiracisme, l'égalité et le « vivre-ensemble » ; rejette RN et LFI. Estimation très incertaine.",
+   "ecoWhy": "Ses prises de position vont dans un sens modérément libéral : réduire la dette en « dépensant moins », alléger les cotisations et la fiscalité des entreprises, assouplir les 35 heures sans les supprimer. Il défend en même temps le maintien de la retraite par répartition et l'égalité des Outre-mer face à la vie chère. Faute de programme publié, ce placement au centre droit reste très incertain.",
+   "socWhy": "Il insiste sur la restauration de l'autorité de l'État et la sanction des blocages violents d'établissements scolaires. Il met aussi en avant l'antiracisme, l'égalité et le « vivre-ensemble », et rejette le RN comme LFI. Ses positions sur l'immigration, la justice ou les sujets de mœurs ne sont pas connues : estimation très incertaine, proche du centre.",
    "issues": {
     "retraite_62": -1,
     "baisse_depenses": 1,
@@ -1517,17 +1863,28 @@
     {
      "text": "Réduire la dette sans fatalisme : « savoir dépenser moins et réinjecter mieux ».",
      "theme": "Économie",
-     "source": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935"
+     "issue": "baisse_depenses",
+     "source": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935",
+     "eco": 1,
+     "why": "Réduire la dette en « dépensant moins » traduit une priorité de maîtrise budgétaire, sans objectif chiffré à ce stade.",
+     "flagship": true
     },
     {
      "text": "Réduire l'écart entre salaire brut et net en allégeant les cotisations.",
      "theme": "Travail",
-     "source": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935"
+     "issue": "baisse_impots_entreprises",
+     "source": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935",
+     "eco": 1,
+     "why": "Réduire l'écart entre salaire brut et net en allégeant les cotisations : baisse des prélèvements sur le travail, marqueur plutôt libéral."
     },
     {
      "text": "« Sortir du carcan figé des 35 heures, mais sans le remettre en question » pour permettre de gagner plus en travaillant plus.",
      "theme": "Travail",
-     "source": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935"
+     "issue": "32h",
+     "source": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935",
+     "eco": 1,
+     "why": "Assouplir les 35 heures pour permettre de travailler plus, sans les remettre en cause : libéralisation modérée du temps de travail.",
+     "flagship": true
     },
     {
      "text": "Réforme jugée « incontournable » : maintien de la répartition avec possiblement une part de capitalisation.",
@@ -1537,13 +1894,18 @@
     {
      "text": "Alléger la fiscalité et les charges pesant sur les entreprises.",
      "theme": "Fiscalité",
-     "issue": "nucleaire",
-     "source": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935"
+     "issue": "baisse_impots_entreprises",
+     "source": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935",
+     "eco": 1,
+     "why": "Alléger la fiscalité et les charges des entreprises est un marqueur pro-entreprises, encore sans montant ni modalités précises."
     },
     {
      "text": "Restaurer l'autorité de l'État ; identifier et sanctionner les responsables de blocages violents d'établissements scolaires.",
      "theme": "Sécurité",
-     "source": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935"
+     "source": "https://lcp.fr/actualites/retraites-salaires-securite-que-propose-teddy-riner-pour-la-presidentielle-444935",
+     "soc": 1,
+     "why": "Restaurer l'autorité de l'État et sanctionner les blocages violents d'établissements : accent mis sur l'ordre public.",
+     "flagship": true
     },
     {
      "text": "Égalité de traitement des Outre-mer face à la vie chère.",
@@ -1600,10 +1962,29 @@
    "born": 1953,
    "role": "Président du mouvement La France humaniste (fondé en 2025)",
    "bio": "Diplomate, ministre des Affaires étrangères (2002-2004) connu pour son discours à l'ONU contre la guerre en Irak, puis Premier ministre de Jacques Chirac (2005-2007).",
+   "summary": "Gaulliste humaniste : rigueur budgétaire et fiscalité plus redistributive, démocratie délibérative, diplomatie indépendante et multilatérale, réformes soumises à concertation (retraites, immigration).",
+   "keyFacts": [
+    {
+     "label": "Mouvement",
+     "value": "La France humaniste (fondé en 2025)"
+    },
+    {
+     "label": "Ancienne fonction",
+     "value": "Premier ministre de Jacques Chirac (2005-2007)"
+    },
+    {
+     "label": "Autre fonction passée",
+     "value": "Ministre des Affaires étrangères (2002-2004)"
+    },
+    {
+     "label": "Programme",
+     "value": "258 propositions"
+    }
+   ],
    "eco": -1,
    "soc": -2,
-   "ecoWhy": "Rigueur budgétaire (déficit sous 3 % en 2031) combinée à une fiscalité plus redistributive (niches, taxe Zucman et ISF adaptés) et à une méthode de concertation sociale ; positionnement gaulliste-social au centre.",
-   "socWhy": "Démocratie délibérative, vote à 16 ans, reconnaissance de la Palestine, approche concertée de l'immigration (livre blanc) mais insistance sur les réadmissions et le « retour de l'État ».",
+   "ecoWhy": "Il combine rigueur budgétaire (loi organique pour ramener le déficit sous 3 % en 2031) et fiscalité plus redistributive : suppression progressive de niches, soutien sous conditions à une taxe Zucman et au retour de l'ISF. Il privilégie la concertation sociale (retraites soumises à une convention citoyenne puis à référendum) et le renforcement de la justice par le recrutement de magistrats. D'où une position gaulliste-sociale, légèrement à gauche du centre.",
+   "socWhy": "Il met l'accent sur la démocratie délibérative : droit de vote à 16 ans, référendums après délibération, reconnaissance du vote blanc. Sur l'immigration, il privilégie une approche concertée (livre blanc, loi de programmation) plutôt qu'un objectif chiffré de réduction, tout en voulant augmenter les réadmissions des personnes sous OQTF. Ce positionnement humaniste, légèrement progressiste, s'accompagne d'un discours sur le « retour de l'État ».",
    "issues": {
     "retraite_62": 0,
     "isf_retour": 1,
@@ -1630,18 +2011,24 @@
     {
      "text": "Loi organique fixant une trajectoire pluriannuelle de réduction des déficits (sous 3 % en 2031), déviation soumise à une majorité des 3/5 ; commission d'enquête sur une décennie de dégradation des comptes.",
      "theme": "Économie",
-     "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/"
+     "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+     "eco": 1,
+     "why": "Une trajectoire de réduction du déficit verrouillée par une loi organique traduit une exigence de rigueur budgétaire."
     },
     {
      "text": "« Ouvrir les boîtes noires » des niches fiscales et sociales (suppression progressive) ; favorable à une taxe Zucman et à un retour de l'ISF, à condition de les adapter.",
      "theme": "Fiscalité",
      "issue": "taxe_zucman",
-     "source": "https://www.moneyvox.fr/votre-argent/actualites/105217/taxe-zucman-ou-retour-de-isf-les-deux-pour-villepin-mais-a-condition-de-les-adapter"
+     "source": "https://www.moneyvox.fr/votre-argent/actualites/105217/taxe-zucman-ou-retour-de-isf-les-deux-pour-villepin-mais-a-condition-de-les-adapter",
+     "eco": -1,
+     "why": "Supprimer des niches et soutenir, sous conditions, une taxe Zucman et le retour de l'ISF : orientation redistributive, tempérée par la volonté d'adapter.",
+     "flagship": true
     },
     {
      "text": "Pas de réforme imposée : commission experts-citoyens, conférence sociale et convention citoyenne, débat parlementaire jusqu'en avril 2028 puis référendum.",
      "theme": "Retraites",
-     "source": "https://lcp.fr/actualites/presidentielle-2027-que-retenir-des-258-propositions-du-programme-de-dominique-de"
+     "source": "https://lcp.fr/actualites/presidentielle-2027-que-retenir-des-258-propositions-du-programme-de-dominique-de",
+     "flagship": true
     },
     {
      "text": "Livre blanc de l'immigration après un an de concertation, puis loi de programmation pluriannuelle ; accords bilatéraux pour augmenter les réadmissions des personnes sous OQTF.",
@@ -1652,19 +2039,24 @@
     {
      "text": "Présidence « arbitre », référendums réguliers après délibération, droit de vote à 16 ans, devoir de vote avec reconnaissance du vote blanc.",
      "theme": "Institutions",
-     "source": "https://lcp.fr/actualites/presidentielle-2027-que-retenir-des-258-propositions-du-programme-de-dominique-de"
+     "source": "https://lcp.fr/actualites/presidentielle-2027-que-retenir-des-258-propositions-du-programme-de-dominique-de",
+     "soc": -1,
+     "why": "Droit de vote à 16 ans, référendums après délibération et vote blanc reconnu : élargissement de la participation démocratique.",
+     "flagship": true
     },
     {
      "text": "Recruter des magistrats jusqu'à la moyenne européenne en dix ans ; renvoyer les viols devant les cours d'assises avec jurés populaires.",
      "theme": "Justice",
      "issue": "service_public_renfort",
-     "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/"
+     "source": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+     "eco": -1,
+     "why": "Recruter des magistrats jusqu'à la moyenne européenne renforce un service public régalien par l'embauche."
     },
     {
      "text": "Reconnaître l'État de Palestine à la prochaine Assemblée générale de l'ONU et lancer une opération humanitaire internationale vers Gaza ; moratoire sur les élargissements de l'UE sauf procédure accélérée pour l'Ukraine.",
      "theme": "International",
-     "issue": "aide_ukraine",
-     "source": "https://votons-2027.fr/candidats/villepin/programme"
+     "source": "https://votons-2027.fr/candidats/villepin/programme",
+     "flagship": true
     },
     {
      "text": "Conseil de sécurité européen avec des États volontaires, pilier européen au sein de l'OTAN, « DARPA européenne ».",
@@ -1727,10 +2119,29 @@
    "born": 1969,
    "role": "Secrétaire national du PCF",
    "bio": "Ancien journaliste et député du Nord (2017-2024), secrétaire national du PCF depuis 2018, il a obtenu 2,28 % à la présidentielle de 2022.",
+   "summary": "Communiste : retraite à 60 ans, 32 heures, nationalisations et emploi public massif, avec un attachement affirmé au nucléaire et un discours sur l'ordre républicain.",
+   "keyFacts": [
+    {
+     "label": "Parti",
+     "value": "Parti communiste français (secrétaire national depuis 2018)"
+    },
+    {
+     "label": "Score en 2022",
+     "value": "2,28 % au 1er tour"
+    },
+    {
+     "label": "Ancien mandat",
+     "value": "Député du Nord (2017-2024)"
+    },
+    {
+     "label": "Désignation",
+     "value": "72 % des militants (septembre 2026)"
+    }
+   ],
    "eco": -8,
    "soc": -3,
-   "ecoWhy": "Retraite à 60 ans, 32 heures, ISF, nationalisations de banques et de l'énergie, 500 000 emplois publics : programme très interventionniste.",
-   "socWhy": "Positions progressistes (accueil des migrants, IVG constitutionnelle, abrogation de lois sécuritaires) mais discours sur l'ordre républicain et réserves connues sur la légalisation du cannabis.",
+   "ecoWhy": "Son programme est très interventionniste : retraite à 60 ans à taux plein, semaine de 32 heures sans baisse de salaire, ISF plus progressif, nationalisation de grandes banques, assurances et entreprises de l'énergie (EDF, Engie, TotalEnergies), 500 000 emplois publics et allocation étudiante de 850 € par mois. Il réclame aussi la fin du pacte de stabilité européen. Son soutien au nucléaire le distingue d'une partie de la gauche sans modifier sa position économique.",
+   "socWhy": "Il défend des positions progressistes : accueil des migrants, constitutionnalisation de l'IVG, abrogation de lois sécuritaires, opposition à un référendum sur l'immigration. Mais il tient un discours affirmé sur l'ordre républicain et la sécurité et a exprimé des réserves sur la légalisation du cannabis, ce qui le place nettement moins à gauche que LFI sur cet axe. Ses mesures phares étant surtout économiques, cette position repose davantage sur ses prises de parole.",
    "issues": {
     "retraite_62": 2,
     "smic_hausse": 2,
@@ -1773,46 +2184,68 @@
      "text": "Retraite à 60 ans à taux plein.",
      "theme": "Retraites",
      "issue": "retraite_62",
-     "source": "https://www.publicsenat.fr/actualites/politique/presidentielle-fabien-roussel-presente-180-propositions-pour-une-france-des-jours"
+     "source": "https://www.publicsenat.fr/actualites/politique/presidentielle-fabien-roussel-presente-180-propositions-pour-une-france-des-jours",
+     "eco": -2,
+     "why": "Retraite à 60 ans à taux plein : l'une des mesures les plus redistributives du débat, marqueur social fort.",
+     "flagship": true
     },
     {
      "text": "Semaine de 32 heures sans baisse de salaire ; hausse des salaires et du SMIC.",
      "theme": "Travail",
      "issue": "32h",
-     "source": "https://www.publicsenat.fr/actualites/politique/presidentielle-fabien-roussel-presente-180-propositions-pour-une-france-des-jours"
+     "source": "https://www.publicsenat.fr/actualites/politique/presidentielle-fabien-roussel-presente-180-propositions-pour-une-france-des-jours",
+     "eco": -2,
+     "why": "Semaine de 32 heures sans baisse de salaire et hausse du SMIC : forte réduction du temps de travail imposée par la loi.",
+     "flagship": true
     },
     {
      "text": "Rétablir un ISF plus progressif et supprimer des niches fiscales.",
      "theme": "Fiscalité",
      "issue": "isf_retour",
-     "source": "https://votons-2027.fr/candidats/roussel/programme"
+     "source": "https://votons-2027.fr/candidats/roussel/programme",
+     "eco": -2,
+     "why": "Rétablir un ISF plus progressif qu'avant 2018 et supprimer des niches : fiscalité nettement redistributive."
     },
     {
      "text": "Pôle financier public par la nationalisation de grandes banques et assurances ; pôle public de l'énergie (EDF, Engie, TotalEnergies).",
      "theme": "Économie",
-     "source": "https://votons-2027.fr/candidats/roussel/programme"
+     "source": "https://votons-2027.fr/candidats/roussel/programme",
+     "eco": -2,
+     "why": "Nationaliser de grandes banques, assurances et énergéticiens : extension massive de la propriété publique, marqueur très interventionniste.",
+     "flagship": true
     },
     {
      "text": "Conforter le nucléaire dans le mix énergétique (au moins six nouveaux EPR dans le programme 2022) ; baisse de 30 % des prix de l'électricité et du gaz.",
      "theme": "Énergie",
      "issue": "nucleaire",
-     "source": "https://www.publicsenat.fr/actualites/politique/presidentielle-fabien-roussel-presente-180-propositions-pour-une-france-des-jours"
+     "source": "https://www.publicsenat.fr/actualites/politique/presidentielle-fabien-roussel-presente-180-propositions-pour-une-france-des-jours",
+     "eco": -1,
+     "why": "Baisser de 30 % les prix de l'électricité et du gaz via un pôle public relève d'un pilotage public des prix de l'énergie."
     },
     {
      "text": "Créer 500 000 emplois dans la fonction publique et les services publics ; fin du recours aux cabinets de conseil.",
      "theme": "Institutions",
-     "source": "https://votons-2027.fr/candidats/roussel/programme"
+     "issue": "service_public_renfort",
+     "source": "https://votons-2027.fr/candidats/roussel/programme",
+     "eco": -2,
+     "why": "Créer 500 000 emplois publics traduit une extension importante du rôle de l'État : marqueur très interventionniste.",
+     "flagship": true
     },
     {
      "text": "Fin de la règle des 3 % et du pacte de stabilité ; BCE placée sous contrôle démocratique.",
      "theme": "Europe",
-     "source": "https://votons-2027.fr/candidats/roussel/programme"
+     "issue": "sortie_ue_traites",
+     "source": "https://votons-2027.fr/candidats/roussel/programme",
+     "eco": -1,
+     "why": "Supprimer la règle des 3 % et placer la BCE sous contrôle démocratique vise à lever les contraintes budgétaires européennes."
     },
     {
      "text": "18 000 postes d'enseignants par an et allocation étudiante de 850 €/mois.",
      "theme": "Éducation",
      "issue": "service_public_renfort",
-     "source": "https://votons-2027.fr/candidats/roussel/programme"
+     "source": "https://votons-2027.fr/candidats/roussel/programme",
+     "eco": -2,
+     "why": "18 000 postes d'enseignants par an et une allocation étudiante de 850 € par mois : forte hausse de la dépense publique sociale."
     }
    ],
    "statements": [
@@ -1857,10 +2290,29 @@
    "born": 1961,
    "role": "Président de Debout la France, ancien député de l'Essonne",
    "bio": "Ancien maire de Yerres et député gaulliste souverainiste, il a fondé Debout la République (devenu DLF) en 2008 et a été candidat en 2012, 2017 et 2022.",
+   "summary": "Gaulliste souverainiste : sortie de l'UE et de Schengen, protectionnisme, démocratie directe, paix négociée en Ukraine, fermeté sur l'immigration et la sécurité.",
+   "keyFacts": [
+    {
+     "label": "Parti",
+     "value": "Debout la France (fondateur, 2008)"
+    },
+    {
+     "label": "Score en 2022",
+     "value": "2,06 % au 1er tour"
+    },
+    {
+     "label": "Meilleur score",
+     "value": "4,70 % en 2017"
+    },
+    {
+     "label": "Candidatures",
+     "value": "4e candidature (2012, 2017, 2022)"
+    }
+   ],
    "eco": -1,
    "soc": 8,
-   "ecoWhy": "Souverainisme économique (préférence nationale dans la commande publique, protectionnisme, baisse des taxes sur les carburants) mêlé à des mesures libérales (défiscalisation des heures sup, suppression d'agences).",
-   "socWhy": "Sortie de Schengen, restriction forte de l'immigration, majorité pénale à 16 ans, référendum sur la peine de mort pour les meurtres d'enfants, uniforme et vouvoiement à l'école.",
+   "ecoWhy": "Son programme est d'abord souverainiste : 75 % de la commande publique réservée aux produits français, protectionnisme, sortie du marché européen de l'électricité et baisse de 40 centimes du litre de carburant. Il y mêle des mesures libérales comme la défiscalisation des heures supplémentaires jusqu'à 300 h par an et la suppression d'agences. Ces orientations s'équilibrent, d'où une position proche du centre, légèrement interventionniste.",
+   "socWhy": "Il veut sortir de l'Union européenne et de l'espace Schengen, limiter strictement le regroupement familial, supprimer l'AME et n'autoriser les demandes d'asile qu'à la frontière. Sur la sécurité, il propose 10 000 policiers et gendarmes de plus, la majorité pénale à 16 ans, la perpétuité réelle et un référendum sur la peine de mort pour les meurtres d'enfants ; à l'école, uniforme et vouvoiement obligatoires.",
    "issues": {
     "retraite_62": 1,
     "baisse_depenses": 1,
@@ -1895,35 +2347,49 @@
     {
      "text": "Sortir de l'Union européenne (référendum sur un nouveau traité intergouvernemental ou une sortie définitive), sortir du marché européen de l'électricité et de l'espace Schengen.",
      "theme": "Europe",
-     "source": "https://www.debout-la-france.fr/notre-projet/"
+     "issue": "sortie_ue_traites",
+     "source": "https://www.debout-la-france.fr/notre-projet/",
+     "soc": 2,
+     "why": "Sortir de l'UE, de Schengen et du marché européen de l'électricité : rupture souverainiste complète avec la construction européenne.",
+     "flagship": true
     },
     {
      "text": "Arrêter immédiatement l'aide à l'Ukraine, rechercher une paix négociée (Ukraine neutre) et sortir du commandement intégré de l'OTAN.",
      "theme": "International",
      "issue": "aide_ukraine",
-     "source": "https://news.liga.net/en/politics/news/a-french-presidential-candidate-promised-to-stop-aid-to-ukraine-on-his-first-day-in-office"
+     "source": "https://news.liga.net/en/politics/news/a-french-presidential-candidate-promised-to-stop-aid-to-ukraine-on-his-first-day-in-office",
+     "flagship": true
     },
     {
      "text": "RIC constituant, septennat non renouvelable avec référendum révocatoire à mi-mandat, Assemblée réduite à 500 députés, « démocratie directe à la Suisse ».",
      "theme": "Institutions",
      "issue": "ric",
-     "source": "https://www.debout-la-france.fr/notre-projet/"
+     "source": "https://www.debout-la-france.fr/notre-projet/",
+     "flagship": true
     },
     {
      "text": "Réserver 75 % de la commande publique aux produits français ; heures supplémentaires défiscalisées jusqu'à 300 h/an ; baisse de 40 centimes du litre de carburant.",
      "theme": "Économie",
-     "source": "https://www.debout-la-france.fr/notre-projet/"
+     "issue": "protectionnisme",
+     "source": "https://www.debout-la-france.fr/notre-projet/",
+     "eco": -1,
+     "why": "Réserver 75 % de la commande publique aux produits français relève du protectionnisme, combiné à des baisses ciblées de prélèvements.",
+     "flagship": true
     },
     {
      "text": "Limiter strictement le regroupement familial, demandes d'asile uniquement à la frontière, suppression de l'AME, fin du régime spécial algérien.",
      "theme": "Immigration",
      "issue": "immigration_reduction",
-     "source": "https://www.debout-la-france.fr/notre-projet/"
+     "source": "https://www.debout-la-france.fr/notre-projet/",
+     "soc": 2,
+     "why": "Regroupement familial strictement limité, asile demandé uniquement à la frontière, suppression de l'AME : ligne très restrictive sur l'immigration."
     },
     {
      "text": "10 000 policiers et gendarmes supplémentaires, présomption de légitime défense, majorité pénale à 16 ans, perpétuité réelle.",
      "theme": "Sécurité",
-     "source": "https://www.debout-la-france.fr/notre-projet/"
+     "source": "https://www.debout-la-france.fr/notre-projet/",
+     "soc": 2,
+     "why": "Présomption de légitime défense, majorité pénale à 16 ans et perpétuité réelle : ligne pénale de grande fermeté."
     },
     {
      "text": "Maintenir le nucléaire à au moins 70 % de l'électricité, supprimer les aides à l'éolien et au solaire.",
@@ -1935,7 +2401,9 @@
      "text": "Uniforme obligatoire, vouvoiement, +30 % d'heures de français et de mathématiques, méthode syllabique.",
      "theme": "Éducation",
      "issue": "uniforme_ecole",
-     "source": "https://www.debout-la-france.fr/notre-projet/"
+     "source": "https://www.debout-la-france.fr/notre-projet/",
+     "soc": 1,
+     "why": "Uniforme obligatoire, vouvoiement et méthode syllabique : conception traditionnelle et disciplinée de l'école."
     }
    ],
    "statements": [

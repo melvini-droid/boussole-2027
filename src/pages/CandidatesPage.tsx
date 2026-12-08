@@ -1,57 +1,129 @@
-import { useMemo } from 'react';
-import { Avatar, AxisMeter, Delta, StancePill } from '../components/ui';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { AxisScale, Avatar, Delta, StanceBar } from '../components/ui';
 import Compass from '../components/Compass';
-import { CANDIDATES, CANDIDATE_BY_ID, ecoLabel, formatDate, NEWS, position, socLabel } from '../lib/data';
-import { computePollStats } from '../lib/polls';
-import { ISSUES, ISSUE_BY_KEY } from '../data/issues';
+import LineChart from '../components/LineChart';
+import PositionExplainer, { DirectionTag } from '../components/PositionExplainer';
+import { AXES, CANDIDATES, CANDIDATE_BY_ID, driftSummary, ecoLabel, fmtScore, formatDate, NEWS, position, socLabel } from '../lib/data';
+import { computePollStats, type PollStat } from '../lib/polls';
+import { stanceLabel } from '../lib/quiz';
+import { ISSUES, THEMES } from '../data/issues';
+import type { Candidate, Proposal } from '../types';
 import type { Nav } from '../App';
+
+type Sort = 'polls' | 'eco' | 'soc' | 'name';
+
+function flagships(c: Candidate): Proposal[] {
+  const f = c.proposals.filter((p) => p.flagship);
+  return f.length ? f : c.proposals.slice(0, 3);
+}
 
 export default function CandidatesPage({ nav, id }: { nav: Nav; id?: string }) {
   const stats = useMemo(() => computePollStats(), []);
+  const [sort, setSort] = useState<Sort>('polls');
   if (id && CANDIDATE_BY_ID[id]) return <CandidateDetail id={id} nav={nav} stats={stats} />;
   const shareOf = (cid: string) => stats.find((s) => s.id === cid);
-  const sorted = [...CANDIDATES].sort((a, b) => (shareOf(b.id)?.latest ?? -1) - (shareOf(a.id)?.latest ?? -1));
+  const sorted = [...CANDIDATES].sort((a, b) => {
+    if (sort === 'eco') return a.eco - b.eco;
+    if (sort === 'soc') return a.soc - b.soc;
+    if (sort === 'name') return a.name.split(' ').slice(-1)[0].localeCompare(b.name.split(' ').slice(-1)[0], 'fr');
+    return (shareOf(b.id)?.latest ?? -1) - (shareOf(a.id)?.latest ?? -1);
+  });
 
   return (
     <>
-      <h1 className="page-title">Les candidats</h1>
+      <h1 className="page-title">Les candidats déclarés</h1>
       <p className="page-sub">
-        Programme, propositions clés, déclarations récentes et dynamique dans les sondages. Les candidatures ne seront officielles
-        qu'après validation des 500 parrainages par le Conseil constitutionnel (mars 2027).
+        {CANDIDATES.length} candidatures déclarées à ce jour. Pour chacun : sa ligne politique, ses mesures phares et, surtout, ce qui
+        justifie sa place sur l'échiquier. Les candidatures ne deviendront officielles qu'après validation des 500 parrainages par le
+        Conseil constitutionnel (mars 2027).
       </p>
-      <div className="cand-grid">
+
+      <Spectrum nav={nav} />
+
+      <div className="list-toolbar">
+        <span className="section-title" style={{ margin: 0 }}>
+          Trier
+        </span>
+        <div className="segmented">
+          {(
+            [
+              ['polls', 'Sondages'],
+              ['eco', 'Économie ◀▶'],
+              ['soc', 'Société ◀▶'],
+              ['name', 'A → Z'],
+            ] as [Sort, string][]
+          ).map(([k, l]) => (
+            <button key={k} className={sort === k ? 'on' : ''} onClick={() => setSort(k)}>
+              {l}
+            </button>
+          ))}
+        </div>
+      </div>
+
+      <div className="profile-list">
         {sorted.map((c) => {
           const s = shareOf(c.id);
-          const p = position(c, true);
+          const p = position(c, false);
           return (
-            <button key={c.id} className="cand-card" onClick={() => nav('candidats', c.id)}>
-              <span className="stripe" style={{ background: c.color }} />
-              <div className="row">
-                <Avatar c={c} size={46} />
-                <div style={{ minWidth: 0 }}>
-                  <h3 className="cand-name">{c.name}</h3>
-                  <div className="small muted">{c.partyShort}</div>
+            <article key={c.id} className="profile" style={{ ['--c' as string]: c.color }}>
+              <button className="profile-main" onClick={() => nav('candidats', c.id)}>
+                <div className="profile-id">
+                  <Avatar c={c} size={64} />
+                  <div style={{ minWidth: 0 }}>
+                    <h3 className="cand-name">{c.name}</h3>
+                    <div className="small muted">{c.party}</div>
+                    {s && (
+                      <div className="profile-poll">
+                        <b>{s.latest.toFixed(1)} %</b> <span className="tiny">intentions de vote</span> <Delta v={s.delta90} />{' '}
+                        <span className="tiny">sur 3 mois</span>
+                      </div>
+                    )}
+                  </div>
                 </div>
-              </div>
-              <div className="row wrap" style={{ gap: 6 }}>
-                <span className={'badge ' + (c.status === 'déclaré' ? 'succes' : c.status === 'pressenti' ? 'encours' : 'neutral')}>{c.status}</span>
-                <span className="badge neutral">{ecoLabel(p.eco)}</span>
-                <span className="badge neutral">{socLabel(p.soc)}</span>
-              </div>
-              <div className="small muted" style={{ flex: 1 }}>
-                {c.bio}
-              </div>
-              {s && (
-                <div className="row" style={{ justifyContent: 'space-between' }}>
-                  <span className="small">
-                    Sondages : <b>{s.latest.toFixed(1)} %</b>
-                  </span>
-                  <span className="small">
-                    <Delta v={s.delta90} /> <span className="tiny">3 mois</span>
-                  </span>
+                <div className="profile-body">
+                  {(c.summary || c.bio) && <p className="profile-summary">{c.summary ?? c.bio}</p>}
+                  <div className="profile-axes">
+                    <div>
+                      <div className="axis-caption">
+                        <span>Économie</span>
+                        <b>
+                          {ecoLabel(p.eco)} <span className="muted">{fmtScore(p.eco)}</span>
+                        </b>
+                      </div>
+                      <AxisScale axis="eco" value={p.eco} color={c.color} compact />
+                      <div className="axis-ends">
+                        <span>{AXES.eco.left}</span>
+                        <span>{AXES.eco.right}</span>
+                      </div>
+                    </div>
+                    <div>
+                      <div className="axis-caption">
+                        <span>Société</span>
+                        <b>
+                          {socLabel(p.soc)} <span className="muted">{fmtScore(p.soc)}</span>
+                        </b>
+                      </div>
+                      <AxisScale axis="soc" value={p.soc} color={c.color} compact />
+                      <div className="axis-ends">
+                        <span>{AXES.soc.left}</span>
+                        <span>{AXES.soc.right}</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div className="profile-measures">
+                    <div className="section-title" style={{ marginBottom: 6 }}>
+                      Mesures phares
+                    </div>
+                    <ul>
+                      {flagships(c).map((m, i) => (
+                        <li key={i}>{m.text}</li>
+                      ))}
+                    </ul>
+                  </div>
                 </div>
-              )}
-            </button>
+                <span className="profile-cta">Fiche détaillée →</span>
+              </button>
+            </article>
           );
         })}
       </div>
@@ -59,141 +131,252 @@ export default function CandidatesPage({ nav, id }: { nav: Nav; id?: string }) {
   );
 }
 
-function CandidateDetail({ id, nav, stats }: { id: string; nav: Nav; stats: ReturnType<typeof computePollStats> }) {
+/** Vue d'ensemble : tous les candidats sur chacun des deux axes. */
+function Spectrum({ nav }: { nav: Nav }) {
+  const ref = useRef<HTMLElement>(null);
+  const [width, setWidth] = useState(900);
+  useEffect(() => {
+    if (!ref.current) return;
+    const ro = new ResizeObserver((e) => setWidth(e[0].contentRect.width));
+    ro.observe(ref.current);
+    return () => ro.disconnect();
+  }, []);
+  // écart minimal entre deux pastilles d'une même ligne : ~72 px (pastille + nom)
+  const minGap = (72 / Math.max(240, width - 48)) * 100;
+  const rows: { axis: 'eco' | 'soc'; title: string }[] = [
+    { axis: 'eco', title: 'Économie' },
+    { axis: 'soc', title: 'Société' },
+  ];
+  return (
+    <section className="card spectrum" ref={ref}>
+      <div className="section-title">Vue d'ensemble · positions « programme »</div>
+      {rows.map(({ axis, title }) => {
+        // empile les candidats proches pour éviter les chevauchements
+        const items = [...CANDIDATES].sort((a, b) => a[axis] - b[axis]);
+        const lanes: number[] = [];
+        const placed = items.map((c) => {
+          const x = ((c[axis] + 10) / 20) * 100;
+          let lane = 0;
+          while (lanes[lane] !== undefined && x - lanes[lane] < minGap) lane++;
+          lanes[lane] = x;
+          return { c, x, lane };
+        });
+        const nLanes = Math.max(1, ...placed.map((p) => p.lane + 1));
+        return (
+          <div key={axis} className="spectrum-row">
+            <div className="spectrum-head">
+              <b>{title}</b> <span className="tiny">{AXES[axis].question}</span>
+            </div>
+            <div className="spectrum-track" style={{ height: 10 + nLanes * 50 }}>
+              <span className="spectrum-line" />
+              <span className="spectrum-zero" />
+              {placed.map(({ c, x, lane }) => (
+                <button
+                  key={c.id}
+                  className="spectrum-pin"
+                  style={{ left: x + '%', top: 4 + lane * 50 }}
+                  onClick={() => nav('candidats', c.id)}
+                  title={`${c.name} — ${axis === 'eco' ? ecoLabel(c[axis]) : socLabel(c[axis])} (${fmtScore(c[axis])})`}
+                >
+                  <Avatar c={c} size={32} />
+                  <span className="spectrum-name">{c.name.split(' ').slice(-1)[0]}</span>
+                </button>
+              ))}
+            </div>
+            <div className="axis-ends">
+              <span>◀ {AXES[axis].left}</span>
+              <span>Centre</span>
+              <span>{AXES[axis].right} ▶</span>
+            </div>
+          </div>
+        );
+      })}
+    </section>
+  );
+}
+
+function CandidateDetail({ id, nav, stats }: { id: string; nav: Nav; stats: PollStat[] }) {
   const c = CANDIDATE_BY_ID[id];
-  const p = position(c, true);
+  const p = position(c, false);
   const s = stats.find((x) => x.id === id);
   const news = NEWS.items?.[id] ?? [];
-  const byTheme = c.proposals.reduce<Record<string, typeof c.proposals>>((acc, pr) => {
-    (acc[pr.theme] ??= []).push(pr);
-    return acc;
-  }, {});
+  const d = driftSummary(c);
+  const themes = Array.from(new Set(c.proposals.map((pr) => pr.theme)));
+  const known = ISSUES.filter((is) => c.issues[is.key] !== undefined);
 
   return (
     <>
       <button className="back" onClick={() => nav('candidats')}>
         ← Tous les candidats
       </button>
-      <div className="card" style={{ borderTop: `5px solid ${c.color}` }}>
-        <div className="detail-head">
-          <Avatar c={c} size={76} />
-          <div style={{ flex: 1, minWidth: 220 }}>
-            <h1 className="page-title" style={{ fontSize: 30 }}>
+
+      {/* En-tête */}
+      <section className="hero" style={{ ['--c' as string]: c.color }}>
+        <div className="hero-id">
+          <Avatar c={c} size={92} />
+          <div style={{ minWidth: 0 }}>
+            <div className="hero-party">{c.party}</div>
+            <h1 className="page-title" style={{ margin: '2px 0 6px' }}>
               {c.name}
             </h1>
             <div className="muted">
-              {c.party} {c.born ? `· né(e) en ${c.born}` : ''}
-            </div>
-            <div className="small" style={{ marginTop: 4 }}>
               {c.role}
-            </div>
-            <div className="row wrap" style={{ gap: 6, marginTop: 8 }}>
-              <span className={'badge ' + (c.status === 'déclaré' ? 'succes' : c.status === 'pressenti' ? 'encours' : 'neutral')}>{c.status}</span>
-              <span className="tiny">{c.statusNote}</span>
+              {c.born ? ` · né(e) en ${c.born}` : ''}
             </div>
           </div>
+        </div>
+        {c.summary && <p className="hero-lede">{c.summary}</p>}
+        <div className="hero-facts">
           {s && (
-            <div className="kpi" style={{ minWidth: 170 }}>
-              <span className="tiny">Intentions de vote (moyenne)</span>
-              <span className="value" style={{ color: c.color }}>
+            <div className="fact">
+              <span className="fact-label">Intentions de vote (moyenne)</span>
+              <span className="fact-value" style={{ color: c.color }}>
                 {s.latest.toFixed(1)} %
               </span>
               <span className="small">
-                <Delta v={s.delta30} /> <span className="tiny">sur 1 mois</span>
-              </span>
-              <span className="small">
-                <Delta v={s.delta90} /> <span className="tiny">sur 3 mois</span>
+                <Delta v={s.delta30} /> <span className="tiny">1 mois</span> · <Delta v={s.delta90} /> <span className="tiny">3 mois</span>
               </span>
             </div>
           )}
+          <div className="fact">
+            <span className="fact-label">Économie</span>
+            <span className="fact-value">{ecoLabel(p.eco)}</span>
+            <span className="tiny">{fmtScore(p.eco)}</span>
+          </div>
+          <div className="fact">
+            <span className="fact-label">Société</span>
+            <span className="fact-value">{socLabel(p.soc)}</span>
+            <span className="tiny">{fmtScore(p.soc)}</span>
+          </div>
+          {(c.keyFacts ?? []).map((f, i) => (
+            <div key={i} className="fact">
+              <span className="fact-label">{f.label}</span>
+              <span className="fact-value small-value">{f.value}</span>
+            </div>
+          ))}
         </div>
-        <p className="muted" style={{ marginBottom: 0 }}>
-          {c.bio}
-        </p>
+        <div className="tiny" style={{ marginTop: 12 }}>
+          Statut : {c.statusNote}
+        </div>
+      </section>
+
+      {/* Mesures phares */}
+      <h2 className="block-title">Ses mesures phares</h2>
+      <div className="flagship-grid">
+        {flagships(c).map((m, i) => (
+          <MeasureCard key={i} m={m} nav={nav} big />
+        ))}
       </div>
 
+      {/* Positionnement expliqué */}
+      <h2 className="block-title">Pourquoi ce positionnement ?</h2>
+      <p className="block-sub">
+        Chaque axe va de −10 à +10. Le placement repose sur les mesures du programme : voici celles qui le déterminent, et celles qui
+        le nuancent.
+      </p>
+      <div className="grid-2 even">
+        <div className="card">
+          <PositionExplainer c={c} axis="eco" value={p.eco} nav={nav} />
+        </div>
+        <div className="card">
+          <PositionExplainer c={c} axis="soc" value={p.soc} nav={nav} />
+        </div>
+      </div>
       <div className="spacer" />
       <div className="grid-2">
         <div className="card">
-          <div className="section-title">Positionnement</div>
-          <div style={{ fontWeight: 600, marginBottom: 6 }}>Économie : {ecoLabel(p.eco)}</div>
-          <AxisMeter value={p.eco} color={c.color} left="Social / État" right="Libéral / marché" />
-          <p className="small muted">{c.ecoWhy}</p>
-          <div style={{ fontWeight: 600, marginBottom: 6 }}>Société : {socLabel(p.soc)}</div>
-          <AxisMeter value={p.soc} color={c.color} left="Progressiste / permissif" right="Ferme / conservateur" />
-          <p className="small muted">{c.socWhy}</p>
+          <div className="section-title">Sur la boussole, parmi les autres candidats</div>
+          <Compass candidates={CANDIDATES} withDrift={false} selected={id} hovered={id} compact />
+        </div>
+        <div className="card" style={{ alignSelf: 'start' }}>
+          <div className="section-title">Ses déclarations récentes changent-elles la donne ?</div>
+          <div className={'drift-line big' + (d.moved ? ' moved' : '')}>{d.text}</div>
+          {c.drift?.note && <p className="small">{c.drift.note}</p>}
           {c.drift && (
-            <div className="notice small">
-              <b>Ce qui a bougé récemment :</b> {c.drift.note}
-              <div className="tiny">Mis à jour le {formatDate(c.drift.updatedAt)}</div>
+            <div className="tiny">
+              Analyse automatique des propos et articles récents · {formatDate(c.drift.updatedAt)}. Une inflexion est plafonnée à ±2
+              points et lissée dans le temps.
             </div>
           )}
         </div>
-        <div className="card">
-          <Compass candidates={CANDIDATES} withDrift selected={id} hovered={id} compact />
-        </div>
       </div>
 
-      <div className="spacer" />
+      {/* Programme complet */}
+      <h2 className="block-title">Le programme, thème par thème</h2>
       <div className="card">
-        <div className="section-title">Ce qu'il / elle propose</div>
-        {Object.entries(byTheme).map(([theme, list]) => (
-          <div key={theme}>
-            {list.map((pr, i) => (
-              <div key={i} className="proposal">
-                <span className="theme-tag">{i === 0 ? theme : ''}</span>
-                <div style={{ flex: 1 }}>
-                  {pr.text}
-                  {pr.issue && ISSUE_BY_KEY[pr.issue] && (
-                    <>
-                      {' '}
-                      <a href={'#/idees/' + pr.issue} onClick={(e) => (e.preventDefault(), nav('idees', pr.issue))} className="small">
-                        → Comprendre & précédents
-                      </a>
-                    </>
-                  )}
-                  {pr.source && (
-                    <>
-                      {' '}
-                      <a href={pr.source} target="_blank" rel="noreferrer" className="tiny">
-                        [source]
-                      </a>
-                    </>
-                  )}
-                </div>
-              </div>
-            ))}
+        {themes.map((t) => (
+          <div key={t} className="theme-block">
+            <div className="theme-name">{t}</div>
+            <div className="theme-measures">
+              {c.proposals
+                .filter((pr) => pr.theme === t)
+                .map((pr, i) => (
+                  <MeasureCard key={i} m={pr} nav={nav} />
+                ))}
+            </div>
           </div>
         ))}
-        {c.proposalsNote && <div className="tiny" style={{ marginTop: 10 }}>ℹ️ {c.proposalsNote}</div>}
+        {c.proposalsNote && <div className="tiny" style={{ marginTop: 10 }}>Note : {c.proposalsNote}</div>}
       </div>
 
-      <div className="spacer" />
+      {/* Positions sur les sujets */}
+      <h2 className="block-title">Sa position sur les {known.length} grands sujets de la campagne</h2>
+      <p className="block-sub">De « fortement contre » à « fortement pour ». Cliquez sur un sujet pour comprendre l'idée, ses enjeux et ses précédents.</p>
       <div className="card">
-        <div className="section-title">Sa position sur les grands sujets</div>
-        <div className="stance-grid">
-          {ISSUES.filter((is) => c.issues[is.key] !== undefined).map((is) => (
-            <a
-              key={is.key}
-              href={'#/idees/' + is.key}
-              className="stance"
-              onClick={(e) => (e.preventDefault(), nav('idees', is.key))}
-              style={{ color: 'inherit', textDecoration: 'none' }}
-            >
-              <span>
-                {is.title}
-                {c.issuesConfidence?.[is.key] === 'faible' && (
-                  <span className="tiny" title="Position estimée avec une fiabilité faible (peu de déclarations explicites)">
-                    {' '}
-                    (estimation)
-                  </span>
-                )}
-              </span>
-              <StancePill v={c.issues[is.key]} />
-            </a>
-          ))}
+        <div className="stance-head">
+          <span />
+          <span className="stance-scale">
+            <span>Contre</span>
+            <span>Pour</span>
+          </span>
+          <span />
         </div>
+        {THEMES.map((t) => {
+          const list = known.filter((is) => is.theme === t);
+          if (!list.length) return null;
+          return (
+            <div key={t} className="stance-theme">
+              <div className="theme-name">{t}</div>
+              {list.map((is) => (
+                <a
+                  key={is.key}
+                  href={'#/idees/' + is.key}
+                  className="stance-row"
+                  onClick={(e) => (e.preventDefault(), nav('idees', is.key))}
+                >
+                  <span className="stance-title">
+                    {is.title}
+                    {c.issuesConfidence?.[is.key] === 'faible' && (
+                      <span className="tiny" title="Peu de déclarations explicites : position déduite de sa ligne générale">
+                        {' '}
+                        · estimation
+                      </span>
+                    )}
+                  </span>
+                  <StanceBar v={c.issues[is.key]} />
+                  <span className="stance-label">{stanceLabel(c.issues[is.key])}</span>
+                </a>
+              ))}
+            </div>
+          );
+        })}
       </div>
+
+      {/* Sondages */}
+      {s && (
+        <>
+          <h2 className="block-title">Dynamique dans les sondages</h2>
+          <div className="card">
+            <LineChart series={[s.series]} height={260} />
+            <div className="tiny" style={{ marginTop: 6 }}>
+              Moyenne lissée des sondages du 1ᵉʳ tour ({s.nPolls} sondages) ; chaque point est un sondage.{' '}
+              <a href="#/sondages" onClick={(e) => (e.preventDefault(), nav('sondages'))}>
+                Tous les sondages →
+              </a>
+            </div>
+          </div>
+        </>
+      )}
 
       <div className="spacer" />
       <div className="grid-2">
@@ -213,7 +396,7 @@ function CandidateDetail({ id, nav, stats }: { id: string; nav: Nav; stats: Retu
                     {st.text}{' '}
                     {st.url && (
                       <a href={st.url} target="_blank" rel="noreferrer" className="tiny">
-                        [lien]
+                        [source]
                       </a>
                     )}
                   </div>
@@ -222,7 +405,7 @@ function CandidateDetail({ id, nav, stats }: { id: string; nav: Nav; stats: Retu
           </div>
         </div>
         <div className="card">
-          <div className="section-title">Dans l'actualité (mis à jour automatiquement)</div>
+          <div className="section-title">Dans l'actualité</div>
           {news.length === 0 ? (
             <div className="small muted">Aucun article récupéré pour l'instant. Le flux est actualisé chaque jour.</div>
           ) : (
@@ -241,5 +424,33 @@ function CandidateDetail({ id, nav, stats }: { id: string; nav: Nav; stats: Retu
         </div>
       </div>
     </>
+  );
+}
+
+function MeasureCard({ m, nav, big }: { m: Proposal; nav: Nav; big?: boolean }) {
+  return (
+    <div className={'measure' + (big ? ' big' : '')}>
+      {big && <div className="measure-theme">{m.theme}</div>}
+      <div className="measure-text">{m.text}</div>
+      {(m.eco || m.soc) && (
+        <div className="measure-tags">
+          {m.eco ? <DirectionTag axis="eco" weight={m.eco} /> : null}
+          {m.soc ? <DirectionTag axis="soc" weight={m.soc} /> : null}
+        </div>
+      )}
+      {m.why && <div className="measure-why">{m.why}</div>}
+      <div className="measure-links">
+        {m.issue && ISSUES.some((i) => i.key === m.issue) && (
+          <a href={'#/idees/' + m.issue} onClick={(e) => (e.preventDefault(), nav('idees', m.issue))}>
+            Comprendre l'idée et ses précédents →
+          </a>
+        )}
+        {m.source && (
+          <a href={m.source} target="_blank" rel="noreferrer" className="tiny">
+            Source
+          </a>
+        )}
+      </div>
+    </div>
   );
 }

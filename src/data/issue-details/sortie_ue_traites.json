@@ -1,0 +1,68 @@
+{
+  "key": "sortie_ue_traites",
+  "stakes": "Aucun candidat majeur ne propose plus de quitter l'euro, mais plusieurs veulent que la France puisse écarter certaines règles européennes : primauté de la Constitution sur le droit de l'UE en matière migratoire, « clause de sauvegarde » face à la Cour de justice de l'UE (CJUE), ou « désobéissance » aux règles budgétaires et de concurrence. Le sujet est d'autant plus sensible que la France est sous procédure pour déficit excessif depuis juillet 2024 et que son budget dépend de règles négociées à Bruxelles. L'UE absorbe ≈ 55 % des exportations françaises de biens, et la CJUE affirme depuis 1964 (arrêt Costa c/ ENEL) la primauté du droit européen sur tout droit national, ce que le Conseil d'État et le Conseil constitutionnel ne reconnaissent que sous réserve de l'« identité constitutionnelle de la France ».",
+  "variants": [
+    {
+      "label": "Primauté de la Constitution et clause de sauvegarde",
+      "candidates": ["marine-le-pen", "bruno-retailleau", "eric-zemmour", "david-lisnard"],
+      "text": "Inscrire dans la Constitution la supériorité du droit national dans certains domaines (immigration, sécurité) et écarter les décisions de la CJUE jugées hors des compétences de l'UE, sans sortir de l'Union. Éric Zemmour propose de modifier l'article 55 de la Constitution et de quitter la CEDH ; Marine Le Pen y ajoute une baisse de la contribution au budget européen."
+    },
+    {
+      "label": "Désobéissance ciblée aux règles budgétaires et de concurrence",
+      "candidates": ["jean-luc-melenchon", "fabien-roussel"],
+      "text": "Appliquer le programme même s'il contrevient aux traités (pacte de stabilité, règles des aides d'État, ouverture à la concurrence) et exiger leur réécriture, notamment pour permettre à la BCE de financer directement les États, tout en restant dans l'UE et l'euro."
+    },
+    {
+      "label": "Référendum sur la sortie de l'UE",
+      "candidates": ["nicolas-dupont-aignan"],
+      "text": "Proposer aux partenaires un nouveau traité purement intergouvernemental et, à défaut, soumettre aux Français une sortie de l'Union, ainsi qu'une sortie de Schengen et du marché européen de l'électricité."
+    },
+    {
+      "label": "Respect des traités, réforme négociée",
+      "candidates": ["raphael-glucksmann", "edouard-philippe", "gabriel-attal", "dominique-de-villepin"],
+      "text": "Rejet de toute primauté unilatérale du droit national : les règles contestées doivent être modifiées par la négociation (réforme du pacte de stabilité, révision des traités, majorité qualifiée) et non contournées."
+    }
+  ],
+  "cost": "Le coût dépend de l'ampleur de la rupture. Une non-application ciblée expose à des recours en manquement puis à des sanctions (art. 260 TFUE) : la France a déjà été condamnée en 2005 à 20 M€ d'amende forfaitaire et 57,8 M€ par semestre de retard dans l'affaire des poissons sous taille. Une contestation de la primauté peut entraîner des gels de fonds européens, comme pour la Pologne et la Hongrie, alors que la France reçoit ≈ 15 Md€ par an de dépenses de l'UE (PAC en tête). Le risque le plus coûteux est financier : un relèvement de la prime de risque sur la dette française (plus de 3 400 Md€ en 2026 selon l'Insee) de 0,5 point coûterait, une fois le stock renouvelé, de l'ordre de 15 à 17 Md€ par an d'intérêts supplémentaires (calcul mécanique). Une sortie complète de l'UE aurait, par analogie avec le Brexit (OBR), un coût de plusieurs points de PIB à long terme.",
+  "winners": [
+    "Les secteurs protégés par une préférence nationale dans la commande publique ou les aides d'État (industrie, agriculture), si les règles de concurrence sont écartées.",
+    "Le législateur national, qui retrouverait des marges en matière migratoire, énergétique ou budgétaire.",
+    "Les électeurs opposés aux décisions de la CJUE et de la Commission, qui verraient leur choix national prévaloir.",
+    "Les entreprises publiques (énergie, transports) qui échapperaient aux obligations d'ouverture à la concurrence."
+  ],
+  "losers": [
+    "Les exportateurs et leurs salariés, exposés à des mesures de rétorsion ou à une fragilisation du marché unique.",
+    "Les agriculteurs et les régions bénéficiaires de fonds européens, en cas de gels ou de suspensions.",
+    "Les contribuables et emprunteurs, si la hausse des taux sur la dette publique se répercute sur l'ensemble du crédit.",
+    "Les justiciables qui invoquent aujourd'hui le droit européen (consommateurs, salariés détachés, étrangers) devant les juges nationaux."
+  ],
+  "implementation": {
+    "vehicle": "Révision constitutionnelle (art. 55 et 88-1) ou art. 50 TUE",
+    "difficulty": "élevée",
+    "text": "Inscrire la primauté du droit national suppose de réviser les articles 55 et 88-1 de la Constitution par la voie de l'article 89, qui exige l'accord du Sénat, ou par un référendum de l'article 11 dont l'usage en matière constitutionnelle est contesté. Même révisée, la Constitution ne lie pas la CJUE : la Commission peut engager des procédures en manquement (art. 258-260 TFUE) et le règlement de 2020 sur la conditionnalité permet de suspendre des fonds. La « désobéissance » ne nécessite aucun texte mais expose à ces mêmes procédures, qui prennent plusieurs années. Une sortie relève de l'article 50 du TUE : notification, puis deux ans de négociation prolongeables."
+  },
+  "takeaway": "Les précédents montrent que l'affrontement frontal avec les règles européennes coûte cher quand l'État dépend des financements européens ou des marchés (Grèce 2015, Pologne et Hongrie), et que la sortie complète restaure une souveraineté juridique au prix d'un coût économique durable (Brexit). À l'inverse, des États ont obtenu des inflexions par la négociation et les coalitions (réforme du pacte de stabilité en 2024, dérogations ibériques sur l'électricité en 2022). La France de 2027 pèse plus lourd que la Grèce ou la Hongrie, ce qui renforce son pouvoir de négociation, mais son déficit et sa dette élevés la rendent plus exposée à une perte de confiance des marchés.",
+  "precedents": [
+    {
+      "objective": "« Reprendre le contrôle » : retrouver la souveraineté sur les lois, les frontières et l'argent public, et conclure librement des accords commerciaux.",
+      "verdictWhy": "La souveraineté juridique est recouvrée, mais les objectifs concrets mis en avant ne sont pas atteints : selon l'Office for Budget Responsibility, la productivité britannique serait à terme ≈ 4 % plus basse et les échanges ≈ 15 % plus faibles qu'en restant dans l'UE ; l'immigration nette a atteint des records (≈ 900 000 en 2023 selon l'ONS) au lieu de baisser. Les sondages montrent depuis 2022 une majorité de Britanniques jugeant la sortie erronée.",
+      "lesson": "La souveraineté juridique se gagne vite, les gains économiques promis beaucoup moins : le coût d'une rupture dépend de l'intensité des échanges avec l'UE, plus forte encore pour la France que pour le Royaume-Uni."
+    },
+    {
+      "objective": "Pour le gouvernement Tsipras, renforcer sa position de négociation face aux créanciers et obtenir un allègement de l'austérité.",
+      "verdictWhy": "Le « non » l'a emporté à 61,3 % le 5 juillet 2015, mais huit jours plus tard Athènes acceptait un programme plus strict (troisième plan d'aide de ≈ 86 Md€), sous la pression de la fermeture des banques et du contrôle des capitaux instauré fin juin. L'objectif d'allègement n'a pas été atteint.",
+      "lesson": "Un mandat populaire national ne suffit pas face à des partenaires qui détiennent le levier financier : la capacité de rupture dépend de la dépendance au financement extérieur."
+    },
+    {
+      "objective": "Pour les gouvernements PiS et Fidesz, affirmer la primauté de la Constitution nationale (justice, asile) sans renoncer aux fonds européens.",
+      "verdictWhy": "Les réformes contestées sont restées en vigueur plusieurs années et la Hongrie a obtenu en décembre 2023 le déblocage de ≈ 10 Md€ en usant de son droit de veto. Mais des dizaines de milliards de fonds ont été gelés, la CJUE a infligé des astreintes (1 M€ par jour à la Pologne en 2021 ; 200 M€ plus 1 M€ par jour à la Hongrie en 2024), et les deux gouvernements ont perdu le pouvoir face à des oppositions promettant de rétablir les relations avec l'UE (Pologne 2023, Hongrie en avril 2026) : les résultats sont partiels.",
+      "lesson": "La confrontation sur la primauté peut durer, mais elle a un coût financier élevé et réversible au gré des alternances ; la France, contributrice nette, aurait moins de fonds à perdre mais davantage à risquer sur sa dette."
+    }
+  ],
+  "sources": [
+    { "label": "Office for Budget Responsibility — Brexit analysis", "url": "https://obr.uk/forecasts-in-depth/the-economy-forecast/brexit-analysis/" },
+    { "label": "Cour de justice de l'Union européenne — Jurisprudence", "url": "https://curia.europa.eu/" },
+    { "label": "Fondation Jean-Jaurès — Après le scrutin du 12 avril 2026, année zéro pour la Hongrie", "url": "https://www.jean-jaures.org/publication/apres-le-scrutin-du-12-avril-2026-annee-zero-pour-la-hongrie/" },
+    { "label": "Conseil d'État — Primauté du droit de l'UE et identité constitutionnelle", "url": "https://www.conseil-etat.fr/" }
+  ]
+}

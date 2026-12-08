@@ -6,8 +6,8 @@
 //  3. Google Gemini si GEMINI_API_KEY est défini.
 //
 // Garde-fous :
-//  - l'IA ne voit que les titres d'articles récents + la position « programme » ;
-//  - le déplacement proposé est plafonné à ±2 points et lissé (70 % ancien / 30 % nouveau) ;
+//  - l'IA voit la position « programme », les déclarations datées du candidat (60 derniers jours) et les titres d'articles récents ;
+//  - le déplacement proposé est plafonné à ±2 points et lissé (50 % ancien / 50 % nouveau) ;
 //  - sans jeton, le script ne modifie rien.
 import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
@@ -17,7 +17,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const CANDS = path.join(ROOT, 'src/data/candidates.json');
 const NEWS = path.join(ROOT, 'src/data/news.json');
 const MAX_DRIFT = 2;
-const SMOOTH = 0.3;
+const SMOOTH = 0.5; // 50 % ancien / 50 % nouveau : réactif sans sauts brusques
 
 const GH_TOKEN = process.env.GITHUB_TOKEN || process.env.GH_MODELS_TOKEN;
 const GEMINI = process.env.GEMINI_API_KEY;
@@ -72,11 +72,13 @@ function parseJson(raw) {
   return JSON.parse(m[0]);
 }
 
-const SYSTEM = `Tu es un politologue rigoureux et strictement neutre. On te donne la position d'un candidat à la présidentielle française 2027 sur deux axes (de -10 à +10), établie à partir de son programme, et des titres d'articles de presse récents le concernant.
-Axe "eco" : -10 = très social / interventionniste / redistributif ; +10 = très libéral / pro-marché.
-Axe "soc" : -10 = très progressiste / permissif / libertaire ; +10 = très conservateur / ferme / autoritaire.
-Ta tâche : estimer si ses déclarations RÉCENTES le déplacent par rapport à cette position de programme. La plupart du temps, le déplacement est nul ou très faible. Ne déplace que si plusieurs titres montrent clairement une inflexion (nouvelle proposition, durcissement, recentrage). Ignore les affaires judiciaires, sondages, alliances et polémiques sans contenu programmatique.
-Réponds UNIQUEMENT en JSON : {"eco": nombre entre -2 et 2, "soc": nombre entre -2 et 2, "note": "1 à 2 phrases en français, factuelles, expliquant l'inflexion ou indiquant qu'aucune inflexion nette n'est observée"}`;
+const SYSTEM = `Tu es un politologue rigoureux et strictement neutre. On te donne la position d'un candidat à la présidentielle française 2027 sur deux axes (de -10 à +10), établie à partir de son programme écrit, puis ses déclarations récentes et des titres d'articles de presse récents.
+Axe "eco" : -10 = très interventionniste / redistributif ; +10 = très libéral / pro-marché.
+Axe "soc" : -10 = très progressiste / libertés individuelles ; +10 = très conservateur / autorité / fermeté.
+Ta tâche : dire si ses prises de position RÉCENTES le situent au même endroit que son programme, ou un peu plus d'un côté.
+Repères : 0 = rien de nouveau ou propos conformes au programme ; ±0,5 = une nouvelle proposition ou un discours qui accentue/adoucit nettement un marqueur (ex. nouvelle mesure fiscale, durcissement sur l'immigration, recentrage revendiqué) ; ±1 = plusieurs signaux convergents ; au-delà de ±1,5 seulement en cas de virage assumé.
+Ignore les affaires judiciaires, sondages, alliances, stratégie de primaire et polémiques sans contenu programmatique.
+Réponds UNIQUEMENT en JSON : {"eco": nombre entre -2 et 2, "soc": nombre entre -2 et 2, "note": "1 à 2 phrases en français, factuelles, qui citent les propos ou propositions récents à l'origine de l'inflexion, ou qui résument ce qu'il a défendu récemment et pourquoi c'est conforme à son programme"}`;
 
 async function askGitHub(user) {
   const res = await fetch('https://models.github.ai/inference/chat/completions', {
@@ -123,8 +125,11 @@ const news = JSON.parse(await readFile(NEWS, 'utf8'));
 let changed = 0;
 
 for (const c of data.candidates) {
+  if (c.status !== 'déclaré') continue; // seuls les candidats déclarés sont analysés
   const items = news.items?.[c.id] ?? [];
-  if (items.length < 3) {
+  const since = new Date(Date.now() - 60 * 86400000).toISOString().slice(0, 10);
+  const recentStatements = (c.statements ?? []).filter((s) => String(s.date) >= since.slice(0, String(s.date).length));
+  if (items.length + recentStatements.length < 3) {
     console.log(`– ${c.name} : pas assez d'articles récents`);
     continue;
   }

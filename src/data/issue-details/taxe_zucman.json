@@ -1,0 +1,68 @@
+{
+  "key": "taxe_zucman",
+  "stakes": "La « taxe Zucman » est un impôt plancher : les foyers dont le patrimoine dépasse 100 M€ (≈ 1 800 foyers selon Gabriel Zucman) devraient acquitter au moins 2 % de ce patrimoine chaque année, tous impôts confondus. Elle répond à un constat de l'Institut des politiques publiques (2023) : rapporté à leur revenu économique (y compris les bénéfices conservés dans leurs holdings), le taux d'imposition des ≈ 75 foyers milliardaires est de l'ordre de 26 %, contre ≈ 46 % pour le 0,1 % le plus aisé. Adoptée par l'Assemblée nationale le 20 février 2025, rejetée par le Sénat en juin, puis de nouveau rejetée par les députés le 31 octobre 2025 lors du budget 2026 (228 voix contre 172), elle est devenue le marqueur du clivage gauche-droite sur la fiscalité des plus riches et revient au cœur de la campagne 2027.",
+  "variants": [
+    {
+      "label": "Taxe Zucman stricte (2 % au-delà de 100 M€)",
+      "candidates": ["jean-luc-melenchon", "fabien-roussel"],
+      "text": "Impôt plancher de 2 % sur les patrimoines supérieurs à 100 M€, sans exonération des biens professionnels, avec un dispositif anti-exil maintenant l'imposition plusieurs années après un départ. Jean-Luc Mélenchon l'intègre à un ensemble plus large : rétablissement de l'ISF, suppression de la flat tax et plafonnement de l'héritage à 12 M€."
+    },
+    {
+      "label": "Contribution sur les ultra-riches fléchée vers le climat",
+      "candidates": ["raphael-glucksmann"],
+      "text": "Contribution exceptionnelle de 5 % sur les patrimoines supérieurs à 100 M€, affectée à l'investissement climatique, complétée par une taxe sur le 1 % des plus gros héritages (≈ 15 Md€ attendus) destinée à augmenter le salaire net."
+    },
+    {
+      "label": "Version « adaptée » de la taxe",
+      "candidates": ["dominique-de-villepin"],
+      "text": "Accord sur le principe d'un impôt minimum sur les très grandes fortunes, à condition de l'adapter (traitement de l'outil professionnel, articulation avec la suppression progressive des niches fiscales). Une version « allégée » proche (3 % au-delà de 10 M€, hors entreprises familiales et innovantes) a été rejetée en octobre 2025."
+    },
+    {
+      "label": "Rejet de la taxe",
+      "candidates": ["marine-le-pen", "edouard-philippe", "david-lisnard", "gabriel-attal", "bruno-retailleau", "eric-zemmour"],
+      "text": "Refus au motif qu'elle frapperait des patrimoines investis dans des entreprises, obligerait à céder des parts ou à faire entrer des actionnaires étrangers et pousserait à l'exil. Le RN, qui a voté contre à l'automne 2025, met plutôt en avant une taxation des « superprofits » et des rentes financières."
+    }
+  ],
+  "cost": "Les estimations de rendement divergent fortement : ≈ 20 Md€ par an (± 5 Md€) selon Gabriel Zucman, ≈ 15 Md€ dans le chiffrage du Parti socialiste, et ≈ 5 Md€ ou moins selon plusieurs économistes et études d'organisations patronales, qui déduisent l'impôt sur les sociétés déjà acquitté par les entreprises détenues et anticipent des départs. Certaines études commandées par des collectifs d'entrepreneurs (2026) avancent même une perte nette de recettes de 10 à 20 Md€ en cas d'exil massif, hypothèse contestée par Gabriel Zucman. L'écart tient à trois paramètres : la valorisation des actions non cotées, l'ampleur de l'exil et la prise en compte des impôts payés par les sociétés.",
+  "winners": [
+    "Le budget de l'État, pour un rendement compris entre ≈ 5 et 20 Md€ par an selon les hypothèses.",
+    "Les contribuables des classes moyennes et populaires, si la taxe finance des services publics ou évite d'autres hausses d'impôts.",
+    "Le principe de progressivité de l'impôt, puisque le taux global des plus grandes fortunes remonterait au niveau des autres contribuables aisés (argument des partisans)."
+  ],
+  "losers": [
+    "Les ≈ 1 800 foyers dont le patrimoine dépasse 100 M€, majoritairement actionnaires de leur propre entreprise.",
+    "Les fondateurs de start-up valorisées au-delà de 100 M€ mais peu rentables, qui pourraient devoir céder des titres pour payer l'impôt.",
+    "Les entreprises familiales, en cas de cessions forcées ou d'entrée de capitaux étrangers (argument des opposants).",
+    "Les recettes futures d'impôt sur le revenu et de droits de succession, si des contribuables quittent la France."
+  ],
+  "implementation": {
+    "vehicle": "Loi de finances",
+    "difficulty": "élevée",
+    "text": "La taxe peut être votée à la majorité simple en loi de finances, comme l'a montré le vote de l'Assemblée en février 2025. Mais plusieurs juristes jugent probable une saisine du Conseil constitutionnel sur le caractère confiscatoire (décision 2012-662 DC sur la taxe à 75 %) et sur l'égalité devant l'impôt, notamment pour les patrimoines peu liquides. Le dispositif anti-exil (imposition pendant plusieurs années après le départ) doit respecter la liberté d'établissement protégée par le droit de l'Union, que la Cour de justice a déjà opposée aux « exit taxes » françaises (arrêt de Lasteyrie du Saillant, 2004), ainsi que les conventions fiscales bilatérales. Il faut enfin créer un dispositif d'évaluation annuelle des titres non cotés, ce qui suppose au moins un an de préparation administrative."
+  },
+  "takeaway": "Les impôts sur les très hauts revenus ou patrimoines ont fonctionné lorsqu'ils reposaient sur une assiette large, des taux modérés et une forte acceptation (Suisse), et ont échoué lorsqu'ils étaient perçus comme punitifs, temporaires et juridiquement fragiles (taxe à 75 %). La taxe Zucman se situe entre les deux : un taux faible rapporté au patrimoine, mais concentré sur très peu de contribuables, mobiles et détenteurs d'actifs difficiles à valoriser. Son rendement dépendra surtout de la robustesse du dispositif anti-exil et de la sécurité juridique, deux points non tranchés en 2027. La coordination internationale engagée au G20 en 2024 réduirait le risque de départ, mais elle n'a produit à ce stade aucun mécanisme contraignant.",
+  "precedents": [
+    {
+      "objective": "Faire contribuer exceptionnellement les très hautes rémunérations (au-delà de 1 M€ par an) au redressement des comptes publics, promesse de campagne de François Hollande en 2012.",
+      "verdictWhy": "Objectif non atteint : la première version, assise sur les personnes, a été censurée par le Conseil constitutionnel (décision 2012-662 DC), puis transformée en une taxe payée par les entreprises. Elle a rapporté ≈ 420 M€ en deux ans, loin des enjeux budgétaires, et a été abandonnée en 2015 après des départs médiatisés et de vives critiques sur l'attractivité.",
+      "lesson": "Un impôt à fort contenu symbolique mais juridiquement fragile et temporaire rapporte peu ; la sécurité juridique est une condition du rendement."
+    },
+    {
+      "objective": "Taxer chaque année le patrimoine net de tous les contribuables à des taux faibles, en complément de l'impôt sur le revenu, notamment parce que les plus-values privées ne sont pas imposées en Suisse.",
+      "verdictWhy": "Objectif atteint : l'impôt cantonal sur la fortune rapporte de l'ordre de 1 % du PIB, soit beaucoup plus que l'ancien ISF français (≈ 0,2 % du PIB), avec des taux souvent inférieurs à 1 % mais une assiette large et des seuils d'imposition bas. Il est accepté politiquement, même si plusieurs cantons ont introduit des plafonnements par rapport au revenu.",
+      "lesson": "Un impôt sur le patrimoine peut être stable et productif si son assiette est large et ses taux bas ; la taxe Zucman fait le choix inverse d'une assiette très étroite."
+    },
+    {
+      "objective": "Obtenir que les très grandes fortunes soient « effectivement imposées » à l'échelle mondiale, sur la base du rapport de Gabriel Zucman proposant un impôt minimum de 2 % sur les ≈ 3 000 milliardaires.",
+      "verdictWhy": "Trop tôt pour conclure : la déclaration des chefs d'État du G20 de Rio (novembre 2024) a pour la première fois mentionné cet objectif, mais sans mécanisme commun, et dans le respect explicite de la souveraineté fiscale de chaque pays. L'opposition des États-Unis a depuis freiné le processus, tandis que les négociations d'une convention fiscale à l'ONU se poursuivent.",
+      "lesson": "Sans coordination internationale contraignante, un pays qui adopte seul une telle taxe en supporte seul le risque d'exil, d'où l'importance du dispositif anti-départ."
+    }
+  ],
+  "sources": [
+    { "label": "Institut des politiques publiques — Quels impôts les milliardaires paient-ils ? (2023)", "url": "https://www.ipp.eu/" },
+    { "label": "LCP — Budget 2026 : la taxe Zucman rejetée par l'Assemblée nationale", "url": "https://lcp.fr/actualites/budget-2026-la-taxe-zucman-rejetee-par-l-assemblee-nationale-413632" },
+    { "label": "Public Sénat — Rejet de la taxe Zucman : est-elle inconstitutionnelle ?", "url": "https://www.publicsenat.fr/actualites/parlementaire/rejet-de-la-taxe-zucman-a-lassemblee-nationale-est-elle-inconstitutionnelle" },
+    { "label": "Conseil constitutionnel — Décision 2012-662 DC (loi de finances pour 2013)", "url": "https://www.conseil-constitutionnel.fr/decision/2012/2012662DC.htm" },
+    { "label": "EU Tax Observatory — Rapport sur un impôt minimum mondial sur les milliardaires (2024)", "url": "https://www.taxobservatory.eu/" }
+  ]
+}

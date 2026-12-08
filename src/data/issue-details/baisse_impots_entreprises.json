@@ -1,0 +1,69 @@
+{
+  "key": "baisse_impots_entreprises",
+  "stakes": "Depuis 2013, la France a nettement réduit les prélèvements sur les entreprises : CICE transformé en baisse pérenne de cotisations en 2019, impôt sur les sociétés ramené de 33,3 % à 25 % en 2022, baisse de 10 Md€ par an des impôts de production en 2021. Ces derniers restent pourtant parmi les plus élevés de l'Union européenne, et la suppression complète de la CVAE a été repoussée à 2030 pour des raisons budgétaires. En sens inverse, une contribution exceptionnelle sur les bénéfices des plus grandes entreprises a été instaurée en 2025, et une commission d'enquête du Sénat (2025) a évalué l'ensemble des aides publiques aux entreprises à ≈ 211 Md€ en 2023, selon une définition large. Le débat de 2027 oppose la poursuite des baisses, au nom de la compétitivité et de la réindustrialisation, à leur conditionnement, voire à leur réduction, pour redresser les comptes.",
+  "variants": [
+    {
+      "label": "Pacte « moins d'aides, moins d'impôts »",
+      "candidates": ["edouard-philippe"],
+      "text": "Baisser de 50 Md€ les impôts de production en supprimant en contrepartie 50 Md€ d'aides publiques aux entreprises jugées improductives, pour une opération présentée comme neutre pour les finances publiques ; les heures travaillées au-delà de la 37e seraient exonérées de cotisations patronales."
+    },
+    {
+      "label": "Suppression des impôts de production et baisse de l'IS",
+      "candidates": ["david-lisnard", "gabriel-attal", "marine-le-pen"],
+      "text": "David Lisnard veut diviser par deux les impôts de production (suppression de la C3S et de la CVAE) et en reverser le bénéfice en salaire net ; Gabriel Attal poursuivre leur baisse sans aucune hausse d'impôts ; Marine Le Pen annonce ≈ 30 Md€ de baisses d'impôts, dont l'impôt sur les sociétés et les impôts de production, combinées à une taxation des « superprofits »."
+    },
+    {
+      "label": "Baisse des cotisations au profit du salaire net",
+      "candidates": ["bruno-retailleau", "teddy-riner", "nicolas-dupont-aignan"],
+      "text": "Bruno Retailleau propose 30 Md€ par an de baisse de cotisations, dont la moitié reversée aux salariés ; Teddy Riner veut alléger la fiscalité et les charges et réduire l'écart entre brut et net ; Nicolas Dupont-Aignan défend la défiscalisation des heures supplémentaires jusqu'à 300 heures par an."
+    },
+    {
+      "label": "Conditionner ou réduire les aides et allègements",
+      "candidates": ["jean-luc-melenchon", "fabien-roussel", "raphael-glucksmann"],
+      "text": "Refus de nouvelles baisses non ciblées : la gauche propose de conditionner les aides et exonérations à des engagements sur l'emploi, les salaires et la transition écologique, de réduire une partie des allègements de cotisations et de taxer davantage les dividendes et les « superprofits »."
+    }
+  ],
+  "cost": "Le CICE coûtait ≈ 18 à 20 Md€ par an et les allègements généraux de cotisations atteignent ≈ 75 à 80 Md€ par an (rapport Bozio-Wasmer, 2024). La baisse de 10 Md€ des impôts de production de 2021 et le passage de l'IS à 25 % représentent ensemble plus de 20 Md€ de recettes annuelles en moins par rapport à 2017. Les nouvelles baisses proposées vont de ≈ 30 Md€ par an (Marine Le Pen, Bruno Retailleau) à 50 Md€ financés par la suppression d'aides (Édouard Philippe). Selon le modèle Mésange de la direction générale du Trésor, une baisse du coût du travail est d'autant plus efficace en emplois qu'elle est concentrée sur les bas salaires, mais ses effets sur l'investissement et l'export sont plus incertains.",
+  "winners": [
+    "Les entreprises industrielles et exportatrices, plus exposées aux impôts de production qui pèsent sur le chiffre d'affaires et la valeur ajoutée.",
+    "Les salariés, si les baisses de cotisations se traduisent en hausse du salaire net (propositions Retailleau, Lisnard).",
+    "Les actionnaires, si l'amélioration des marges est distribuée en dividendes ou en rachats d'actions.",
+    "Les territoires industriels, si la baisse favorise des implantations ou relocalisations d'usines."
+  ],
+  "losers": [
+    "Les finances publiques, si les baisses ne sont pas compensées par des économies.",
+    "Les collectivités locales, dont la CVAE et la CFE constituaient une ressource propre, remplacée par une fraction de TVA.",
+    "Les entreprises bénéficiaires d'aides publiques supprimées en contrepartie (pacte proposé par Édouard Philippe).",
+    "Les ménages, si la baisse est financée par des hausses d'impôts sur la consommation ou des réductions de services publics."
+  ],
+  "implementation": {
+    "vehicle": "Loi de finances et loi de financement de la Sécurité sociale",
+    "difficulty": "moyenne",
+    "text": "Les taux d'IS et des impôts de production relèvent de la loi de finances, les cotisations de la loi de financement de la Sécurité sociale : une majorité simple suffit. Le droit de l'Union impose cependant un taux minimum effectif de 15 % pour les groupes dont le chiffre d'affaires dépasse 750 M€ (directive « Pilier 2 » transposée en 2024), et les aides ciblées doivent respecter le régime des aides d'État. La suppression de la CVAE ou de la CFE oblige à compenser les collectivités, et toute baisse non financée se heurte à la trajectoire de déficit négociée avec Bruxelles. Une mise en œuvre est possible dès la première loi de finances (2028), mais les grandes baisses sont en général étalées sur plusieurs années."
+  },
+  "takeaway": "Les baisses d'impôts sur les entreprises ont des effets réels mais en général inférieurs à ce qu'annoncent leurs promoteurs : quelques centaines de milliers d'emplois au mieux pour le CICE, un surcroît d'investissement aux États-Unis sans autofinancement de la mesure. Elles sont plus efficaces lorsqu'elles sont ciblées (bas salaires, impôts qui pèsent sur la production plutôt que sur les bénéfices) et stables dans le temps. Le modèle irlandais d'IS très bas n'est pas transposable à un grand pays et il est désormais encadré par le taux minimum mondial de 15 %. En 2027, la question centrale n'est plus seulement le niveau des prélèvements, mais leur financement dans un contexte de déficit ≈ 5 % du PIB et leur conditionnement à des contreparties mesurables.",
+  "precedents": [
+    {
+      "objective": "Restaurer les marges des entreprises et créer des emplois, avec l'objectif affiché par le gouvernement Ayrault de ≈ 300 000 emplois à terme, via un crédit d'impôt sur les salaires jusqu'à 2,5 SMIC.",
+      "verdictWhy": "Résultats partiels : le comité de suivi de France Stratégie (2020) estime l'effet à 100 000 à 160 000 emplois créés ou sauvegardés, soit environ la moitié de l'objectif, pour un coût de ≈ 18 Md€ par an. Les marges se sont redressées, mais aucun effet significatif n'a été mis en évidence sur l'investissement, la recherche ou les exportations.",
+      "lesson": "Une baisse du coût du travail diffuse jusqu'à 2,5 SMIC coûte cher par emploi créé : le ciblage sur les bas salaires est plus efficace pour l'emploi, mais pas pour la compétitivité industrielle."
+    },
+    {
+      "objective": "Attirer les investissements étrangers et les sièges européens de multinationales grâce à un taux d'IS de 12,5 %, généralisé en 2003.",
+      "verdictWhy": "Résultats partiels : l'objectif d'attractivité a été atteint (Apple, Google, Meta, Pfizer…) et les recettes d'IS ont atteint des records (≈ 28 Md€ en 2024). Mais le Conseil budgétaire irlandais souligne que ≈ la moitié de ces recettes provient d'une dizaine de groupes, ce qui crée une forte dépendance ; la Cour de justice de l'UE a confirmé en 2024 l'aide d'État illégale de 13 Md€ accordée à Apple, et le taux minimum mondial de 15 % s'applique depuis 2024 aux grands groupes.",
+      "lesson": "Un taux très bas peut attirer des bénéfices plus que des usines, et la concurrence fiscale est désormais limitée par le taux minimum de 15 %."
+    },
+    {
+      "objective": "Relancer l'investissement et les salaires aux États-Unis en ramenant l'impôt fédéral sur les sociétés de 35 % à 21 %, l'administration Trump promettant un gain de 4 000 $ par foyer et un autofinancement par la croissance.",
+      "verdictWhy": "Résultats partiels : l'investissement des entreprises les plus concernées a augmenté (≈ +11 % selon Chodorow-Reich, Zidar et Zwick, 2024), mais les gains salariaux mesurés sont bien inférieurs aux promesses. Le CBO (2018) a estimé que la loi creusait le déficit d'≈ 1 900 Md$ sur dix ans, et les rachats d'actions ont atteint un record en 2018.",
+      "lesson": "Une baisse de l'IS stimule l'investissement, mais ne s'autofinance pas et profite d'abord aux détenteurs du capital."
+    }
+  ],
+  "sources": [
+    { "label": "France Stratégie — Comité de suivi et d'évaluation du CICE (rapport 2020)", "url": "https://www.strategie.gouv.fr/" },
+    { "label": "Sénat — Commission d'enquête sur les aides publiques aux grandes entreprises (2025)", "url": "https://www.senat.fr/" },
+    { "label": "Irish Fiscal Advisory Council — Fiscal Assessment Reports", "url": "https://www.fiscalcouncil.ie/" },
+    { "label": "Congressional Budget Office — The Budget and Economic Outlook: 2018 to 2028", "url": "https://www.cbo.gov/publication/53651" },
+    { "label": "Direction générale du Trésor — Publications", "url": "https://www.tresor.economie.gouv.fr/" }
+  ]
+}

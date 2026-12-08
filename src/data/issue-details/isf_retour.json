@@ -1,0 +1,63 @@
+{
+  "key": "isf_retour",
+  "stakes": "Depuis 2018, l'impôt sur la fortune immobilière (IFI) a remplacé l'ISF : seuls les biens immobiliers nets au-delà de 1,3 M€ restent taxés, les actions et placements financiers en sont sortis. L'IFI rapporte ≈ 2 Md€ par an et touche ≈ 175 000 foyers, contre ≈ 4 à 5 Md€ et ≈ 350 000 foyers pour l'ISF en 2017. Dans un contexte de déficit public ≈ 5 % du PIB et de patrimoine très concentré (les 10 % les plus dotés détiennent environ la moitié du patrimoine selon l'Insee), le retour de l'ISF symbolise pour ses partisans la « justice fiscale » ; ses opposants y voient un frein à l'investissement et un facteur d'exil. Le débat s'est déplacé depuis 2025 vers des impôts plus ciblés sur les très grandes fortunes (taxe Zucman, taxe sur les holdings).",
+  "variants": [
+    {
+      "label": "ISF rétabli et renforcé, avec volet climatique",
+      "candidates": ["jean-luc-melenchon", "fabien-roussel"],
+      "text": "Rétablir un ISF sur l'ensemble du patrimoine, plus progressif que l'ancien, avec pour La France insoumise un volet « climatique » modulé selon l'empreinte carbone des actifs détenus ; Fabien Roussel l'associe à la suppression de niches fiscales."
+    },
+    {
+      "label": "Retour d'un impôt sur la fortune « adapté »",
+      "candidates": ["raphael-glucksmann", "dominique-de-villepin"],
+      "text": "Taxer davantage les très hauts patrimoines sans reproduire l'ancien ISF à l'identique : Raphaël Glucksmann privilégie une contribution de 5 % sur les patrimoines de plus de 100 M€ et une taxe sur les plus gros héritages ; Dominique de Villepin se dit favorable à un retour de l'ISF « à condition de l'adapter » et à la suppression progressive de niches."
+    },
+    {
+      "label": "Impôt sur la fortune financière à la place de l'IFI",
+      "candidates": ["marine-le-pen"],
+      "text": "Le RN a proposé en 2022 de remplacer l'IFI par un impôt sur la fortune financière, exonérant la résidence principale et visant les placements financiers ; cette mesure n'est pas confirmée à ce stade dans le programme 2027."
+    },
+    {
+      "label": "Maintien de l'IFI, voire allègement",
+      "candidates": ["edouard-philippe", "david-lisnard", "gabriel-attal", "bruno-retailleau", "eric-zemmour"],
+      "text": "Refus de tout retour de l'ISF au nom de l'attractivité et du financement des entreprises ; une partie de la droite plaide même pour alléger l'IFI ou la fiscalité des transmissions."
+    }
+  ],
+  "cost": "Un ISF comparable à celui de 2017 rapporterait de l'ordre de 2 à 3 Md€ de plus que l'IFI actuel, soit ≈ 0,1 % du PIB, avant prise en compte des comportements d'évitement (exil, optimisation via les biens professionnels exonérés). Le comité d'évaluation des réformes de la fiscalité du capital (France Stratégie, rapports 2019-2023) n'a pas mis en évidence d'effet de la suppression de l'ISF sur l'investissement productif, ni d'effet inverse à attendre de son rétablissement. Le coût économique tient surtout au risque de départ de contribuables, qui emportent aussi leurs impôts sur le revenu et leurs droits de succession futurs : sous l'ISF, les départs concernaient ≈ 0,2 % des redevables par an.",
+  "winners": [
+    "Le budget de l'État, pour quelques milliards d'euros par an.",
+    "Les contribuables des classes moyennes, si les recettes financent des baisses d'impôts ou des services publics.",
+    "Les détenteurs de patrimoine essentiellement immobilier, si l'IFI est remplacé par un impôt sur la seule fortune financière (proposition RN)."
+  ],
+  "losers": [
+    "Les ménages à patrimoine financier élevé (≈ 1 % le plus aisé), qui seraient de nouveau imposés sur leurs actions et placements.",
+    "Les actionnaires minoritaires de PME et de start-up dont les titres ne sont pas exonérés au titre de biens professionnels.",
+    "Les retraités propriétaires de patrimoine important mais à revenus modestes, si aucun plafonnement n'est prévu.",
+    "Le financement en fonds propres des entreprises, si une partie des contribuables délocalise ou réoriente son épargne (argument des opposants)."
+  ],
+  "implementation": {
+    "vehicle": "Loi de finances",
+    "difficulty": "moyenne",
+    "text": "Le rétablissement passe par un article de loi de finances adopté à la majorité simple, sans obstacle européen. Le Conseil constitutionnel impose toutefois de tenir compte des facultés contributives : dans sa décision 2012-654 DC, il a jugé qu'un impôt sur la fortune devait être assorti d'un mécanisme de type plafonnement par rapport aux revenus pour ne pas être confiscatoire. Il faut aussi définir précisément l'assiette (biens professionnels, œuvres d'art, titres non cotés) et l'organisme de contrôle. Techniquement, une première échéance est possible dès l'année suivant le vote ; la difficulté principale est de réunir une majorité à l'Assemblée."
+  },
+  "takeaway": "L'expérience française et étrangère montre qu'un impôt sur la fortune rapporte durablement lorsque l'assiette est large, les taux modérés et les exonérations limitées (Suisse), et qu'il s'érode lorsque les niches et les possibilités de départ sans coût se multiplient. Sa suppression en France n'a pas produit le surcroît d'investissement promis, mais a fortement accru les dividendes versés aux ménages les plus aisés. La Norvège montre qu'une hausse peut provoquer des départs visibles vers des pays sans impôt sur la fortune, ce qui pousse à durcir les « exit taxes ». En 2027, la libre circulation des capitaux dans l'UE et la concurrence de pays comme l'Italie (forfait pour nouveaux résidents) rendent ce dernier point central.",
+  "precedents": [
+    {
+      "objective": "Faire contribuer les plus gros patrimoines aux charges publiques (IGF de 1982, puis ISF de 1989 finançant le RMI), puis, en 2018, réorienter l'épargne des plus aisés vers l'investissement productif en supprimant l'ISF.",
+      "verdictWhy": "Bilan contesté : le comité d'évaluation de France Stratégie constate après 2018 une forte hausse des dividendes perçus par les ménages les plus aisés et une baisse des départs à l'étranger, mais aucun effet démontré sur l'investissement des entreprises. Les partisans de la réforme y voient une stabilisation de l'attractivité ; ses critiques, un transfert de ≈ 3 Md€ par an sans contrepartie mesurable.",
+      "lesson": "Ni la suppression ni le rétablissement de l'ISF n'ont d'effet macroéconomique démontré : le débat porte surtout sur la répartition de l'effort et sur la mobilité des très hauts patrimoines."
+    },
+    {
+      "objective": "Accroître la contribution des plus fortunés en relevant le taux marginal de l'impôt sur la fortune à 1,1 % au-delà de 20 millions de couronnes, dans le cadre du budget 2022 du gouvernement travailliste.",
+      "verdictWhy": "Résultats partiels : les recettes de l'impôt sur la fortune ont continué de progresser, mais le départ de plusieurs dizaines de grandes fortunes vers la Suisse en 2022, un record, a réduit l'assiette future et les recettes d'autres impôts. Le gouvernement a répondu en durcissant la taxe de sortie sur les plus-values latentes en 2024 ; l'effet net à long terme reste débattu entre le ministère des Finances et les économistes critiques.",
+      "lesson": "Un impôt sur la fortune national est vulnérable aux départs vers des pays voisins sans impôt équivalent : son rendement dépend autant de la taxe de sortie que du taux."
+    }
+  ],
+  "sources": [
+    { "label": "France Stratégie — Comité d'évaluation des réformes de la fiscalité du capital", "url": "https://www.strategie.gouv.fr/" },
+    { "label": "Conseil constitutionnel — Décision 2012-654 DC (loi de finances rectificative pour 2012)", "url": "https://www.conseil-constitutionnel.fr/decision/2012/2012654DC.htm" },
+    { "label": "Impots.gouv.fr — Impôt sur la fortune immobilière (IFI)", "url": "https://www.impots.gouv.fr/" },
+    { "label": "Insee — Revenus et patrimoine des ménages", "url": "https://www.insee.fr/" },
+    { "label": "Gouvernement norvégien — Ministère des Finances", "url": "https://www.regjeringen.no/en/" }
+  ]
+}

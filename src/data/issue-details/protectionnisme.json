@@ -1,0 +1,68 @@
+{
+  "key": "protectionnisme",
+  "stakes": "La France affiche un déficit commercial sur les biens de ≈ 80 Md€ en 2024 (Douanes) et une industrie manufacturière qui ne pèse plus qu'≈ 10 % de la valeur ajoutée, contre ≈ 20 % en Allemagne. Le contexte international a basculé : surcapacités chinoises dans l'automobile électrique, l'acier ou le solaire (déficit commercial de l'UE avec la Chine de l'ordre de 300 Md€ en 2024, Eurostat), et droits de douane américains relevés à 15 % sur la plupart des exportations européennes depuis l'accord UE-États-Unis de l'été 2025. L'accord UE-Mercosur, rejeté par la France au Conseil, s'applique à titre provisoire depuis le 1er mai 2026, tandis que le Parlement européen a saisi la Cour de justice. Tous les candidats déclarés défendent une forme de protection, mais ils divergent sur son échelle (France ou Europe), ses instruments et son ampleur.",
+  "variants": [
+    {
+      "label": "Protectionnisme national et préférence française",
+      "candidates": ["marine-le-pen", "nicolas-dupont-aignan", "eric-zemmour"],
+      "text": "Priorité aux producteurs français dans la commande publique (75 % réservés aux produits français chez Nicolas Dupont-Aignan), moratoire sur les accords de libre-échange et droits de douane élevés sur certains produits, par exemple 50 % sur les voitures électriques chinoises (Éric Zemmour), quitte à s'affranchir des règles européennes."
+    },
+    {
+      "label": "Protectionnisme social et écologique, refus des accords de libre-échange",
+      "candidates": ["jean-luc-melenchon", "fabien-roussel"],
+      "text": "Taxes aux frontières sur les produits ne respectant pas des normes sociales et environnementales équivalentes, rejet de l'accord UE-Mercosur et des traités de libre-échange, relocalisations soutenues par la commande et la banque publiques."
+    },
+    {
+      "label": "Préférence européenne et défense commerciale ciblée",
+      "candidates": ["raphael-glucksmann", "edouard-philippe", "gabriel-attal", "bruno-retailleau"],
+      "text": "Rester dans le cadre de la politique commerciale commune : « Buy European Act » dans les achats publics (Raphaël Glucksmann, Édouard Philippe), droits de douane ciblés sur les produits chinois vendus à perte et contrôle des investissements (Gabriel Attal), clauses de réciprocité dans les accords commerciaux (Bruno Retailleau)."
+    },
+    {
+      "label": "Compétitivité plutôt que droits de douane",
+      "candidates": ["david-lisnard"],
+      "text": "Priorité à la baisse des impôts de production et des normes pour restaurer la compétitivité plutôt qu'à la hausse des droits de douane, avec une position neutre sur le principe du protectionnisme."
+    }
+  ],
+  "cost": "L'impact dépend fortement de l'instrument. Les études consacrées aux droits de douane américains de 2018-2019 (Réserve fédérale, NBER) concluent que leur coût a été supporté quasi intégralement par les acheteurs américains et que les pertes d'emplois dans les secteurs utilisateurs et exportateurs ont dépassé les gains dans les secteurs protégés. Pour la France, le risque principal est celui des représailles sur des exportations très exposées, comme les vins et spiritueux (≈ 16 Md€ d'exportations en 2024 selon la FEVS) ou l'aéronautique. À l'inverse, des mesures ciblées de défense commerciale (antidumping, antisubventions) ont un coût macroéconomique plus limité, mais aussi un effet plus circonscrit sur l'emploi industriel.",
+  "winners": [
+    "Agriculteurs et éleveurs exposés aux importations (bœuf, volaille, sucre), notamment dans le cadre de l'accord UE-Mercosur.",
+    "Industries concurrencées par des produits subventionnés (acier, automobile électrique, solaire, chimie).",
+    "Salariés et territoires industriels menacés de délocalisation.",
+    "Entreprises bénéficiaires d'une préférence européenne ou française dans la commande publique."
+  ],
+  "losers": [
+    "Consommateurs, en particulier modestes, qui paient plus cher les biens importés (électronique, textile, véhicules).",
+    "Entreprises qui importent des composants ou des matières premières (automobile, BTP, agroalimentaire), dont les coûts augmentent.",
+    "Secteurs exportateurs exposés aux représailles (vins et spiritueux, luxe, cosmétiques, aéronautique, produits laitiers).",
+    "Pays partenaires en développement, dont l'accès au marché européen se réduit."
+  ],
+  "implementation": {
+    "vehicle": "Politique commerciale commune de l'UE (art. 207 TFUE)",
+    "difficulty": "élevée",
+    "text": "La politique commerciale est une compétence exclusive de l'Union européenne (art. 3 et 207 du TFUE) : la France ne peut pas fixer seule ses droits de douane, et les accords commerciaux se négocient et se ratifient au niveau européen, à la majorité qualifiée au Conseil. Une préférence nationale dans la commande publique serait contraire aux directives européennes sur les marchés publics et au principe de non-discrimination ; une préférence européenne est possible mais suppose une révision de ces directives. Les mesures antidumping ou antisubventions relèvent d'enquêtes de la Commission qui durent de 12 à 18 mois. Agir unilatéralement exposerait la France à des procédures en manquement devant la Cour de justice de l'UE et à des contentieux à l'Organisation mondiale du commerce."
+  },
+  "takeaway": "L'histoire du protectionnisme généralisé est surtout celle de ses coûts : hausse des prix, représailles et contraction des échanges, comme en 1930 ou en 2018. Les protections ciblées, temporaires et adossées à une stratégie industrielle (subventions, commande publique, conditions d'implantation locale) obtiennent des résultats plus probants, à l'image de l'incitation faite aux constructeurs chinois d'investir en Europe. La différence en 2027 tient à un environnement où les deux premières puissances, États-Unis et Chine, pratiquent elles-mêmes une politique industrielle et commerciale offensive, ce qui affaiblit l'argument d'un libre-échange multilatéral fondé sur des règles respectées par tous. Pour la France, la question décisive est celle de l'échelle : seule l'Union européenne dispose du poids et de la compétence juridique pour agir.",
+  "precedents": [
+    {
+      "objective": "Protéger et relancer l'industrie américaine de l'acier et de l'électroménager, réduire le déficit commercial et pousser les partenaires à négocier.",
+      "verdictWhy": "Selon Flaaen et Pierce (Réserve fédérale, 2019), l'effet net sur l'emploi manufacturier américain a été négatif (≈ –1,4 %), les hausses de coûts des intrants et les représailles l'emportant sur la protection. Pour les lave-linge, Flaaen, Hortaçsu et Tintelnot (American Economic Review, 2020) estiment une hausse des prix de ≈ 12 % et un coût de ≈ 800 000 $ par emploi créé ; le déficit commercial américain ne s'est pas réduit, d'où le verdict « Objectif non atteint ».",
+      "lesson": "Taxer des biens intermédiaires comme l'acier pénalise les industries utilisatrices, souvent plus nombreuses que l'industrie protégée ; le ciblage des produits taxés est décisif."
+    },
+    {
+      "objective": "Protéger les agriculteurs et industriels américains de la concurrence étrangère au début de la Grande Dépression.",
+      "verdictWhy": "La loi a porté le droit moyen sur les importations taxables à près de 60 % en 1932 (en partie du fait de la déflation) et a déclenché des représailles de nombreux partenaires ; le commerce mondial a chuté d'environ deux tiers en valeur entre 1929 et 1934. Les historiens, dont Douglas Irwin, estiment que la Dépression elle-même explique la plus grande part de cette chute, mais que la loi l'a aggravée sans protéger l'emploi, d'où le verdict « Objectif non atteint ».",
+      "lesson": "En période de crise, des hausses de droits non coordonnées entraînent des représailles en chaîne qui pénalisent d'abord les exportateurs du pays qui les a initiées."
+    },
+    {
+      "objective": "Compenser les subventions publiques chinoises jugées déloyales et protéger la filière européenne des voitures électriques, sans fermer le marché.",
+      "verdictWhy": "Les droits additionnels, de 7,8 % à 35,3 % selon les constructeurs en plus du droit de base de 10 %, appliqués depuis octobre 2024, ont incité les constructeurs chinois à investir en Europe (BYD en Hongrie, Chery en Espagne) et à se reporter sur les hybrides rechargeables, non concernés. Il est trop tôt pour mesurer l'effet sur l'emploi et les parts de marché des constructeurs européens, d'où le verdict « Trop tôt pour conclure ».",
+      "lesson": "Une protection ciblée peut transformer des importations en investissements locaux, mais son efficacité dépend des conditions imposées (contenu local, transfert de technologie) et de la couverture des produits de substitution."
+    }
+  ],
+  "sources": [
+    { "label": "Réserve fédérale — Finance and Economics Discussion Series", "url": "https://www.federalreserve.gov/econres/feds/index.htm" },
+    { "label": "Vie publique — Application de l'accord commercial UE-Mercosur dès le 1er mai 2026", "url": "https://www.vie-publique.fr/en-bref/302303-application-de-laccord-commercial-ita-ue-mercosur-des-le-1er-mai-2026" },
+    { "label": "Douanes — Le chiffre du commerce extérieur", "url": "https://lekiosque.finances.gouv.fr/" },
+    { "label": "CEPII — Études sur la politique commerciale", "url": "https://www.cepii.fr/" }
+  ]
+}

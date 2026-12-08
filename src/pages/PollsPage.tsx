@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import LineChart from '../components/LineChart';
 import { Delta } from '../components/ui';
-import { colorFor, DAY_MS, formatDate, POLLS, toTime } from '../lib/data';
+import { candidateByName, colorFor, DAY_MS, formatDate, POLLS, toTime } from '../lib/data';
 import { computePollStats, institutes } from '../lib/polls';
 import type { Nav } from '../App';
 
@@ -17,7 +17,7 @@ export default function PollsPage({ nav }: { nav: Nav }) {
   const [institute, setInstitute] = useState('');
   // par défaut : on n'affiche que les candidats suivis ; les autres personnalités testées sont activables
   const [shown, setShown] = useState<Record<string, boolean>>({});
-  const isShown = (s: { name: string; id?: string }) => shown[s.name] ?? !!s.id;
+  const isShown = (s: { name: string; id?: string }) => !!s.id && (shown[s.name] ?? true);
   const [highlight, setHighlight] = useState<string | null>(null);
 
   const lastT = useMemo(() => Math.max(...POLLS.firstRound.map((p) => toTime(p.fieldEnd))), []);
@@ -35,7 +35,6 @@ export default function PollsPage({ nav }: { nav: Nav }) {
   }));
   const visible = stats.filter((s) => isShown(s) && s.series.trend.length > 0);
   const tracked = stats.filter((s) => s.id);
-  const others = stats.filter((s) => !s.id);
 
   // un sondage = une ligne (moyenne de ses hypothèses)
   const latestPolls = useMemo(() => {
@@ -61,6 +60,8 @@ export default function PollsPage({ nav }: { nav: Nav }) {
   const secondRound = useMemo(() => {
     const byMatch: Record<string, typeof POLLS.secondRound> = {};
     for (const p of POLLS.secondRound) {
+      // uniquement les duels entre candidats déclarés
+      if (!p.matchup.every((n) => candidateByName(n))) continue;
       const k = [...p.matchup].sort().join(' vs ');
       (byMatch[k] ??= []).push(p);
     }
@@ -123,10 +124,7 @@ export default function PollsPage({ nav }: { nav: Nav }) {
           </select>
         </div>
         <LineChart series={visible.map((s) => s.series)} highlight={highlight} onHighlight={setHighlight} />
-        {[
-          { title: 'Candidats', list: tracked },
-          { title: 'Autres personnalités testées (hypothèses)', list: others },
-        ].map(
+        {[{ title: 'Candidats déclarés', list: tracked }].map(
           (grp) =>
             grp.list.length > 0 && (
               <div key={grp.title} style={{ marginTop: 10 }}>
@@ -155,8 +153,8 @@ export default function PollsPage({ nav }: { nav: Nav }) {
             ),
         )}
         <div className="tiny" style={{ marginTop: 10 }}>
-          Les sondages testent souvent plusieurs hypothèses (ex. : Le Pen <i>ou</i> Bardella pour le RN). Toutes les hypothèses sont
-          incluses : chaque personnalité est moyennée sur les scénarios où elle est testée. Source : {POLLS.source} · mis à jour le{' '}
+          Seuls les candidats déclarés sont affichés. Les sondages testent souvent plusieurs hypothèses (ex. : Le Pen <i>ou</i>{' '}
+          Bardella pour le RN) : chaque candidat est moyenné sur les scénarios où il est testé. Source : {POLLS.source} · mis à jour le{' '}
           {formatDate(POLLS.updatedAt)}.
         </div>
       </div>

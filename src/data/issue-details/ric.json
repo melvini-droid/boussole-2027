@@ -1,0 +1,68 @@
+{
+  "key": "ric",
+  "stakes": "Revendication phare des Gilets jaunes en 2018-2019, le RIC revient dans la campagne sur fond de défiance envers les institutions et d'une Assemblée sans majorité depuis 2022. Le seul outil d'initiative existant, le référendum d'initiative partagée (RIP, art. 11 de la Constitution depuis 2008), exige 185 parlementaires puis ≈ 4,8 millions de signatures d'électeurs en neuf mois : il n'a jamais abouti. En 2019-2020, le RIP contre la privatisation d'ADP a réuni ≈ 1,09 million de soutiens ; en avril et mai 2023, deux RIP contre la réforme des retraites ont été déclarés irrecevables par le Conseil constitutionnel. Le débat 2027 oppose ceux qui veulent un RIC en toutes matières, ceux qui proposent une initiative citoyenne plus encadrée et ceux qui préfèrent multiplier les référendums à l'initiative de l'exécutif.",
+  "variants": [
+    {
+      "label": "RIC en toutes matières (législatif, abrogatoire, révocatoire, constituant)",
+      "candidates": ["jean-luc-melenchon", "nicolas-dupont-aignan"],
+      "text": "Les citoyens pourraient proposer ou abroger une loi, réviser la Constitution et révoquer des élus en cours de mandat. Jean-Luc Mélenchon l'intègre à une VIᵉ République issue d'une Constituante ; Nicolas Dupont-Aignan y ajoute un référendum révocatoire du président à mi-mandat d'un septennat non renouvelable."
+    },
+    {
+      "label": "RIC législatif et abrogatoire",
+      "candidates": ["marine-le-pen"],
+      "text": "Un référendum déclenché par un nombre fixe de signatures (le RN évoquait 500 000 électeurs en 2022) pour adopter ou abroger une loi, sans révocation des élus. Il serait instauré avec la proportionnelle, dans un ensemble de réformes institutionnelles soumises au référendum."
+    },
+    {
+      "label": "Initiative citoyenne encadrée et référendums délibératifs",
+      "candidates": ["raphael-glucksmann", "dominique-de-villepin", "fabien-roussel"],
+      "text": "Abaisser fortement les seuils du RIP ou créer un droit d'initiative citoyenne aux échelons local et national, adossé à des phases de délibération (conventions citoyennes, débat parlementaire préalable). L'initiative reste filtrée par le Parlement ou par un contrôle de recevabilité."
+    },
+    {
+      "label": "Pas de RIC, référendums à l'initiative de l'exécutif",
+      "candidates": ["bruno-retailleau", "gabriel-attal", "edouard-philippe"],
+      "text": "Refus d'un déclenchement par les seuls citoyens, mais élargissement du référendum de l'article 11 à tous les sujets, dont l'immigration (Bruno Retailleau, qui propose aussi un « dernier mot » populaire face au Conseil constitutionnel), ou « journée annuelle de référendums » à l'initiative du pouvoir (Gabriel Attal)."
+    }
+  ],
+  "cost": "Le RIC n'est pas une mesure budgétaire en soi : l'organisation d'un scrutin national isolé (bureaux de vote, propagande officielle, campagne audiovisuelle) se chiffre de l'ordre de la centaine de millions d'euros d'après les crédits « Vie politique » des lois de finances, coût réduit si les votes sont groupés avec d'autres élections. L'impact principal est indirect : des initiatives fiscales ou sociales adoptées par référendum peuvent créer des dépenses ou des pertes de recettes non compensées, comme l'a montré la Proposition 13 en Californie. Ses partisans attendent en retour un regain de participation et de légitimité des décisions.",
+  "winners": [
+    "Les électeurs qui se sentent mal représentés : ils obtiennent un levier direct sur l'agenda législatif.",
+    "Les mouvements citoyens, syndicats et associations capables de recueillir des signatures à grande échelle.",
+    "Les partis aujourd'hui minoritaires à l'Assemblée, qui peuvent contourner l'arithmétique parlementaire.",
+    "Les collectivités et territoires, si le RIC est décliné à l'échelon local comme le proposent plusieurs candidats."
+  ],
+  "losers": [
+    "Le Parlement, dont le monopole de l'initiative et de la décision législative serait concurrencé.",
+    "Les minorités dont les droits pourraient être soumis au vote majoritaire, sauf contrôle de constitutionnalité préalable.",
+    "Les finances publiques si des baisses d'impôts ou des dépenses nouvelles sont votées sans financement.",
+    "Les groupes peu organisés, face aux acteurs disposant de moyens de campagne et de collecte."
+  ],
+  "implementation": {
+    "vehicle": "Révision constitutionnelle (art. 89)",
+    "difficulty": "élevée",
+    "text": "Créer un RIC suppose de modifier les articles 3 et 11 de la Constitution, puis une loi organique fixant seuils, délais et contrôle. La voie normale (art. 89) exige un texte voté en termes identiques par l'Assemblée et le Sénat, puis un référendum ou 3/5ᵉ du Congrès : le Sénat dispose donc d'un droit de veto de fait. La voie directe de l'article 11 pour réviser la Constitution, utilisée par de Gaulle en 1962, est jugée contraire au texte par la majorité des constitutionnalistes. Un contrôle préalable de recevabilité (respect de la Constitution, de la CEDH et des traités) serait vraisemblablement imposé. Délai réaliste : 18 mois à 3 ans avant la première initiative."
+  },
+  "takeaway": "La démocratie directe fonctionne durablement là où elle est ancienne, fréquente et intégrée au système politique (Suisse), avec des délais longs, un contre-projet parlementaire possible et une culture du compromis. Elle produit des effets imprévus quand les initiatives touchent à la fiscalité sans mécanisme de financement (Californie) ou que les seuils sont fixés si haut que l'outil devient décoratif (RIP français). La France de 2027 n'a pas de tradition référendaire régulière (dernier référendum national en 2005), connaît une forte polarisation et une Assemblée fragmentée : le résultat dépendra surtout des seuils, des matières exclues et du contrôle de constitutionnalité retenus.",
+  "precedents": [
+    {
+      "objective": "Permettre à une fraction du peuple (50 000 puis 100 000 signataires depuis 1977) de proposer une modification de la Constitution fédérale.",
+      "verdictWhy": "L'objectif institutionnel est atteint : l'outil fonctionne sans interruption depuis 1891 et plus de 220 initiatives ont été soumises au vote. Seules ≈ 10 % ont été acceptées (24 au début de 2022 selon les décomptes fondés sur la Chancellerie fédérale), mais nombre d'entre elles ont provoqué des contre-projets parlementaires adoptés à leur place.",
+      "lesson": "L'efficacité tient moins au taux d'adoption qu'à l'effet d'agenda : le RIC pèse surtout en forçant le Parlement à se saisir d'un sujet, à condition de prévoir un contre-projet et des délais de délibération."
+    },
+    {
+      "objective": "Plafonner l'impôt foncier des propriétaires californiens, en forte hausse avec l'envolée des prix immobiliers dans les années 1970.",
+      "verdictWhy": "L'objectif affiché a été atteint (taux plafonné à 1 % de la valeur, réévaluation limitée à 2 % par an hors vente, adoption par ≈ 65 % des votants), d'où l'absence de verdict d'échec. Mais les recettes foncières locales ont chuté d'environ moitié la première année, le financement des écoles a été recentralisé au niveau de l'État, et les études (PPIC notamment) relèvent des inégalités entre propriétaires anciens et récents et une moindre mobilité résidentielle : le bilan global reste contesté.",
+      "lesson": "Une initiative fiscale gravée dans le marbre est très difficile à corriger ; un RIC français devrait prévoir une évaluation budgétaire préalable et une possibilité de révision."
+    },
+    {
+      "objective": "Obtenir l'organisation d'un référendum pour empêcher la privatisation d'Aéroports de Paris prévue par la loi PACTE.",
+      "verdictWhy": "La procédure a été lancée par 248 parlementaires, mais seules ≈ 1,09 million de signatures ont été recueillies entre juin 2019 et mars 2020, contre 4,72 millions requises : aucun référendum n'a eu lieu. La privatisation a ensuite été suspendue puis abandonnée, mais en raison de la crise sanitaire et non du RIP.",
+      "lesson": "Un seuil de 10 % du corps électoral, une collecte en ligne peu connue et l'absence de campagne officielle rendent l'initiative quasi impossible : la crédibilité de toute réforme dépend du seuil retenu (la Suisse exige ≈ 2 % du corps électoral, l'Italie 500 000 signatures pour un référendum abrogatoire)."
+    }
+  ],
+  "sources": [
+    { "label": "Parlement suisse — Initiatives populaires", "url": "https://www.parlament.ch/fr/%C3%BCber-das-parlament/portrait-du-parlement/statut-assemblee-federale/le-peuple-et-assemblee-federale/initiatives-populaires" },
+    { "label": "Conseil constitutionnel — Référendum d'initiative partagée (décisions RIP)", "url": "https://www.conseil-constitutionnel.fr/" },
+    { "label": "Ballotpedia — California Proposition 13 (1978)", "url": "https://ballotpedia.org/California_Proposition_13_(1978)" },
+    { "label": "Public Policy Institute of California — travaux sur la Proposition 13", "url": "https://www.ppic.org/" }
+  ]
+}

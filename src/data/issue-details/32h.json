@@ -1,0 +1,68 @@
+{
+  "key": "32h",
+  "stakes": "La durée légale du travail est de 35 heures depuis les lois Aubry (1998-2000), mais la durée habituelle des salariés à temps plein avoisine 39 heures par semaine (Insee), grâce aux heures supplémentaires, aux forfaits jours des cadres et aux accords d'entreprise. Le débat de 2027 se situe dans un contexte contradictoire : d'un côté, une demande croissante d'équilibre de vie et des expérimentations de semaine de quatre jours ; de l'autre, un taux d'emploi des 15-64 ans (≈ 69 %) inférieur à celui de l'Allemagne ou des Pays-Bas, et des besoins de financement des retraites et de la dépense publique. La semaine de 32 heures est portée par une partie de la gauche, tandis que la majorité des candidats veut au contraire assouplir ou dépasser les 35 heures.",
+  "variants": [
+    {
+      "label": "32 heures généralisées sans baisse de salaire",
+      "candidates": ["fabien-roussel"],
+      "text": "Abaissement de la durée légale à 32 heures pour tous les salariés, avec maintien intégral du salaire, ce qui revient à augmenter le salaire horaire de ≈ 9 %, couplé à une hausse du SMIC."
+    },
+    {
+      "label": "35 heures effectives et 32 heures pour les métiers pénibles",
+      "candidates": ["jean-luc-melenchon"],
+      "text": "Rétablir le caractère contraignant des 35 heures (majoration renforcée des heures supplémentaires) et passer aux 32 heures en priorité dans les métiers pénibles ou de nuit, sans généralisation immédiate."
+    },
+    {
+      "label": "Maintien des 35 heures, sans passage aux 32 heures",
+      "candidates": ["marine-le-pen", "raphael-glucksmann", "teddy-riner", "nicolas-dupont-aignan"],
+      "text": "La durée légale reste fixée à 35 heures ; les marges de manœuvre passent par les heures supplémentaires (défiscalisées jusqu'à 300 heures par an chez Nicolas Dupont-Aignan) ou par un assouplissement « sans remettre en question » les 35 heures (Teddy Riner)."
+    },
+    {
+      "label": "Assouplir ou dépasser les 35 heures",
+      "candidates": ["edouard-philippe", "david-lisnard", "gabriel-attal", "bruno-retailleau", "eric-zemmour"],
+      "text": "Laisser les entreprises fixer la durée du travail par accord (David Lisnard) ou au-delà des 35 heures, sans cotisations patronales au-delà de la 37ᵉ heure (Édouard Philippe), au nom de l'objectif « travailler plus » pour financer le modèle social."
+    }
+  ],
+  "cost": "Aucun chiffrage officiel des propositions 2027 n'a été publié. Le mécanisme est connu : passer de 35 à 32 heures payées 35 augmente le coût horaire du travail de ≈ 9 %, à compenser soit par des gains de productivité, soit par des aides publiques, soit par une baisse des marges ou des embauches. Pour les lois Aubry, l'Insee et la DARES ont estimé ≈ 350 000 emplois créés entre 1998 et 2002, au prix d'allègements de cotisations de plusieurs milliards d'euros par an et d'une modération salariale. Dans la fonction publique, et notamment à l'hôpital, une réduction du temps de travail sans gain de productivité suppose des recrutements supplémentaires pour assurer la même continuité de service.",
+  "winners": [
+    "Salariés à temps plein, qui gagneraient du temps libre à salaire mensuel inchangé.",
+    "Demandeurs d'emploi, si une partie des heures libérées se traduit par des embauches (partage du travail).",
+    "Salariés à temps partiel, souvent des femmes, dont le temps de travail se rapprocherait de la norme du temps plein.",
+    "Entreprises de services à forte intensité intellectuelle, qui peuvent compenser par une réorganisation et une baisse de l'absentéisme."
+  ],
+  "losers": [
+    "PME et secteurs exposés à la concurrence internationale, pour lesquels le coût horaire augmente sans gain de productivité garanti.",
+    "Hôpitaux, Ehpad et services en continu, qui devraient recruter des personnels déjà introuvables pour maintenir le service.",
+    "Finances publiques, si l'État compense la hausse du coût du travail par des allègements de cotisations.",
+    "Salariés qui comptent sur les heures supplémentaires, dont le volume rémunéré pourrait être réduit par les entreprises."
+  ],
+  "implementation": {
+    "vehicle": "Loi ordinaire (Code du travail, art. L3121-27)",
+    "difficulty": "moyenne",
+    "text": "La durée légale est fixée par l'article L3121-27 du Code du travail : une loi ordinaire, votée à la majorité simple, suffit pour la modifier, après concertation obligatoire des partenaires sociaux (art. L1 du Code du travail). La difficulté est surtout économique et pratique : il faut décider du sort des salaires (maintien ou non), des aides éventuelles aux entreprises, du régime des forfaits jours des cadres et des heures supplémentaires. Les lois Aubry avaient procédé en deux temps (incitation en 1998, obligation en 2000, avec un délai pour les petites entreprises) ; un calendrier comparable demanderait de l'ordre de deux à quatre ans. Les fonctions publiques nécessitent des textes réglementaires spécifiques et des moyens budgétaires."
+  },
+  "takeaway": "Les précédents montrent que la réduction du temps de travail réussit surtout lorsqu'elle est négociée au niveau de l'entreprise ou du secteur, accompagnée d'une réorganisation et appliquée à des activités où la productivité peut absorber la baisse des heures (services de bureau, administration). Elle se heurte à des limites dans les métiers de présence continue (soins, sécurité, industrie en équipes), comme l'a montré la mise en œuvre des 35 heures à l'hôpital. Les expérimentations récentes (Islande, Royaume-Uni) portent sur des réductions plus modestes ou sur des volontaires, ce qui limite leur portée pour une généralisation par la loi. La France de 2027 se distingue par une durée de travail annuelle déjà inférieure à celle de la plupart de ses voisins et par un déficit public élevé, qui réduit la capacité de l'État à compenser la hausse du coût du travail.",
+  "precedents": [
+    {
+      "objective": "Faire reculer le chômage, alors supérieur à 10 %, en partageant le travail grâce au passage de 39 à 35 heures, accompagné d'allègements de cotisations.",
+      "verdictWhy": "Les évaluations de l'Insee et de la DARES attribuent aux 35 heures ≈ 350 000 emplois créés entre 1998 et 2002, chiffre discuté car la période coïncidait avec une forte croissance ; le chômage est passé de ≈ 10,5 % à ≈ 7,5 %. En contrepartie, la mesure a entraîné un coût public durable en allègements de cotisations, une modération salariale de plusieurs années et une forte désorganisation de l'hôpital ; elle a ensuite été assouplie à plusieurs reprises (2003, 2008, 2016), d'où le verdict « Résultats partiels ».",
+      "lesson": "Une baisse généralisée de la durée légale peut créer des emplois si elle s'accompagne d'aides, de modération salariale et de réorganisation, mais ses effets sont très inégaux selon les secteurs, et le coût public doit être assumé dans la durée."
+    },
+    {
+      "objective": "Tester si une réduction du temps de travail de 40 heures à 35-36 heures, sans baisse de salaire, pouvait maintenir la qualité du service public tout en améliorant le bien-être des agents.",
+      "verdictWhy": "Les essais menés par la ville de Reykjavik et l'État islandais entre 2015 et 2019, sur plus de 2 500 agents (≈ 1 % de la population active), ont maintenu ou amélioré la productivité et la qualité de service selon l'évaluation d'Autonomy et d'Alda (2021). À la suite des négociations collectives, ≈ 86 % des salariés islandais avaient obtenu une réduction ou le droit de la négocier en 2021, d'où le verdict « Objectif atteint ». La réduction reste toutefois modeste (une à quatre heures) et certains services ont dû recruter.",
+      "lesson": "Une baisse modérée et négociée, assortie d'une réorganisation du travail, peut être absorbée sans perte de service ; cela ne dit rien d'une baisse plus forte imposée par la loi."
+    },
+    {
+      "objective": "Démontrer qu'une semaine de quatre jours (≈ 32 heures) sans baisse de salaire est compatible avec le maintien de la productivité des entreprises.",
+      "verdictWhy": "Sur les 61 entreprises volontaires (≈ 2 900 salariés) du pilote britannique de juin à décembre 2022, 56 ont poursuivi l'expérience, soit 92 %, et 18 l'ont rendue permanente ; le chiffre d'affaires est resté stable et les arrêts maladie ont baissé de ≈ 65 % selon l'évaluation d'Autonomy et des universités de Cambridge et Boston. L'objectif est atteint pour l'échantillon, d'où le verdict « Objectif atteint », mais les entreprises étaient volontaires, petites et surtout dans les services, ce qui limite la généralisation.",
+      "lesson": "La semaine de quatre jours peut fonctionner dans les entreprises qui la choisissent et l'organisent ; les résultats ne peuvent pas être transposés directement à une obligation légale pour tous les secteurs."
+    }
+  ],
+  "sources": [
+    { "label": "Insee — Durée du travail et emploi", "url": "https://www.insee.fr/" },
+    { "label": "DARES — Études sur la réduction du temps de travail", "url": "https://dares.travail-emploi.gouv.fr/" },
+    { "label": "Autonomy — Évaluations des expérimentations en Islande et au Royaume-Uni", "url": "https://autonomy.work/" },
+    { "label": "Légifrance — Code du travail, article L3121-27", "url": "https://www.legifrance.gouv.fr/" }
+  ]
+}

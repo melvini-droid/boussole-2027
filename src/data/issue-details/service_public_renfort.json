@@ -1,0 +1,69 @@
+{
+  "key": "service_public_renfort",
+  "stakes": "La France compte ≈ 5,7 à 5,8 millions d'agents publics (DGAFP, fin 2023) et consacre ≈ 12 % de son PIB à la rémunération des agents publics, contre ≈ 10 % en moyenne dans l'Union européenne (Eurostat). Pourtant, la dégradation ressentie de l'hôpital, de l'école et de la justice nourrit la demande de renforts : plusieurs milliers de postes restent non pourvus chaque année aux concours d'enseignants depuis 2022, et la France compte ≈ 11 juges professionnels pour 100 000 habitants contre ≈ 22 en moyenne dans les pays du Conseil de l'Europe (CEPEJ). Le sujet se heurte directement à la contrainte budgétaire, avec un déficit public de l'ordre de 5 % du PIB en 2025 (Insee). Le débat de 2027 oppose donc deux diagnostics : un manque d'effectifs, ou un problème d'organisation et d'attractivité des métiers.",
+  "variants": [
+    {
+      "label": "Embauches massives dans tous les services publics",
+      "candidates": ["fabien-roussel", "jean-luc-melenchon"],
+      "text": "Création de l'ordre de 500 000 emplois publics sur le quinquennat (proposition de Fabien Roussel), dont 18 000 postes d'enseignants par an, financée par la fiscalité du capital et la sortie des règles budgétaires européennes ; Jean-Luc Mélenchon défend également un renforcement général des effectifs (hôpital, école, services de proximité)."
+    },
+    {
+      "label": "Renforts ciblés sur quelques missions",
+      "candidates": ["dominique-de-villepin", "raphael-glucksmann", "nicolas-dupont-aignan"],
+      "text": "Recrutements concentrés sur des fonctions jugées prioritaires : magistrats jusqu'à la moyenne européenne en dix ans (Dominique de Villepin), baisse des effectifs par classe en primaire et hausse des salaires enseignants (Raphaël Glucksmann), 10 000 policiers et gendarmes supplémentaires (Nicolas Dupont-Aignan)."
+    },
+    {
+      "label": "Revaloriser et réorganiser sans hausse globale des effectifs",
+      "candidates": ["edouard-philippe", "eric-zemmour"],
+      "text": "Priorité à l'attractivité et à la gestion plutôt qu'au nombre de postes : hausse moyenne de 20 % du salaire des enseignants et autonomie des chefs d'établissement (Édouard Philippe) ; rétablissement de trois jours de carence pour les fonctionnaires pour réduire l'absentéisme (Éric Zemmour)."
+    },
+    {
+      "label": "Réduction des effectifs publics",
+      "candidates": ["gabriel-attal", "david-lisnard", "bruno-retailleau"],
+      "text": "Suppression de 100 000 postes publics par départs volontaires et non-remplacement partiel (Gabriel Attal) ; non-remplacement de l'ensemble des départs en commençant par les fonctions administratives, avec ≈ 200 Md€ d'économies annoncées (David Lisnard) ; baisse de la dépense publique et réorganisation de l'école (Bruno Retailleau)."
+    }
+  ],
+  "cost": "Aucun organisme indépendant n'a chiffré les programmes 2027. À titre d'ordre de grandeur, avec un coût complet moyen de l'ordre de 50 000 à 60 000 € par agent et par an, 500 000 emplois supplémentaires représenteraient ≈ 25 à 30 Md€ par an une fois tous les postes pourvus (≈ 1 point de PIB), auxquels s'ajoutent à terme les pensions. À l'inverse, 100 000 postes supprimés dégageraient de l'ordre de 5 Md€ d'économies annuelles. La Cour des comptes rappelle régulièrement que la masse salariale publique est l'une des dépenses les plus rigides, car un recrutement de fonctionnaire engage l'État sur plusieurs décennies.",
+  "winners": [
+    "Usagers des territoires sous-dotés (déserts médicaux, zones rurales, quartiers prioritaires), si les postes créés y sont effectivement affectés.",
+    "Élèves de l'éducation prioritaire et justiciables, en cas de baisse des effectifs par classe et des délais de jugement.",
+    "Agents en poste, dont la charge de travail et les conditions d'exercice s'amélioreraient.",
+    "Ménages modestes, qui recourent davantage aux services publics gratuits qu'aux offres privées."
+  ],
+  "losers": [
+    "Contribuables et générations futures, qui financent une dépense durable (salaires puis pensions) dans un contexte de déficit élevé.",
+    "Autres postes de dépenses (investissement, transition écologique, défense), mis en concurrence avec la masse salariale.",
+    "Secteur privé en tension (soins, BTP, informatique), qui verrait la concurrence au recrutement s'accroître.",
+    "Usagers des fonctions non prioritaires, en cas de redéploiement de postes plutôt que de créations nettes."
+  ],
+  "implementation": {
+    "vehicle": "Loi de finances (plafonds d'emplois) et lois de programmation sectorielles",
+    "difficulty": "élevée",
+    "text": "Juridiquement, créer ou supprimer des postes est simple : les plafonds d'emplois de l'État sont votés chaque année en loi de finances, et ceux des hôpitaux dépendent de l'Ondam voté en loi de financement de la sécurité sociale. La vraie contrainte est double. D'une part, budgétaire : la France est sous procédure européenne de déficit excessif, ce qui impose une trajectoire de réduction du déficit négociée avec la Commission. D'autre part, le recrutement : former un enseignant, un infirmier ou un magistrat prend de trois à huit ans, et les concours ne font déjà pas le plein dans plusieurs disciplines. À l'inverse, une réduction massive se heurte au statut (pas de licenciement des titulaires) et ne peut passer que par les départs à la retraite, soit ≈ 150 000 à 200 000 agents par an toutes fonctions publiques confondues."
+  },
+  "takeaway": "Les précédents français montrent que les moyens humains supplémentaires produisent des effets mesurables lorsqu'ils sont ciblés (dédoublement des classes, revalorisations à l'hôpital), mais que ces effets sont souvent plus modestes et moins durables qu'annoncé. Ils montrent aussi qu'un plan de recrutement financé sur une durée limitée (emplois-jeunes) crée un problème de pérennisation à l'échéance. La différence majeure en 2027 tient à la contrainte de recrutement : dans l'enseignement et la santé, le goulot d'étranglement est désormais l'attractivité des métiers autant que le nombre de postes ouverts. Enfin, l'état des finances publiques rend toute création nette massive dépendante de recettes nouvelles ou d'économies ailleurs.",
+  "precedents": [
+    {
+      "objective": "Garantir « 100 % de réussite » en lecture, écriture et calcul à la fin du CP pour les élèves de l'éducation prioritaire, en ramenant les classes de CP et CE1 en REP et REP+ à une douzaine d'élèves.",
+      "verdictWhy": "Les évaluations de la DEPP ont mesuré des gains réels mais modestes à court terme : ≈ 9 % d'écart-type en français et ≈ 14 % en mathématiques pour la première cohorte en REP+ (2021), loin de l'objectif de réussite universelle. Une note de suivi de la DEPP publiée en février 2026 indique que ces gains ne sont plus visibles à l'entrée en 6ᵉ. La mesure a mobilisé de l'ordre de 10 000 postes, en partie redéployés depuis d'autres classes, d'où le verdict « Résultats partiels ».",
+      "lesson": "Des recrutements ciblés améliorent les résultats à court terme, mais sans continuité pédagogique dans les années suivantes, l'effet peut s'estomper ; le coût en postes doit être comparé à d'autres leviers (formation des enseignants, méthodes)."
+    },
+    {
+      "objective": "Rendre l'hôpital et les établissements médico-sociaux de nouveau attractifs après la crise du Covid, par des revalorisations salariales et un plan d'investissement.",
+      "verdictWhy": "Le rattrapage salarial a eu lieu (183 € net par mois pour les personnels non médicaux, puis extensions), pour un coût pérenne de l'ordre de 12 à 13 Md€ par an selon les annexes du PLFSS et la Cour des comptes (2026), qui souligne que ces mesures n'ont pas été financées. En revanche, les tensions de recrutement persistent et la DREES continue de constater des fermetures de lits faute de personnel, d'où le verdict « Résultats partiels ».",
+      "lesson": "La revalorisation salariale est une condition nécessaire mais non suffisante de l'attractivité : les conditions de travail, l'organisation et les effectifs en formation pèsent autant."
+    },
+    {
+      "objective": "Créer ≈ 350 000 emplois pour les jeunes dans de « nouveaux services » d'utilité sociale (collectivités, associations, établissements scolaires, police), financés à 80 % du SMIC par l'État pendant cinq ans.",
+      "verdictWhy": "L'objectif quantitatif a été approché et les suivis de la DARES montrent qu'une majorité des bénéficiaires a ensuite trouvé un emploi, souvent dans la structure d'accueil ou la fonction publique. Mais le dispositif a coûté plusieurs milliards d'euros par an, a surtout bénéficié à des jeunes déjà diplômés, et de nombreux postes ont disparu faute de financement pérenne après l'arrêt du programme en 2002, d'où le verdict « Résultats partiels ».",
+      "lesson": "Un plan d'emplois publics financé pour une durée limitée doit prévoir dès le départ comment les postes utiles seront pérennisés, sous peine de créer une « falaise » budgétaire et sociale à l'échéance."
+    }
+  ],
+  "sources": [
+    { "label": "DGAFP — Rapport annuel sur l'état de la fonction publique", "url": "https://www.fonction-publique.gouv.fr/" },
+    { "label": "Vie publique — Éducation prioritaire : quelle progression des élèves de CP et de CE1 ?", "url": "https://www.vie-publique.fr/en-bref/301990-education-prioritaire-quelle-progression-des-eleves-de-cp-et-de-ce1" },
+    { "label": "Gouvernement — Ségur de la santé : 19 milliards d'euros d'investissements", "url": "https://www.info.gouv.fr/segur-de-la-sante-19-milliards-d-euros-pour-relancer-les-investissements" },
+    { "label": "Cour des comptes — Rapports sur les finances publiques et la sécurité sociale", "url": "https://www.ccomptes.fr/" },
+    { "label": "DARES — Études sur les emplois aidés", "url": "https://dares.travail-emploi.gouv.fr/" }
+  ]
+}

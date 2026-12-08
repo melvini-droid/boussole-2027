@@ -1,0 +1,69 @@
+{
+  "key": "immigration_reduction",
+  "stakes": "La France a délivré ≈ 384 000 premiers titres de séjour en 2025 selon les données provisoires du ministère de l'Intérieur (≈ 377 000 en données consolidées), en hausse d'≈ 10 % sur un an, principalement pour études, raisons familiales et motifs humanitaires. Les demandes d'asile ont légèrement reculé, à ≈ 150 000 en 2025, et les immigrés représentent ≈ 10,7 % de la population (7,3 millions, Insee 2023). Le faible taux d'exécution des obligations de quitter le territoire, souvent estimé autour de 10 %, et les difficultés d'intégration dans certains territoires alimentent la demande de fermeté, tandis que les secteurs en tension et le vieillissement démographique plaident pour le maintien de flux de travail. Le pacte européen sur la migration et l'asile, applicable depuis juin 2026, modifie en outre le cadre des procédures aux frontières.",
+  "variants": [
+    {
+      "label": "Réduction drastique par référendum et révision constitutionnelle",
+      "candidates": ["marine-le-pen", "eric-zemmour", "bruno-retailleau", "nicolas-dupont-aignan", "david-lisnard"],
+      "text": "Référendum sur l'immigration, fin du droit du sol, suppression ou limitation de l'AME à l'urgence, prestations non contributives réservées aux Français ou conditionnées à cinq ans de résidence ou de travail, asile demandé depuis l'étranger ou à la frontière. Les objectifs vont de la division par huit des titres de séjour (David Lisnard) à une baisse de deux millions du nombre d'immigrés en cinq ans (Éric Zemmour)."
+    },
+    {
+      "label": "Division par deux, quotas et immigration choisie",
+      "candidates": ["edouard-philippe", "gabriel-attal"],
+      "text": "Diviser l'immigration par deux, suspendre le regroupement familial pendant le quinquennat et dénoncer l'accord franco-algérien de 1968 (Édouard Philippe) ; système à points de type canadien avec quotas biennaux par métier et nationalité et « préférence travail » inscrite dans la Constitution (Gabriel Attal)."
+    },
+    {
+      "label": "Concertation puis loi de programmation",
+      "candidates": ["dominique-de-villepin"],
+      "text": "Livre blanc élaboré après un an de concertation, puis loi de programmation pluriannuelle de l'immigration, avec priorité aux accords bilatéraux pour augmenter les réadmissions des personnes sous OQTF, sans objectif chiffré de réduction."
+    },
+    {
+      "label": "Régularisation et voies légales d'immigration",
+      "candidates": ["jean-luc-melenchon", "raphael-glucksmann"],
+      "text": "Abrogation de la loi immigration de 2024, régularisation des travailleurs sans papiers, voies de migration légale liées aux accords de réadmission et convention citoyenne (Raphaël Glucksmann) ; droit du sol intégral, carte de séjour de dix ans comme titre de référence et refus du pacte européen asile-migration (Jean-Luc Mélenchon)."
+    }
+  ],
+  "cost": "L'impact budgétaire direct est discuté. L'OCDE (Perspectives des migrations internationales, 2021) estime que la contribution nette des immigrés aux finances publiques françaises est légèrement négative mais proche de zéro, de l'ordre de quelques dixièmes de point de PIB selon les conventions retenues. Certaines dépenses sont identifiables, comme l'aide médicale d'État (≈ 1,2 à 1,3 Md€ par an) ou l'hébergement des demandeurs d'asile, mais l'essentiel des effets passe par le marché du travail. Le Conseil d'orientation des retraites montre qu'un solde migratoire plus faible dégrade à long terme l'équilibre du système de retraite, en réduisant le nombre de cotisants. Les secteurs en tension (BTP, soins, hôtellerie-restauration, agriculture) seraient les plus exposés à une forte réduction des entrées.",
+  "winners": [
+    "Électeurs qui placent la maîtrise des flux migratoires parmi leurs priorités, selon les enquêtes d'opinion (une majorité dans la plupart des sondages récents).",
+    "Communes et services publics confrontés à une forte concentration de nouveaux arrivants (hébergement d'urgence, écoles, préfectures).",
+    "Salariés peu qualifiés en concurrence directe avec les nouveaux arrivants, si l'on retient les études concluant à un effet salarial local, généralement faible.",
+    "Finances publiques, sur certaines dépenses ciblées (AME, hébergement des demandeurs d'asile), si les flux baissent effectivement."
+  ],
+  "losers": [
+    "Secteurs en tension (BTP, aide à domicile, hôpitaux, restauration, agriculture saisonnière), dépendants de la main-d'œuvre étrangère.",
+    "Étrangers en situation régulière et familles binationales, touchés par la restriction du regroupement familial ou des prestations.",
+    "Universités et établissements d'enseignement supérieur, si les titres étudiants (premier motif d'entrée) sont réduits.",
+    "Système de retraite, privé à long terme d'une partie de ses cotisants, selon les projections du COR."
+  ],
+  "implementation": {
+    "vehicle": "Révision constitutionnelle (art. 89 ou référendum) et renégociation européenne",
+    "difficulty": "élevée",
+    "text": "Une partie des mesures relève de la loi ordinaire (conditions de délivrance des titres, rétention, AME), mais elle reste soumise au contrôle du Conseil constitutionnel, qui a censuré en avril 2024 une proposition de référendum conditionnant les prestations sociales à cinq ans de résidence. Les mesures les plus fortes (préférence nationale, fin de certains droits fondamentaux, référendum sur l'immigration) supposent une révision constitutionnelle : par l'article 89, elle exige l'accord des deux assemblées puis un référendum ou trois cinquièmes du Congrès ; le recours à l'article 11 pour ce sujet est juridiquement contesté. Le droit de l'Union (directive sur le regroupement familial, pacte asile-migration) et la Convention européenne des droits de l'homme (droit à la vie familiale, art. 8) limitent aussi les marges, sauf renégociation ou dénonciation, aux conséquences diplomatiques lourdes. Enfin, l'exécution des éloignements dépend de la coopération des pays d'origine pour délivrer des laissez-passer consulaires."
+  },
+  "takeaway": "Les précédents montrent que les politiques restrictives réduisent surtout les flux sur lesquels l'État a la main (asile, regroupement familial, prestations), comme au Danemark, mais qu'elles ne garantissent pas une baisse globale lorsque l'économie a besoin de main-d'œuvre, comme l'a montré le Royaume-Uni après le Brexit. En France, l'obstacle principal tient au cadre juridique, constitutionnel, européen et conventionnel, comme l'a rappelé la censure de la loi de 2024. La différence en 2027 tient à l'entrée en application du pacte européen asile-migration, qui renforce le filtrage aux frontières, et à l'existence de propositions explicites de révision constitutionnelle ou de référendum, dont la faisabilité politique dépendra de la majorité obtenue au Parlement.",
+  "precedents": [
+    {
+      "objective": "Réduire fortement le nombre de demandeurs d'asile arrivant spontanément au Danemark, avec l'objectif affiché par la Première ministre sociale-démocrate de tendre vers « zéro demandeur d'asile ».",
+      "verdictWhy": "Les demandes d'asile sont passées d'≈ 21 000 en 2015 à ≈ 2 000 à 2 500 par an en 2023-2024, l'un des niveaux les plus bas d'Europe rapporté à la population, et le Parti populaire danois a fortement reculé électoralement. Mais la baisse s'inscrit aussi dans le recul général des arrivées en Europe après 2016, le projet de traitement des demandes au Rwanda n'a pas abouti, et des études ont mis en évidence des effets négatifs des baisses d'allocations sur la pauvreté des familles de réfugiés, d'où le verdict « Résultats partiels ».",
+      "lesson": "Une politique restrictive constante, portée par la gauche comme par la droite, peut réduire durablement l'asile ; elle s'est appuyée sur une dérogation danoise aux politiques européennes d'asile dont la France ne dispose pas."
+    },
+    {
+      "objective": "« Reprendre le contrôle » des frontières après le Brexit et faire baisser l'immigration nette, que les gouvernements conservateurs promettaient de réduire fortement.",
+      "verdictWhy": "La fin de la libre circulation a bien réduit l'immigration européenne, mais le nouveau système à points, ouvert aux soignants et aux étudiants, a fait bondir l'immigration non européenne : le solde migratoire a atteint ≈ 900 000 personnes sur l'année achevée en juin 2023 (ONS, chiffre révisé), un record. Il n'est redescendu qu'après les durcissements de visas de 2024, d'où le verdict « Objectif non atteint » au regard de la promesse de baisse.",
+      "lesson": "Le contrôle juridique des frontières ne réduit pas mécaniquement les flux si l'économie et les services publics continuent à recruter à l'étranger ; les choix de visas de travail sont décisifs."
+    },
+    {
+      "objective": "« Contrôler l'immigration, améliorer l'intégration » : faciliter l'expulsion des étrangers délinquants, durcir les conditions d'entrée et, dans la version adoptée par le Parlement, conditionner certaines prestations et instaurer des quotas.",
+      "verdictWhy": "Le Conseil constitutionnel a censuré 35 des 86 articles (décision du 25 janvier 2024), dont 32 comme « cavaliers législatifs » sans lien suffisant avec le texte initial, ce qui a fait disparaître la plupart des durcissements ajoutés au Parlement (prestations, regroupement familial, caution étudiante). Les mesures facilitant les éloignements ont été maintenues, mais la tentative de réintroduire la condition de résidence pour les prestations par référendum d'initiative partagée a été jugée contraire à la Constitution en avril 2024, d'où le verdict « Résultats partiels ».",
+      "lesson": "La censure de janvier 2024 était en majorité procédurale, mais la décision d'avril 2024 a jugé sur le fond qu'un délai de cinq ans pour accéder aux prestations était disproportionné : certaines mesures restrictives exigent une révision constitutionnelle, et non une simple loi."
+    }
+  ],
+  "sources": [
+    { "label": "Vie publique — Immigration : les chiffres 2025", "url": "https://www.vie-publique.fr/en-bref/301795-immigration-les-chiffres-2025" },
+    { "label": "Conseil constitutionnel — Décision n° 2023-863 DC du 25 janvier 2024", "url": "https://www.conseil-constitutionnel.fr/decision/2024/2023863DC.htm" },
+    { "label": "Insee — Immigrés et descendants d'immigrés", "url": "https://www.insee.fr/" },
+    { "label": "OCDE — Perspectives des migrations internationales", "url": "https://www.oecd.org/" },
+    { "label": "ONS — Long-term international migration (Royaume-Uni)", "url": "https://www.ons.gov.uk/" }
+  ]
+}

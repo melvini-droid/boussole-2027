@@ -1,0 +1,26 @@
+{
+  "name": "Boussole 2027 — Présidentielle",
+  "short_name": "Boussole 2027",
+  "description": "Comprendre la présidentielle 2027 : positionnement des candidats déclarés, sondages, quiz d'affinité et idées analysées avec leurs précédents.",
+  "lang": "fr",
+  "dir": "ltr",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f6f2ea",
+  "theme_color": "#f6f2ea",
+  "categories": ["news", "education", "politics"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Candidats", "url": "./#/candidats", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Sondages", "url": "./#/sondages", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Quiz", "url": "./#/quiz", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Idées & histoire", "url": "./#/idees", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

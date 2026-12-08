@@ -1,0 +1,64 @@
+{
+  "key": "aide_ukraine",
+  "stakes": "Près de cinq ans après l'invasion russe de février 2022, le soutien à l'Ukraine repose désormais d'abord sur les Européens : depuis 2025, les États-Unis ont cessé de voter de nouvelles enveloppes et vendent leurs armes aux alliés qui les cèdent à Kiev. L'UE a décidé en décembre 2025 un prêt de 90 Md€ pour 2026-2027, financé par emprunt commun (sans la Hongrie, la Slovaquie et la Tchéquie), et la France copréside avec le Royaume-Uni la « coalition des volontaires » qui prépare une force de réassurance après un éventuel cessez-le-feu. Le montant de l'aide militaire française varie fortement selon le périmètre : de ≈ 1,6 Md€ de coût budgétaire direct pour le ministère des Armées (2022-2025) à ≈ 6,5 à 8,6 Md€ en valeur des matériels cédés et contributions à la Facilité européenne pour la paix selon les rapports au Parlement. Le prochain président devra trancher la poursuite de cette aide, l'envoi éventuel de troupes et le niveau des garanties de sécurité.",
+  "variants": [
+    {
+      "label": "Renforcer l'aide et les garanties de sécurité",
+      "candidates": ["raphael-glucksmann", "gabriel-attal", "edouard-philippe", "bruno-retailleau"],
+      "text": "Augmenter les livraisons et les financements, y compris par des instruments européens, et participer à une force de réassurance après un cessez-le-feu. Raphaël Glucksmann propose en outre d'étendre la dissuasion nucléaire française à d'autres pays européens, et Gabriel Attal un bouclier européen antimissile et antidrone."
+    },
+    {
+      "label": "Soutien maintenu, priorité à la diplomatie européenne",
+      "candidates": ["dominique-de-villepin", "david-lisnard"],
+      "text": "Poursuivre l'aide au niveau actuel tout en donnant la priorité à une initiative diplomatique européenne ; Dominique de Villepin soutient une procédure accélérée d'adhésion de l'Ukraine à l'UE, malgré un moratoire sur les autres élargissements."
+    },
+    {
+      "label": "Aide défensive limitée, sans troupes ni frappes en Russie",
+      "candidates": ["marine-le-pen", "eric-zemmour"],
+      "text": "Continuer à fournir des moyens défensifs mais refuser les armes de longue portée capables de frapper le territoire russe et tout envoi de soldats français, au nom du risque d'escalade avec une puissance nucléaire ; Éric Zemmour met l'accent sur une négociation rapide."
+    },
+    {
+      "label": "Cessez-le-feu négocié, voire arrêt de l'aide",
+      "candidates": ["jean-luc-melenchon", "fabien-roussel", "nicolas-dupont-aignan"],
+      "text": "Jean-Luc Mélenchon et Fabien Roussel donnent la priorité à un cessez-le-feu avec retrait russe, garanties de sécurité et consultation des populations sur toute modification de frontière, et rejettent l'« escalade » ; Nicolas Dupont-Aignan propose d'arrêter immédiatement l'aide et de négocier une Ukraine neutre."
+    }
+  ],
+  "cost": "Le coût budgétaire direct pour la France est limité au regard de la loi de programmation militaire 2024-2030 (413 Md€) : de l'ordre de quelques centaines de millions d'euros par an pour le ministère des Armées, auxquels s'ajoutent la quote-part française de la Facilité européenne pour la paix (≈ 18 %) et des charges d'intérêt de l'emprunt européen de 90 Md€ (ordre de grandeur estimé de quelques centaines de millions d'euros par an pour la France via le budget de l'UE). Le coût réel est surtout capacitaire : les cessions de canons Caesar ou de missiles ont puisé dans des stocks que l'industrie met plusieurs années à reconstituer. Le Kiel Institute souligne qu'à l'échelle européenne l'aide totale représente une faible part du PIB comparée aux hausses de dépenses militaires que provoquerait une victoire russe.",
+  "winners": [
+    "L'Ukraine et sa population, dont la capacité à défendre son territoire dépend désormais surtout de l'aide européenne.",
+    "Les pays d'Europe orientale (Baltes, Pologne, Moldavie), pour qui un échec russe réduit la menace directe.",
+    "L'industrie de défense française et européenne, soutenue par des commandes de reconstitution et de production pour Kiev.",
+    "La crédibilité stratégique de la France, qui s'appuie sur ce soutien pour revendiquer un rôle moteur dans la défense européenne."
+  ],
+  "losers": [
+    "Les contribuables et les autres postes budgétaires, en concurrence avec la défense dans un contexte de déficit élevé.",
+    "Les armées françaises à court terme, dont les stocks d'équipements et de munitions ont été réduits.",
+    "Les secteurs exposés aux sanctions et contre-sanctions russes (énergie, agriculture, exportateurs).",
+    "Les soldats d'une éventuelle force de réassurance, exposés au risque de confrontation directe."
+  ],
+  "implementation": {
+    "vehicle": "Décision de l'exécutif (art. 15 et 20 de la Constitution) et budget",
+    "difficulty": "faible",
+    "text": "Les cessions d'armement relèvent du président, chef des armées, et du gouvernement, sans vote préalable du Parlement ; les crédits passent par la loi de finances et la LPM. Un envoi de troupes est décidé par l'exécutif, le Parlement devant être informé sous trois jours et autoriser toute prolongation au-delà de quatre mois (art. 35). Les instruments européens (Facilité européenne pour la paix, prêt de 90 Md€) supposent l'accord des États membres, souvent à l'unanimité, ce qui laisse un droit de blocage à chaque pays. L'arrêt de l'aide nationale est juridiquement simple, mais la France reste engagée par l'accord bilatéral de sécurité signé avec l'Ukraine en février 2024 et par ses engagements européens."
+  },
+  "takeaway": "L'aide militaire à distance est efficace quand elle est massive, durable et adossée à une base industrielle capable de produire en série (prêt-bail) ; elle l'est beaucoup moins quand elle est fournie au compte-gouttes et soumise à des aléas politiques, comme l'ont montré les blocages américains de 2024. Les cessez-le-feu sans garanties crédibles ni mécanisme de contrôle ont, eux, échoué (Minsk). En 2027, la différence majeure est le retrait américain : l'Europe doit financer et produire seule l'essentiel de l'effort, ce qui pose la question des capacités industrielles et budgétaires françaises autant que celle de la volonté politique.",
+  "precedents": [
+    {
+      "objective": "Faire des États-Unis l'« arsenal des démocraties » : permettre au Royaume-Uni, puis à l'URSS et aux autres Alliés de tenir face à l'Axe sans engagement militaire américain direct initial.",
+      "verdictWhy": "Le programme a livré ≈ 50 Md$ de l'époque (≈ 17 % des dépenses de guerre américaines), dont ≈ 31 Md$ au Royaume-Uni et ≈ 11 Md$ à l'URSS, selon le Département d'État. Le Royaume-Uni a pu poursuivre la guerre en 1941 et l'URSS a reçu notamment des centaines de milliers de camions ; les historiens débattent seulement de l'ampleur du rôle de ces livraisons dans la victoire soviétique, pas de leur utilité.",
+      "lesson": "Un soutien à distance peut être décisif s'il s'appuie sur une capacité de production industrielle supérieure à celle de l'adversaire : c'est le défi actuel de l'industrie de défense européenne."
+    },
+    {
+      "objective": "Obtenir un cessez-le-feu durable dans le Donbass et un règlement politique de la guerre engagée en 2014, avec la médiation de la France et de l'Allemagne.",
+      "verdictWhy": "Les accords de Minsk I (septembre 2014) et Minsk II (février 2015) n'ont jamais été pleinement appliqués : l'OSCE a constaté des violations quotidiennes du cessez-le-feu, le conflit a fait ≈ 14 000 morts entre 2014 et 2021 selon le Haut-Commissariat de l'ONU aux droits de l'homme, et la Russie a lancé l'invasion à grande échelle en 2022.",
+      "lesson": "Un accord sans garanties de sécurité contraignantes ni mécanisme d'application crédible gèle un conflit sans le régler : c'est pourquoi le débat de 2027 porte autant sur les garanties que sur le cessez-le-feu lui-même."
+    }
+  ],
+  "sources": [
+    { "label": "Kiel Institute — Ukraine Support Tracker", "url": "https://www.ifw-kiel.de/topics/war-against-ukraine/ukraine-support-tracker/" },
+    { "label": "Euronews — L'UE va émettre 90 milliards d'euros de dette commune pour l'Ukraine (19 décembre 2025)", "url": "https://fr.euronews.com/2025/12/19/lue-va-emettre-90-milliards-deuros-de-dette-commune-pour-lukraine" },
+    { "label": "Ministère de l'Europe et des Affaires étrangères — La coalition des volontaires", "url": "https://www.diplomatie.gouv.fr/fr/le-ministere-en-action/promouvoir-une-europe-souveraine/dossiers-europeens/guerre-en-ukraine-l-action-diplomatique-de-la-france/ukraine-la-coalition-des-volontaires-qu-est-ce-que-c-est" },
+    { "label": "US Department of State, Office of the Historian — Lend-Lease", "url": "https://history.state.gov/milestones/1937-1945/lend-lease" },
+    { "label": "Ministère des Armées — Matériels livrés à l'Ukraine", "url": "https://www.defense.gouv.fr/en/news/french-military-equipment-delivered-ukraine" }
+  ]
+}

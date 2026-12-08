@@ -1,0 +1,69 @@
+{
+  "key": "smic_hausse",
+  "stakes": "Depuis le 1er janvier 2026, le SMIC s'établit à 12,02 € brut de l'heure, soit ≈ 1 823 € brut et ≈ 1 443 € net par mois pour un temps plein. La forte inflation de 2022-2023 a provoqué une série de revalorisations automatiques : la part des salariés du privé directement concernés a culminé à 17,3 % en janvier 2023, avant de redescendre à 12,4 % en novembre 2024 (Dares). Le salaire minimum français représente ≈ 60 % du salaire médian, l'un des niveaux les plus élevés de l'OCDE, et les allègements de cotisations concentrés près du SMIC alimentent un « tassement » des salaires que le rapport Bozio-Wasmer (2024) a documenté. Le débat oppose une hausse directe du salaire minimum à une hausse du net via la baisse des cotisations.",
+  "variants": [
+    {
+      "label": "Forte hausse immédiate (jusqu'à 1 700 € net)",
+      "candidates": ["jean-luc-melenchon", "fabien-roussel"],
+      "text": "Jean-Luc Mélenchon propose de porter immédiatement le SMIC à 1 700 € net (≈ +18 % par rapport à 2026), avec une hausse de 10 % du point d'indice des fonctionnaires. Fabien Roussel associe une forte hausse du SMIC et des salaires à la semaine de 32 heures sans perte de salaire."
+    },
+    {
+      "label": "SMIC à 1 600 € net en deux ans",
+      "candidates": ["raphael-glucksmann"],
+      "text": "Hausse progressive jusqu'à 1 600 € net (≈ +11 %) dans les deux ans suivant l'élection, combinée à une garantie d'emploi inspirée des « territoires zéro chômeur de longue durée »."
+    },
+    {
+      "label": "Hausse du net par baisse des cotisations",
+      "candidates": ["bruno-retailleau", "david-lisnard", "teddy-riner", "marine-le-pen", "eric-zemmour"],
+      "text": "Plutôt que relever le SMIC brut, réduire l'écart entre brut et net. Bruno Retailleau propose 30 Md€ par an de baisse de cotisations, dont la moitié reversée aux salariés (≈ 500 € net par an au salaire médian) ; David Lisnard veut financer une hausse du net par la baisse des impôts de production ; le RN et Reconquête ont proposé par le passé des exonérations sur les hausses de salaire ou une baisse de la CSG sur les bas salaires."
+    },
+    {
+      "label": "Revalorisation légale sans « coup de pouce »",
+      "candidates": ["edouard-philippe", "gabriel-attal"],
+      "text": "Maintien de l'indexation automatique (inflation et salaire des ouvriers et employés), priorité donnée à la réforme des allègements de cotisations pour limiter la « smicardisation » et à l'augmentation du temps de travail rémunéré."
+    }
+  ],
+  "cost": "Le passage à 1 600 € net, porté par le Nouveau Front populaire en 2024, était chiffré par l'Institut Montaigne à ≈ 19 Md€ par an (fourchette 17-21 Md€) pour les finances publiques, du fait des allègements de cotisations indexés sur le SMIC et des rémunérations publiques. L'effet sur l'emploi dépend de l'élasticité retenue : la Fondation iFRAP avançait ≈ 240 000 emplois menacés, tandis que l'OFCE et les partisans de la mesure jugent l'effet bien plus faible si la hausse est progressive et soutient la consommation. Le modèle Mésange de la direction générale du Trésor retient un ordre de grandeur de ≈ 12 500 emplois détruits par milliard d'euros de hausse du coût du travail non compensée.",
+  "winners": [
+    "Les ≈ 2 millions de salariés payés au SMIC, dont une majorité de femmes, de jeunes et de salariés à temps partiel.",
+    "Les salariés situés juste au-dessus du SMIC, par effet de diffusion dans les grilles de branche.",
+    "Les commerces et services de proximité, si le surcroît de revenu se traduit en consommation.",
+    "En cas de baisse des cotisations : l'ensemble des salariés, dont le net augmente sans hausse du coût du travail."
+  ],
+  "losers": [
+    "Les petites entreprises à faible marge et forte intensité de main-d'œuvre (hôtellerie-restauration, propreté, commerce, aide à domicile).",
+    "Les salariés peu qualifiés si la hausse du coût du travail freine les embauches.",
+    "Les finances publiques, qui supportent le coût des allègements indexés sur le SMIC et des salaires publics.",
+    "En cas de baisse des cotisations : la Sécurité sociale, qui doit être compensée par l'impôt ou des économies."
+  ],
+  "implementation": {
+    "vehicle": "Décret (revalorisation du SMIC)",
+    "difficulty": "faible",
+    "text": "Le gouvernement peut décider seul d'un « coup de pouce » par décret, au-delà de la revalorisation automatique prévue par le Code du travail (articles L. 3231-4 et suivants), après avis du groupe d'experts sur le SMIC. Aucune contrainte européenne ne s'y oppose : la directive de 2022 sur les salaires minimaux fixe seulement des critères d'adéquation. La difficulté est économique : il faut décider si l'État compense la hausse par des allègements supplémentaires (coût budgétaire) ou non (coût pour les entreprises), et renégocier les grilles des branches dont les premiers niveaux passeraient sous le SMIC. La voie de la baisse des cotisations exige en revanche une loi de financement de la Sécurité sociale et un financement compensatoire."
+  },
+  "takeaway": "Les fortes hausses récentes du salaire minimum en Allemagne et en Espagne n'ont pas provoqué les destructions d'emplois massives annoncées, dans un contexte de croissance de l'emploi et de salaire minimum initialement plus bas par rapport au salaire médian. La France part d'un niveau déjà élevé (≈ 60 % du médian) avec un système d'allègements de cotisations très concentré sur les bas salaires, ce qui rend chaque hausse plus coûteuse pour l'État et accroît le risque de tassement des salaires. L'expérience de 1968 montre qu'une hausse brutale sans gains de productivité peut être absorbée par l'inflation et la dévaluation, risque aujourd'hui atténué par l'euro mais transformé en risque de compétitivité. Une hausse progressive, annoncée et coordonnée avec la réforme des allègements est l'option la mieux documentée.",
+  "precedents": [
+    {
+      "objective": "Réduire la pauvreté laborieuse et rapprocher le salaire minimum espagnol de 60 % du salaire moyen, conformément à la Charte sociale européenne.",
+      "verdictWhy": "Résultats partiels : les bas salaires ont nettement progressé, mais les évaluations de l'emploi divergent. La Banque d'Espagne a estimé un frein à l'embauche des travailleurs les moins qualifiés et les plus âgés, l'AIReF (2020) un effet négatif limité (de l'ordre de 20 000 à 35 000 emplois), tandis que des études publiées par le ministère du Travail espagnol concluent à l'absence d'effet significatif ; l'emploi total a ensuite fortement progressé.",
+      "lesson": "Une hausse forte peut être absorbée dans une économie en rattrapage où le salaire minimum part de bas ; les effets se concentrent sur les jeunes et les moins qualifiés."
+    },
+    {
+      "objective": "Créer un plancher salarial national pour réduire les bas salaires et la précarité des « mini-jobs », puis le porter à 12 €/h en 2022 pour soutenir le pouvoir d'achat.",
+      "verdictWhy": "Objectif atteint : les ≈ 900 000 destructions d'emplois annoncées par certains instituts en 2014 ne se sont pas produites, et les salaires horaires du bas de la distribution ont progressé nettement plus vite que la moyenne. Les travaux de Dustmann et al. (Quarterly Journal of Economics, 2022) montrent une réallocation des salariés vers des entreprises plus productives ; seul le nombre de mini-jobs a reculé, en partie convertis en emplois soumis à cotisations.",
+      "lesson": "Un salaire minimum peut augmenter fortement sans pertes d'emploi visibles lorsqu'il part d'un niveau modéré ; l'Allemagne reste toutefois sous le ratio français SMIC/médian."
+    },
+    {
+      "objective": "Mettre fin à la crise sociale de Mai 68 en augmentant fortement les bas salaires (SMIG +35 %) et l'ensemble des salaires (≈ +10 %).",
+      "verdictWhy": "Résultats partiels : le pouvoir d'achat des bas salaires a durablement progressé et les inégalités salariales se sont resserrées dans les années suivantes. Mais l'inflation a accéléré, le déficit commercial s'est creusé et le franc a été dévalué de 12,5 % en août 1969, ce qui a repris une partie des gains.",
+      "lesson": "Une hausse brutale non accompagnée de gains de productivité se paie par l'inflation ou la perte de compétitivité ; dans la zone euro, la dévaluation n'est plus possible."
+    }
+  ],
+  "sources": [
+    { "label": "Insee — Salaire minimum de croissance", "url": "https://www.insee.fr/fr/statistiques/8733087" },
+    { "label": "Vie publique — Moins de salariés au SMIC en 2024 qu'en 2023", "url": "https://www.vie-publique.fr/en-bref/296760-moins-de-salaries-au-smic-en-2024-par-rapport-2023" },
+    { "label": "Institut Montaigne — Chiffrage : augmenter le SMIC à 1 600 € net (2024)", "url": "https://www.institutmontaigne.org/legislatives-2024/nouveau-front-populaire/augmenter-le-smic-a-1600-e-net" },
+    { "label": "OFCE — Le coup de pouce du SMIC va-t-il détruire des emplois ?", "url": "https://ofce.sciences-po.fr/blog/le-coup-de-pouce-du-smic-va-t-il-detruire-des-emplois/" },
+    { "label": "Mindestlohn-Kommission — Rapports d'évaluation", "url": "https://www.mindestlohn-kommission.de/" }
+  ]
+}
