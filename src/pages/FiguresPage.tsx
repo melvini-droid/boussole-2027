@@ -247,6 +247,24 @@ function BudgetScreen() {
         </div>
       </div>
 
+      <div className="notice small" style={{ marginBottom: 14 }}>
+        {view === 'etat' ? (
+          <>
+            <b>Le budget de l’État</b> : ce que l’État seul prévoit de dépenser en 2026, voté par le Parlement (loi de finances) et
+            rangé par ministère. Il ne comprend <b>ni la Sécurité sociale</b> (retraites, assurance maladie, allocations), <b>ni les
+            collectivités locales</b> : c’est pourquoi les retraites y apparaissent à peine. Pour tout l’argent public, choisissez
+            « Toute la dépense publique ».
+          </>
+        ) : (
+          <>
+            <b>Toute la dépense publique</b> : ce que l’ensemble des administrations ont réellement dépensé en 2025, soit l’État{' '}
+            <b>plus la Sécurité sociale plus les collectivités locales</b> (régions, départements, communes). D’où un total près de
+            quatre fois plus élevé que le budget de l’État, dominé par les retraites et la santé. Les dépenses y sont rangées par
+            grande fonction (norme européenne), pas par ministère : les catégories ne se comparent donc pas une à une avec l’autre vue.
+          </>
+        )}
+      </div>
+
       <div className="card">
         <div className="section-title">
           {view === 'etat'
