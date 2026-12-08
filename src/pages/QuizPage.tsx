@@ -182,18 +182,52 @@ function Results({ answers, nav, onRestart }: { answers: Answers; nav: Nav; onRe
               </button>
               {open === r.candidate.id && (
                 <div className="notice small" style={{ marginBottom: 10 }}>
-                  {r.agreements.length > 0 && (
-                    <div style={{ marginBottom: 6 }}>
-                      <b style={{ color: 'var(--good)' }}>✓ Vous êtes d'accord sur :</b>{' '}
-                      {r.agreements.map((a) => ISSUE_BY_KEY[a.key].title).join(' · ')}
-                    </div>
-                  )}
-                  {r.disagreements.length > 0 && (
-                    <div style={{ marginBottom: 6 }}>
-                      <b style={{ color: 'var(--bad)' }}>✗ Vous divergez sur :</b>{' '}
-                      {r.disagreements.map((a) => `${ISSUE_BY_KEY[a.key].title} (${stanceLabel(a.cand).toLowerCase()})`).join(' · ')}
-                    </div>
-                  )}
+                  {(() => {
+                    const shortName = r.candidate.name.split(' ').slice(-1)[0];
+                    const bothFor = r.agreements.filter((a) => a.user > 0 && a.cand > 0);
+                    const bothAgainst = r.agreements.filter((a) => a.user < 0 && a.cand < 0);
+                    const close = r.agreements.filter((a) => !bothFor.includes(a) && !bothAgainst.includes(a));
+                    const titles = (list: typeof r.agreements) => list.map((a) => ISSUE_BY_KEY[a.key].title).join(' · ');
+                    return (
+                      <>
+                        <div className="tiny" style={{ marginBottom: 8 }}>
+                          Chaque sujet est une affirmation du quiz : « pour » signifie être d'accord avec elle, « contre » la rejeter.
+                        </div>
+                        {bothFor.length > 0 && (
+                          <div style={{ marginBottom: 6 }}>
+                            <b style={{ color: 'var(--good)' }}>✓ Vous êtes tous les deux pour :</b> {titles(bothFor)}
+                          </div>
+                        )}
+                        {bothAgainst.length > 0 && (
+                          <div style={{ marginBottom: 6 }}>
+                            <b style={{ color: 'var(--good)' }}>✓ Vous êtes tous les deux contre :</b> {titles(bothAgainst)}
+                          </div>
+                        )}
+                        {close.length > 0 && (
+                          <div style={{ marginBottom: 6 }}>
+                            <b style={{ color: 'var(--good)' }}>≈ Positions proches :</b>{' '}
+                            {close
+                              .map(
+                                (a) =>
+                                  `${ISSUE_BY_KEY[a.key].title} (vous : ${stanceLabel(a.user).toLowerCase()}, ${shortName} : ${stanceLabel(a.cand).toLowerCase()})`,
+                              )
+                              .join(' · ')}
+                          </div>
+                        )}
+                        {r.disagreements.length > 0 && (
+                          <div style={{ marginBottom: 6 }}>
+                            <b style={{ color: 'var(--bad)' }}>✗ Vous divergez sur :</b>{' '}
+                            {r.disagreements
+                              .map(
+                                (a) =>
+                                  `${ISSUE_BY_KEY[a.key].title} (vous : ${stanceLabel(a.user).toLowerCase()}, ${shortName} : ${stanceLabel(a.cand).toLowerCase()})`,
+                              )
+                              .join(' · ')}
+                          </div>
+                        )}
+                      </>
+                    );
+                  })()}
                   <a href={'#/candidats/' + r.candidate.id} onClick={(e) => (e.preventDefault(), nav('candidats', r.candidate.id))}>
                     Voir la fiche de {r.candidate.name} →
                   </a>

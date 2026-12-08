@@ -1,7 +1,7 @@
 {
   "name": "boussole-2027",
   "private": true,
-  "version": "1.2.0",
+  "version": "1.2.1",
   "type": "module",
   "description": "Boussole 2027 — comprendre la présidentielle française : positionnement des candidats, sondages, quiz d'affinité, idées et précédents historiques.",
   "scripts": {
