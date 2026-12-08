@@ -5,10 +5,11 @@ import PollsPage from './pages/PollsPage';
 import QuizPage from './pages/QuizPage';
 import IdeasPage from './pages/IdeasPage';
 import MethodPage from './pages/MethodPage';
+import FiguresPage from './pages/FiguresPage';
 import { CONTEXT, formatDate, POLLS } from './lib/data';
 import { useInstallPrompt } from './lib/pwa';
 
-export type Route = 'boussole' | 'candidats' | 'sondages' | 'quiz' | 'idees' | 'methode';
+export type Route = 'boussole' | 'candidats' | 'sondages' | 'quiz' | 'idees' | 'chiffres' | 'methode';
 export type Nav = (route: Route, id?: string) => void;
 
 const TABS: { key: Route; label: string; icon: string }[] = [
@@ -17,6 +18,7 @@ const TABS: { key: Route; label: string; icon: string }[] = [
   { key: 'sondages', label: 'Sondages', icon: '📈' },
   { key: 'quiz', label: 'Quiz', icon: '✅' },
   { key: 'idees', label: 'Idées & histoire', icon: '📚' },
+  { key: 'chiffres', label: 'La France en chiffres', icon: '📊' },
 ];
 
 // Premier tour annoncé le 18 avril 2027 (cf. context.firstRound dans candidates.json).
@@ -24,7 +26,7 @@ const ELECTION = new Date((CONTEXT?.firstRound ?? '2027-04-18') + 'T08:00:00+02:
 
 function parseHash(): { route: Route; id?: string } {
   const [, r, id] = window.location.hash.split('/');
-  const route = (['boussole', 'candidats', 'sondages', 'quiz', 'idees', 'methode'] as Route[]).includes(r as Route) ? (r as Route) : 'boussole';
+  const route = (['boussole', 'candidats', 'sondages', 'quiz', 'idees', 'chiffres', 'methode'] as Route[]).includes(r as Route) ? (r as Route) : 'boussole';
   return { route, id: id ? decodeURIComponent(id) : undefined };
 }
 
@@ -80,6 +82,7 @@ export default function App() {
         {route === 'sondages' && <PollsPage nav={nav} />}
         {route === 'quiz' && <QuizPage nav={nav} />}
         {route === 'idees' && <IdeasPage nav={nav} id={id} />}
+        {route === 'chiffres' && <FiguresPage nav={nav} id={id} />}
         {route === 'methode' && <MethodPage />}
       </main>
       <footer className="footer">

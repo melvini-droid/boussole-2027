@@ -10,6 +10,7 @@ Application web gratuite pour comprendre la présidentielle française de 2027 :
 | **Sondages** | Tous les sondages du 1ᵉʳ tour depuis 2025, moyenne lissée, dynamique à 1 et 3 mois, filtre par institut et période, tableau des derniers sondages, hypothèses de second tour. |
 | **Quiz** | 22 affirmations, réponses en 5 niveaux + « important pour moi ». Résultat : affinité en % avec chaque candidat, points d'accord / de désaccord, votre position sur la boussole. |
 | **Idées & histoire** | Pour chaque grande idée, un dossier : enjeu, variantes proposées par les candidats, débat, coût, gagnants / perdants, faisabilité juridique, **précédents** (objectif affiché, résultat, justification du verdict, leçon pour 2027) et synthèse. |
+| **La France en chiffres** | Six écrans de chiffres officiels pour comprendre le pays : compteur de la dette publique en temps réel (extrapolé du dernier chiffre Insee), camembert des dépenses (budget de l'État 2026 et toute la dépense publique 2025), PIB et croissance, actifs / chômeurs / retraités, délits et crimes enregistrés, immigration. Chaque écran explique les chiffres et cite ses sources. |
 
 ## 💸 Coût : 0 €
 
@@ -94,6 +95,7 @@ scripts/
 - **Compléter une idée** : `src/data/issue-details/<clé>.json` (le tableau `precedents` suit l'ordre de `issues.ts`).
 - **Nouvelle version de l'application installée** : changer `VERSION` dans `public/sw.js` pour vider les anciens caches.
 - **Ajouter une idée** : ajouter une entrée dans `src/data/issues.ts` ; elle apparaît automatiquement dans le quiz et l'onglet Idées.
+- **Mettre à jour les chiffres clés** : modifier `src/data/france-stats.ts` (chaque bloc indique sa date de référence et sa source), puis `STATS_CHECKED_AT`.
 - Les positions sur la boussole sont des **estimations argumentées** : la justification est affichée pour chaque candidat.
 
 ## ⚖️ Neutralité

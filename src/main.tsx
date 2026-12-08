@@ -3,6 +3,7 @@ import ReactDOM from 'react-dom/client';
 import App from './App';
 import './styles.css';
 import './details.css';
+import './figures.css';
 import { registerServiceWorker } from './lib/pwa';
 
 registerServiceWorker();

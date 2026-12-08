@@ -21,6 +21,7 @@
     { "name": "Candidats", "url": "./#/candidats", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
     { "name": "Sondages", "url": "./#/sondages", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
     { "name": "Quiz", "url": "./#/quiz", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
-    { "name": "Idées & histoire", "url": "./#/idees", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
+    { "name": "Idées & histoire", "url": "./#/idees", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "La France en chiffres", "url": "./#/chiffres", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] }
   ]
 }
