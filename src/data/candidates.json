@@ -694,7 +694,7 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Les récents titres concernent principalement les médias et des polémiques sans contenu programmatique. Aucune nouvelle proposition économique ou sociétale n'infléchit son positionnement par rapport à son programme.",
+    "note": "Les récents éléments (déclaration de retraite, acceptation de payer plus d'impôts, polémiques médiatiques) n'apportent aucune nouvelle mesure économique ou sociétale et restent conformes à son programme ; ils n'infléchissent ni l'axe eco ni l'axe soc.",
     "updatedAt": "2026-12-09",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
@@ -1266,7 +1266,7 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Ses récentes annonces — réforme des retraites à 65 ans rapidement, rigueur des comptes, « ordre dans la rue » et autonomie scolaire — reprennent les marqueurs de son programme sans nouvelle mesure fiscale ni durcissement migratoire supplémentaire, le maintenant aux mêmes coordonnées.",
+    "note": "Il réaffirme récemment sa réforme des retraites à 65 ans, la « remise d’ordre dans les comptes » et l’« ordre dans la rue », des positions déjà présentes dans son programme, sans nouvelle mesure fiscale ni durcissement supplémentaire sur l’immigration, la sécurité ou les mœurs.",
     "updatedAt": "2026-12-09",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
@@ -1449,9 +1449,9 @@
     }
    ],
    "drift": {
-    "eco": 0.2,
+    "eco": 0.1,
     "soc": 0,
-    "note": "Ses récentes interventions portent principalement sur l'organisation d'une primaire et des débats, sans nouvelle mesure économique ou sociétale ; sa proposition de verser 1 000 euros par enfant pour financer la retraite par capitalisation décline le pilier de capitalisation déjà inscrit dans son programme, sans modifier son positionnement.",
+    "note": "Ses récentes interventions portent principalement sur l'organisation d'une primaire, des débats entre candidats et des appels à ne pas faire confiance au RN, sans nouvelle mesure économique ou sociétale ; elles restent donc conformes à son programme sans inflexion notable.",
     "updatedAt": "2026-12-09",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
@@ -1638,8 +1638,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Aucune inflexion nette n'est observée : les titres récents concernent des réactions à l'actualité gouvernementale, des polémiques sans contenu programmatique ou des enjeux de campagne et de débat, sans nouvelle proposition modifiant ses axes économique ou sociétal.",
-    "updatedAt": "2026-12-08",
+    "note": "Aucune nouvelle proposition économique n'apparaît dans ses récents propos. Sa dénonciation de la « capitulation » du gouvernement face au mouvement lycéen réaffirme sa ligne de fermeté autoritaire déjà inscrite dans son programme, sans la déplacer sur l'axe sociétal.",
+    "updatedAt": "2026-12-09",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1807,7 +1807,7 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Aucune actualité récente ne rapporte de nouvelle mesure économique ou sociétale ; les déclarations sur les incidents d'Amiens et les condamnations judiciaires ne constituent pas un infléchissement programmatique.",
+    "note": "Les récents titres portent sur des condamnations judiciaires, des incidents physiques lors de déplacements et la stratégie de primaire, sans nouvelle mesure économique ou sociétale ; aucune inflexion n'est détectée par rapport au programme (eco=5, soc=10).",
     "updatedAt": "2026-12-09",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
@@ -1946,7 +1946,7 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Ses récentes déclarations ne portent que sur le maintien de sa campagne et ne contiennent aucune nouvelle mesure économique ou sociétale ; elles ne modifient donc pas son positionnement programme.",
+    "note": "Ses déclarations récentes ne portent que sur le maintien de sa candidature (« détermination intacte », « jusqu'au bout ») et ne contiennent aucune proposition économique ou sociale ; aucune inflexion n'est donc détectable par rapport à son programme (eco=2, soc=1).",
     "updatedAt": "2026-12-09",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
@@ -2274,7 +2274,7 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Roussel défend récemment une relance par les salaires, la production d'un million de voitures électriques à moins de 10 000 euros en France et un plan de sortie du gaz, des propositions interventionnistes conformes à son programme eco=-8. Ses rencontres avec des responsables religieux et ses propos sur l'accession populaire à la propriété ne traduisent aucun durcissement conservateur sur l'axe soc",
+    "note": "Ses récentes propositions (relance de l'économie par les salaires, maintien des investissements nucléaires, voiture électrique à moins de 10 000 €, sortie du gaz) prolongent son programme interventionniste sans inflexion économique, tandis que ses invitations à des responsables religieux et ses propos sur les banquets populaires restent dans la continuité de son positionnement sociétal déjà nuancé",
     "updatedAt": "2026-12-09",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
@@ -2431,9 +2431,9 @@
     }
    ],
    "drift": {
-    "eco": 0,
+    "eco": -0.2,
     "soc": 0,
-    "note": "Sa seule proposition récente identifiable est la généralisation des maisons à 1 euro pour rénover des biens abandonnés, mesure interventionniste cohérente avec son programme souverainiste ; aucun signal récent ne fait évoluer son positionnement sociétal conservateur.",
+    "note": "Sa seule mesure programmatique récente est le dispositif de maisons à 1 euro contre rénovation, une intervention étatique nouvelle sur le logement qui accentue légèrement son côté interventionniste ; aucune prise de position récente ne fait évoluer son positionnement sociétal conservateur.",
     "updatedAt": "2026-12-09",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }

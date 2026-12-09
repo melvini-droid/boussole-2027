@@ -1,12 +1,12 @@
 {
  "source": "Wikipédia — Liste de sondages sur la présidentielle 2027 (Commission des sondages)",
  "sourceUrl": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
- "revid": 242099301,
+ "revid": 242115201,
  "license": "Contenu Wikipédia sous licence CC BY-SA 4.0",
  "updatedAt": "2026-12-09",
  "firstRound": [
   {
-   "institute": "Odoxa",
+   "institute": "Odoxa pour la presse régionale, Public Sénat et Le Nouvel Obs",
    "fieldStart": "2026-12-02",
    "fieldEnd": "2026-12-03",
    "sample": 1032,
@@ -27,7 +27,7 @@
    "sourceUrl": "https://www.odoxa.fr/sondage/aujourdhui-david-lisnard-battrait-marine-le-pen-au-second-tour/"
   },
   {
-   "institute": "Odoxa",
+   "institute": "Odoxa pour la presse régionale, Public Sénat et Le Nouvel Obs",
    "fieldStart": "2026-12-02",
    "fieldEnd": "2026-12-03",
    "sample": 1032,
@@ -47,7 +47,7 @@
    "sourceUrl": "https://www.odoxa.fr/sondage/aujourdhui-david-lisnard-battrait-marine-le-pen-au-second-tour/"
   },
   {
-   "institute": "Odoxa",
+   "institute": "Odoxa pour la presse régionale, Public Sénat et Le Nouvel Obs",
    "fieldStart": "2026-12-02",
    "fieldEnd": "2026-12-03",
    "sample": 1032,
@@ -67,7 +67,7 @@
    "sourceUrl": "https://www.odoxa.fr/sondage/aujourdhui-david-lisnard-battrait-marine-le-pen-au-second-tour/"
   },
   {
-   "institute": "Ipsos pour Le Monde, CEVIPOF, Fondation Jean-Jaurès et Institut Montaigne",
+   "institute": "Ipsos pour Le Monde, le CEVIPOF, la Fondation Jean-Jaurès et l'Institut Montaigne",
    "fieldStart": "2026-11-26",
    "fieldEnd": "2026-12-03",
    "sample": 12490,
@@ -92,7 +92,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10415-pres-enquete-electorale-v4-ipsos-bva-6-decembre.pdf"
   },
   {
-   "institute": "Ipsos pour Le Monde, CEVIPOF, Fondation Jean-Jaurès et Institut Montaigne",
+   "institute": "Ipsos pour Le Monde, le CEVIPOF, la Fondation Jean-Jaurès et l'Institut Montaigne",
    "fieldStart": "2026-11-26",
    "fieldEnd": "2026-12-03",
    "sample": 12490,
@@ -114,7 +114,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10415-pres-enquete-electorale-v4-ipsos-bva-6-decembre.pdf"
   },
   {
-   "institute": "Ipsos pour Le Monde, CEVIPOF, Fondation Jean-Jaurès et Institut Montaigne",
+   "institute": "Ipsos pour Le Monde, le CEVIPOF, la Fondation Jean-Jaurès et l'Institut Montaigne",
    "fieldStart": "2026-11-26",
    "fieldEnd": "2026-12-03",
    "sample": 12490,
@@ -136,7 +136,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10415-pres-enquete-electorale-v4-ipsos-bva-6-decembre.pdf"
   },
   {
-   "institute": "Ipsos pour Le Monde, CEVIPOF, Fondation Jean-Jaurès et Institut Montaigne",
+   "institute": "Ipsos pour Le Monde, le CEVIPOF, la Fondation Jean-Jaurès et l'Institut Montaigne",
    "fieldStart": "2026-11-26",
    "fieldEnd": "2026-12-03",
    "sample": 12490,
@@ -158,7 +158,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10415-pres-enquete-electorale-v4-ipsos-bva-6-decembre.pdf"
   },
   {
-   "institute": "Ipsos pour Le Monde, CEVIPOF, Fondation Jean-Jaurès et Institut Montaigne",
+   "institute": "Ipsos pour Le Monde, le CEVIPOF, la Fondation Jean-Jaurès et l'Institut Montaigne",
    "fieldStart": "2026-11-26",
    "fieldEnd": "2026-12-03",
    "sample": 12490,
@@ -180,7 +180,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10415-pres-enquete-electorale-v4-ipsos-bva-6-decembre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6, RTL et L'Express",
    "fieldStart": "2026-12-02",
    "fieldEnd": "2026-12-03",
    "sample": 2103,
@@ -204,7 +204,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6, RTL et L'Express",
    "fieldStart": "2026-12-02",
    "fieldEnd": "2026-12-03",
    "sample": 2103,
@@ -227,7 +227,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6, RTL et L'Express",
    "fieldStart": "2026-12-02",
    "fieldEnd": "2026-12-03",
    "sample": 2103,
@@ -250,7 +250,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6, RTL et L'Express",
    "fieldStart": "2026-12-02",
    "fieldEnd": "2026-12-03",
    "sample": 2103,
@@ -272,7 +272,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6, RTL et L'Express",
    "fieldStart": "2026-12-02",
    "fieldEnd": "2026-12-03",
    "sample": 2103,
@@ -295,7 +295,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6, RTL et L'Express",
    "fieldStart": "2026-12-02",
    "fieldEnd": "2026-12-03",
    "sample": 2103,
@@ -340,7 +340,7 @@
     "Natacha Polony": 1.0,
     "Teddy Riner": 1.5
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
   },
   {
    "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
@@ -363,7 +363,7 @@
     "Marine Le Pen": 35.0,
     "Éric Zemmour": 2.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
   },
   {
    "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
@@ -384,7 +384,7 @@
     "Marine Le Pen": 36.0,
     "Éric Zemmour": 2.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
   },
   {
    "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
@@ -402,7 +402,7 @@
     "Marine Le Pen": 39.0,
     "Éric Zemmour": 4.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
   },
   {
    "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
@@ -420,7 +420,7 @@
     "Marine Le Pen": 36.0,
     "Éric Zemmour": 4.5
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
   },
   {
    "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
@@ -438,7 +438,7 @@
     "Marine Le Pen": 37.0,
     "Éric Zemmour": 4.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
   },
   {
    "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
@@ -456,7 +456,7 @@
     "Marine Le Pen": 34.0,
     "Éric Zemmour": 3.5
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
   },
   {
    "institute": "OpinionWay pour RCF et La Vie",
@@ -480,7 +480,7 @@
     "Éric Zemmour": 3.0,
     "Teddy Riner": 2.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10406-pres-barometre-de-l-election-vague-1-opinionway-2-decembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10406-pres-barometre-de-l-election-vague-1-opinionway-2-decembre.pdf"
   },
   {
    "institute": "OpinionWay pour CNews",
@@ -504,7 +504,7 @@
     "Éric Zemmour": 3.0,
     "Teddy Riner": 2.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf"
   },
   {
    "institute": "Cluster 17 pour Politico",
@@ -523,7 +523,7 @@
     "Marine Le Pen": 35.0,
     "Éric Zemmour": 5.5
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf"
   },
   {
    "institute": "Cluster 17 pour Politico",
@@ -542,7 +542,7 @@
     "Marine Le Pen": 33.0,
     "Éric Zemmour": 3.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf"
   },
   {
    "institute": "Cluster 17 pour Politico",
@@ -562,7 +562,7 @@
     "Marine Le Pen": 31.0,
     "Éric Zemmour": 3.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf"
   },
   {
    "institute": "Cluster 17 pour Politico",
@@ -585,7 +585,7 @@
     "Marine Le Pen": 29.0,
     "Éric Zemmour": 2.5
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf"
   },
   {
    "institute": "Cluster 17 pour Politico",
@@ -611,10 +611,10 @@
     "Natacha Polony": 2.0,
     "Teddy Riner": 2.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf"
   },
   {
-   "institute": "Harris pour M6, RTL et L’Express",
+   "institute": "Harris pour M6, RTL et L'Express",
    "fieldStart": "2026-11-18",
    "fieldEnd": "2026-11-19",
    "sample": 2088,
@@ -635,10 +635,10 @@
     "Éric Zemmour": 3.0,
     "Teddy Riner": 4.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf"
   },
   {
-   "institute": "Harris pour M6, RTL et L’Express",
+   "institute": "Harris pour M6, RTL et L'Express",
    "fieldStart": "2026-11-18",
    "fieldEnd": "2026-11-19",
    "sample": 2088,
@@ -658,10 +658,10 @@
     "Éric Zemmour": 4.0,
     "Teddy Riner": 4.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf"
   },
   {
-   "institute": "Harris pour M6, RTL et L’Express",
+   "institute": "Harris pour M6, RTL et L'Express",
    "fieldStart": "2026-11-18",
    "fieldEnd": "2026-11-19",
    "sample": 2088,
@@ -681,7 +681,7 @@
     "Éric Zemmour": 4.0,
     "Teddy Riner": 5.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf"
   },
   {
    "institute": "YouGov pour Le HuffPost",
@@ -703,7 +703,7 @@
     "Marine Le Pen": 32.0,
     "Éric Zemmour": 3.0
    },
-   "sourceUrl": "http://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
+   "sourceUrl": "http://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
   },
   {
    "institute": "YouGov pour Le HuffPost",
@@ -724,7 +724,7 @@
     "Marine Le Pen": 34.0,
     "Éric Zemmour": 3.0
    },
-   "sourceUrl": "http://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
+   "sourceUrl": "http://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
   },
   {
    "institute": "YouGov pour Le HuffPost",
@@ -745,7 +745,7 @@
     "Marine Le Pen": 33.0,
     "Éric Zemmour": 3.0
    },
-   "sourceUrl": "http://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
+   "sourceUrl": "http://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
   },
   {
    "institute": "YouGov pour Le HuffPost",
@@ -763,7 +763,7 @@
     "Marine Le Pen": 40.0,
     "Éric Zemmour": 4.0
    },
-   "sourceUrl": "http://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
+   "sourceUrl": "http://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
   },
   {
    "institute": "YouGov pour Le HuffPost",
@@ -787,7 +787,7 @@
     "Éric Zemmour": 3.0,
     "Teddy Riner": 3.0
    },
-   "sourceUrl": "http://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
+   "sourceUrl": "http://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
   },
   {
    "institute": "Ifop pour TF1-LCI, Le Figaro et Sud Radio",
@@ -920,7 +920,7 @@
    "sourceUrl": "https://www.ifopgroup.com/wp-content/uploads/2026/11/122919-petit-dejeuner-electoral-intentions-de-vote-et-determinants-du-vote.pdf"
   },
   {
-   "institute": "Elabe pour BFM TV",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldStart": "2026-11-12",
    "fieldEnd": "2026-11-13",
    "sample": 1500,
@@ -938,10 +938,10 @@
     "Marine Le Pen": 33.0,
     "Éric Zemmour": 4.5
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf"
   },
   {
-   "institute": "Elabe pour BFM TV",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldStart": "2026-11-12",
    "fieldEnd": "2026-11-13",
    "sample": 1500,
@@ -959,10 +959,10 @@
     "Marine Le Pen": 33.0,
     "Éric Zemmour": 4.5
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf"
   },
   {
-   "institute": "Elabe pour BFM TV",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldStart": "2026-11-12",
    "fieldEnd": "2026-11-13",
    "sample": 1500,
@@ -980,10 +980,10 @@
     "Marine Le Pen": 33.0,
     "Éric Zemmour": 4.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf"
   },
   {
-   "institute": "Elabe pour BFM TV",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldStart": "2026-11-12",
    "fieldEnd": "2026-11-13",
    "sample": 1500,
@@ -1001,10 +1001,10 @@
     "Éric Zemmour": 4.0,
     "François Ruffin": 3.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf"
   },
   {
-   "institute": "Elabe pour BFM TV",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldStart": "2026-11-12",
    "fieldEnd": "2026-11-13",
    "sample": 1500,
@@ -1021,10 +1021,10 @@
     "Marine Le Pen": 32.5,
     "Éric Zemmour": 3.5
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf"
   },
   {
-   "institute": "Elabe pour BFM TV",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldStart": "2026-11-12",
    "fieldEnd": "2026-11-13",
    "sample": 1500,
@@ -1045,7 +1045,7 @@
     "Natacha Polony": 1.5,
     "Teddy Riner": 4.5
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf"
   },
   {
    "institute": "OpinionWay pour CNews",
@@ -1068,7 +1068,7 @@
     "Éric Zemmour": 3.0,
     "Teddy Riner": 4.0
    },
-   "sourceUrl": "http://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10371-pres-iv-opinionway-cnews-12-novembre.pdf"
+   "sourceUrl": "http://www.commission-des-sondages.fr/files/notices/2026/novembre/10371-pres-iv-opinionway-cnews-12-novembre.pdf"
   },
   {
    "institute": "OpinionWay pour CNews",
@@ -1091,10 +1091,10 @@
     "Éric Zemmour": 2.0,
     "Karim Bouamrane": 1.0
    },
-   "sourceUrl": "http://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10371-pres-iv-opinionway-cnews-12-novembre.pdf"
+   "sourceUrl": "http://www.commission-des-sondages.fr/files/notices/2026/novembre/10371-pres-iv-opinionway-cnews-12-novembre.pdf"
   },
   {
-   "institute": "OpinionWay pour Les Echos et Radio Classique",
+   "institute": "OpinionWay pour Les Échos et Radio Classique",
    "fieldStart": "2026-11-09",
    "fieldEnd": "2026-11-10",
    "sample": 982,
@@ -1113,10 +1113,10 @@
     "Marine Le Pen": 34.0,
     "Éric Zemmour": 3.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10372-pres-presitrack-opinionway-13-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10372-pres-presitrack-opinionway-13-novembre.pdf"
   },
   {
-   "institute": "OpinionWay pour Les Echos et Radio Classique",
+   "institute": "OpinionWay pour Les Échos et Radio Classique",
    "fieldStart": "2026-11-09",
    "fieldEnd": "2026-11-10",
    "sample": 982,
@@ -1134,10 +1134,10 @@
     "Marine Le Pen": 34.0,
     "Éric Zemmour": 3.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10372-pres-presitrack-opinionway-13-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10372-pres-presitrack-opinionway-13-novembre.pdf"
   },
   {
-   "institute": "OpinionWay pour Les Echos et Radio Classique",
+   "institute": "OpinionWay pour Les Échos et Radio Classique",
    "fieldStart": "2026-11-09",
    "fieldEnd": "2026-11-10",
    "sample": 982,
@@ -1155,7 +1155,7 @@
     "Marine Le Pen": 34.0,
     "Éric Zemmour": 3.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10372-pres-presitrack-opinionway-13-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10372-pres-presitrack-opinionway-13-novembre.pdf"
   },
   {
    "institute": "Cluster17 pour Politico",
@@ -1176,7 +1176,7 @@
     "Marine Le Pen": 30.5,
     "Éric Zemmour": 3.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf"
   },
   {
    "institute": "Cluster17 pour Politico",
@@ -1197,7 +1197,7 @@
     "Marine Le Pen": 31.0,
     "Éric Zemmour": 3.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf"
   },
   {
    "institute": "Cluster17 pour Politico",
@@ -1218,7 +1218,7 @@
     "Éric Zemmour": 3.0,
     "Christine Lagarde": 14.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf"
   },
   {
    "institute": "Cluster17 pour Politico",
@@ -1246,7 +1246,7 @@
     "Teddy Riner": 2.0,
     "François Ruffin": 1.5
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf"
   },
   {
    "institute": "Ifop pour Sud Radio",
@@ -1265,7 +1265,7 @@
     "Marine Le Pen": 37.0,
     "Éric Zemmour": 5.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10392-pres-iv-ifop-sud-radio-20-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10392-pres-iv-ifop-sud-radio-20-novembre.pdf"
   },
   {
    "institute": "Ifop pour Sud Radio",
@@ -1284,7 +1284,7 @@
     "Marine Le Pen": 38.0,
     "Éric Zemmour": 4.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10392-pres-iv-ifop-sud-radio-20-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10392-pres-iv-ifop-sud-radio-20-novembre.pdf"
   },
   {
    "institute": "Ifop pour Sud Radio",
@@ -1303,7 +1303,7 @@
     "Marine Le Pen": 37.0,
     "Éric Zemmour": 4.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10392-pres-iv-ifop-sud-radio-20-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10392-pres-iv-ifop-sud-radio-20-novembre.pdf"
   },
   {
    "institute": "Ifop pour Sud Radio",
@@ -1322,7 +1322,7 @@
     "Marine Le Pen": 38.0,
     "Éric Zemmour": 5.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10392-pres-iv-ifop-sud-radio-20-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10392-pres-iv-ifop-sud-radio-20-novembre.pdf"
   },
   {
    "institute": "Harris pour M6 et RTL",
@@ -1344,7 +1344,7 @@
     "Marine Le Pen": 34.0,
     "Éric Zemmour": 3.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf"
   },
   {
    "institute": "Harris pour M6 et RTL",
@@ -1366,7 +1366,7 @@
     "Marine Le Pen": 35.0,
     "Éric Zemmour": 3.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf"
   },
   {
    "institute": "Harris pour M6 et RTL",
@@ -1387,7 +1387,7 @@
     "Marine Le Pen": 36.0,
     "Éric Zemmour": 4.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf"
   },
   {
    "institute": "Harris pour M6 et RTL",
@@ -1407,7 +1407,7 @@
     "Marine Le Pen": 36.0,
     "Éric Zemmour": 4.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf"
   },
   {
    "institute": "Harris pour M6 et RTL",
@@ -1427,7 +1427,7 @@
     "Marine Le Pen": 36.0,
     "Éric Zemmour": 4.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf"
   },
   {
    "institute": "Ifop pour LCI",
@@ -1449,7 +1449,7 @@
     "Marine Le Pen": 35.0,
     "Éric Zemmour": 4.5
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10352-pres-iv-ifop-lci-3-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10352-pres-iv-ifop-lci-3-novembre.pdf"
   },
   {
    "institute": "Ifop pour LCI",
@@ -1470,7 +1470,7 @@
     "Marine Le Pen": 36.0,
     "Éric Zemmour": 4.5
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10352-pres-iv-ifop-lci-3-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10352-pres-iv-ifop-lci-3-novembre.pdf"
   },
   {
    "institute": "Ifop pour LCI",
@@ -1490,7 +1490,7 @@
     "Marine Le Pen": 37.0,
     "Éric Zemmour": 4.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10352-pres-iv-ifop-lci-3-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10352-pres-iv-ifop-lci-3-novembre.pdf"
   },
   {
    "institute": "Ifop pour LCI",
@@ -1510,10 +1510,10 @@
     "Marine Le Pen": 36.0,
     "Éric Zemmour": 4.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10352-pres-iv-ifop-lci-3-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10352-pres-iv-ifop-lci-3-novembre.pdf"
   },
   {
-   "institute": "OpinionWay",
+   "institute": "OpinionWay pour CNews",
    "fieldStart": "2026-10-21",
    "fieldEnd": "2026-10-22",
    "sample": 973,
@@ -1534,7 +1534,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10333-pres-iv-opinionway-cnews-22-octobre.pdf"
   },
   {
-   "institute": "Ipsos",
+   "institute": "Ipsos pour Le Parisien",
    "fieldStart": "2026-10-21",
    "fieldEnd": "2026-10-22",
    "sample": 1500,
@@ -1555,7 +1555,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10338-pres-iv-ipsos-bva-le-parisien-24-octobre.pdf"
   },
   {
-   "institute": "Ipsos",
+   "institute": "Ipsos pour Le Parisien",
    "fieldStart": "2026-10-21",
    "fieldEnd": "2026-10-22",
    "sample": 1500,
@@ -1575,7 +1575,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10338-pres-iv-ipsos-bva-le-parisien-24-octobre.pdf"
   },
   {
-   "institute": "Ipsos",
+   "institute": "Ipsos pour Le Parisien",
    "fieldStart": "2026-10-21",
    "fieldEnd": "2026-10-22",
    "sample": 1500,
@@ -1595,7 +1595,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10338-pres-iv-ipsos-bva-le-parisien-24-octobre.pdf"
   },
   {
-   "institute": "Ipsos",
+   "institute": "Ipsos pour Le Parisien",
    "fieldStart": "2026-10-21",
    "fieldEnd": "2026-10-22",
    "sample": 1500,
@@ -1616,7 +1616,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10338-pres-iv-ipsos-bva-le-parisien-24-octobre.pdf"
   },
   {
-   "institute": "Cluster17",
+   "institute": "Cluster17 pour Politico",
    "fieldStart": "2026-10-19",
    "fieldEnd": "2026-10-22",
    "sample": 2817,
@@ -1636,7 +1636,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10339-pres-iv-cluster17-politico-26-octobre.pdf"
   },
   {
-   "institute": "Cluster17",
+   "institute": "Cluster17 pour Politico",
    "fieldStart": "2026-10-19",
    "fieldEnd": "2026-10-22",
    "sample": 2817,
@@ -1656,7 +1656,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10339-pres-iv-cluster17-politico-26-octobre.pdf"
   },
   {
-   "institute": "Cluster17",
+   "institute": "Cluster17 pour Politico",
    "fieldStart": "2026-10-19",
    "fieldEnd": "2026-10-22",
    "sample": 2817,
@@ -1677,7 +1677,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10339-pres-iv-cluster17-politico-26-octobre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldStart": "2026-10-19",
    "fieldEnd": "2026-10-21",
    "sample": 2094,
@@ -1699,7 +1699,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10332-pres-iv-toluna-harris-interactive-23-octobre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldStart": "2026-10-19",
    "fieldEnd": "2026-10-21",
    "sample": 2094,
@@ -1721,7 +1721,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10332-pres-iv-toluna-harris-interactive-23-octobre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldStart": "2026-10-19",
    "fieldEnd": "2026-10-21",
    "sample": 2094,
@@ -1742,7 +1742,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10332-pres-iv-toluna-harris-interactive-23-octobre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldStart": "2026-10-19",
    "fieldEnd": "2026-10-21",
    "sample": 2094,
@@ -1762,7 +1762,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10332-pres-iv-toluna-harris-interactive-23-octobre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldStart": "2026-10-19",
    "fieldEnd": "2026-10-21",
    "sample": 2094,
@@ -1782,7 +1782,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10332-pres-iv-toluna-harris-interactive-23-octobre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-10-17",
    "fieldEnd": "2026-10-19",
    "sample": 1928,
@@ -1803,7 +1803,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-10-17",
    "fieldEnd": "2026-10-19",
    "sample": 1928,
@@ -1823,7 +1823,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-10-17",
    "fieldEnd": "2026-10-19",
    "sample": 1928,
@@ -1843,7 +1843,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-10-17",
    "fieldEnd": "2026-10-19",
    "sample": 1928,
@@ -1861,7 +1861,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-10-17",
    "fieldEnd": "2026-10-19",
    "sample": 1928,
@@ -1880,7 +1880,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-10-17",
    "fieldEnd": "2026-10-19",
    "sample": 1928,
@@ -1904,7 +1904,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-10-17",
    "fieldEnd": "2026-10-19",
    "sample": 1928,
@@ -1925,7 +1925,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-10-17",
    "fieldEnd": "2026-10-19",
    "sample": 1928,
@@ -1948,7 +1948,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldStart": "2026-10-14",
    "fieldEnd": "2026-10-16",
    "sample": 1701,
@@ -1969,7 +1969,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10324-pres-iv-elabe-17-octobre.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldStart": "2026-10-14",
    "fieldEnd": "2026-10-16",
    "sample": 1701,
@@ -1990,7 +1990,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10324-pres-iv-elabe-17-octobre.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldStart": "2026-10-14",
    "fieldEnd": "2026-10-16",
    "sample": 1701,
@@ -2011,7 +2011,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10324-pres-iv-elabe-17-octobre.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldStart": "2026-10-14",
    "fieldEnd": "2026-10-16",
    "sample": 1701,
@@ -2032,7 +2032,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10324-pres-iv-elabe-17-octobre.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldStart": "2026-10-14",
    "fieldEnd": "2026-10-16",
    "sample": 1701,
@@ -2053,7 +2053,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10324-pres-iv-elabe-17-octobre.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldStart": "2026-10-14",
    "fieldEnd": "2026-10-16",
    "sample": 1701,
@@ -2074,7 +2074,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10324-pres-iv-elabe-17-octobre.pdf"
   },
   {
-   "institute": "YouGov",
+   "institute": "YouGov pour Le HuffPost",
    "fieldStart": "2026-10-12",
    "fieldEnd": "2026-10-15",
    "sample": 1094,
@@ -2095,7 +2095,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf"
   },
   {
-   "institute": "YouGov",
+   "institute": "YouGov pour Le HuffPost",
    "fieldStart": "2026-10-12",
    "fieldEnd": "2026-10-15",
    "sample": 1094,
@@ -2115,7 +2115,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf"
   },
   {
-   "institute": "YouGov",
+   "institute": "YouGov pour Le HuffPost",
    "fieldStart": "2026-10-12",
    "fieldEnd": "2026-10-15",
    "sample": 1094,
@@ -2135,7 +2135,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf"
   },
   {
-   "institute": "YouGov",
+   "institute": "YouGov pour Le HuffPost",
    "fieldStart": "2026-10-12",
    "fieldEnd": "2026-10-15",
    "sample": 1094,
@@ -2155,7 +2155,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf"
   },
   {
-   "institute": "YouGov",
+   "institute": "YouGov pour Le HuffPost",
    "fieldStart": "2026-10-12",
    "fieldEnd": "2026-10-15",
    "sample": 1094,
@@ -2179,7 +2179,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf"
   },
   {
-   "institute": "Cluster17",
+   "institute": "Cluster17 pour Le Point",
    "fieldStart": "2026-10-14",
    "fieldEnd": "2026-10-15",
    "sample": 1263,
@@ -2200,7 +2200,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10325-pres-focus-droite-et-centre-cluster17-le-point-18-octobre.pdf"
   },
   {
-   "institute": "Cluster17",
+   "institute": "Cluster17 pour Le Point",
    "fieldStart": "2026-10-14",
    "fieldEnd": "2026-10-15",
    "sample": 1263,
@@ -2219,7 +2219,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10325-pres-focus-droite-et-centre-cluster17-le-point-18-octobre.pdf"
   },
   {
-   "institute": "Cluster17",
+   "institute": "Cluster17 pour Le Point",
    "fieldStart": "2026-10-14",
    "fieldEnd": "2026-10-15",
    "sample": 1263,
@@ -2238,7 +2238,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10325-pres-focus-droite-et-centre-cluster17-le-point-18-octobre.pdf"
   },
   {
-   "institute": "Cluster17",
+   "institute": "Cluster17 pour Le Point",
    "fieldStart": "2026-10-14",
    "fieldEnd": "2026-10-15",
    "sample": 1263,
@@ -2257,7 +2257,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10325-pres-focus-droite-et-centre-cluster17-le-point-18-octobre.pdf"
   },
   {
-   "institute": "Cluster17",
+   "institute": "Cluster17 pour Le Point",
    "fieldStart": "2026-10-14",
    "fieldEnd": "2026-10-15",
    "sample": 1263,
@@ -2276,7 +2276,67 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10325-pres-focus-droite-et-centre-cluster17-le-point-18-octobre.pdf"
   },
   {
-   "institute": "OpinionWay",
+   "institute": "OpinionWay pour Les Échos et Radio Classique",
+   "fieldStart": "2026-10-13",
+   "fieldEnd": "2026-10-14",
+   "sample": 1001,
+   "scenario": "Hyp. 1/3 : Le Pen, Mélenchon, Glucksmann, Philippe, Attal, Retailleau, Zemmour, Roussel, Tondelier, Dupont-Aignan",
+   "results": {
+    "Jean-Luc Mélenchon": 14.0,
+    "Fabien Roussel": 3.0,
+    "Marine Tondelier": 3.0,
+    "Raphaël Glucksmann": 13.0,
+    "Gabriel Attal": 7.0,
+    "Édouard Philippe": 12.0,
+    "Bruno Retailleau": 7.0,
+    "Nicolas Dupont-Aignan": 2.0,
+    "Marine Le Pen": 35.0,
+    "Éric Zemmour": 4.0
+   },
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10318-pres-presitrack-v3-opinionway-15-octobre.pdf"
+  },
+  {
+   "institute": "OpinionWay pour Les Échos et Radio Classique",
+   "fieldStart": "2026-10-13",
+   "fieldEnd": "2026-10-14",
+   "sample": 1001,
+   "scenario": "Hyp. 2/3 : Le Pen, Glucksmann, Mélenchon, Attal, Retailleau, Zemmour, Tondelier, Roussel, Dupont-Aignan, Arthaud",
+   "results": {
+    "Nathalie Arthaud": 1.0,
+    "Jean-Luc Mélenchon": 15.0,
+    "Fabien Roussel": 2.0,
+    "Marine Tondelier": 3.0,
+    "Raphaël Glucksmann": 16.0,
+    "Gabriel Attal": 11.0,
+    "Bruno Retailleau": 9.0,
+    "Nicolas Dupont-Aignan": 2.0,
+    "Marine Le Pen": 37.0,
+    "Éric Zemmour": 4.0
+   },
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10318-pres-presitrack-v3-opinionway-15-octobre.pdf"
+  },
+  {
+   "institute": "OpinionWay pour Les Échos et Radio Classique",
+   "fieldStart": "2026-10-13",
+   "fieldEnd": "2026-10-14",
+   "sample": 1001,
+   "scenario": "Hyp. 3/3 : Le Pen, Mélenchon, Glucksmann, Philippe, Retailleau, Zemmour, Tondelier, Roussel, Dupont-Aignan, Arthaud",
+   "results": {
+    "Nathalie Arthaud": 1.0,
+    "Jean-Luc Mélenchon": 15.0,
+    "Fabien Roussel": 2.0,
+    "Marine Tondelier": 3.0,
+    "Raphaël Glucksmann": 15.0,
+    "Édouard Philippe": 15.0,
+    "Bruno Retailleau": 8.0,
+    "Nicolas Dupont-Aignan": 2.0,
+    "Marine Le Pen": 35.0,
+    "Éric Zemmour": 4.0
+   },
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10318-pres-presitrack-v3-opinionway-15-octobre.pdf"
+  },
+  {
+   "institute": "OpinionWay pour CNews",
    "fieldStart": "2026-10-13",
    "fieldEnd": "2026-10-14",
    "sample": 1043,
@@ -2298,67 +2358,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10319-pres-iv-opinionway-cnews-15-octobre.pdf"
   },
   {
-   "institute": "OpinionWay",
-   "fieldStart": "2026-10-13",
-   "fieldEnd": "2026-10-14",
-   "sample": 1001,
-   "scenario": "Hyp. 1/3 : Le Pen, Mélenchon, Glucksmann, Philippe, Attal, Retailleau, Zemmour, Roussel, Tondelier, Dupont-Aignan",
-   "results": {
-    "Jean-Luc Mélenchon": 14.0,
-    "Fabien Roussel": 3.0,
-    "Marine Tondelier": 3.0,
-    "Raphaël Glucksmann": 13.0,
-    "Gabriel Attal": 7.0,
-    "Édouard Philippe": 12.0,
-    "Bruno Retailleau": 7.0,
-    "Nicolas Dupont-Aignan": 2.0,
-    "Marine Le Pen": 35.0,
-    "Éric Zemmour": 4.0
-   },
-   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10318-pres-presitrack-v3-opinionway-15-octobre.pdf"
-  },
-  {
-   "institute": "OpinionWay",
-   "fieldStart": "2026-10-13",
-   "fieldEnd": "2026-10-14",
-   "sample": 1001,
-   "scenario": "Hyp. 2/3 : Le Pen, Glucksmann, Mélenchon, Attal, Retailleau, Zemmour, Tondelier, Roussel, Dupont-Aignan, Arthaud",
-   "results": {
-    "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 15.0,
-    "Fabien Roussel": 2.0,
-    "Marine Tondelier": 3.0,
-    "Raphaël Glucksmann": 16.0,
-    "Gabriel Attal": 11.0,
-    "Bruno Retailleau": 9.0,
-    "Nicolas Dupont-Aignan": 2.0,
-    "Marine Le Pen": 37.0,
-    "Éric Zemmour": 4.0
-   },
-   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10318-pres-presitrack-v3-opinionway-15-octobre.pdf"
-  },
-  {
-   "institute": "OpinionWay",
-   "fieldStart": "2026-10-13",
-   "fieldEnd": "2026-10-14",
-   "sample": 1001,
-   "scenario": "Hyp. 3/3 : Le Pen, Mélenchon, Glucksmann, Philippe, Retailleau, Zemmour, Tondelier, Roussel, Dupont-Aignan, Arthaud",
-   "results": {
-    "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 15.0,
-    "Fabien Roussel": 2.0,
-    "Marine Tondelier": 3.0,
-    "Raphaël Glucksmann": 15.0,
-    "Édouard Philippe": 15.0,
-    "Bruno Retailleau": 8.0,
-    "Nicolas Dupont-Aignan": 2.0,
-    "Marine Le Pen": 35.0,
-    "Éric Zemmour": 4.0
-   },
-   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10318-pres-presitrack-v3-opinionway-15-octobre.pdf"
-  },
-  {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI et Sud Radio",
    "fieldStart": "2026-10-12",
    "fieldEnd": "2026-10-14",
    "sample": 1390,
@@ -2382,7 +2382,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10314-pres-climat-politique-post-primaire-ps-pp-ifop-lci-14-octobre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI et Sud Radio",
    "fieldStart": "2026-10-12",
    "fieldEnd": "2026-10-14",
    "sample": 1390,
@@ -2402,7 +2402,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10314-pres-climat-politique-post-primaire-ps-pp-ifop-lci-14-octobre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI et Sud Radio",
    "fieldStart": "2026-10-12",
    "fieldEnd": "2026-10-14",
    "sample": 1390,
@@ -2422,7 +2422,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10314-pres-climat-politique-post-primaire-ps-pp-ifop-lci-14-octobre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI et Sud Radio",
    "fieldStart": "2026-10-12",
    "fieldEnd": "2026-10-14",
    "sample": 1390,
@@ -2443,7 +2443,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10314-pres-climat-politique-post-primaire-ps-pp-ifop-lci-14-octobre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldStart": "2026-10-05",
    "fieldEnd": "2026-10-08",
    "sample": 2004,
@@ -2463,7 +2463,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10305-pres-iv-toluna-harris-interactive-12-octobre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldStart": "2026-10-05",
    "fieldEnd": "2026-10-08",
    "sample": 2004,
@@ -2483,7 +2483,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10305-pres-iv-toluna-harris-interactive-12-octobre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldStart": "2026-10-05",
    "fieldEnd": "2026-10-08",
    "sample": 2004,
@@ -2503,7 +2503,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10305-pres-iv-toluna-harris-interactive-12-octobre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldStart": "2026-10-05",
    "fieldEnd": "2026-10-08",
    "sample": 2004,
@@ -2523,7 +2523,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10305-pres-iv-toluna-harris-interactive-12-octobre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldStart": "2026-10-05",
    "fieldEnd": "2026-10-08",
    "sample": 2004,
@@ -2544,7 +2544,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10305-pres-iv-toluna-harris-interactive-12-octobre.pdf"
   },
   {
-   "institute": "Odoxa",
+   "institute": "Odoxa pour la presse régionale, Public Sénat et Le Nouvel Obs",
    "fieldStart": "2026-09-24",
    "fieldEnd": "2026-10-07",
    "sample": 12005,
@@ -2564,7 +2564,7 @@
    "sourceUrl": "https://www.odoxa.fr/sondage/melenchon-est-passe-devant-philippe-au-premier-tour-marine-le-pen-est-plus-que-jamais-la-grande-favorite-pour-2027-a-la-fois-au-premier-et-au-second-tour/"
   },
   {
-   "institute": "Odoxa",
+   "institute": "Odoxa pour la presse régionale, Public Sénat et Le Nouvel Obs",
    "fieldStart": "2026-09-24",
    "fieldEnd": "2026-10-07",
    "sample": 12005,
@@ -2584,7 +2584,7 @@
    "sourceUrl": "https://www.odoxa.fr/sondage/melenchon-est-passe-devant-philippe-au-premier-tour-marine-le-pen-est-plus-que-jamais-la-grande-favorite-pour-2027-a-la-fois-au-premier-et-au-second-tour/"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-09-25",
    "fieldEnd": "2026-09-29",
    "sample": 1527,
@@ -2605,7 +2605,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10284-pres-barometre-election-presidentielle-v6-ifop-le-figaro-30-septembre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-09-25",
    "fieldEnd": "2026-09-29",
    "sample": 1527,
@@ -2625,7 +2625,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10284-pres-barometre-election-presidentielle-v6-ifop-le-figaro-30-septembre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-09-25",
    "fieldEnd": "2026-09-29",
    "sample": 1527,
@@ -2645,7 +2645,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10284-pres-barometre-election-presidentielle-v6-ifop-le-figaro-30-septembre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-09-25",
    "fieldEnd": "2026-09-29",
    "sample": 1527,
@@ -2665,7 +2665,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10284-pres-barometre-election-presidentielle-v6-ifop-le-figaro-30-septembre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-09-25",
    "fieldEnd": "2026-09-29",
    "sample": 1527,
@@ -2685,7 +2685,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10284-pres-barometre-election-presidentielle-v6-ifop-le-figaro-30-septembre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-09-25",
    "fieldEnd": "2026-09-29",
    "sample": 1527,
@@ -2705,7 +2705,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10284-pres-barometre-election-presidentielle-v6-ifop-le-figaro-30-septembre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-09-25",
    "fieldEnd": "2026-09-29",
    "sample": 1527,
@@ -2725,7 +2725,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10284-pres-barometre-election-presidentielle-v6-ifop-le-figaro-30-septembre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-09-25",
    "fieldEnd": "2026-09-29",
    "sample": 1527,
@@ -2745,7 +2745,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10284-pres-barometre-election-presidentielle-v6-ifop-le-figaro-30-septembre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-09-25",
    "fieldEnd": "2026-09-29",
    "sample": 1527,
@@ -2765,7 +2765,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10284-pres-barometre-election-presidentielle-v6-ifop-le-figaro-30-septembre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-09-25",
    "fieldEnd": "2026-09-29",
    "sample": 1527,
@@ -2789,7 +2789,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10284-pres-barometre-election-presidentielle-v6-ifop-le-figaro-30-septembre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldStart": "2026-09-22",
    "fieldEnd": "2026-09-24",
    "sample": 1974,
@@ -2809,7 +2809,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10277-pres-toluna-harris-interactive-rtl-28-septembre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldStart": "2026-09-22",
    "fieldEnd": "2026-09-24",
    "sample": 1974,
@@ -2829,7 +2829,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10277-pres-toluna-harris-interactive-rtl-28-septembre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldStart": "2026-09-22",
    "fieldEnd": "2026-09-24",
    "sample": 1974,
@@ -2849,7 +2849,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10277-pres-toluna-harris-interactive-rtl-28-septembre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldStart": "2026-09-22",
    "fieldEnd": "2026-09-24",
    "sample": 1974,
@@ -2869,7 +2869,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10277-pres-toluna-harris-interactive-rtl-28-septembre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldStart": "2026-09-22",
    "fieldEnd": "2026-09-24",
    "sample": 1974,
@@ -2890,7 +2890,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10277-pres-toluna-harris-interactive-rtl-28-septembre.pdf"
   },
   {
-   "institute": "YouGov",
+   "institute": "YouGov pour Le HuffPost",
    "fieldStart": "2026-09-17",
    "fieldEnd": "2026-09-21",
    "sample": 1103,
@@ -2911,7 +2911,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf"
   },
   {
-   "institute": "YouGov",
+   "institute": "YouGov pour Le HuffPost",
    "fieldStart": "2026-09-17",
    "fieldEnd": "2026-09-21",
    "sample": 1103,
@@ -2932,7 +2932,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf"
   },
   {
-   "institute": "YouGov",
+   "institute": "YouGov pour Le HuffPost",
    "fieldStart": "2026-09-17",
    "fieldEnd": "2026-09-21",
    "sample": 1103,
@@ -2952,7 +2952,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf"
   },
   {
-   "institute": "YouGov",
+   "institute": "YouGov pour Le HuffPost",
    "fieldStart": "2026-09-17",
    "fieldEnd": "2026-09-21",
    "sample": 1103,
@@ -2971,7 +2971,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf"
   },
   {
-   "institute": "YouGov",
+   "institute": "YouGov pour Le HuffPost",
    "fieldStart": "2026-09-17",
    "fieldEnd": "2026-09-21",
    "sample": 1103,
@@ -2992,7 +2992,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf"
   },
   {
-   "institute": "YouGov",
+   "institute": "YouGov pour Le HuffPost",
    "fieldStart": "2026-09-17",
    "fieldEnd": "2026-09-21",
    "sample": 1103,
@@ -3018,7 +3018,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf"
   },
   {
-   "institute": "Cluster17",
+   "institute": "Cluster17 pour Politico",
    "fieldStart": "2026-09-15",
    "fieldEnd": "2026-09-16",
    "sample": 1943,
@@ -3038,7 +3038,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10273-pres-iv-cluster17-politico-24-septembre.pdf"
   },
   {
-   "institute": "Cluster17",
+   "institute": "Cluster17 pour Politico",
    "fieldStart": "2026-09-15",
    "fieldEnd": "2026-09-16",
    "sample": 1943,
@@ -3058,7 +3058,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10273-pres-iv-cluster17-politico-24-septembre.pdf"
   },
   {
-   "institute": "Cluster17",
+   "institute": "Cluster17 pour Politico",
    "fieldStart": "2026-09-15",
    "fieldEnd": "2026-09-16",
    "sample": 1943,
@@ -3078,7 +3078,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10273-pres-iv-cluster17-politico-24-septembre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour le Parti du vote blanc",
    "fieldStart": "2026-09-09",
    "fieldEnd": "2026-09-11",
    "sample": 1548,
@@ -3099,7 +3099,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10292-pres-vote-blanc-ifop-6-octobre.pdf"
   },
   {
-   "institute": "OpinionWay",
+   "institute": "OpinionWay pour CNews",
    "fieldStart": "2026-09-09",
    "fieldEnd": "2026-09-10",
    "sample": 1001,
@@ -3122,7 +3122,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10260-pres-iv-opinionway-cnews-11-septembre.pdf"
   },
   {
-   "institute": "OpinionWay",
+   "institute": "OpinionWay pour CNews",
    "fieldStart": "2026-09-09",
    "fieldEnd": "2026-09-10",
    "sample": 1001,
@@ -3145,7 +3145,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10260-pres-iv-opinionway-cnews-11-septembre.pdf"
   },
   {
-   "institute": "OpinionWay",
+   "institute": "OpinionWay pour CNews",
    "fieldStart": "2026-09-09",
    "fieldEnd": "2026-09-10",
    "sample": 1001,
@@ -3166,7 +3166,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10260-pres-iv-opinionway-cnews-11-septembre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldStart": "2026-09-08",
    "fieldEnd": "2026-09-10",
    "sample": 2052,
@@ -3186,7 +3186,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10263-pres-iv-toluna-harris-interactive-rtl-14-septembre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldStart": "2026-09-08",
    "fieldEnd": "2026-09-10",
    "sample": 2052,
@@ -3206,7 +3206,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10263-pres-iv-toluna-harris-interactive-rtl-14-septembre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldStart": "2026-09-08",
    "fieldEnd": "2026-09-10",
    "sample": 2052,
@@ -3226,7 +3226,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10263-pres-iv-toluna-harris-interactive-rtl-14-septembre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldStart": "2026-09-08",
    "fieldEnd": "2026-09-10",
    "sample": 2052,
@@ -3246,7 +3246,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10263-pres-iv-toluna-harris-interactive-rtl-14-septembre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldStart": "2026-09-08",
    "fieldEnd": "2026-09-10",
    "sample": 2052,
@@ -3267,7 +3267,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10263-pres-iv-toluna-harris-interactive-rtl-14-septembre.pdf"
   },
   {
-   "institute": "OpinionWay",
+   "institute": "OpinionWay pour Les Échos et Radio Classique",
    "fieldStart": "2026-09-08",
    "fieldEnd": "2026-09-09",
    "sample": 1001,
@@ -3287,7 +3287,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10259-pres-presitrack-v2-opinionway-les-echos-10-septembre.pdf"
   },
   {
-   "institute": "OpinionWay",
+   "institute": "OpinionWay pour Les Échos et Radio Classique",
    "fieldStart": "2026-09-08",
    "fieldEnd": "2026-09-09",
    "sample": 1001,
@@ -3307,7 +3307,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10259-pres-presitrack-v2-opinionway-les-echos-10-septembre.pdf"
   },
   {
-   "institute": "OpinionWay",
+   "institute": "OpinionWay pour Les Échos et Radio Classique",
    "fieldStart": "2026-09-08",
    "fieldEnd": "2026-09-09",
    "sample": 1001,
@@ -3327,7 +3327,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10259-pres-presitrack-v2-opinionway-les-echos-10-septembre.pdf"
   },
   {
-   "institute": "Ipsos",
+   "institute": "Ipsos pour le CEVIPOF, Le Monde, la Fondation Jean-Jaurès et l'Institut Montaigne",
    "fieldStart": "2026-09-03",
    "fieldEnd": "2026-09-09",
    "sample": 13060,
@@ -3348,7 +3348,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10262-pres-enquete-electorale-ipsos-bva-le-monde-13-septembre.pdf"
   },
   {
-   "institute": "Ipsos",
+   "institute": "Ipsos pour le CEVIPOF, Le Monde, la Fondation Jean-Jaurès et l'Institut Montaigne",
    "fieldStart": "2026-09-03",
    "fieldEnd": "2026-09-09",
    "sample": 13060,
@@ -3368,7 +3368,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10262-pres-enquete-electorale-ipsos-bva-le-monde-13-septembre.pdf"
   },
   {
-   "institute": "Ipsos",
+   "institute": "Ipsos pour le CEVIPOF, Le Monde, la Fondation Jean-Jaurès et l'Institut Montaigne",
    "fieldStart": "2026-09-03",
    "fieldEnd": "2026-09-09",
    "sample": 13060,
@@ -3388,7 +3388,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10262-pres-enquete-electorale-ipsos-bva-le-monde-13-septembre.pdf"
   },
   {
-   "institute": "Ipsos",
+   "institute": "Ipsos pour le CEVIPOF, Le Monde, la Fondation Jean-Jaurès et l'Institut Montaigne",
    "fieldStart": "2026-09-03",
    "fieldEnd": "2026-09-09",
    "sample": 13060,
@@ -3409,7 +3409,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10262-pres-enquete-electorale-ipsos-bva-le-monde-13-septembre.pdf"
   },
   {
-   "institute": "Ipsos",
+   "institute": "Ipsos pour le CEVIPOF, Le Monde, la Fondation Jean-Jaurès et l'Institut Montaigne",
    "fieldStart": "2026-09-03",
    "fieldEnd": "2026-09-09",
    "sample": 13060,
@@ -3429,7 +3429,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10262-pres-enquete-electorale-ipsos-bva-le-monde-13-septembre.pdf"
   },
   {
-   "institute": "Ipsos",
+   "institute": "Ipsos pour le CEVIPOF, Le Monde, la Fondation Jean-Jaurès et l'Institut Montaigne",
    "fieldStart": "2026-09-03",
    "fieldEnd": "2026-09-09",
    "sample": 13060,
@@ -3449,7 +3449,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10262-pres-enquete-electorale-ipsos-bva-le-monde-13-septembre.pdf"
   },
   {
-   "institute": "OpinionWay",
+   "institute": "OpinionWay pour Sébastien Bonnal",
    "fieldStart": "2026-09-02",
    "fieldEnd": "2026-09-04",
    "sample": 1034,
@@ -3469,7 +3469,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10264-pres-opinionway-facebook-15-septembre.pdf"
   },
   {
-   "institute": "OpinionWay",
+   "institute": "OpinionWay pour Le Journal du dimanche",
    "fieldStart": "2026-09-02",
    "fieldEnd": "2026-09-03",
    "sample": 1003,
@@ -3488,7 +3488,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10252-pres-iv-opinionway-jdd-7-septembre.pdf"
   },
   {
-   "institute": "OpinionWay",
+   "institute": "OpinionWay pour Le Journal du dimanche",
    "fieldStart": "2026-09-02",
    "fieldEnd": "2026-09-03",
    "sample": 1003,
@@ -3507,7 +3507,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10252-pres-iv-opinionway-jdd-7-septembre.pdf"
   },
   {
-   "institute": "OpinionWay",
+   "institute": "OpinionWay pour Le Journal du dimanche",
    "fieldStart": "2026-09-02",
    "fieldEnd": "2026-09-03",
    "sample": 1003,
@@ -3527,7 +3527,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10252-pres-iv-opinionway-jdd-7-septembre.pdf"
   },
   {
-   "institute": "Ipsos",
+   "institute": "Ipsos pour Le Parisien",
    "fieldStart": "2026-08-31",
    "fieldEnd": "2026-09-02",
    "sample": 1500,
@@ -3548,7 +3548,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10250-pres-iv-ipsos-bva-le-parisien-5-septembre.pdf"
   },
   {
-   "institute": "Ipsos",
+   "institute": "Ipsos pour Le Parisien",
    "fieldStart": "2026-08-31",
    "fieldEnd": "2026-09-02",
    "sample": 1500,
@@ -3568,7 +3568,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10250-pres-iv-ipsos-bva-le-parisien-5-septembre.pdf"
   },
   {
-   "institute": "Ipsos",
+   "institute": "Ipsos pour Le Parisien",
    "fieldStart": "2026-08-31",
    "fieldEnd": "2026-09-02",
    "sample": 1500,
@@ -3588,7 +3588,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10250-pres-iv-ipsos-bva-le-parisien-5-septembre.pdf"
   },
   {
-   "institute": "Ipsos",
+   "institute": "Ipsos pour Le Parisien",
    "fieldStart": "2026-08-31",
    "fieldEnd": "2026-09-02",
    "sample": 1500,
@@ -3609,7 +3609,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10250-pres-iv-ipsos-bva-le-parisien-5-septembre.pdf"
   },
   {
-   "institute": "Ipsos",
+   "institute": "Ipsos pour Le Parisien",
    "fieldStart": "2026-08-31",
    "fieldEnd": "2026-09-02",
    "sample": 1500,
@@ -3629,7 +3629,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10250-pres-iv-ipsos-bva-le-parisien-5-septembre.pdf"
   },
   {
-   "institute": "Ipsos",
+   "institute": "Ipsos pour Le Parisien",
    "fieldStart": "2026-08-31",
    "fieldEnd": "2026-09-02",
    "sample": 1500,
@@ -3649,7 +3649,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10250-pres-iv-ipsos-bva-le-parisien-5-septembre.pdf"
   },
   {
-   "institute": "Cluster17",
+   "institute": "Cluster17 pour Le Point",
    "fieldStart": "2026-08-31",
    "fieldEnd": "2026-09-01",
    "sample": 1711,
@@ -3670,7 +3670,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10251-pres-iv-cluster-17-le-point-5-septembre.pdf"
   },
   {
-   "institute": "Cluster17",
+   "institute": "Cluster17 pour Le Point",
    "fieldStart": "2026-08-31",
    "fieldEnd": "2026-09-01",
    "sample": 1711,
@@ -3691,7 +3691,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10251-pres-iv-cluster-17-le-point-5-septembre.pdf"
   },
   {
-   "institute": "Cluster17",
+   "institute": "Cluster17 pour Le Point",
    "fieldStart": "2026-08-31",
    "fieldEnd": "2026-09-01",
    "sample": 1711,
@@ -3713,7 +3713,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10251-pres-iv-cluster-17-le-point-5-septembre.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldStart": "2026-08-26",
    "fieldEnd": "2026-08-28",
    "sample": 1501,
@@ -3734,7 +3734,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10245-pres-iv-elabe-29-aout.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldStart": "2026-08-26",
    "fieldEnd": "2026-08-28",
    "sample": 1501,
@@ -3755,7 +3755,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10245-pres-iv-elabe-29-aout.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldStart": "2026-08-26",
    "fieldEnd": "2026-08-28",
    "sample": 1501,
@@ -3776,7 +3776,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10245-pres-iv-elabe-29-aout.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldStart": "2026-08-26",
    "fieldEnd": "2026-08-28",
    "sample": 1501,
@@ -3797,7 +3797,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10245-pres-iv-elabe-29-aout.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldStart": "2026-08-26",
    "fieldEnd": "2026-08-28",
    "sample": 1501,
@@ -3818,7 +3818,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10245-pres-iv-elabe-29-aout.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldStart": "2026-08-26",
    "fieldEnd": "2026-08-28",
    "sample": 1501,
@@ -3838,7 +3838,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10245-pres-iv-elabe-29-aout.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-08-24",
    "fieldEnd": "2026-08-25",
    "sample": 1598,
@@ -3859,7 +3859,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10242-pres-barometre-election-pres-iv-v5-ifop-26-aout.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-08-24",
    "fieldEnd": "2026-08-25",
    "sample": 1598,
@@ -3879,7 +3879,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10242-pres-barometre-election-pres-iv-v5-ifop-26-aout.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-08-24",
    "fieldEnd": "2026-08-25",
    "sample": 1598,
@@ -3899,7 +3899,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10242-pres-barometre-election-pres-iv-v5-ifop-26-aout.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-08-24",
    "fieldEnd": "2026-08-25",
    "sample": 1598,
@@ -3917,7 +3917,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10242-pres-barometre-election-pres-iv-v5-ifop-26-aout.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-08-24",
    "fieldEnd": "2026-08-25",
    "sample": 1598,
@@ -3935,7 +3935,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10242-pres-barometre-election-pres-iv-v5-ifop-26-aout.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-08-24",
    "fieldEnd": "2026-08-25",
    "sample": 1598,
@@ -3953,7 +3953,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10242-pres-barometre-election-pres-iv-v5-ifop-26-aout.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-08-24",
    "fieldEnd": "2026-08-25",
    "sample": 1598,
@@ -3973,7 +3973,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10242-pres-barometre-election-pres-iv-v5-ifop-26-aout.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldStart": "2026-08-18",
    "fieldEnd": "2026-08-19",
    "sample": 1764,
@@ -3993,7 +3993,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10239-pres-toluna-harris-interactive-rtl-24-aout.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldStart": "2026-08-18",
    "fieldEnd": "2026-08-19",
    "sample": 1764,
@@ -4013,7 +4013,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10239-pres-toluna-harris-interactive-rtl-24-aout.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldStart": "2026-08-18",
    "fieldEnd": "2026-08-19",
    "sample": 1764,
@@ -4033,7 +4033,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10239-pres-toluna-harris-interactive-rtl-24-aout.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldStart": "2026-08-18",
    "fieldEnd": "2026-08-19",
    "sample": 1764,
@@ -4053,7 +4053,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10239-pres-toluna-harris-interactive-rtl-24-aout.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldStart": "2026-08-18",
    "fieldEnd": "2026-08-19",
    "sample": 1764,
@@ -4074,7 +4074,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10239-pres-toluna-harris-interactive-rtl-24-aout.pdf"
   },
   {
-   "institute": "Cluster17",
+   "institute": "Cluster17 pour Le Grand Continent",
    "fieldStart": "2026-07-22",
    "fieldEnd": "2026-07-24",
    "sample": 1506,
@@ -4095,7 +4095,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10246-pres-cluster17-le-grand-continent-31-aout.pdf"
   },
   {
-   "institute": "Cluster17",
+   "institute": "Cluster17 pour Le Grand Continent",
    "fieldStart": "2026-07-22",
    "fieldEnd": "2026-07-24",
    "sample": 1506,
@@ -4116,7 +4116,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10246-pres-cluster17-le-grand-continent-31-aout.pdf"
   },
   {
-   "institute": "Verian",
+   "institute": "Verian pour L'Hémicycle",
    "fieldStart": "2026-07-08",
    "fieldEnd": "2026-07-10",
    "sample": 1047,
@@ -4134,7 +4134,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juillet/10225-pres-iv-1er-tour-verian-lhemicycle-10-juillet.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldStart": "2026-07-09",
    "fieldEnd": "2026-07-10",
    "sample": 1503,
@@ -4155,7 +4155,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juillet/10226-pres-elabe-11-juillet.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldStart": "2026-07-09",
    "fieldEnd": "2026-07-10",
    "sample": 1503,
@@ -4176,7 +4176,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juillet/10226-pres-elabe-11-juillet.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldStart": "2026-07-09",
    "fieldEnd": "2026-07-10",
    "sample": 1503,
@@ -4196,7 +4196,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juillet/10226-pres-elabe-11-juillet.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldStart": "2026-07-09",
    "fieldEnd": "2026-07-10",
    "sample": 1503,
@@ -4216,7 +4216,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juillet/10226-pres-elabe-11-juillet.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldStart": "2026-07-09",
    "fieldEnd": "2026-07-10",
    "sample": 1503,
@@ -4237,7 +4237,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juillet/10226-pres-elabe-11-juillet.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldStart": "2026-07-09",
    "fieldEnd": "2026-07-10",
    "sample": 1503,
@@ -4258,7 +4258,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juillet/10226-pres-elabe-11-juillet.pdf"
   },
   {
-   "institute": "OpinionWay",
+   "institute": "OpinionWay pour Les Échos et Radio Classique",
    "fieldStart": "2026-07-08",
    "fieldEnd": "2026-07-09",
    "sample": 963,
@@ -4277,7 +4277,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juillet/10224-pres-presitrack-opinionway-les-echos-9-juillet.pdf"
   },
   {
-   "institute": "OpinionWay",
+   "institute": "OpinionWay pour Les Échos et Radio Classique",
    "fieldStart": "2026-07-08",
    "fieldEnd": "2026-07-09",
    "sample": 963,
@@ -4296,7 +4296,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juillet/10224-pres-presitrack-opinionway-les-echos-9-juillet.pdf"
   },
   {
-   "institute": "OpinionWay",
+   "institute": "OpinionWay pour Les Échos et Radio Classique",
    "fieldStart": "2026-07-08",
    "fieldEnd": "2026-07-09",
    "sample": 963,
@@ -4315,7 +4315,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juillet/10224-pres-presitrack-opinionway-les-echos-9-juillet.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI et Le Figaro",
    "fieldStart": "2026-07-07",
    "fieldEnd": "2026-07-08",
    "sample": 984,
@@ -4335,7 +4335,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juillet/10222-pres-ifop-le-figaro-8-juillet.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI et Le Figaro",
    "fieldStart": "2026-07-07",
    "fieldEnd": "2026-07-08",
    "sample": 984,
@@ -4355,7 +4355,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juillet/10222-pres-ifop-le-figaro-8-juillet.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldStart": "2026-07-07",
    "fieldEnd": "2026-07-08",
    "sample": 1592,
@@ -4375,7 +4375,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juillet/10223-pres-iv-toluna-harris-interactive-rtl-8-juillet.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldStart": "2026-07-07",
    "fieldEnd": "2026-07-08",
    "sample": 1592,
@@ -4395,7 +4395,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juillet/10223-pres-iv-toluna-harris-interactive-rtl-8-juillet.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldStart": "2026-07-07",
    "fieldEnd": "2026-07-08",
    "sample": 1592,
@@ -4415,7 +4415,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juillet/10223-pres-iv-toluna-harris-interactive-rtl-8-juillet.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldStart": "2026-07-07",
    "fieldEnd": "2026-07-08",
    "sample": 1592,
@@ -4435,7 +4435,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juillet/10223-pres-iv-toluna-harris-interactive-rtl-8-juillet.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldStart": "2026-07-07",
    "fieldEnd": "2026-07-08",
    "sample": 1592,
@@ -4456,7 +4456,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juillet/10223-pres-iv-toluna-harris-interactive-rtl-8-juillet.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-06-22",
    "fieldEnd": "2026-06-24",
    "sample": 1415,
@@ -4477,7 +4477,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10211-pres-iv-ifop-le-figaro-25-juin.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-06-22",
    "fieldEnd": "2026-06-24",
    "sample": 1415,
@@ -4497,7 +4497,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10211-pres-iv-ifop-le-figaro-25-juin.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-06-22",
    "fieldEnd": "2026-06-24",
    "sample": 1415,
@@ -4517,7 +4517,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10211-pres-iv-ifop-le-figaro-25-juin.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-06-22",
    "fieldEnd": "2026-06-24",
    "sample": 1415,
@@ -4537,7 +4537,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10211-pres-iv-ifop-le-figaro-25-juin.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-06-22",
    "fieldEnd": "2026-06-24",
    "sample": 1415,
@@ -4557,7 +4557,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10211-pres-iv-ifop-le-figaro-25-juin.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-06-22",
    "fieldEnd": "2026-06-24",
    "sample": 1415,
@@ -4575,7 +4575,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10211-pres-iv-ifop-le-figaro-25-juin.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-06-22",
    "fieldEnd": "2026-06-24",
    "sample": 1415,
@@ -4593,7 +4593,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10211-pres-iv-ifop-le-figaro-25-juin.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-06-22",
    "fieldEnd": "2026-06-24",
    "sample": 1415,
@@ -4614,7 +4614,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10211-pres-iv-ifop-le-figaro-25-juin.pdf"
   },
   {
-   "institute": "OpinionWay",
+   "institute": "OpinionWay pour Le Journal du dimanche",
    "fieldStart": "2026-06-10",
    "fieldEnd": "2026-06-11",
    "sample": 1001,
@@ -4632,7 +4632,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10205-pres-iv-opinionway-jdd-13-juin.pdf"
   },
   {
-   "institute": "OpinionWay",
+   "institute": "OpinionWay pour Le Journal du dimanche",
    "fieldStart": "2026-06-10",
    "fieldEnd": "2026-06-11",
    "sample": 1001,
@@ -4652,7 +4652,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10205-pres-iv-opinionway-jdd-13-juin.pdf"
   },
   {
-   "institute": "OpinionWay",
+   "institute": "OpinionWay pour Le Journal du dimanche",
    "fieldStart": "2026-06-10",
    "fieldEnd": "2026-06-11",
    "sample": 1001,
@@ -4672,7 +4672,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10205-pres-iv-opinionway-jdd-13-juin.pdf"
   },
   {
-   "institute": "Ipsos",
+   "institute": "Ipsos pour Le Parisien",
    "fieldStart": "2026-05-27",
    "fieldEnd": "2026-05-28",
    "sample": 1500,
@@ -4693,7 +4693,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10195-pres-ipsos-bva-le-parisien-1er-juin.pdf"
   },
   {
-   "institute": "Ipsos",
+   "institute": "Ipsos pour Le Parisien",
    "fieldStart": "2026-05-27",
    "fieldEnd": "2026-05-28",
    "sample": 1500,
@@ -4714,7 +4714,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10195-pres-ipsos-bva-le-parisien-1er-juin.pdf"
   },
   {
-   "institute": "Ipsos",
+   "institute": "Ipsos pour Le Parisien",
    "fieldStart": "2026-05-27",
    "fieldEnd": "2026-05-28",
    "sample": 1500,
@@ -4735,7 +4735,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10195-pres-ipsos-bva-le-parisien-1er-juin.pdf"
   },
   {
-   "institute": "Ipsos",
+   "institute": "Ipsos pour Le Parisien",
    "fieldStart": "2026-05-27",
    "fieldEnd": "2026-05-28",
    "sample": 1500,
@@ -4756,7 +4756,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10195-pres-ipsos-bva-le-parisien-1er-juin.pdf"
   },
   {
-   "institute": "Ipsos",
+   "institute": "Ipsos pour Le Parisien",
    "fieldStart": "2026-05-27",
    "fieldEnd": "2026-05-28",
    "sample": 1500,
@@ -4776,7 +4776,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10195-pres-ipsos-bva-le-parisien-1er-juin.pdf"
   },
   {
-   "institute": "Ipsos",
+   "institute": "Ipsos pour Le Parisien",
    "fieldStart": "2026-05-27",
    "fieldEnd": "2026-05-28",
    "sample": 1500,
@@ -4796,7 +4796,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10195-pres-ipsos-bva-le-parisien-1er-juin.pdf"
   },
   {
-   "institute": "Ipsos",
+   "institute": "Ipsos pour Le Parisien",
    "fieldStart": "2026-05-27",
    "fieldEnd": "2026-05-28",
    "sample": 1500,
@@ -4816,7 +4816,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10195-pres-ipsos-bva-le-parisien-1er-juin.pdf"
   },
   {
-   "institute": "Ipsos",
+   "institute": "Ipsos pour Le Parisien",
    "fieldStart": "2026-05-27",
    "fieldEnd": "2026-05-28",
    "sample": 1500,
@@ -4836,7 +4836,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juin/10195-pres-ipsos-bva-le-parisien-1er-juin.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-05-26",
    "fieldEnd": "2026-05-28",
    "sample": 1501,
@@ -4857,7 +4857,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/mai/10193-pres-ifop-le-figaro-29-mai.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-05-26",
    "fieldEnd": "2026-05-28",
    "sample": 1501,
@@ -4878,7 +4878,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/mai/10193-pres-ifop-le-figaro-29-mai.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-05-26",
    "fieldEnd": "2026-05-28",
    "sample": 1501,
@@ -4899,7 +4899,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/mai/10193-pres-ifop-le-figaro-29-mai.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-05-26",
    "fieldEnd": "2026-05-28",
    "sample": 1501,
@@ -4920,7 +4920,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/mai/10193-pres-ifop-le-figaro-29-mai.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-05-26",
    "fieldEnd": "2026-05-28",
    "sample": 1501,
@@ -4941,7 +4941,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/mai/10193-pres-ifop-le-figaro-29-mai.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-05-26",
    "fieldEnd": "2026-05-28",
    "sample": 1501,
@@ -4961,7 +4961,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/mai/10193-pres-ifop-le-figaro-29-mai.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-05-26",
    "fieldEnd": "2026-05-28",
    "sample": 1501,
@@ -4981,7 +4981,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/mai/10193-pres-ifop-le-figaro-29-mai.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-05-26",
    "fieldEnd": "2026-05-28",
    "sample": 1501,
@@ -5002,7 +5002,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/mai/10193-pres-ifop-le-figaro-29-mai.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-05-26",
    "fieldEnd": "2026-05-28",
    "sample": 1501,
@@ -5022,7 +5022,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/mai/10193-pres-ifop-le-figaro-29-mai.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-05-26",
    "fieldEnd": "2026-05-28",
    "sample": 1501,
@@ -5040,7 +5040,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/mai/10193-pres-ifop-le-figaro-29-mai.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-05-26",
    "fieldEnd": "2026-05-28",
    "sample": 1501,
@@ -5058,7 +5058,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/mai/10193-pres-ifop-le-figaro-29-mai.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldStart": "2026-05-25",
    "fieldEnd": "2026-05-27",
    "sample": 1744,
@@ -5078,7 +5078,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/mai/10192-pres-toluna-harris-interactive-29-mai.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldStart": "2026-05-25",
    "fieldEnd": "2026-05-27",
    "sample": 1744,
@@ -5098,7 +5098,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/mai/10192-pres-toluna-harris-interactive-29-mai.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldStart": "2026-05-25",
    "fieldEnd": "2026-05-27",
    "sample": 1744,
@@ -5118,7 +5118,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/mai/10192-pres-toluna-harris-interactive-29-mai.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldStart": "2026-05-25",
    "fieldEnd": "2026-05-27",
    "sample": 1744,
@@ -5138,7 +5138,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/mai/10192-pres-toluna-harris-interactive-29-mai.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldStart": "2026-05-25",
    "fieldEnd": "2026-05-27",
    "sample": 1744,
@@ -5159,7 +5159,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/mai/10192-pres-toluna-harris-interactive-29-mai.pdf"
   },
   {
-   "institute": "Odoxa",
+   "institute": "Odoxa pour Public Sénat et la presse régionale",
    "fieldStart": "2026-05-20",
    "fieldEnd": "2026-05-21",
    "sample": 1005,
@@ -5179,7 +5179,7 @@
    "sourceUrl": "https://www.odoxa.fr/sondage/philippe-seffondre-melenchon-decolle-bardella-simpose/"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldStart": "2026-04-28",
    "fieldEnd": "2026-04-30",
    "sample": 1725,
@@ -5199,7 +5199,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/mai/10180-pres-toluna-harris-interactive-rtl-4-mai.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldStart": "2026-04-28",
    "fieldEnd": "2026-04-30",
    "sample": 1725,
@@ -5219,7 +5219,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/mai/10180-pres-toluna-harris-interactive-rtl-4-mai.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldStart": "2026-04-28",
    "fieldEnd": "2026-04-30",
    "sample": 1725,
@@ -5239,7 +5239,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/mai/10180-pres-toluna-harris-interactive-rtl-4-mai.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldStart": "2026-04-28",
    "fieldEnd": "2026-04-30",
    "sample": 1725,
@@ -5259,7 +5259,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/mai/10180-pres-toluna-harris-interactive-rtl-4-mai.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldStart": "2026-03-25",
    "fieldEnd": "2026-03-27",
    "sample": 1504,
@@ -5280,7 +5280,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/mars/10166-pres-elabe-28-mars.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldStart": "2026-03-25",
    "fieldEnd": "2026-03-27",
    "sample": 1504,
@@ -5301,7 +5301,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/mars/10166-pres-elabe-28-mars.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldStart": "2026-03-25",
    "fieldEnd": "2026-03-27",
    "sample": 1504,
@@ -5321,7 +5321,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/mars/10166-pres-elabe-28-mars.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldStart": "2026-03-25",
    "fieldEnd": "2026-03-27",
    "sample": 1504,
@@ -5342,7 +5342,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/mars/10166-pres-elabe-28-mars.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldStart": "2026-03-25",
    "fieldEnd": "2026-03-27",
    "sample": 1504,
@@ -5363,7 +5363,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/mars/10166-pres-elabe-28-mars.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldStart": "2026-03-25",
    "fieldEnd": "2026-03-27",
    "sample": 1504,
@@ -5384,7 +5384,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/mars/10166-pres-elabe-28-mars.pdf"
   },
   {
-   "institute": "Odoxa",
+   "institute": "Odoxa pour Public Sénat et la presse régionale",
    "fieldStart": "2026-03-25",
    "fieldEnd": "2026-03-26",
    "sample": 1299,
@@ -5404,7 +5404,7 @@
    "sourceUrl": "https://www.odoxa.fr/sondage/spectaculaire-come-back-dedouard-philippe-il-remporterait-aujourdhui-la-presidentielle/"
   },
   {
-   "institute": "Odoxa",
+   "institute": "Odoxa pour Public Sénat et la presse régionale",
    "fieldStart": "2026-03-25",
    "fieldEnd": "2026-03-26",
    "sample": 1299,
@@ -5423,7 +5423,7 @@
    "sourceUrl": "https://www.odoxa.fr/sondage/spectaculaire-come-back-dedouard-philippe-il-remporterait-aujourdhui-la-presidentielle/"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldStart": "2026-03-22",
    "fieldEnd": "2026-03-22",
    "sample": 1062,
@@ -5443,7 +5443,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/mars/10165-pres-toluna-harris-interactive-22-mars.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldStart": "2026-03-22",
    "fieldEnd": "2026-03-22",
    "sample": 1062,
@@ -5463,7 +5463,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/mars/10165-pres-toluna-harris-interactive-22-mars.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour Sud Radio et Le Figaro",
    "fieldStart": "2026-02-26",
    "fieldEnd": "2026-02-27",
    "sample": 1393,
@@ -5484,7 +5484,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/mars/10118-pres-ifop-le-figaro-4-mars.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour Sud Radio et Le Figaro",
    "fieldStart": "2026-02-26",
    "fieldEnd": "2026-02-27",
    "sample": 1393,
@@ -5505,7 +5505,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/mars/10118-pres-ifop-le-figaro-4-mars.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour Sud Radio et Le Figaro",
    "fieldStart": "2026-02-26",
    "fieldEnd": "2026-02-27",
    "sample": 1393,
@@ -5526,7 +5526,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/mars/10118-pres-ifop-le-figaro-4-mars.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour Sud Radio et Le Figaro",
    "fieldStart": "2026-02-26",
    "fieldEnd": "2026-02-27",
    "sample": 1393,
@@ -5547,7 +5547,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/mars/10118-pres-ifop-le-figaro-4-mars.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour Sud Radio et Le Figaro",
    "fieldStart": "2026-02-26",
    "fieldEnd": "2026-02-27",
    "sample": 1393,
@@ -5568,7 +5568,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/mars/10118-pres-ifop-le-figaro-4-mars.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour Sud Radio et Le Figaro",
    "fieldStart": "2026-02-26",
    "fieldEnd": "2026-02-27",
    "sample": 1393,
@@ -5589,7 +5589,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/mars/10118-pres-ifop-le-figaro-4-mars.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour Sud Radio et Le Figaro",
    "fieldStart": "2026-02-26",
    "fieldEnd": "2026-02-27",
    "sample": 1393,
@@ -5608,7 +5608,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/mars/10118-pres-ifop-le-figaro-4-mars.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour Sud Radio et Le Figaro",
    "fieldStart": "2026-02-26",
    "fieldEnd": "2026-02-27",
    "sample": 1393,
@@ -5627,7 +5627,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/mars/10118-pres-ifop-le-figaro-4-mars.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour Sud Radio et Le Figaro",
    "fieldStart": "2026-02-26",
    "fieldEnd": "2026-02-27",
    "sample": 1393,
@@ -5647,7 +5647,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/mars/10118-pres-ifop-le-figaro-4-mars.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour Sud Radio et Le Figaro",
    "fieldStart": "2026-02-26",
    "fieldEnd": "2026-02-27",
    "sample": 1393,
@@ -5667,7 +5667,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/mars/10118-pres-ifop-le-figaro-4-mars.pdf"
   },
   {
-   "institute": "Verian",
+   "institute": "Verian pour L'Hémicycle",
    "fieldStart": "2025-11-18",
    "fieldEnd": "2025-11-20",
    "sample": 938,
@@ -5686,7 +5686,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/novembre/10024-pres-verian-lhemicycle-27-novembre.pdf"
   },
   {
-   "institute": "Odoxa",
+   "institute": "Odoxa pour Public Sénat et la presse régionale",
    "fieldStart": "2025-11-19",
    "fieldEnd": "2025-11-20",
    "sample": 1300,
@@ -5706,7 +5706,7 @@
    "sourceUrl": "https://www.odoxa.fr/sondage/jordan-bardella-est-la-personnalite-politique-preferee-des-francais-et-remporterait-la-presidentielle-si-elle-avait-lieu-dimanche-prochain/"
   },
   {
-   "institute": "Odoxa",
+   "institute": "Odoxa pour Public Sénat et la presse régionale",
    "fieldStart": "2025-11-19",
    "fieldEnd": "2025-11-20",
    "sample": 1300,
@@ -5726,7 +5726,7 @@
    "sourceUrl": "https://www.odoxa.fr/sondage/jordan-bardella-est-la-personnalite-politique-preferee-des-francais-et-remporterait-la-presidentielle-si-elle-avait-lieu-dimanche-prochain/"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldStart": "2025-10-30",
    "fieldEnd": "2025-10-31",
    "sample": 1396,
@@ -5747,7 +5747,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/novembre/10007-pres-elabe-bfmtv-la-tribune-1er-novembre.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldStart": "2025-10-30",
    "fieldEnd": "2025-10-31",
    "sample": 1396,
@@ -5768,7 +5768,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/novembre/10007-pres-elabe-bfmtv-la-tribune-1er-novembre.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldStart": "2025-10-30",
    "fieldEnd": "2025-10-31",
    "sample": 1396,
@@ -5789,7 +5789,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/novembre/10007-pres-elabe-bfmtv-la-tribune-1er-novembre.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldStart": "2025-10-30",
    "fieldEnd": "2025-10-31",
    "sample": 1396,
@@ -5810,7 +5810,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/novembre/10007-pres-elabe-bfmtv-la-tribune-1er-novembre.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldStart": "2025-10-30",
    "fieldEnd": "2025-10-31",
    "sample": 1396,
@@ -5831,7 +5831,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/novembre/10007-pres-elabe-bfmtv-la-tribune-1er-novembre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour RTL",
    "fieldStart": "2025-10-07",
    "fieldEnd": "2025-10-07",
    "sample": 1289,
@@ -5851,7 +5851,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/octobre/9995-pres-toluna-harris-interactive-rtl-8-octobre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour RTL",
    "fieldStart": "2025-10-07",
    "fieldEnd": "2025-10-07",
    "sample": 1289,
@@ -5871,7 +5871,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/octobre/9995-pres-toluna-harris-interactive-rtl-8-octobre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour RTL",
    "fieldStart": "2025-10-07",
    "fieldEnd": "2025-10-07",
    "sample": 1289,
@@ -5891,7 +5891,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/octobre/9995-pres-toluna-harris-interactive-rtl-8-octobre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour RTL",
    "fieldStart": "2025-10-07",
    "fieldEnd": "2025-10-07",
    "sample": 1289,
@@ -5911,7 +5911,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/octobre/9995-pres-toluna-harris-interactive-rtl-8-octobre.pdf"
   },
   {
-   "institute": "Cluster17",
+   "institute": "Cluster17 pour Le Point",
    "fieldStart": "2025-09-30",
    "fieldEnd": "2025-10-01",
    "sample": 1531,
@@ -5930,7 +5930,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/octobre/9990-pres-cluster-17-le-point-3-octobre.pdf"
   },
   {
-   "institute": "Cluster17",
+   "institute": "Cluster17 pour Le Point",
    "fieldStart": "2025-09-30",
    "fieldEnd": "2025-10-01",
    "sample": 1531,
@@ -5949,7 +5949,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/octobre/9990-pres-cluster-17-le-point-3-octobre.pdf"
   },
   {
-   "institute": "Cluster17",
+   "institute": "Cluster17 pour Le Point",
    "fieldStart": "2025-09-30",
    "fieldEnd": "2025-10-01",
    "sample": 1531,
@@ -5968,7 +5968,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/octobre/9990-pres-cluster-17-le-point-3-octobre.pdf"
   },
   {
-   "institute": "Cluster17",
+   "institute": "Cluster17 pour Le Point",
    "fieldStart": "2025-09-30",
    "fieldEnd": "2025-10-01",
    "sample": 1531,
@@ -5987,7 +5987,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/octobre/9990-pres-cluster-17-le-point-3-octobre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour L'Opinion et Sud Radio",
    "fieldStart": "2025-09-24",
    "fieldEnd": "2025-09-25",
    "sample": 1127,
@@ -6007,7 +6007,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/septembre/9987-pres-ifop-lopinion-sud-radio-29-septembre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour L'Opinion et Sud Radio",
    "fieldStart": "2025-09-24",
    "fieldEnd": "2025-09-25",
    "sample": 1127,
@@ -6027,7 +6027,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/septembre/9987-pres-ifop-lopinion-sud-radio-29-septembre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour L'Opinion et Sud Radio",
    "fieldStart": "2025-09-24",
    "fieldEnd": "2025-09-25",
    "sample": 1127,
@@ -6047,7 +6047,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/septembre/9987-pres-ifop-lopinion-sud-radio-29-septembre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour L'Opinion et Sud Radio",
    "fieldStart": "2025-09-24",
    "fieldEnd": "2025-09-25",
    "sample": 1127,
@@ -6067,7 +6067,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/septembre/9987-pres-ifop-lopinion-sud-radio-29-septembre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour L'Opinion et Sud Radio",
    "fieldStart": "2025-09-24",
    "fieldEnd": "2025-09-25",
    "sample": 1127,
@@ -6087,7 +6087,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/septembre/9987-pres-ifop-lopinion-sud-radio-29-septembre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour L'Opinion et Sud Radio",
    "fieldStart": "2025-09-24",
    "fieldEnd": "2025-09-25",
    "sample": 1127,
@@ -6107,7 +6107,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/septembre/9987-pres-ifop-lopinion-sud-radio-29-septembre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour Le Figaro et Sud Radio",
    "fieldStart": "2025-05-19",
    "fieldEnd": "2025-05-20",
    "sample": 1114,
@@ -6127,7 +6127,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/mai/9944-pres-ifop-le-figaro-sud-radio-21-mai.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour Le Figaro et Sud Radio",
    "fieldStart": "2025-05-19",
    "fieldEnd": "2025-05-20",
    "sample": 1114,
@@ -6147,7 +6147,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/mai/9944-pres-ifop-le-figaro-sud-radio-21-mai.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour LCI",
    "fieldStart": "2025-05-19",
    "fieldEnd": "2025-05-19",
    "sample": 1217,
@@ -6166,7 +6166,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/mai/9942-p-toluna-hi-lci-20-mai.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour LCI",
    "fieldStart": "2025-05-19",
    "fieldEnd": "2025-05-19",
    "sample": 1217,
@@ -6185,7 +6185,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/mai/9942-p-toluna-hi-lci-20-mai.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour LCI",
    "fieldStart": "2025-05-19",
    "fieldEnd": "2025-05-19",
    "sample": 1217,
@@ -6204,7 +6204,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/mai/9942-p-toluna-hi-lci-20-mai.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour LCI",
    "fieldStart": "2025-05-19",
    "fieldEnd": "2025-05-19",
    "sample": 1217,
@@ -6223,7 +6223,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/mai/9942-p-toluna-hi-lci-20-mai.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour Hexagone",
    "fieldStart": "2025-04-29",
    "fieldEnd": "2025-04-30",
    "sample": 1838,
@@ -6244,7 +6244,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/mai/9930-pres-ifop-hexagone-5-mai.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour Hexagone",
    "fieldStart": "2025-04-29",
    "fieldEnd": "2025-04-30",
    "sample": 1838,
@@ -6265,7 +6265,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/mai/9930-pres-ifop-hexagone-5-mai.pdf"
   },
   {
-   "institute": "Odoxa",
+   "institute": "Odoxa pour Public Sénat et la presse régionale",
    "fieldStart": "2025-04-23",
    "fieldEnd": "2025-04-24",
    "sample": 1005,
@@ -6286,7 +6286,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/avril/9925-pres-odoxa-public-senat-29-avril.pdf"
   },
   {
-   "institute": "Odoxa",
+   "institute": "Odoxa pour Public Sénat et la presse régionale",
    "fieldStart": "2025-04-23",
    "fieldEnd": "2025-04-24",
    "sample": 1005,
@@ -6307,7 +6307,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/avril/9925-pres-odoxa-public-senat-29-avril.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour Hexagone",
    "fieldStart": "2025-04-11",
    "fieldEnd": "2025-04-18",
    "sample": 9128,
@@ -6330,7 +6330,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/mai/9930-pres-ifop-hexagone-5-mai.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour Hexagone",
    "fieldStart": "2025-04-11",
    "fieldEnd": "2025-04-18",
    "sample": 9128,
@@ -6351,7 +6351,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/mai/9930-pres-ifop-hexagone-5-mai.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour Hexagone",
    "fieldStart": "2025-04-11",
    "fieldEnd": "2025-04-18",
    "sample": 9128,
@@ -6372,7 +6372,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/mai/9930-pres-ifop-hexagone-5-mai.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour Hexagone",
    "fieldStart": "2025-04-11",
    "fieldEnd": "2025-04-18",
    "sample": 9128,
@@ -6393,7 +6393,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/mai/9930-pres-ifop-hexagone-5-mai.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour Hexagone",
    "fieldStart": "2025-04-11",
    "fieldEnd": "2025-04-18",
    "sample": 9128,
@@ -6411,7 +6411,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/mai/9930-pres-ifop-hexagone-5-mai.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour Hexagone",
    "fieldStart": "2025-04-11",
    "fieldEnd": "2025-04-18",
    "sample": 9128,
@@ -6429,7 +6429,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/mai/9930-pres-ifop-hexagone-5-mai.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldStart": "2025-04-02",
    "fieldEnd": "2025-04-04",
    "sample": 1413,
@@ -6451,7 +6451,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/avril/9916-pres-elabe-bfmtv-tribune-dimanche-5-avril.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldStart": "2025-04-02",
    "fieldEnd": "2025-04-04",
    "sample": 1413,
@@ -6473,7 +6473,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/avril/9916-pres-elabe-bfmtv-tribune-dimanche-5-avril.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldStart": "2025-04-02",
    "fieldEnd": "2025-04-04",
    "sample": 1413,
@@ -6494,7 +6494,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/avril/9916-pres-elabe-bfmtv-tribune-dimanche-5-avril.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldStart": "2025-04-02",
    "fieldEnd": "2025-04-04",
    "sample": 1413,
@@ -6515,7 +6515,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/avril/9916-pres-elabe-bfmtv-tribune-dimanche-5-avril.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldStart": "2025-04-02",
    "fieldEnd": "2025-04-04",
    "sample": 1413,
@@ -6536,7 +6536,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/avril/9916-pres-elabe-bfmtv-tribune-dimanche-5-avril.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldStart": "2025-04-02",
    "fieldEnd": "2025-04-04",
    "sample": 1413,
@@ -6557,7 +6557,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/avril/9916-pres-elabe-bfmtv-tribune-dimanche-5-avril.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour RTL",
    "fieldStart": "2025-03-31",
    "fieldEnd": "2025-03-31",
    "sample": 1162,
@@ -6578,7 +6578,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/avril/9913-pres-toluna-harris-interactive-rtl-1er-avril.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour RTL",
    "fieldStart": "2025-03-31",
    "fieldEnd": "2025-03-31",
    "sample": 1162,
@@ -6599,7 +6599,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/avril/9913-pres-toluna-harris-interactive-rtl-1er-avril.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour Le Journal du dimanche",
    "fieldStart": "2025-03-21",
    "fieldEnd": "2025-03-26",
    "sample": 1119,
@@ -6620,7 +6620,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/mars/9912-pres-ifop-jdd-30-mars-notice-pour-publication.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour Le Journal du dimanche",
    "fieldStart": "2025-03-21",
    "fieldEnd": "2025-03-26",
    "sample": 1119,
@@ -6641,7 +6641,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/mars/9912-pres-ifop-jdd-30-mars-notice-pour-publication.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour Le Journal du dimanche",
    "fieldStart": "2025-03-21",
    "fieldEnd": "2025-03-26",
    "sample": 1119,
@@ -6662,7 +6662,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/mars/9912-pres-ifop-jdd-30-mars-notice-pour-publication.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour Le Journal du dimanche",
    "fieldStart": "2025-03-21",
    "fieldEnd": "2025-03-26",
    "sample": 1119,
@@ -6734,7 +6734,7 @@
     "David Lisnard": 50.0,
     "Marine Le Pen": 50.0
    },
-   "sourceUrl": "https://tolunacorporate.com/wp-content/uploads/2026/12/Rapport-Toluna-Harris-Interactive-Barometre-Presidentielle-2027-Vague-11-M6-RTL-LExpress-7-decembre-2026-1.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf"
   },
   {
    "institute": "Harris Interactive",
@@ -6747,7 +6747,7 @@
     "Jean-Luc Mélenchon": 31.0,
     "Marine Le Pen": 69.0
    },
-   "sourceUrl": "https://tolunacorporate.com/wp-content/uploads/2026/12/Rapport-Toluna-Harris-Interactive-Barometre-Presidentielle-2027-Vague-11-M6-RTL-LExpress-7-decembre-2026-1.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf"
   },
   {
    "institute": "Ifop",
