@@ -78,10 +78,14 @@ export default function MethodPage() {
         </p>
         <h3>✅ Le quiz</h3>
         <p className="small">
-          Chaque réponse (de « pas du tout d'accord » à « tout à fait d'accord ») est comparée à la position estimée de chaque candidat
-          sur la même échelle. L'affinité est 100 % moins l'écart moyen, avec un poids triple pour les sujets marqués importants. Votre
-          position sur la boussole est calculée à partir des sujets liés à chaque axe. Les réponses sont stockées uniquement dans
-          votre navigateur.
+          Le quiz puise dans une banque de 88 affirmations : 4 formulations par sujet, dont certaines inversées (être d'accord revient
+          alors à s'opposer à la mesure). Chaque quiz en tire 10, 16 ou 22, en commençant par les sujets sur lesquels on vous connaît le
+          moins et par des formulations que vous n'avez pas encore vues. Vos quiz s'additionnent : sur chaque sujet, votre position est
+          la moyenne de vos réponses, chaque quiz plus ancien pesant 25 % de moins que le suivant. Cette position (de « tout à fait
+          contre » à « tout à fait pour ») est comparée à celle estimée de chaque candidat sur la même échelle. L'affinité est 100 %
+          moins l'écart moyen, avec un poids triple pour les sujets marqués importants. Votre position sur la boussole est calculée à
+          partir des sujets liés à chaque axe. Les réponses sont stockées uniquement dans votre navigateur, et le bouton « Oublier mon
+          profil » les efface.
         </p>
         <h3>📚 Les idées et précédents</h3>
         <p className="small">

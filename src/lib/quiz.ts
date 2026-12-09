@@ -1,34 +1,159 @@
 import type { Candidate, Issue } from '../types';
+import { QUESTIONS, QUESTION_BY_ID } from '../data/quizBank';
 
-/** Réponse : -2 (pas du tout d'accord) … +2 (tout à fait d'accord), null = sans avis. */
-export type Answer = { value: number | null; important: boolean };
+/**
+ * Position sur un sujet : -2 (pas du tout d'accord avec l'affirmation de référence) … +2 (tout à fait d'accord),
+ * null = sans avis. Dans le profil, c'est la moyenne de toutes vos réponses sur le sujet.
+ */
+export type Answer = { value: number | null; important: boolean; count?: number };
 export type Answers = Record<string, Answer>;
 
-const STORAGE_KEY = 'boussole2027.quiz.v1';
+/** Réponse brute à une question précise (avant prise en compte de sa formulation). */
+export type QuestionAnswer = { value: number | null; important: boolean };
 
-export function loadAnswers(): Answers {
-  try {
-    const raw = localStorage.getItem(STORAGE_KEY);
-    return raw ? (JSON.parse(raw) as Answers) : {};
-  } catch {
-    return {};
-  }
+export interface QuizRecord {
+  id: string;
+  date: string;
+  answers: ({ q: string } & QuestionAnswer)[];
 }
 
-export function saveAnswers(a: Answers) {
+export interface QuizDraft {
+  id: string;
+  startedAt: string;
+  questions: string[];
+  answers: Record<string, QuestionAnswer>;
+}
+
+export interface Profile {
+  quizzes: QuizRecord[];
+  draft?: QuizDraft;
+}
+
+const STORAGE_KEY = 'boussole2027.profile.v2';
+const LEGACY_KEY = 'boussole2027.quiz.v1';
+/** Poids d'une réponse à chaque nouveau quiz : les avis récents comptent davantage, sans effacer les anciens. */
+const DECAY = 0.75;
+
+export function loadProfile(): Profile {
   try {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(a));
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (raw) return JSON.parse(raw) as Profile;
+    // Reprise des réponses de l'ancien quiz fixe (une réponse par sujet, formulation de référence).
+    const legacy = localStorage.getItem(LEGACY_KEY);
+    if (legacy) {
+      const old = JSON.parse(legacy) as Record<string, QuestionAnswer>;
+      const answers = Object.entries(old)
+        .filter(([key]) => QUESTION_BY_ID[`${key}#0`])
+        .map(([key, a]) => ({ q: `${key}#0`, value: a.value, important: a.important }));
+      const profile: Profile = { quizzes: answers.length ? [{ id: 'v1', date: new Date().toISOString(), answers }] : [] };
+      saveProfile(profile);
+      localStorage.removeItem(LEGACY_KEY);
+      return profile;
+    }
+  } catch {
+    /* stockage indisponible ou illisible : profil vide */
+  }
+  return { quizzes: [] };
+}
+
+export function saveProfile(p: Profile) {
+  try {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(p));
   } catch {
     /* stockage indisponible : on garde en mémoire seulement */
   }
 }
 
-export function clearAnswers() {
+/** Efface tout : quiz passés, quiz en cours. */
+export function forgetProfile() {
   try {
     localStorage.removeItem(STORAGE_KEY);
+    localStorage.removeItem(LEGACY_KEY);
   } catch {
     /* ignore */
   }
+}
+
+/** Positions par sujet, à partir de tous les quiz terminés (ou des `upTo` premiers). */
+export function aggregate(quizzes: QuizRecord[], upTo = quizzes.length): Answers {
+  const acc: Record<string, { sum: number; w: number; count: number; important: boolean; seen: boolean }> = {};
+  const list = quizzes.slice(0, upTo);
+  list.forEach((quiz, i) => {
+    const w = Math.pow(DECAY, list.length - 1 - i);
+    for (const a of quiz.answers) {
+      const q = QUESTION_BY_ID[a.q];
+      if (!q) continue;
+      const cur = (acc[q.issue] ??= { sum: 0, w: 0, count: 0, important: false, seen: false });
+      cur.seen = true;
+      cur.important = a.important; // le choix le plus récent l'emporte
+      if (a.value === null) continue;
+      cur.sum += a.value * q.polarity * w;
+      cur.w += w;
+      cur.count++;
+    }
+  });
+  const out: Answers = {};
+  for (const [issue, a] of Object.entries(acc)) {
+    out[issue] = { value: a.w ? a.sum / a.w : null, important: a.important, count: a.count };
+  }
+  return out;
+}
+
+/** Le profil consolidé de l'utilisateur (tous ses quiz terminés). */
+export function loadAnswers(): Answers {
+  return aggregate(loadProfile().quizzes);
+}
+
+/**
+ * Tire les questions d'un nouveau quiz : d'abord les sujets sur lesquels on vous connaît le moins,
+ * avec une formulation que vous n'avez pas encore vue, dans un ordre aléatoire.
+ */
+export function drawQuestions(profile: Profile, issues: Issue[], n: number, rand: () => number = Math.random): string[] {
+  const askedPerIssue: Record<string, number> = {};
+  const lastSeen: Record<string, number> = {};
+  profile.quizzes.forEach((quiz, i) => {
+    for (const a of quiz.answers) {
+      const q = QUESTION_BY_ID[a.q];
+      if (!q) continue;
+      askedPerIssue[q.issue] = (askedPerIssue[q.issue] ?? 0) + 1;
+      lastSeen[a.q] = i;
+    }
+  });
+  const chosenIssues = issues
+    .map((is) => ({ key: is.key, prio: (askedPerIssue[is.key] ?? 0) + rand() * 0.9 }))
+    .sort((a, b) => a.prio - b.prio)
+    .slice(0, Math.min(n, issues.length))
+    .map((x) => x.key);
+  const picked = chosenIssues.map((key) => {
+    const variants = QUESTIONS.filter((q) => q.issue === key)
+      .map((q) => ({ id: q.id, order: (lastSeen[q.id] ?? -1) + rand() * 0.5 }))
+      .sort((a, b) => a.order - b.order);
+    return variants[0].id;
+  });
+  // Mélange (Fisher-Yates)
+  for (let i = picked.length - 1; i > 0; i--) {
+    const j = Math.floor(rand() * (i + 1));
+    [picked[i], picked[j]] = [picked[j], picked[i]];
+  }
+  return picked;
+}
+
+export function startDraft(profile: Profile, issues: Issue[], n: number): Profile {
+  const now = new Date().toISOString();
+  return {
+    ...profile,
+    draft: { id: now, startedAt: now, questions: drawQuestions(profile, issues, n), answers: {} },
+  };
+}
+
+/** Termine le quiz en cours : ses réponses rejoignent le profil. */
+export function commitDraft(profile: Profile): Profile {
+  const d = profile.draft;
+  if (!d) return profile;
+  const answers = d.questions.filter((q) => d.answers[q]).map((q) => ({ q, ...d.answers[q] }));
+  return {
+    quizzes: answers.length ? [...profile.quizzes, { id: d.id, date: new Date().toISOString(), answers }] : profile.quizzes,
+  };
 }
 
 /** Position de l'utilisateur sur la boussole, à partir de ses réponses (échelle -10..10). */
