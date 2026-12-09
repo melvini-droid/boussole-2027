@@ -1,9 +1,9 @@
 {
  "source": "Wikipédia — Liste de sondages sur la présidentielle 2027 (Commission des sondages)",
  "sourceUrl": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
- "revid": 242065178,
+ "revid": 242099301,
  "license": "Contenu Wikipédia sous licence CC BY-SA 4.0",
- "updatedAt": "2026-12-08",
+ "updatedAt": "2026-12-09",
  "firstRound": [
   {
    "institute": "Odoxa",
@@ -67,7 +67,7 @@
    "sourceUrl": "https://www.odoxa.fr/sondage/aujourdhui-david-lisnard-battrait-marine-le-pen-au-second-tour/"
   },
   {
-   "institute": "Ipsos",
+   "institute": "Ipsos pour Le Monde, CEVIPOF, Fondation Jean-Jaurès et Institut Montaigne",
    "fieldStart": "2026-11-26",
    "fieldEnd": "2026-12-03",
    "sample": 12490,
@@ -92,7 +92,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10415-pres-enquete-electorale-v4-ipsos-bva-6-decembre.pdf"
   },
   {
-   "institute": "Ipsos",
+   "institute": "Ipsos pour Le Monde, CEVIPOF, Fondation Jean-Jaurès et Institut Montaigne",
    "fieldStart": "2026-11-26",
    "fieldEnd": "2026-12-03",
    "sample": 12490,
@@ -114,7 +114,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10415-pres-enquete-electorale-v4-ipsos-bva-6-decembre.pdf"
   },
   {
-   "institute": "Ipsos",
+   "institute": "Ipsos pour Le Monde, CEVIPOF, Fondation Jean-Jaurès et Institut Montaigne",
    "fieldStart": "2026-11-26",
    "fieldEnd": "2026-12-03",
    "sample": 12490,
@@ -136,7 +136,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10415-pres-enquete-electorale-v4-ipsos-bva-6-decembre.pdf"
   },
   {
-   "institute": "Ipsos",
+   "institute": "Ipsos pour Le Monde, CEVIPOF, Fondation Jean-Jaurès et Institut Montaigne",
    "fieldStart": "2026-11-26",
    "fieldEnd": "2026-12-03",
    "sample": 12490,
@@ -158,7 +158,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10415-pres-enquete-electorale-v4-ipsos-bva-6-decembre.pdf"
   },
   {
-   "institute": "Ipsos",
+   "institute": "Ipsos pour Le Monde, CEVIPOF, Fondation Jean-Jaurès et Institut Montaigne",
    "fieldStart": "2026-11-26",
    "fieldEnd": "2026-12-03",
    "sample": 12490,
@@ -317,7 +317,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-11-27",
    "fieldEnd": "2026-11-30",
    "sample": 1694,
@@ -340,10 +340,10 @@
     "Natacha Polony": 1.0,
     "Teddy Riner": 1.5
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-11-27",
    "fieldEnd": "2026-11-30",
    "sample": 1694,
@@ -363,10 +363,10 @@
     "Marine Le Pen": 35.0,
     "Éric Zemmour": 2.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-11-27",
    "fieldEnd": "2026-11-30",
    "sample": 1694,
@@ -384,10 +384,10 @@
     "Marine Le Pen": 36.0,
     "Éric Zemmour": 2.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-11-27",
    "fieldEnd": "2026-11-30",
    "sample": 1694,
@@ -402,10 +402,10 @@
     "Marine Le Pen": 39.0,
     "Éric Zemmour": 4.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-11-27",
    "fieldEnd": "2026-11-30",
    "sample": 1694,
@@ -420,10 +420,10 @@
     "Marine Le Pen": 36.0,
     "Éric Zemmour": 4.5
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-11-27",
    "fieldEnd": "2026-11-30",
    "sample": 1694,
@@ -438,10 +438,10 @@
     "Marine Le Pen": 37.0,
     "Éric Zemmour": 4.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-11-27",
    "fieldEnd": "2026-11-30",
    "sample": 1694,
@@ -456,10 +456,10 @@
     "Marine Le Pen": 34.0,
     "Éric Zemmour": 3.5
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
   },
   {
-   "institute": "OpinionWay",
+   "institute": "OpinionWay pour RCF et La Vie",
    "fieldStart": "2026-11-25",
    "fieldEnd": "2026-11-26",
    "sample": 912,
@@ -480,10 +480,10 @@
     "Éric Zemmour": 3.0,
     "Teddy Riner": 2.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10406-pres-barometre-de-l-election-vague-1-opinionway-2-decembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/decembre/10406-pres-barometre-de-l-election-vague-1-opinionway-2-decembre.pdf"
   },
   {
-   "institute": "OpinionWay",
+   "institute": "OpinionWay pour CNews",
    "fieldStart": "2026-11-25",
    "fieldEnd": "2026-11-26",
    "sample": 912,
@@ -504,10 +504,10 @@
     "Éric Zemmour": 3.0,
     "Teddy Riner": 2.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf"
   },
   {
-   "institute": "Cluster17",
+   "institute": "Cluster 17 pour Politico",
    "fieldStart": "2026-11-24",
    "fieldEnd": "2026-11-26",
    "sample": 1534,
@@ -523,10 +523,10 @@
     "Marine Le Pen": 35.0,
     "Éric Zemmour": 5.5
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf"
   },
   {
-   "institute": "Cluster17",
+   "institute": "Cluster 17 pour Politico",
    "fieldStart": "2026-11-24",
    "fieldEnd": "2026-11-26",
    "sample": 1534,
@@ -542,10 +542,10 @@
     "Marine Le Pen": 33.0,
     "Éric Zemmour": 3.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf"
   },
   {
-   "institute": "Cluster17",
+   "institute": "Cluster 17 pour Politico",
    "fieldStart": "2026-11-24",
    "fieldEnd": "2026-11-26",
    "sample": 1534,
@@ -562,10 +562,10 @@
     "Marine Le Pen": 31.0,
     "Éric Zemmour": 3.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf"
   },
   {
-   "institute": "Cluster17",
+   "institute": "Cluster 17 pour Politico",
    "fieldStart": "2026-11-24",
    "fieldEnd": "2026-11-26",
    "sample": 1534,
@@ -585,10 +585,10 @@
     "Marine Le Pen": 29.0,
     "Éric Zemmour": 2.5
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf"
   },
   {
-   "institute": "Cluster17",
+   "institute": "Cluster 17 pour Politico",
    "fieldStart": "2026-11-24",
    "fieldEnd": "2026-11-26",
    "sample": 1534,
@@ -611,10 +611,10 @@
     "Natacha Polony": 2.0,
     "Teddy Riner": 2.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6, RTL et L’Express",
    "fieldStart": "2026-11-18",
    "fieldEnd": "2026-11-19",
    "sample": 2088,
@@ -635,10 +635,10 @@
     "Éric Zemmour": 3.0,
     "Teddy Riner": 4.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6, RTL et L’Express",
    "fieldStart": "2026-11-18",
    "fieldEnd": "2026-11-19",
    "sample": 2088,
@@ -658,10 +658,10 @@
     "Éric Zemmour": 4.0,
     "Teddy Riner": 4.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6, RTL et L’Express",
    "fieldStart": "2026-11-18",
    "fieldEnd": "2026-11-19",
    "sample": 2088,
@@ -681,10 +681,10 @@
     "Éric Zemmour": 4.0,
     "Teddy Riner": 5.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf"
   },
   {
-   "institute": "YouGov",
+   "institute": "YouGov pour Le HuffPost",
    "fieldStart": "2026-11-12",
    "fieldEnd": "2026-11-17",
    "sample": 952,
@@ -703,10 +703,10 @@
     "Marine Le Pen": 32.0,
     "Éric Zemmour": 3.0
    },
-   "sourceUrl": "http://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
+   "sourceUrl": "http://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
   },
   {
-   "institute": "YouGov",
+   "institute": "YouGov pour Le HuffPost",
    "fieldStart": "2026-11-12",
    "fieldEnd": "2026-11-17",
    "sample": 952,
@@ -724,10 +724,10 @@
     "Marine Le Pen": 34.0,
     "Éric Zemmour": 3.0
    },
-   "sourceUrl": "http://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
+   "sourceUrl": "http://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
   },
   {
-   "institute": "YouGov",
+   "institute": "YouGov pour Le HuffPost",
    "fieldStart": "2026-11-12",
    "fieldEnd": "2026-11-17",
    "sample": 952,
@@ -745,10 +745,10 @@
     "Marine Le Pen": 33.0,
     "Éric Zemmour": 3.0
    },
-   "sourceUrl": "http://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
+   "sourceUrl": "http://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
   },
   {
-   "institute": "YouGov",
+   "institute": "YouGov pour Le HuffPost",
    "fieldStart": "2026-11-12",
    "fieldEnd": "2026-11-17",
    "sample": 952,
@@ -763,10 +763,10 @@
     "Marine Le Pen": 40.0,
     "Éric Zemmour": 4.0
    },
-   "sourceUrl": "http://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
+   "sourceUrl": "http://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
   },
   {
-   "institute": "YouGov",
+   "institute": "YouGov pour Le HuffPost",
    "fieldStart": "2026-11-12",
    "fieldEnd": "2026-11-17",
    "sample": 952,
@@ -787,10 +787,10 @@
     "Éric Zemmour": 3.0,
     "Teddy Riner": 3.0
    },
-   "sourceUrl": "http://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
+   "sourceUrl": "http://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour TF1-LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-11-13",
    "fieldEnd": "2026-11-16",
    "sample": 1690,
@@ -816,7 +816,7 @@
    "sourceUrl": "https://www.ifopgroup.com/wp-content/uploads/2026/11/122919-petit-dejeuner-electoral-intentions-de-vote-et-determinants-du-vote.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour TF1-LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-11-13",
    "fieldEnd": "2026-11-16",
    "sample": 1690,
@@ -838,7 +838,7 @@
    "sourceUrl": "https://www.ifopgroup.com/wp-content/uploads/2026/11/122919-petit-dejeuner-electoral-intentions-de-vote-et-determinants-du-vote.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour TF1-LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-11-13",
    "fieldEnd": "2026-11-16",
    "sample": 1690,
@@ -859,7 +859,7 @@
    "sourceUrl": "https://www.ifopgroup.com/wp-content/uploads/2026/11/122919-petit-dejeuner-electoral-intentions-de-vote-et-determinants-du-vote.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour TF1-LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-11-13",
    "fieldEnd": "2026-11-16",
    "sample": 1690,
@@ -880,7 +880,7 @@
    "sourceUrl": "https://www.ifopgroup.com/wp-content/uploads/2026/11/122919-petit-dejeuner-electoral-intentions-de-vote-et-determinants-du-vote.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour TF1-LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-11-13",
    "fieldEnd": "2026-11-16",
    "sample": 1690,
@@ -900,7 +900,7 @@
    "sourceUrl": "https://www.ifopgroup.com/wp-content/uploads/2026/11/122919-petit-dejeuner-electoral-intentions-de-vote-et-determinants-du-vote.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour TF1-LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-11-13",
    "fieldEnd": "2026-11-16",
    "sample": 1690,
@@ -920,7 +920,7 @@
    "sourceUrl": "https://www.ifopgroup.com/wp-content/uploads/2026/11/122919-petit-dejeuner-electoral-intentions-de-vote-et-determinants-du-vote.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV",
    "fieldStart": "2026-11-12",
    "fieldEnd": "2026-11-13",
    "sample": 1500,
@@ -938,10 +938,10 @@
     "Marine Le Pen": 33.0,
     "Éric Zemmour": 4.5
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV",
    "fieldStart": "2026-11-12",
    "fieldEnd": "2026-11-13",
    "sample": 1500,
@@ -959,10 +959,10 @@
     "Marine Le Pen": 33.0,
     "Éric Zemmour": 4.5
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV",
    "fieldStart": "2026-11-12",
    "fieldEnd": "2026-11-13",
    "sample": 1500,
@@ -980,10 +980,10 @@
     "Marine Le Pen": 33.0,
     "Éric Zemmour": 4.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV",
    "fieldStart": "2026-11-12",
    "fieldEnd": "2026-11-13",
    "sample": 1500,
@@ -1001,10 +1001,10 @@
     "Éric Zemmour": 4.0,
     "François Ruffin": 3.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV",
    "fieldStart": "2026-11-12",
    "fieldEnd": "2026-11-13",
    "sample": 1500,
@@ -1021,10 +1021,10 @@
     "Marine Le Pen": 32.5,
     "Éric Zemmour": 3.5
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV",
    "fieldStart": "2026-11-12",
    "fieldEnd": "2026-11-13",
    "sample": 1500,
@@ -1045,10 +1045,10 @@
     "Natacha Polony": 1.5,
     "Teddy Riner": 4.5
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf"
   },
   {
-   "institute": "OpinionWay",
+   "institute": "OpinionWay pour CNews",
    "fieldStart": "2026-11-10",
    "fieldEnd": "2026-11-12",
    "sample": 964,
@@ -1068,10 +1068,10 @@
     "Éric Zemmour": 3.0,
     "Teddy Riner": 4.0
    },
-   "sourceUrl": "http://www.commission-des-sondages.fr/files/notices/2026/novembre/10371-pres-iv-opinionway-cnews-12-novembre.pdf"
+   "sourceUrl": "http://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10371-pres-iv-opinionway-cnews-12-novembre.pdf"
   },
   {
-   "institute": "OpinionWay",
+   "institute": "OpinionWay pour CNews",
    "fieldStart": "2026-11-10",
    "fieldEnd": "2026-11-12",
    "sample": 964,
@@ -1091,10 +1091,10 @@
     "Éric Zemmour": 2.0,
     "Karim Bouamrane": 1.0
    },
-   "sourceUrl": "http://www.commission-des-sondages.fr/files/notices/2026/novembre/10371-pres-iv-opinionway-cnews-12-novembre.pdf"
+   "sourceUrl": "http://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10371-pres-iv-opinionway-cnews-12-novembre.pdf"
   },
   {
-   "institute": "OpinionWay",
+   "institute": "OpinionWay pour Les Echos et Radio Classique",
    "fieldStart": "2026-11-09",
    "fieldEnd": "2026-11-10",
    "sample": 982,
@@ -1113,10 +1113,10 @@
     "Marine Le Pen": 34.0,
     "Éric Zemmour": 3.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10372-pres-presitrack-opinionway-13-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10372-pres-presitrack-opinionway-13-novembre.pdf"
   },
   {
-   "institute": "OpinionWay",
+   "institute": "OpinionWay pour Les Echos et Radio Classique",
    "fieldStart": "2026-11-09",
    "fieldEnd": "2026-11-10",
    "sample": 982,
@@ -1134,10 +1134,10 @@
     "Marine Le Pen": 34.0,
     "Éric Zemmour": 3.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10372-pres-presitrack-opinionway-13-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10372-pres-presitrack-opinionway-13-novembre.pdf"
   },
   {
-   "institute": "OpinionWay",
+   "institute": "OpinionWay pour Les Echos et Radio Classique",
    "fieldStart": "2026-11-09",
    "fieldEnd": "2026-11-10",
    "sample": 982,
@@ -1155,10 +1155,10 @@
     "Marine Le Pen": 34.0,
     "Éric Zemmour": 3.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10372-pres-presitrack-opinionway-13-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10372-pres-presitrack-opinionway-13-novembre.pdf"
   },
   {
-   "institute": "Cluster17",
+   "institute": "Cluster17 pour Politico",
    "fieldStart": "2026-11-09",
    "fieldEnd": "2026-11-10",
    "sample": 1164,
@@ -1176,10 +1176,10 @@
     "Marine Le Pen": 30.5,
     "Éric Zemmour": 3.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf"
   },
   {
-   "institute": "Cluster17",
+   "institute": "Cluster17 pour Politico",
    "fieldStart": "2026-11-09",
    "fieldEnd": "2026-11-10",
    "sample": 1164,
@@ -1197,10 +1197,10 @@
     "Marine Le Pen": 31.0,
     "Éric Zemmour": 3.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf"
   },
   {
-   "institute": "Cluster17",
+   "institute": "Cluster17 pour Politico",
    "fieldStart": "2026-11-09",
    "fieldEnd": "2026-11-10",
    "sample": 1164,
@@ -1218,10 +1218,10 @@
     "Éric Zemmour": 3.0,
     "Christine Lagarde": 14.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf"
   },
   {
-   "institute": "Cluster17",
+   "institute": "Cluster17 pour Politico",
    "fieldStart": "2026-11-09",
    "fieldEnd": "2026-11-10",
    "sample": 1164,
@@ -1246,10 +1246,86 @@
     "Teddy Riner": 2.0,
     "François Ruffin": 1.5
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Ifop pour Sud Radio",
+   "fieldStart": "2026-11-04",
+   "fieldEnd": "2026-11-05",
+   "sample": 1834,
+   "scenario": "Hyp. 1/4 : Le Pen, Philippe, Mélenchon, Glucksmann, Zemmour, Roussel, Tondelier, Dupont-Aignan, Arthaud",
+   "results": {
+    "Nathalie Arthaud": 0.5,
+    "Jean-Luc Mélenchon": 18.0,
+    "Fabien Roussel": 3.0,
+    "Marine Tondelier": 3.0,
+    "Raphaël Glucksmann": 13.0,
+    "Édouard Philippe": 19.0,
+    "Nicolas Dupont-Aignan": 1.5,
+    "Marine Le Pen": 37.0,
+    "Éric Zemmour": 5.0
+   },
+   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10392-pres-iv-ifop-sud-radio-20-novembre.pdf"
+  },
+  {
+   "institute": "Ifop pour Sud Radio",
+   "fieldStart": "2026-11-04",
+   "fieldEnd": "2026-11-05",
+   "sample": 1834,
+   "scenario": "Hyp. 2/4 : Le Pen, Mélenchon, Glucksmann, Retailleau, Zemmour, Tondelier, Roussel, Dupont-Aignan, Arthaud",
+   "results": {
+    "Nathalie Arthaud": 0.5,
+    "Jean-Luc Mélenchon": 18.0,
+    "Fabien Roussel": 3.0,
+    "Marine Tondelier": 3.5,
+    "Raphaël Glucksmann": 17.0,
+    "Bruno Retailleau": 14.0,
+    "Nicolas Dupont-Aignan": 2.0,
+    "Marine Le Pen": 38.0,
+    "Éric Zemmour": 4.0
+   },
+   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10392-pres-iv-ifop-sud-radio-20-novembre.pdf"
+  },
+  {
+   "institute": "Ifop pour Sud Radio",
+   "fieldStart": "2026-11-04",
+   "fieldEnd": "2026-11-05",
+   "sample": 1834,
+   "scenario": "Hyp. 3/4 : Le Pen, Glucksmann, Mélenchon, Lisnard, Zemmour, Roussel, Tondelier, Dupont-Aignan, Arthaud",
+   "results": {
+    "Nathalie Arthaud": 1.0,
+    "Jean-Luc Mélenchon": 17.0,
+    "Fabien Roussel": 3.5,
+    "Marine Tondelier": 3.5,
+    "Raphaël Glucksmann": 18.0,
+    "David Lisnard": 14.0,
+    "Nicolas Dupont-Aignan": 2.0,
+    "Marine Le Pen": 37.0,
+    "Éric Zemmour": 4.0
+   },
+   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10392-pres-iv-ifop-sud-radio-20-novembre.pdf"
+  },
+  {
+   "institute": "Ifop pour Sud Radio",
+   "fieldStart": "2026-11-04",
+   "fieldEnd": "2026-11-05",
+   "sample": 1834,
+   "scenario": "Hyp. 4/4 : Le Pen, Mélenchon, Glucksmann, Attal, Zemmour, Roussel, Tondelier, Dupont-Aignan, Arthaud",
+   "results": {
+    "Nathalie Arthaud": 1.0,
+    "Jean-Luc Mélenchon": 18.0,
+    "Fabien Roussel": 3.0,
+    "Marine Tondelier": 3.0,
+    "Raphaël Glucksmann": 16.0,
+    "Gabriel Attal": 13.0,
+    "Nicolas Dupont-Aignan": 3.0,
+    "Marine Le Pen": 38.0,
+    "Éric Zemmour": 5.0
+   },
+   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10392-pres-iv-ifop-sud-radio-20-novembre.pdf"
+  },
+  {
+   "institute": "Harris pour M6 et RTL",
    "fieldStart": "2026-11-03",
    "fieldEnd": "2026-11-05",
    "sample": 2101,
@@ -1268,10 +1344,10 @@
     "Marine Le Pen": 34.0,
     "Éric Zemmour": 3.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldStart": "2026-11-03",
    "fieldEnd": "2026-11-05",
    "sample": 2101,
@@ -1290,10 +1366,10 @@
     "Marine Le Pen": 35.0,
     "Éric Zemmour": 3.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldStart": "2026-11-03",
    "fieldEnd": "2026-11-05",
    "sample": 2101,
@@ -1311,10 +1387,10 @@
     "Marine Le Pen": 36.0,
     "Éric Zemmour": 4.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldStart": "2026-11-03",
    "fieldEnd": "2026-11-05",
    "sample": 2101,
@@ -1331,10 +1407,10 @@
     "Marine Le Pen": 36.0,
     "Éric Zemmour": 4.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldStart": "2026-11-03",
    "fieldEnd": "2026-11-05",
    "sample": 2101,
@@ -1351,86 +1427,10 @@
     "Marine Le Pen": 36.0,
     "Éric Zemmour": 4.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf"
   },
   {
-   "institute": "Ifop",
-   "fieldStart": "2026-11-02",
-   "fieldEnd": "2026-11-04",
-   "sample": 1834,
-   "scenario": "Hyp. 1/4 : Le Pen, Philippe, Mélenchon, Glucksmann, Zemmour, Roussel, Tondelier, Dupont-Aignan, Arthaud",
-   "results": {
-    "Nathalie Arthaud": 0.5,
-    "Jean-Luc Mélenchon": 18.0,
-    "Fabien Roussel": 3.0,
-    "Marine Tondelier": 3.0,
-    "Raphaël Glucksmann": 13.0,
-    "Édouard Philippe": 19.0,
-    "Nicolas Dupont-Aignan": 1.5,
-    "Marine Le Pen": 37.0,
-    "Éric Zemmour": 5.0
-   },
-   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10392-pres-iv-ifop-sud-radio-20-novembre.pdf"
-  },
-  {
-   "institute": "Ifop",
-   "fieldStart": "2026-11-02",
-   "fieldEnd": "2026-11-04",
-   "sample": 1834,
-   "scenario": "Hyp. 2/4 : Le Pen, Mélenchon, Glucksmann, Retailleau, Zemmour, Tondelier, Roussel, Dupont-Aignan, Arthaud",
-   "results": {
-    "Nathalie Arthaud": 0.5,
-    "Jean-Luc Mélenchon": 18.0,
-    "Fabien Roussel": 3.0,
-    "Marine Tondelier": 3.5,
-    "Raphaël Glucksmann": 17.0,
-    "Bruno Retailleau": 14.0,
-    "Nicolas Dupont-Aignan": 2.0,
-    "Marine Le Pen": 38.0,
-    "Éric Zemmour": 4.0
-   },
-   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10392-pres-iv-ifop-sud-radio-20-novembre.pdf"
-  },
-  {
-   "institute": "Ifop",
-   "fieldStart": "2026-11-02",
-   "fieldEnd": "2026-11-04",
-   "sample": 1834,
-   "scenario": "Hyp. 3/4 : Le Pen, Glucksmann, Mélenchon, Lisnard, Zemmour, Roussel, Tondelier, Dupont-Aignan, Arthaud",
-   "results": {
-    "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 17.0,
-    "Fabien Roussel": 3.5,
-    "Marine Tondelier": 3.5,
-    "Raphaël Glucksmann": 18.0,
-    "David Lisnard": 14.0,
-    "Nicolas Dupont-Aignan": 2.0,
-    "Marine Le Pen": 37.0,
-    "Éric Zemmour": 4.0
-   },
-   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10392-pres-iv-ifop-sud-radio-20-novembre.pdf"
-  },
-  {
-   "institute": "Ifop",
-   "fieldStart": "2026-11-02",
-   "fieldEnd": "2026-11-04",
-   "sample": 1834,
-   "scenario": "Hyp. 4/4 : Le Pen, Mélenchon, Glucksmann, Attal, Zemmour, Roussel, Tondelier, Dupont-Aignan, Arthaud",
-   "results": {
-    "Nathalie Arthaud": 1.0,
-    "Jean-Luc Mélenchon": 18.0,
-    "Fabien Roussel": 3.0,
-    "Marine Tondelier": 3.0,
-    "Raphaël Glucksmann": 16.0,
-    "Gabriel Attal": 13.0,
-    "Nicolas Dupont-Aignan": 3.0,
-    "Marine Le Pen": 38.0,
-    "Éric Zemmour": 5.0
-   },
-   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10392-pres-iv-ifop-sud-radio-20-novembre.pdf"
-  },
-  {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI",
    "fieldStart": "2026-10-27",
    "fieldEnd": "2026-10-29",
    "sample": 1501,
@@ -1449,10 +1449,10 @@
     "Marine Le Pen": 35.0,
     "Éric Zemmour": 4.5
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10352-pres-iv-ifop-lci-3-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10352-pres-iv-ifop-lci-3-novembre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI",
    "fieldStart": "2026-10-27",
    "fieldEnd": "2026-10-29",
    "sample": 1501,
@@ -1470,10 +1470,10 @@
     "Marine Le Pen": 36.0,
     "Éric Zemmour": 4.5
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10352-pres-iv-ifop-lci-3-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10352-pres-iv-ifop-lci-3-novembre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI",
    "fieldStart": "2026-10-27",
    "fieldEnd": "2026-10-29",
    "sample": 1501,
@@ -1490,10 +1490,10 @@
     "Marine Le Pen": 37.0,
     "Éric Zemmour": 4.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10352-pres-iv-ifop-lci-3-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10352-pres-iv-ifop-lci-3-novembre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI",
    "fieldStart": "2026-10-27",
    "fieldEnd": "2026-10-29",
    "sample": 1501,
@@ -1510,7 +1510,7 @@
     "Marine Le Pen": 36.0,
     "Éric Zemmour": 4.0
    },
-   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10352-pres-iv-ifop-lci-3-novembre.pdf"
+   "sourceUrl": "https://www.commission-des-sondages.fr/notices/files/notices/2026/novembre/10352-pres-iv-ifop-lci-3-novembre.pdf"
   },
   {
    "institute": "OpinionWay",
