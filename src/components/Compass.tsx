@@ -1,4 +1,4 @@
-import { useMemo } from 'react';
+import { useEffect, useMemo, useRef, useState, type RefObject } from 'react';
 import type { Candidate } from '../types';
 import { initials, photoUrl, position } from '../lib/data';
 
@@ -16,10 +16,46 @@ interface Props {
 }
 
 const S = 640;
-const PAD = 56;
-const INNER = S - PAD * 2;
-const x = (eco: number) => PAD + ((eco + 10) / 20) * INNER;
-const y = (soc: number) => PAD + ((10 - soc) / 20) * INNER;
+
+/**
+ * Le dessin est réduit pour tenir à l'écran : sur un téléphone, un texte de 12 px dans le dessin
+ * s'afficherait à 5 px. On mesure la largeur réelle et on grossit textes et pastilles d'un facteur `u`
+ * pour qu'ils gardent une taille lisible (≈ 11 px) et touchable.
+ */
+function useScaleUp(ref: RefObject<HTMLDivElement | null>) {
+  const [u, setU] = useState(1);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || typeof ResizeObserver === 'undefined') return;
+    const ro = new ResizeObserver(([e]) => {
+      const k = e.contentRect.width / S; // échelle d'affichage du dessin
+      if (k > 0) setU(Math.round(Math.min(2.2, Math.max(1, 0.85 / k)) * 20) / 20);
+    });
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, [ref]);
+  return u;
+}
+
+/** Rayon d'une pastille standard une fois grossie. */
+const markerR = (u: number) => 16 * Math.min(u, 1.7);
+
+function geometry(u: number) {
+  const small = u > 1.2;
+  // Petit écran : la marge loge juste une pastille au bord et le libellé d'axe (grossi) au-delà.
+  const pad = small ? markerR(u) + 10 + 13 * u : 56 + 20 * (u - 1);
+  const inner = S - pad * 2;
+  // Position des libellés d'axe : hors de portée des pastilles placées tout au bord.
+  const gap = small ? markerR(u) + 6 : 0;
+  return {
+    pad,
+    inner,
+    small,
+    gap,
+    x: (eco: number) => pad + ((eco + 10) / 20) * inner,
+    y: (soc: number) => pad + ((10 - soc) / 20) * inner,
+  };
+}
 
 interface Placed {
   id: string;
@@ -32,30 +68,37 @@ interface Placed {
   w: number;
 }
 
-function placeLabels(items: { id: string; cx: number; cy: number; r: number; label: string }[]): Placed[] {
+function placeLabels(items: { id: string; cx: number; cy: number; r: number; label: string }[], u: number): Placed[] {
   const boxes: { x1: number; y1: number; x2: number; y2: number }[] = [];
+  // Sur petit écran, les bandes des libellés d'axe sont des obstacles pour les noms.
+  const g = geometry(u);
+  if (g.small) {
+    const t = g.pad - g.gap + 2;
+    boxes.push({ x1: 0, y1: 0, x2: S, y2: t }, { x1: 0, y1: S - t, x2: S, y2: S }, { x1: 0, y1: 0, x2: t, y2: S }, { x1: S - t, y1: 0, x2: S, y2: S });
+  }
   // les pastilles elles-mêmes sont des obstacles
   for (const it of items) boxes.push({ x1: it.cx - it.r, y1: it.cy - it.r, x2: it.cx + it.r, y2: it.cy + it.r });
   const out: Placed[] = [];
   const sorted = [...items].sort((a, b) => a.cy - b.cy);
   for (const it of sorted) {
-    const w = it.label.length * 6.6 + 4;
-    const h = 14;
+    const w = it.label.length * 6.6 * u + 4;
+    const h = 14 * u;
+    const o = (v: number) => v * u;
     const cands: { lx: number; ly: number; anchor: Placed['anchor'] }[] = [
-      { lx: it.cx + it.r + 6, ly: it.cy + 4, anchor: 'start' },
-      { lx: it.cx - it.r - 6, ly: it.cy + 4, anchor: 'end' },
-      { lx: it.cx, ly: it.cy - it.r - 7, anchor: 'middle' },
-      { lx: it.cx, ly: it.cy + it.r + 15, anchor: 'middle' },
-      { lx: it.cx + it.r + 6, ly: it.cy - 10, anchor: 'start' },
-      { lx: it.cx + it.r + 6, ly: it.cy + 18, anchor: 'start' },
-      { lx: it.cx - it.r - 6, ly: it.cy - 10, anchor: 'end' },
-      { lx: it.cx - it.r - 6, ly: it.cy + 18, anchor: 'end' },
-      { lx: it.cx, ly: it.cy - it.r - 22, anchor: 'middle' },
-      { lx: it.cx, ly: it.cy + it.r + 30, anchor: 'middle' },
+      { lx: it.cx + it.r + o(6), ly: it.cy + o(4), anchor: 'start' },
+      { lx: it.cx - it.r - o(6), ly: it.cy + o(4), anchor: 'end' },
+      { lx: it.cx, ly: it.cy - it.r - o(7), anchor: 'middle' },
+      { lx: it.cx, ly: it.cy + it.r + o(15), anchor: 'middle' },
+      { lx: it.cx + it.r + o(6), ly: it.cy - o(10), anchor: 'start' },
+      { lx: it.cx + it.r + o(6), ly: it.cy + o(18), anchor: 'start' },
+      { lx: it.cx - it.r - o(6), ly: it.cy - o(10), anchor: 'end' },
+      { lx: it.cx - it.r - o(6), ly: it.cy + o(18), anchor: 'end' },
+      { lx: it.cx, ly: it.cy - it.r - o(22), anchor: 'middle' },
+      { lx: it.cx, ly: it.cy + it.r + o(30), anchor: 'middle' },
     ];
     const boxOf = (c: (typeof cands)[number]) => {
       const x1 = c.anchor === 'start' ? c.lx : c.anchor === 'end' ? c.lx - w : c.lx - w / 2;
-      return { x1, y1: c.ly - h + 3, x2: x1 + w, y2: c.ly + 3 };
+      return { x1, y1: c.ly - h + o(3), x2: x1 + w, y2: c.ly + o(3) };
     };
     const overlaps = (b: { x1: number; y1: number; x2: number; y2: number }) =>
       boxes.some((o) => b.x1 < o.x2 && b.x2 > o.x1 && b.y1 < o.y2 && b.y2 > o.y1) || b.x1 < 2 || b.x2 > S - 2;
@@ -81,12 +124,16 @@ function placeLabels(items: { id: string; cx: number; cy: number; r: number; lab
 }
 
 export default function Compass({ candidates, withDrift, selected, hovered, onSelect, onHover, user, sizeBy, compact }: Props) {
+  const wrap = useRef<HTMLDivElement>(null);
+  const u = useScaleUp(wrap);
+  const { pad: PAD, inner: INNER, x, y, small, gap } = geometry(u);
   const items = useMemo(() => {
+    const { x, y } = geometry(u);
     const max = sizeBy ? Math.max(1, ...Object.values(sizeBy)) : 1;
     const out = candidates.map((c) => {
       const p = position(c, withDrift);
       const share = sizeBy?.[c.id];
-      const r = sizeBy ? 11 + (share ? Math.sqrt(share / max) * 15 : 0) : compact ? 13 : 16;
+      const r = (sizeBy ? 11 + (share ? Math.sqrt(share / max) * 15 : 0) : compact ? 13 : 16) * Math.min(u, 1.7);
       return { c, p, base: { eco: c.eco, soc: c.soc }, cx: x(p.eco), cy: y(p.soc), r };
     });
     // Écarte légèrement les pastilles qui se superposent (positions identiques ou très proches)
@@ -116,18 +163,24 @@ export default function Compass({ candidates, withDrift, selected, hovered, onSe
       }
       if (!moved) break;
     }
+    // Les pastilles écartées restent dans le cadre (sinon elles mordraient sur les libellés d'axe).
+    const { pad } = geometry(u);
+    for (const it of out) {
+      it.cx = Math.min(S - pad, Math.max(pad, it.cx));
+      it.cy = Math.min(S - pad, Math.max(pad, it.cy));
+    }
     return out;
-  }, [candidates, withDrift, sizeBy, compact]);
+  }, [candidates, withDrift, sizeBy, compact, u]);
 
   const labels = useMemo(
-    () => placeLabels(items.map((i) => ({ id: i.c.id, cx: i.cx, cy: i.cy, r: i.r, label: lastName(i.c.name) }))),
-    [items],
+    () => placeLabels(items.map((i) => ({ id: i.c.id, cx: i.cx, cy: i.cy, r: i.r, label: lastName(i.c.name) })), u),
+    [items, u],
   );
   const labelById = Object.fromEntries(labels.map((l) => [l.id, l]));
   const focus = hovered ?? selected ?? null;
 
   return (
-    <div className="compass">
+    <div className="compass" ref={wrap}>
       <svg viewBox={`0 0 ${S} ${S}`} role="img" aria-label="Boussole politique : axe économique horizontal, axe sociétal vertical">
         <defs>
           <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
@@ -152,22 +205,43 @@ export default function Compass({ candidates, withDrift, selected, hovered, onSe
         <line x1={x(0)} x2={x(0)} y1={PAD - 6} y2={S - PAD + 6} stroke="var(--text-3)" strokeWidth="1.2" />
         <line y1={y(0)} y2={y(0)} x1={PAD - 6} x2={S - PAD + 6} stroke="var(--text-3)" strokeWidth="1.2" />
         {/* Libellés d'axes */}
-        <text x={S / 2} y={PAD - 30} textAnchor="middle" fontSize="13" fontWeight="700" fill="var(--text)">
+        {/* Sur petit écran, on garde le libellé principal (grossi) et on retire la ligne de détail. */}
+        <text x={S / 2} y={small ? PAD - gap : PAD - 30} textAnchor="middle" fontSize={13 * u} fontWeight="700" fill="var(--text)">
           Ferme · Autorité · Conservateur
         </text>
-        <text x={S / 2} y={PAD - 14} textAnchor="middle" fontSize="11" fill="var(--text-3)">
-          sécurité, immigration, tradition
-        </text>
-        <text x={S / 2} y={S - PAD + 26} textAnchor="middle" fontSize="13" fontWeight="700" fill="var(--text)">
+        {!small && (
+          <text x={S / 2} y={PAD - 14} textAnchor="middle" fontSize="11" fill="var(--text-3)">
+            sécurité, immigration, tradition
+          </text>
+        )}
+        <text x={S / 2} y={small ? S - PAD + gap + 9.5 * u : S - PAD + 26} textAnchor="middle" fontSize={13 * u} fontWeight="700" fill="var(--text)">
           Progressiste · Libertés · Permissif
         </text>
-        <text x={S / 2} y={S - PAD + 42} textAnchor="middle" fontSize="11" fill="var(--text-3)">
-          mœurs, droits individuels, ouverture
-        </text>
-        <text x={PAD - 22} y={S / 2} textAnchor="middle" fontSize="13" fontWeight="700" fill="var(--text)" transform={`rotate(-90 ${PAD - 22} ${S / 2})`}>
+        {!small && (
+          <text x={S / 2} y={S - PAD + 42} textAnchor="middle" fontSize="11" fill="var(--text-3)">
+            mœurs, droits individuels, ouverture
+          </text>
+        )}
+        <text
+          x={small ? PAD - gap : PAD - 22}
+          y={S / 2}
+          textAnchor="middle"
+          fontSize={13 * u}
+          fontWeight="700"
+          fill="var(--text)"
+          transform={`rotate(-90 ${small ? PAD - gap : PAD - 22} ${S / 2})`}
+        >
           ◀ Social · État · Redistribution
         </text>
-        <text x={S - PAD + 22} y={S / 2} textAnchor="middle" fontSize="13" fontWeight="700" fill="var(--text)" transform={`rotate(90 ${S - PAD + 22} ${S / 2})`}>
+        <text
+          x={small ? S - PAD + gap : S - PAD + 22}
+          y={S / 2}
+          textAnchor="middle"
+          fontSize={13 * u}
+          fontWeight="700"
+          fill="var(--text)"
+          transform={`rotate(90 ${small ? S - PAD + gap : S - PAD + 22} ${S / 2})`}
+        >
           Libéral · Marché · Entreprise ▶
         </text>
 
@@ -187,11 +261,11 @@ export default function Compass({ candidates, withDrift, selected, hovered, onSe
         {/* Utilisateur */}
         {user && (
           <g>
-            <circle cx={x(user.eco)} cy={y(user.soc)} r="22" fill="var(--accent)" opacity="0.15">
-              <animate attributeName="r" values="18;26;18" dur="2.4s" repeatCount="indefinite" />
+            <circle className="user-pulse" cx={x(user.eco)} cy={y(user.soc)} r={22 * u} fill="var(--accent)" opacity="0.15">
+              <animate attributeName="r" values={`${18 * u};${26 * u};${18 * u}`} dur="2.4s" repeatCount="indefinite" />
             </circle>
-            <circle cx={x(user.eco)} cy={y(user.soc)} r="12" fill="var(--accent)" stroke="white" strokeWidth="3" filter="url(#shadow)" />
-            <text x={x(user.eco)} y={y(user.soc) + 30} textAnchor="middle" fontSize="12" fontWeight="800" fill="var(--accent)">
+            <circle cx={x(user.eco)} cy={y(user.soc)} r={12 * u} fill="var(--accent)" stroke="white" strokeWidth={3 * u} filter="url(#shadow)" />
+            <text x={x(user.eco)} y={y(user.soc) + 30 * u} textAnchor="middle" fontSize={12 * u} fontWeight="800" fill="var(--accent)">
               VOUS
             </text>
           </g>
@@ -212,9 +286,14 @@ export default function Compass({ candidates, withDrift, selected, hovered, onSe
               role="button"
               aria-label={c.name}
               tabIndex={0}
-              onKeyDown={(e) => (e.key === 'Enter' ? onSelect?.(c.id) : undefined)}
+              onKeyDown={(e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                  e.preventDefault();
+                  onSelect?.(c.id);
+                }
+              }}
             >
-              <circle className="halo" cx={cx} cy={cy} r={r + 7} fill={c.color} opacity={isSel ? 0.35 : 0} style={{ transition: 'opacity .2s' }} />
+              <circle className="halo" cx={cx} cy={cy} r={r + 7 * u} fill={c.color} opacity={isSel ? 0.35 : 0} style={{ transition: 'opacity .2s' }} />
               <circle
                 cx={cx}
                 cy={cy}
@@ -256,11 +335,11 @@ export default function Compass({ candidates, withDrift, selected, hovered, onSe
                   x={l.lx}
                   y={l.ly}
                   textAnchor={l.anchor}
-                  fontSize="12.5"
+                  fontSize={12.5 * u}
                   fontWeight="700"
                   fill="var(--text)"
                   stroke="var(--surface)"
-                  strokeWidth="3.5"
+                  strokeWidth={3.5 * u}
                   paintOrder="stroke"
                   style={{ pointerEvents: 'none' }}
                 >

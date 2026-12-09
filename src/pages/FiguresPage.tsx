@@ -16,7 +16,8 @@ import {
   type Source,
 } from '../data/france-stats';
 import { formatDate } from '../lib/data';
-import type { Nav } from '../App';
+import type { Nav } from '../lib/route';
+import { useTitle } from '../lib/useTitle';
 
 /* ───────── Mise en forme ───────── */
 const nf = (v: number, d = 0) => v.toLocaleString('fr-FR', { minimumFractionDigits: d, maximumFractionDigits: d });
@@ -47,6 +48,7 @@ export default function FiguresPage({ nav, id }: { nav: Nav; id?: string }) {
   const screen = SCREENS[idx].key as ScreenKey;
   const prev = SCREENS[idx - 1];
   const next = SCREENS[idx + 1];
+  useTitle(`${SCREENS[idx].label} · La France en chiffres`);
 
   return (
     <>
@@ -138,26 +140,52 @@ function History({ k, intro }: { k: keyof typeof HISTORY; intro: string }) {
 }
 
 /* ───────── 1. Dette ───────── */
-function DebtScreen() {
+/**
+ * Compteur en temps réel : seul ce petit composant se met à jour (10 fois par seconde, ou chaque
+ * seconde si l'utilisateur a demandé moins d'animations), et il s'arrête quand l'onglet est caché.
+ */
+function DebtTicker() {
   const opened = useRef(Date.now());
   const [now, setNow] = useState(Date.now());
   useEffect(() => {
-    const t = setInterval(() => setNow(Date.now()), 100);
-    return () => clearInterval(t);
+    const calm = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+    let t: ReturnType<typeof setInterval> | undefined;
+    const start = () => {
+      if (t === undefined && document.visibilityState === 'visible') t = setInterval(() => setNow(Date.now()), calm ? 1000 : 100);
+    };
+    const stop = () => {
+      if (t !== undefined) clearInterval(t);
+      t = undefined;
+    };
+    const onVis = () => (document.visibilityState === 'visible' ? (setNow(Date.now()), start()) : stop());
+    start();
+    document.addEventListener('visibilitychange', onVis);
+    return () => {
+      stop();
+      document.removeEventListener('visibilitychange', onVis);
+    };
   }, []);
-  const perHead = DEBT.amount / ECONOMY.population;
   const sinceOpen = (now - opened.current) * DEBT_PER_MS;
+  return (
+    <>
+      <div className="debt-counter" aria-live="off">
+        {nf(debtAt(now))} €
+      </div>
+      <div className="debt-since">
+        <b>+{nf(sinceOpen)} €</b> depuis que vous avez ouvert cette page
+      </div>
+    </>
+  );
+}
+
+function DebtScreen() {
+  const perHead = DEBT.amount / ECONOMY.population;
 
   return (
     <>
       <div className="card debt-card">
         <div className="section-title">Dette publique estimée, en ce moment</div>
-        <div className="debt-counter" aria-live="off">
-          {nf(debtAt(now))} €
-        </div>
-        <div className="debt-since">
-          <b>+{nf(sinceOpen)} €</b> depuis que vous avez ouvert cette page
-        </div>
+        <DebtTicker />
         <div className="tiny" style={{ marginTop: 10 }}>
           Dernier chiffre officiel : <b>{md(DEBT.amount)}</b> {DEBT.asOfLabel}, soit <b>{pctS(DEBT.pctGdp)} du PIB</b> (Insee). Le compteur
           prolonge le rythme constaté sur un an (fin juin 2025 → fin juin 2026). Prochain chiffre officiel : {DEBT.nextRelease}.

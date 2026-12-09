@@ -1,8 +1,6 @@
 import candidatesJson from '../data/candidates.json';
-import pollsJson from '../data/polls.json';
-import newsJson from '../data/news.json';
 import photosJson from '../data/photos.json';
-import type { Candidate, NewsItem, PollsData } from '../types';
+import type { Candidate } from '../types';
 
 /** Tous les profils suivis, y compris les personnalités non déclarées (non affichées). */
 export const ALL_CANDIDATES = (candidatesJson as unknown as { candidates: Candidate[] }).candidates;
@@ -19,8 +17,6 @@ export interface RaceContext {
   sources?: string[];
 }
 export const CONTEXT = (candidatesJson as unknown as { context?: RaceContext }).context;
-export const POLLS = pollsJson as unknown as PollsData;
-export const NEWS = (newsJson as unknown as { updatedAt: string; items: Record<string, NewsItem[]> });
 
 export const CANDIDATE_BY_ID: Record<string, Candidate> = Object.fromEntries(CANDIDATES.map((c) => [c.id, c]));
 
@@ -78,11 +74,7 @@ export function position(c: Candidate, withDrift: boolean) {
   return { eco: clamp(c.eco + c.drift.eco), soc: clamp(c.soc + c.drift.soc) };
 }
 
-export function formatDate(iso: string, opts: Intl.DateTimeFormatOptions = { day: 'numeric', month: 'short', year: 'numeric' }) {
-  const d = new Date(iso);
-  if (isNaN(d.getTime())) return iso;
-  return d.toLocaleDateString('fr-FR', opts);
-}
+export { formatDate } from './format';
 
 /** Définition des deux axes, affichée partout où une étiquette apparaît. */
 export const AXES = {

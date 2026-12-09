@@ -3,7 +3,7 @@ import { ISSUES } from '../data/issues';
 import { stanceLabel } from '../lib/quiz';
 import { AxisScale } from './ui';
 import type { Candidate } from '../types';
-import type { Nav } from '../App';
+import type { Nav } from '../lib/route';
 
 type Axis = 'eco' | 'soc';
 

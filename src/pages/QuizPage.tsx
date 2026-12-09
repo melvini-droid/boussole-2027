@@ -16,8 +16,10 @@ import {
   type Profile,
 } from '../lib/quiz';
 import { Avatar } from '../components/ui';
+import { shareResult, type ShareOutcome } from '../lib/shareResult';
 import Compass from '../components/Compass';
-import type { Nav } from '../App';
+import type { Nav } from '../lib/route';
+import { useTitle } from '../lib/useTitle';
 
 const LENGTHS = [
   { n: 10, label: 'Court', hint: '≈ 3 min' },
@@ -30,6 +32,7 @@ type View = 'intro' | 'quiz' | 'results';
 const plural = (n: number, word: string) => `${n} ${word}${n > 1 ? 's' : ''}`;
 
 export default function QuizPage({ nav }: { nav: Nav }) {
+  useTitle('Quiz');
   const [profile, setProfile] = useState<Profile>(() => loadProfile());
   const [view, setView] = useState<View>(() => (profile.quizzes.length > 0 && !profile.draft ? 'results' : 'intro'));
   const [step, setStep] = useState(0);
@@ -404,6 +407,11 @@ function Results({
             <button className="btn" onClick={() => nav('boussole')}>
               Ouvrir la boussole
             </button>
+            <ShareButton
+              top={ranking.slice(0, 3).map((r) => ({ name: r.candidate.name, score: r.score, color: r.candidate.color }))}
+              eco={ecoLabel(pos.eco)}
+              soc={socLabel(pos.soc)}
+            />
           </div>
           <div style={{ marginTop: 12 }}>
             <ForgetButton nbQuizzes={nbQuizzes} onForget={onForget} />
@@ -463,6 +471,41 @@ function Results({
           nombre de vos réponses sur ce sujet. En vert : vous êtes proches.
         </div>
       </div>
+    </>
+  );
+}
+
+const SHARE_MESSAGES: Partial<Record<ShareOutcome, string>> = {
+  copied: 'Texte copié et image téléchargée : il ne reste qu’à les coller où vous voulez.',
+  downloaded: 'Image téléchargée.',
+  failed: 'Le partage n’est pas disponible sur cet appareil.',
+};
+
+/** Partager son top 3 : image + texte avec le lien du quiz (rien n'est envoyé sans action de l'utilisateur). */
+function ShareButton(props: { top: { name: string; score: number; color: string }[]; eco: string; soc: string }) {
+  const [busy, setBusy] = useState(false);
+  const [msg, setMsg] = useState<string | null>(null);
+  if (!props.top.length) return null;
+  return (
+    <>
+      <button
+        className="btn"
+        disabled={busy}
+        onClick={async () => {
+          setBusy(true);
+          setMsg(null);
+          const r = await shareResult(props);
+          setBusy(false);
+          setMsg(SHARE_MESSAGES[r] ?? null);
+        }}
+      >
+        {busy ? 'Préparation…' : 'Partager mon résultat'}
+      </button>
+      {msg && (
+        <div className="tiny" role="status" style={{ flexBasis: '100%' }}>
+          {msg}
+        </div>
+      )}
     </>
   );
 }

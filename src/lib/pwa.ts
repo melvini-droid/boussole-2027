@@ -21,14 +21,52 @@ if (typeof window !== 'undefined') {
   });
 }
 
-/** Enregistre le service worker (en production uniquement : en développement, Vite sert les fichiers à la volée). */
+let updateReady = false;
+const HOUR = 3600_000;
+
+/**
+ * Enregistre le service worker (en production uniquement : en développement, Vite sert les fichiers à la volée).
+ * Quand une nouvelle version est publiée, le nouveau service worker prend la main : on propose alors de recharger.
+ */
 export function registerServiceWorker() {
   if (!('serviceWorker' in navigator) || !import.meta.env.PROD) return;
-  window.addEventListener('load', () => {
-    navigator.serviceWorker.register('./sw.js').catch(() => {
-      /* hors HTTPS ou navigateur incompatible : l'application fonctionne normalement */
-    });
+  // Une page déjà contrôlée qui change de service worker = nouvelle version installée.
+  // (Le tout premier service worker, lui, ne signale rien : la page est déjà à jour.)
+  let controlled = !!navigator.serviceWorker.controller;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (controlled) {
+      updateReady = true;
+      notify();
+    }
+    controlled = true;
   });
+  window.addEventListener('load', () => {
+    navigator.serviceWorker
+      .register('./sw.js')
+      .then((reg) => {
+        // L'application installée peut rester ouverte des jours : on vérifie les mises à jour au retour sur l'onglet.
+        let lastCheck = Date.now();
+        document.addEventListener('visibilitychange', () => {
+          if (document.visibilityState !== 'visible' || Date.now() - lastCheck < HOUR) return;
+          lastCheck = Date.now();
+          reg.update().catch(() => undefined);
+        });
+      })
+      .catch(() => {
+        /* hors HTTPS ou navigateur incompatible : l'application fonctionne normalement */
+      });
+  });
+}
+
+/** Bandeau « nouvelle version disponible ». */
+export function useUpdateAvailable() {
+  const [, force] = useState(0);
+  useEffect(() => {
+    const l = () => force((n) => n + 1);
+    listeners.add(l);
+    return () => void listeners.delete(l);
+  }, []);
+  return { updateReady, reload: () => window.location.reload() };
 }
 
 /** Bouton « Installer l'application » : disponible quand le navigateur le permet. */

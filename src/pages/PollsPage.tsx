@@ -1,9 +1,11 @@
 import { useMemo, useState } from 'react';
 import LineChart from '../components/LineChart';
 import { Delta } from '../components/ui';
-import { candidateByName, colorFor, DAY_MS, formatDate, POLLS, toTime } from '../lib/data';
+import { candidateByName, colorFor, DAY_MS, formatDate, toTime } from '../lib/data';
+import { POLLS } from '../lib/pollsData';
 import { computePollStats, institutes } from '../lib/polls';
-import type { Nav } from '../App';
+import type { Nav } from '../lib/route';
+import { useTitle } from '../lib/useTitle';
 
 const PERIODS = [
   { key: '3m', label: '3 mois', days: 92 },
@@ -13,6 +15,7 @@ const PERIODS = [
 ];
 
 export default function PollsPage({ nav }: { nav: Nav }) {
+  useTitle('Sondages');
   const [period, setPeriod] = useState('12m');
   const [institute, setInstitute] = useState('');
   // par défaut : on n'affiche que les candidats suivis ; les autres personnalités testées sont activables
@@ -86,8 +89,8 @@ export default function PollsPage({ nav }: { nav: Nav }) {
         (marge d'erreur de ± 2 à 3 points).
       </p>
 
-      <div className="kpi-grid">
-        {tracked.slice(0, 5).map((s) => (
+      <div className="kpi-grid poll-kpis">
+        {tracked.slice(0, 6).map((s) => (
           <button
             key={s.name}
             className="kpi"
@@ -116,7 +119,7 @@ export default function PollsPage({ nav }: { nav: Nav }) {
               </button>
             ))}
           </div>
-          <select className="search" style={{ maxWidth: 220 }} value={institute} onChange={(e) => setInstitute(e.target.value)}>
+          <select className="search" style={{ maxWidth: 220 }} aria-label="Institut de sondage" value={institute} onChange={(e) => setInstitute(e.target.value)}>
             <option value="">Tous les instituts</option>
             {institutes().map((i) => (
               <option key={i}>{i}</option>

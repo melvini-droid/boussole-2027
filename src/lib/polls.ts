@@ -1,4 +1,5 @@
-import { candidateByName, colorFor, DAY_MS, POLLS, smoothTrend, toTime, valueAt } from './data';
+import { candidateByName, colorFor, DAY_MS, smoothTrend, toTime, valueAt } from './data';
+import { POLLS } from './pollsData';
 import type { Series } from '../components/LineChart';
 
 export interface PollStat {

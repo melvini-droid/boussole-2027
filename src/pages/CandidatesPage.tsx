@@ -3,12 +3,14 @@ import { AxisScale, Avatar, Delta, StanceBar } from '../components/ui';
 import Compass from '../components/Compass';
 import LineChart from '../components/LineChart';
 import PositionExplainer, { DirectionTag } from '../components/PositionExplainer';
-import { AXES, CANDIDATES, CANDIDATE_BY_ID, driftSummary, ecoLabel, fmtScore, formatDate, NEWS, position, socLabel } from '../lib/data';
+import { AXES, CANDIDATES, CANDIDATE_BY_ID, driftSummary, ecoLabel, fmtScore, formatDate, position, socLabel } from '../lib/data';
+import { NEWS } from '../lib/news';
 import { computePollStats, type PollStat } from '../lib/polls';
 import { stanceLabel } from '../lib/quiz';
 import { ISSUES, THEMES } from '../data/issues';
 import type { Candidate, Proposal } from '../types';
-import type { Nav } from '../App';
+import { hrefFor, type Nav } from '../lib/route';
+import { useTitle } from '../lib/useTitle';
 
 type Sort = 'polls' | 'eco' | 'soc' | 'name';
 
@@ -21,6 +23,7 @@ export default function CandidatesPage({ nav, id }: { nav: Nav; id?: string }) {
   const stats = useMemo(() => computePollStats(), []);
   const [sort, setSort] = useState<Sort>('polls');
   const [reversed, setReversed] = useState(false);
+  useTitle(id && CANDIDATE_BY_ID[id] ? CANDIDATE_BY_ID[id].name : 'Candidats');
   if (id && CANDIDATE_BY_ID[id]) return <CandidateDetail id={id} nav={nav} stats={stats} />;
   const shareOf = (cid: string) => stats.find((s) => s.id === cid);
   const sorted = [...CANDIDATES].sort((a, b) => {
@@ -63,6 +66,12 @@ export default function CandidatesPage({ nav, id }: { nav: Nav; id?: string }) {
       </p>
 
       <Spectrum nav={nav} />
+
+      <div className="compare-cta">
+        <a className="btn" href={hrefFor('comparer')}>
+          Comparer deux candidats, sujet par sujet →
+        </a>
+      </div>
 
       <div className="list-toolbar">
         <span className="section-title" style={{ margin: 0 }}>
@@ -285,8 +294,11 @@ function CandidateDetail({ id, nav, stats }: { id: string; nav: Nav; stats: Poll
             </div>
           ))}
         </div>
-        <div className="tiny" style={{ marginTop: 12 }}>
-          Statut : {c.statusNote}
+        <div className="row wrap" style={{ marginTop: 12, justifyContent: 'space-between' }}>
+          <span className="tiny">Statut : {c.statusNote}</span>
+          <a className="btn" href={hrefFor('comparer', c.id)}>
+            Comparer avec un autre candidat
+          </a>
         </div>
       </section>
 

@@ -4,11 +4,11 @@ Application web gratuite pour comprendre la présidentielle française de 2027 :
 
 | Onglet | Ce qu'on y trouve |
 |---|---|
-| **Application installable (PWA)** | Bouton « Installer l'application » (Chrome, Edge, Android) ou « Sur l'écran d'accueil » (iOS). Fonctionne hors ligne grâce au service worker `public/sw.js`. |
-| **Boussole** | Carte 2D : axe économique (social ↔ libéral) × axe sociétal (progressiste ↔ ferme). Position « programme » et position actualisée selon les déclarations récentes (flèches). Taille des pastilles = sondages (option). |
-| **Candidats** | Candidats **déclarés uniquement**. Vue d'ensemble sur les deux axes, puis fiche par candidat : ligne politique, mesures phares, **pourquoi ce positionnement** (mesures qui le fondent et le nuancent), programme par thème, position sur 22 sujets, déclarations, actualité, sondages. |
+| **Application installable (PWA)** | Bouton « Installer l'application » (Chrome, Edge, Android) ou « Sur l'écran d'accueil » (iOS). Fonctionne entièrement hors ligne : le service worker `public/sw.js` met en cache tous les fichiers du site. Quand une nouvelle version est publiée, un bandeau propose de recharger. Sur téléphone, la navigation se fait par une barre d'onglets en bas d'écran. |
+| **Boussole** | Carte 2D : axe économique (social ↔ libéral) × axe sociétal (progressiste ↔ ferme). Position « programme » et position actualisée selon les déclarations récentes (flèches). Taille des pastilles = sondages (option). Textes et pastilles restent lisibles sur téléphone. En dessous : **agenda de la campagne** (prochaines échéances, dates du scrutin, derniers faits marquants). |
+| **Candidats** | Candidats **déclarés uniquement**. Vue d'ensemble sur les deux axes, puis fiche par candidat : ligne politique, mesures phares, **pourquoi ce positionnement** (mesures qui le fondent et le nuancent), programme par thème, position sur 22 sujets, déclarations, actualité, sondages. **Comparateur** : deux candidats côte à côte, sujet par sujet (`#/comparer/<id1>,<id2>`). |
 | **Sondages** | Tous les sondages du 1ᵉʳ tour depuis 2025, moyenne lissée, dynamique à 1 et 3 mois, filtre par institut et période, tableau des derniers sondages, hypothèses de second tour. |
-| **Quiz** | Banque de 88 affirmations (4 formulations par sujet) ; chaque quiz en tire 10, 16 ou 22, différentes à chaque fois. Les quiz successifs s'additionnent dans un profil gardé sur l'appareil, effaçable avec « Oublier mon profil ». Réponses en 5 niveaux + « important pour moi ». Résultat : affinité en % avec chaque candidat, points d'accord / de désaccord, votre position sur la boussole. |
+| **Quiz** | Banque de 88 affirmations (4 formulations par sujet) ; chaque quiz en tire 10, 16 ou 22, différentes à chaque fois. Les quiz successifs s'additionnent dans un profil gardé sur l'appareil, effaçable avec « Oublier mon profil ». Réponses en 5 niveaux + « important pour moi ». Résultat : affinité en % avec chaque candidat, points d'accord / de désaccord, votre position sur la boussole, et **partage du résultat** (image + texte avec le lien du quiz, via le partage du téléphone ; sur ordinateur, texte copié et image téléchargée). |
 | **Idées & histoire** | Pour chaque grande idée, un dossier : enjeu, variantes proposées par les candidats, débat, coût, gagnants / perdants, faisabilité juridique, **précédents** (objectif affiché, résultat, justification du verdict, leçon pour 2027) et synthèse. |
 | **La France en chiffres** | Six écrans de chiffres officiels pour comprendre le pays : compteur de la dette publique en temps réel (extrapolé du dernier chiffre Insee), camembert des dépenses (budget de l'État 2026 et toute la dépense publique 2025), PIB et croissance, actifs / chômeurs / retraités, délits et crimes enregistrés, immigration. Chaque écran explique les chiffres et cite ses sources, et propose **« Comparer dans le temps »** : les mêmes indicateurs décennie par décennie depuis les années 60 (séries longues dans `src/data/france-history.ts`, avec les ruptures de méthode signalées). |
 | **Mode clair / sombre** | Bouton soleil / lune dans l’en-tête. Suit le réglage de l’appareil tant que l’utilisateur n’a rien choisi, puis mémorise son choix. |
@@ -23,6 +23,7 @@ Application web gratuite pour comprendre la présidentielle française de 2027 :
 | IA (actualisation des positions) | **GitHub Models** via le jeton fourni automatiquement par GitHub Actions — aucune clé, aucun compte payant. Option : clé gratuite Google Gemini |
 | Planification | GitHub Actions (cron quotidien, gratuit pour les dépôts publics) |
 | Données du quiz | Stockées uniquement dans le navigateur de l'utilisateur |
+| Polices | Inter et Newsreader hébergées avec le site (paquets `@fontsource-variable`) : aucun appel à Google Fonts |
 
 ## 🚀 Lancer en local
 
@@ -32,6 +33,12 @@ npm run dev
 ```
 
 Puis ouvrir http://localhost:5173.
+
+Lancer les tests (calcul du quiz, moyenne des sondages, agenda) :
+
+```powershell
+npm test
+```
 
 Actualiser les données à la main :
 
@@ -78,8 +85,10 @@ src/
     issue-details/    ← un JSON par idée : enjeu, variantes, coût, faisabilité, analyse des précédents
     polls.json        ← sondages (généré par scripts/update_polls.py)
     news.json         ← actualités (généré par scripts/update-news.mjs)
-  pages/              ← un fichier par onglet
-  components/         ← boussole (SVG), graphique des sondages (SVG), éléments d'interface
+  pages/              ← un fichier par onglet, chargé à la demande (+ ComparePage : comparateur)
+  components/         ← boussole (SVG), graphique des sondages (SVG), agenda, éléments d'interface
+  lib/                ← calculs (quiz, sondages, agenda), PWA, thème, partage du résultat
+  lib/__tests__/      ← tests (Vitest)
 public/
   manifest.webmanifest, sw.js, icons/   ← PWA (icônes générées par scripts/make-icons.mjs)
 scripts/
@@ -94,7 +103,8 @@ scripts/
 
 - **Ajouter / modifier un candidat** : éditer `src/data/candidates.json` (positions de −10 à +10, positions sur les sujets de −2 à +2). Seuls les candidats `"status": "déclaré"` sont affichés. Chaque mesure peut porter `eco` / `soc` (−2…+2), `why` (justification) et `flagship` (mesure phare).
 - **Compléter une idée** : `src/data/issue-details/<clé>.json` (le tableau `precedents` suit l'ordre de `issues.ts`).
-- **Nouvelle version de l'application installée** : changer `VERSION` dans `public/sw.js` pour vider les anciens caches.
+- **Nouvelle version de l'application installée** : rien à faire. À chaque compilation, `vite.config.ts` inscrit dans `dist/sw.js` une version calculée à partir des fichiers et la liste des fichiers à mettre en cache ; les utilisateurs voient alors le bandeau « nouvelle version ».
+- **Performance** : chaque onglet est un fichier séparé, chargé à la demande puis préchargé en arrière-plan. `polls.json` est allégé à la compilation (seuls les champs affichés sont gardés : institut, date, résultats) ; le fichier source garde tout.
 - **Ajouter une idée** : ajouter une entrée dans `src/data/issues.ts` ; elle apparaît automatiquement dans le quiz et l'onglet Idées.
 - **Mettre à jour les chiffres clés** : modifier `src/data/france-stats.ts` (chaque bloc indique sa date de référence et sa source), puis `STATS_CHECKED_AT`.
 - Les positions sur la boussole sont des **estimations argumentées** : la justification est affichée pour chaque candidat.

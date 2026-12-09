@@ -5,7 +5,8 @@ import { CANDIDATES, CANDIDATE_BY_ID } from '../lib/data';
 import { stanceLabel } from '../lib/quiz';
 import { Avatar, OUTCOME_INFO, OUTCOMES, OutcomeBadge, outcomeClass, StanceBar } from '../components/ui';
 import type { Issue, IssueDetail, Outcome, Precedent } from '../types';
-import type { Nav } from '../App';
+import type { Nav } from '../lib/route';
+import { useTitle } from '../lib/useTitle';
 
 const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 
@@ -32,6 +33,7 @@ const DIFFICULTY: Record<string, { label: string; n: number }> = {
 export default function IdeasPage({ nav, id }: { nav: Nav; id?: string }) {
   const [q, setQ] = useState('');
   const [theme, setTheme] = useState('');
+  useTitle(id && ISSUE_BY_KEY[id] ? ISSUE_BY_KEY[id].title : 'Idées & histoire');
   if (id && ISSUE_BY_KEY[id]) return <IdeaDetail key={id} id={id} nav={nav} />;
 
   const list = ISSUES.filter(

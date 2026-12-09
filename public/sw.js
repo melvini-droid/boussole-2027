@@ -1,16 +1,19 @@
 // Service worker de Boussole 2027 : application utilisable hors ligne et installable.
+// - VERSION et PRECACHE sont remplis à la compilation (vite.config.ts) : chaque publication a sa
+//   propre version, ce qui vide les anciens caches et prévient les utilisateurs qu'une mise à jour existe ;
 // - pages : réseau d'abord (données actualisées chaque jour), copie en cache si hors ligne ;
 // - fichiers compilés (assets/*, noms uniques) : cache d'abord ;
-// - autres ressources (icônes, polices) : cache puis actualisation en arrière-plan.
-const VERSION = 'v1';
+// - autres ressources (photos, icônes) : cache puis actualisation en arrière-plan.
+const VERSION = 'dev';
+const PRECACHE = [];
 const CACHE = 'boussole-' + VERSION;
-const CORE = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/favicon-32.png'];
+const CORE = ['./', './index.html', './manifest.webmanifest'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches
       .open(CACHE)
-      .then((c) => c.addAll(CORE))
+      .then((c) => c.addAll(Array.from(new Set([...CORE, ...PRECACHE]))))
       .then(() => self.skipWaiting()),
   );
 });
@@ -44,28 +47,28 @@ async function cacheFirst(request) {
   return res;
 }
 
-async function staleWhileRevalidate(request) {
+async function staleWhileRevalidate(event, request) {
   const cache = await caches.open(CACHE);
-  const hit = await cache.match(request);
+  const hit = await cache.match(request, { ignoreSearch: true });
   const net = fetch(request)
     .then((res) => {
-      if (res.ok || res.type === 'opaque') cache.put(request, res.clone());
+      if (res.ok) cache.put(request, res.clone());
       return res;
     })
-    .catch(() => hit);
-  return hit || net;
+    .catch(() => hit || Response.error());
+  if (hit) {
+    event.waitUntil(net.catch(() => undefined));
+    return hit;
+  }
+  return net;
 }
 
 self.addEventListener('fetch', (event) => {
   const { request } = event;
   if (request.method !== 'GET') return;
   const url = new URL(request.url);
+  if (url.origin !== self.location.origin) return;
   if (request.mode === 'navigate') return event.respondWith(networkFirst(request));
-  if (url.origin === self.location.origin) {
-    if (url.pathname.includes('/assets/')) return event.respondWith(cacheFirst(request));
-    return event.respondWith(staleWhileRevalidate(request));
-  }
-  if (url.hostname === 'fonts.googleapis.com' || url.hostname === 'fonts.gstatic.com') {
-    return event.respondWith(staleWhileRevalidate(request));
-  }
+  if (url.pathname.includes('/assets/')) return event.respondWith(cacheFirst(request));
+  return event.respondWith(staleWhileRevalidate(event, request));
 });

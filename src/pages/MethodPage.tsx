@@ -1,6 +1,11 @@
-import { CANDIDATES, CONTEXT, formatDate, NEWS, PHOTOS, POLLS } from '../lib/data';
+import { CANDIDATES, CONTEXT, formatDate, PHOTOS } from '../lib/data';
+import { NEWS } from '../lib/news';
+import { POLLS } from '../lib/pollsData';
+import { parseFuzzyDate } from '../lib/agenda';
+import { useTitle } from '../lib/useTitle';
 
 export default function MethodPage() {
+  useTitle('Méthode & sources');
   return (
     <div style={{ maxWidth: 820 }}>
       <h1 className="page-title">Méthode & sources</h1>
@@ -29,7 +34,7 @@ export default function MethodPage() {
           <div className="timeline">
             {CONTEXT.upcoming.map((u, i) => (
               <div key={i} className="item">
-                <div className="tiny">{u.date}</div>
+                <div className="tiny">{parseFuzzyDate(u.date)?.label ?? u.date}</div>
                 <div className="small">
                   {u.event}{' '}
                   {u.source && (

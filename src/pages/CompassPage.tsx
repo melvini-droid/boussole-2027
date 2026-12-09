@@ -1,16 +1,19 @@
 import { useMemo, useState } from 'react';
 import Compass from '../components/Compass';
+import Agenda from '../components/Agenda';
 import { Avatar } from '../components/ui';
 import PositionExplainer from '../components/PositionExplainer';
 import { CANDIDATES, CANDIDATE_BY_ID, driftSummary, ecoLabel, formatDate, position, socLabel } from '../lib/data';
 import { latestShareById } from '../lib/polls';
 import { loadAnswers, userPosition } from '../lib/quiz';
 import { ISSUES } from '../data/issues';
-import type { Nav } from '../App';
+import type { Nav } from '../lib/route';
+import { useTitle } from '../lib/useTitle';
 
 type Mode = 'programme' | 'recent';
 
 export default function CompassPage({ nav }: { nav: Nav }) {
+  useTitle(undefined);
   const [mode, setMode] = useState<Mode>('programme');
   const [sized, setSized] = useState(false);
   const [selected, setSelected] = useState<string | null>(null);
@@ -160,6 +163,8 @@ export default function CompassPage({ nav }: { nav: Nav }) {
           )}
         </div>
       </div>
+      <div className="spacer" />
+      <Agenda />
     </>
   );
 }
