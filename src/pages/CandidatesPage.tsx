@@ -4,7 +4,7 @@ import Compass from '../components/Compass';
 import LineChart from '../components/LineChart';
 import PositionExplainer, { DirectionTag } from '../components/PositionExplainer';
 import { AXES, CANDIDATES, CANDIDATE_BY_ID, driftSummary, ecoLabel, fmtScore, formatDate, position, socLabel } from '../lib/data';
-import { NEWS } from '../lib/news';
+import { NEWS_UPDATED_AT, useNews } from '../lib/news';
 import { computePollStats, type PollStat } from '../lib/polls';
 import { stanceLabel } from '../lib/quiz';
 import { ISSUES, THEMES } from '../data/issues';
@@ -238,7 +238,7 @@ function CandidateDetail({ id, nav, stats }: { id: string; nav: Nav; stats: Poll
   const c = CANDIDATE_BY_ID[id];
   const p = position(c, false);
   const s = stats.find((x) => x.id === id);
-  const news = NEWS.items?.[id] ?? [];
+  const news = useNews(id);
   const d = driftSummary(c);
   const themes = Array.from(new Set(c.proposals.map((pr) => pr.theme)));
   const known = ISSUES.filter((is) => c.issues[is.key] !== undefined);
@@ -448,7 +448,9 @@ function CandidateDetail({ id, nav, stats }: { id: string; nav: Nav; stats: Poll
         </div>
         <div className="card">
           <div className="section-title">Dans l'actualité</div>
-          {news.length === 0 ? (
+          {news === undefined ? (
+            <div className="small muted">Chargement…</div>
+          ) : news.length === 0 ? (
             <div className="small muted">Aucun article récupéré pour l'instant. Le flux est actualisé chaque jour.</div>
           ) : (
             news.slice(0, 10).map((n, i) => (
@@ -462,7 +464,7 @@ function CandidateDetail({ id, nav, stats }: { id: string; nav: Nav; stats: Poll
               </div>
             ))
           )}
-          {NEWS.updatedAt && <div className="tiny" style={{ marginTop: 8 }}>Dernière actualisation : {formatDate(NEWS.updatedAt)}</div>}
+          {NEWS_UPDATED_AT && <div className="tiny" style={{ marginTop: 8 }}>Dernière actualisation : {formatDate(NEWS_UPDATED_AT)}</div>}
         </div>
       </div>
     </>

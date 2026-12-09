@@ -34,10 +34,14 @@ npm run dev
 
 Puis ouvrir http://localhost:5173.
 
-Lancer les tests (calcul du quiz, moyenne des sondages, agenda) :
+Lancer les tests (calcul du quiz, moyenne des sondages, agenda, contrôle des données) et la vérification du code :
 
 ```powershell
 npm test
+```
+
+```powershell
+npm run lint
 ```
 
 Actualiser les données à la main :
@@ -96,6 +100,8 @@ scripts/
   polls_parser.py     ← analyse des tableaux Wikipédia
   update-news.mjs     ← Google Actualités RSS → news.json
   update-positions.mjs← IA → champ "drift" de chaque candidat
+  validate-data.mjs   ← contrôle les données récupérées avant leur enregistrement (sinon garde celles de la veille)
+  make-og-image.py    ← image d'aperçu des liens partagés (public/og-image.png)
 .github/workflows/update-and-deploy.yml
 ```
 
@@ -104,7 +110,10 @@ scripts/
 - **Ajouter / modifier un candidat** : éditer `src/data/candidates.json` (positions de −10 à +10, positions sur les sujets de −2 à +2). Seuls les candidats `"status": "déclaré"` sont affichés. Chaque mesure peut porter `eco` / `soc` (−2…+2), `why` (justification) et `flagship` (mesure phare).
 - **Compléter une idée** : `src/data/issue-details/<clé>.json` (le tableau `precedents` suit l'ordre de `issues.ts`).
 - **Nouvelle version de l'application installée** : rien à faire. À chaque compilation, `vite.config.ts` inscrit dans `dist/sw.js` une version calculée à partir des fichiers et la liste des fichiers à mettre en cache ; les utilisateurs voient alors le bandeau « nouvelle version ».
-- **Performance** : chaque onglet est un fichier séparé, chargé à la demande puis préchargé en arrière-plan. `polls.json` est allégé à la compilation (seuls les champs affichés sont gardés : institut, date, résultats) ; le fichier source garde tout.
+- **Aperçu des liens partagés** : balises Open Graph dans `index.html` et image `public/og-image.png` (régénérer avec `python scripts/make-og-image.py`). L'adresse du site vient du champ `homepage` de `package.json` (ou de la variable `SITE_URL` à la compilation).
+- **Données quotidiennes** : avant d'enregistrer, `scripts/validate-data.mjs --restore` vérifie sondages, actualités et candidats (structure, valeurs plausibles, pas de perte massive) ; un fichier suspect est remplacé par la version de la veille et un avertissement apparaît dans GitHub Actions.
+- **Mises à jour** : Dependabot (`.github/dependabot.yml`) propose chaque lundi les nouvelles versions des actions et des paquets npm, à relire avant fusion.
+- **Performance** : chaque onglet est un fichier séparé, chargé à la demande puis préchargé en arrière-plan. `polls.json` est allégé à la compilation (seuls les champs affichés sont gardés : institut, date, résultats) ; le fichier source garde tout. Les dossiers d'idées ne sont chargés qu'à leur ouverture (le tableau utilise un index généré à la compilation) et les actualités candidat par candidat (10 articles chacun).
 - **Ajouter une idée** : ajouter une entrée dans `src/data/issues.ts` ; elle apparaît automatiquement dans le quiz et l'onglet Idées.
 - **Mettre à jour les chiffres clés** : modifier `src/data/france-stats.ts` (chaque bloc indique sa date de référence et sa source), puis `STATS_CHECKED_AT`.
 - Les positions sur la boussole sont des **estimations argumentées** : la justification est affichée pour chaque candidat.

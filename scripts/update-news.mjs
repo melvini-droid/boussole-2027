@@ -53,7 +53,9 @@ const { candidates } = JSON.parse(await readFile(CANDS, 'utf8'));
 let previous = { items: {} };
 try {
   previous = JSON.parse(await readFile(OUT, 'utf8'));
-} catch {}
+} catch {
+  /* premier lancement : pas d'actualités précédentes */
+}
 
 const items = {};
 for (const c of candidates) {

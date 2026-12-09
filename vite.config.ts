@@ -5,10 +5,14 @@ import { execSync } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
+import { fileURLToPath } from 'node:url';
 
 const pkg = JSON.parse(readFileSync(new URL('./package.json', import.meta.url), 'utf8'));
 const polls = JSON.parse(readFileSync(new URL('./src/data/polls.json', import.meta.url), 'utf8'));
 const candidates = JSON.parse(readFileSync(new URL('./src/data/candidates.json', import.meta.url), 'utf8'));
+
+// Adresse publique du site (aperçu des liens partagés) : package.json → homepage, ou variable SITE_URL.
+const SITE_URL = (process.env.SITE_URL || pkg.homepage || '').replace(/\/?$/, '/');
 
 const git = (cmd: string) => {
   try {
@@ -42,6 +46,64 @@ function slimPolls(): Plugin {
 }
 
 /**
+ * Modules de données générés à la compilation, pour ne charger que ce qui est affiché :
+ * - virtual:issue-summary : pour chaque idée, l'outil, la difficulté et les verdicts corrigés
+ *   (le tableau des idées n'a besoin que de ça ; le dossier complet est chargé à l'ouverture) ;
+ * - virtual:news : date d'actualisation et, par candidat, de quoi charger ses actualités ;
+ * - virtual:news/<id> : les 10 articles affichés sur la fiche d'un candidat.
+ */
+const NEWS_PER_CANDIDATE = 10;
+function dataModules(): Plugin {
+  const dataDir = fileURLToPath(new URL('./src/data/', import.meta.url));
+  const newsFile = join(dataDir, 'news.json');
+  const detailsDir = join(dataDir, 'issue-details');
+  const readNews = () => JSON.parse(readFileSync(newsFile, 'utf8')) as { updatedAt: string; items: Record<string, unknown[]> };
+  return {
+    name: 'boussole-data-modules',
+    resolveId(id) {
+      return id === 'virtual:issue-summary' || id === 'virtual:news' || id.startsWith('virtual:news/') ? '\0' + id : null;
+    },
+    load(id) {
+      if (id === '\0virtual:issue-summary') {
+        const out: Record<string, unknown> = {};
+        for (const f of readdirSync(detailsDir).filter((f) => f.endsWith('.json'))) {
+          this.addWatchFile(join(detailsDir, f));
+          const d = JSON.parse(readFileSync(join(detailsDir, f), 'utf8'));
+          out[d.key] = {
+            vehicle: d.implementation?.vehicle,
+            difficulty: d.implementation?.difficulty,
+            outcomes: (d.precedents ?? []).map((p: { outcome?: string }) => p.outcome ?? null),
+          };
+        }
+        return `export default ${JSON.stringify(out)};`;
+      }
+      if (id === '\0virtual:news') {
+        this.addWatchFile(newsFile);
+        const n = readNews();
+        const loaders = Object.keys(n.items)
+          .map((k) => `${JSON.stringify(k)}: () => import(${JSON.stringify('virtual:news/' + k)}).then((m) => m.default)`)
+          .join(',\n');
+        return `export const updatedAt = ${JSON.stringify(n.updatedAt)};\nexport const loaders = {\n${loaders}\n};`;
+      }
+      if (id.startsWith('\0virtual:news/')) {
+        this.addWatchFile(newsFile);
+        const items = readNews().items[id.slice('\0virtual:news/'.length)] ?? [];
+        return `export default ${JSON.stringify(items.slice(0, NEWS_PER_CANDIDATE))};`;
+      }
+      return null;
+    },
+  };
+}
+
+/** Remplace %SITE_URL% dans index.html (les balises Open Graph exigent une adresse absolue). */
+function siteUrl(): Plugin {
+  return {
+    name: 'boussole-site-url',
+    transformIndexHtml: (html) => html.replace(/%SITE_URL%/g, SITE_URL),
+  };
+}
+
+/**
  * Service worker : après la compilation, inscrit dans dist/sw.js une version unique
  * (empreinte des fichiers) et la liste des fichiers à mettre en cache pour le hors-ligne.
  */
@@ -65,7 +127,7 @@ function serviceWorkerManifest(): Plugin {
       walk(outDir);
       // Polices : seuls les jeux latins servent au français (les autres alphabets ne sont jamais téléchargés).
       const precache = files
-        .filter((f) => f !== 'sw.js' && !f.endsWith('.map') && f !== 'icons/maskable-512.png' && !/-(cyrillic|greek|vietnamese)/.test(f))
+        .filter((f) => f !== 'sw.js' && !f.endsWith('.map') && f !== 'icons/maskable-512.png' && f !== 'og-image.png' && !/-(cyrillic|greek|vietnamese)/.test(f))
         .sort();
       const hash = createHash('sha256');
       for (const f of precache) hash.update(f).update(readFileSync(join(outDir, f)));
@@ -82,7 +144,7 @@ function serviceWorkerManifest(): Plugin {
 // base './' : le site fonctionne aussi bien sur GitHub Pages (sous-dossier)
 // que sur Netlify / Cloudflare Pages / en local.
 export default defineConfig({
-  plugins: [slimPolls(), react(), serviceWorkerManifest()],
+  plugins: [slimPolls(), dataModules(), react(), siteUrl(), serviceWorkerManifest()],
   base: './',
   build: {
     rollupOptions: {

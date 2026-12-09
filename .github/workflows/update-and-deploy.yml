@@ -43,6 +43,8 @@ jobs:
           NVIDIA_MODEL: ${{ vars.NVIDIA_MODEL }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - name: Vérifier les données (sinon garder celles de la veille)
+        run: node scripts/validate-data.mjs --restore
       - name: Enregistrer les changements
         run: |
           git config user.name "boussole-bot"
@@ -68,6 +70,7 @@ jobs:
           node-version: 24
           cache: npm
       - run: npm ci
+      - run: npm run lint
       - run: npm test
       - run: npm run build
       - uses: actions/configure-pages@v6

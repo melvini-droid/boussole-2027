@@ -1,0 +1,31 @@
+# Mises à jour automatiques : GitHub propose chaque semaine une demande de fusion (pull request)
+# par groupe, à relire et fusionner à la main. Rien n'est publié sans validation.
+version: 2
+updates:
+  # Actions du workflow de publication (évite les avertissements de fin de vie, comme Node 20).
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+      timezone: Europe/Paris
+    groups:
+      actions:
+        patterns: ['*']
+    commit-message:
+      prefix: 'Publication'
+
+  # Paquets npm : une seule demande pour les mises à jour mineures et correctifs ;
+  # les versions majeures arrivent à part, car elles peuvent demander des adaptations.
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+      timezone: Europe/Paris
+    open-pull-requests-limit: 5
+    groups:
+      mineures:
+        update-types: ['minor', 'patch']
+    commit-message:
+      prefix: 'Dépendances'

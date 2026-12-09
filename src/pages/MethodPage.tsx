@@ -1,5 +1,5 @@
 import { CANDIDATES, CONTEXT, formatDate, PHOTOS } from '../lib/data';
-import { NEWS } from '../lib/news';
+import { NEWS_UPDATED_AT } from '../lib/news';
 import { POLLS } from '../lib/pollsData';
 import { parseFuzzyDate } from '../lib/agenda';
 import { useTitle } from '../lib/useTitle';
@@ -119,7 +119,7 @@ export default function MethodPage() {
         <p className="small" style={{ marginBottom: 0 }}>
           Cet outil ne soutient aucun candidat. Tout positionnement sur deux axes simplifie la réalité : des candidats proches sur la
           carte peuvent diverger fortement sur un sujet précis (Europe, nucléaire, Ukraine…). Utilisez la fiche détaillée et le quiz
-          pour aller plus loin, et consultez les programmes officiels. Actualités récupérées le {formatDate(NEWS.updatedAt || POLLS.updatedAt)}.
+          pour aller plus loin, et consultez les programmes officiels. Actualités récupérées le {formatDate(NEWS_UPDATED_AT || POLLS.updatedAt)}.
         </p>
       </div>
     </div>

@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { ISSUES, ISSUE_BY_KEY, THEMES } from '../data/issues';
-import { ISSUE_DETAILS } from '../lib/issueDetails';
+import { ISSUE_SUMMARY, useIssueDetail } from '../lib/issueDetails';
 import { CANDIDATES, CANDIDATE_BY_ID } from '../lib/data';
 import { stanceLabel } from '../lib/quiz';
 import { Avatar, OUTCOME_INFO, OUTCOMES, OutcomeBadge, outcomeClass, StanceBar } from '../components/ui';
@@ -12,7 +12,7 @@ const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCa
 
 /** Verdict retenu pour un précédent (le fichier de détail peut corriger le verdict d'origine). */
 function outcomeOf(issue: Issue, k: number): Outcome {
-  return ISSUE_DETAILS[issue.key]?.precedents?.[k]?.outcome ?? issue.precedents[k].outcome;
+  return ISSUE_SUMMARY[issue.key]?.outcomes?.[k] ?? issue.precedents[k].outcome;
 }
 
 function camps(key: string) {
@@ -83,20 +83,20 @@ export default function IdeasPage({ nav, id }: { nav: Nav; id?: string }) {
 
 function IdeaRow({ i, nav }: { i: Issue; nav: Nav }) {
   const { pour, contre } = camps(i.key);
-  const det = ISSUE_DETAILS[i.key];
+  const det = ISSUE_SUMMARY[i.key];
   const outcomes = i.precedents.map((_, k) => outcomeOf(i, k));
   return (
     <button className="dossier" onClick={() => nav('idees', i.key)}>
       <div className="dossier-main">
         <h3 className="idea-title">{i.title}</h3>
         <p className="dossier-summary">{i.summary.length > 230 ? i.summary.slice(0, 227).replace(/\s\S*$/, '') + '…' : i.summary}</p>
-        {det && (
+        {det?.vehicle && det.difficulty && (
           <div className="dossier-meta">
             <span>
-              <span className="meta-label">Outil :</span> {det.implementation.vehicle}
+              <span className="meta-label">Outil :</span> {det.vehicle}
             </span>
             <span>
-              <Difficulty level={det.implementation.difficulty} />
+              <Difficulty level={det.difficulty} />
             </span>
           </div>
         )}
@@ -190,7 +190,9 @@ const SECTIONS = [
 
 function IdeaDetail({ id, nav }: { id: string; nav: Nav }) {
   const i = ISSUE_BY_KEY[id];
-  const det: IssueDetail | undefined = ISSUE_DETAILS[id];
+  // Le dossier complet est chargé à l'ouverture (fichier séparé, quelques Ko).
+  const loaded = useIssueDetail(id);
+  const det: IssueDetail | undefined = loaded ?? undefined;
   const { pour, neutre, contre } = camps(id);
   const idx = ISSUES.findIndex((x) => x.key === id);
   const prev = ISSUES[(idx - 1 + ISSUES.length) % ISSUES.length];
@@ -199,6 +201,7 @@ function IdeaDetail({ id, nav }: { id: string; nav: Nav }) {
   const measuresOf = (cid: string) => CANDIDATE_BY_ID[cid]?.proposals.filter((p) => p.issue === id) ?? [];
   const go = (sec: string) => document.getElementById('sec-' + sec)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   const outcomes = i.precedents.map((_, k) => outcomeOf(i, k));
+  if (loaded === undefined) return <div className="page-loading" aria-busy="true">Chargement du dossier…</div>;
 
   return (
     <>

@@ -124,3 +124,11 @@ export interface IssueDetail {
   precedents: { objective: string; verdictWhy: string; lesson: string; outcome?: Outcome }[];
   sources?: { label: string; url: string }[];
 }
+
+/** Ce que le tableau des idées affiche d'un dossier, sans charger le dossier complet. */
+export interface IssueSummary {
+  vehicle?: string;
+  difficulty?: IssueDetail['implementation']['difficulty'];
+  /** Verdict corrigé de chaque précédent (null = verdict d'origine de issues.ts). */
+  outcomes: (Outcome | null)[];
+}

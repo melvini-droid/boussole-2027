@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState, type RefObject } from 'react';
+import { useEffect, useId, useMemo, useRef, useState, type RefObject } from 'react';
 import type { Candidate } from '../types';
 import { initials, photoUrl, position } from '../lib/data';
 
@@ -109,7 +109,6 @@ function placeLabels(items: { id: string; cx: number; cy: number; r: number; lab
       const n = boxes.filter((o) => b.x1 < o.x2 && b.x2 > o.x1 && b.y1 < o.y2 && b.y2 > o.y1).length + (b.x1 < 2 || b.x2 > S - 2 ? 5 : 0);
       if (!overlaps(b)) {
         chosen = c;
-        best = 0;
         break;
       }
       if (n < best) {
@@ -126,6 +125,8 @@ function placeLabels(items: { id: string; cx: number; cy: number; r: number; lab
 export default function Compass({ candidates, withDrift, selected, hovered, onSelect, onHover, user, sizeBy, compact }: Props) {
   const wrap = useRef<HTMLDivElement>(null);
   const u = useScaleUp(wrap);
+  // Identifiants SVG propres à cette boussole : plusieurs boussoles peuvent cohabiter dans la page.
+  const uid = 'cp' + useId().replace(/[^a-zA-Z0-9_-]/g, '');
   const { pad: PAD, inner: INNER, x, y, small, gap } = geometry(u);
   const items = useMemo(() => {
     const { x, y } = geometry(u);
@@ -183,10 +184,10 @@ export default function Compass({ candidates, withDrift, selected, hovered, onSe
     <div className="compass" ref={wrap}>
       <svg viewBox={`0 0 ${S} ${S}`} role="img" aria-label="Boussole politique : axe économique horizontal, axe sociétal vertical">
         <defs>
-          <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+          <marker id={uid + "-arrow"} viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
             <path d="M 0 0 L 10 5 L 0 10 z" fill="var(--text-3)" />
           </marker>
-          <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+          <filter id={uid + "-shadow"} x="-50%" y="-50%" width="200%" height="200%">
             <feDropShadow dx="0" dy="1.5" stdDeviation="2" floodOpacity="0.25" />
           </filter>
         </defs>
@@ -253,7 +254,7 @@ export default function Compass({ candidates, withDrift, selected, hovered, onSe
             return (
               <g key={'arr' + c.id} opacity={dim ? 0.15 : 0.9}>
                 <circle cx={x(base.eco)} cy={y(base.soc)} r="4" fill="none" stroke={c.color} strokeDasharray="2 2" />
-                <line x1={x(base.eco)} y1={y(base.soc)} x2={cx} y2={cy} stroke="var(--text-3)" strokeWidth="1.2" strokeDasharray="3 3" markerEnd="url(#arrow)" />
+                <line x1={x(base.eco)} y1={y(base.soc)} x2={cx} y2={cy} stroke="var(--text-3)" strokeWidth="1.2" strokeDasharray="3 3" markerEnd={`url(#${uid}-arrow)`} />
               </g>
             );
           })}
@@ -264,7 +265,7 @@ export default function Compass({ candidates, withDrift, selected, hovered, onSe
             <circle className="user-pulse" cx={x(user.eco)} cy={y(user.soc)} r={22 * u} fill="var(--accent)" opacity="0.15">
               <animate attributeName="r" values={`${18 * u};${26 * u};${18 * u}`} dur="2.4s" repeatCount="indefinite" />
             </circle>
-            <circle cx={x(user.eco)} cy={y(user.soc)} r={12 * u} fill="var(--accent)" stroke="white" strokeWidth={3 * u} filter="url(#shadow)" />
+            <circle cx={x(user.eco)} cy={y(user.soc)} r={12 * u} fill="var(--accent)" stroke="white" strokeWidth={3 * u} filter={`url(#${uid}-shadow)`} />
             <text x={x(user.eco)} y={y(user.soc) + 30 * u} textAnchor="middle" fontSize={12 * u} fontWeight="800" fill="var(--accent)">
               VOUS
             </text>
@@ -301,7 +302,7 @@ export default function Compass({ candidates, withDrift, selected, hovered, onSe
                 fill={c.color}
                 stroke="var(--surface)"
                 strokeWidth="2.5"
-                filter="url(#shadow)"
+                filter={`url(#${uid}-shadow)`}
                 opacity={c.status === 'incertain' ? 0.55 : 1}
               >
                 <title>
@@ -310,7 +311,7 @@ export default function Compass({ candidates, withDrift, selected, hovered, onSe
               </circle>
               {photoUrl(c.id) ? (
                 <>
-                  <clipPath id={'ph-' + c.id}>
+                  <clipPath id={`${uid}-ph-${c.id}`}>
                     <circle cx={cx} cy={cy} r={r - 2.5} />
                   </clipPath>
                   <image
@@ -320,7 +321,7 @@ export default function Compass({ candidates, withDrift, selected, hovered, onSe
                     width={(r - 2.5) * 2}
                     height={(r - 2.5) * 2}
                     preserveAspectRatio="xMidYMin slice"
-                    clipPath={`url(#ph-${c.id})`}
+                    clipPath={`url(#${uid}-ph-${c.id})`}
                     opacity={c.status === 'incertain' ? 0.55 : 1}
                     style={{ pointerEvents: 'none' }}
                   />
