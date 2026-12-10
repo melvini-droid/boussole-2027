@@ -58,7 +58,7 @@ export default function FiguresPage({ nav, id }: { nav: Nav; id?: string }) {
         délinquance, immigration. Pour chaque écran, les chiffres, ce qu’ils veulent dire et leur source.
       </p>
 
-      <nav className="screen-nav" aria-label="Écrans des chiffres clés">
+      <nav className="screen-nav" aria-label="Écrans des chiffres clés" data-nav-anchor>
         {SCREENS.map((s, i) => (
           <button key={s.key} className={'screen-tab' + (s.key === screen ? ' on' : '')} onClick={() => nav('chiffres', s.key)} aria-current={s.key === screen ? 'page' : undefined}>
             <span className="screen-num">{String(i + 1).padStart(2, '0')}</span>

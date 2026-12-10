@@ -234,6 +234,9 @@ a.brand:hover {
 .theme-btn:hover {
   border-color: var(--text);
 }
+.header {
+  transition: transform 0.25s ease;
+}
 .tabs {
   max-width: 1200px;
   margin: 0 auto;
@@ -249,7 +252,7 @@ a.brand:hover {
 .tab {
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 7px;
   min-height: 44px;
   padding: 0;
   font-weight: 500;
@@ -257,58 +260,173 @@ a.brand:hover {
   color: var(--text-2);
   white-space: nowrap;
   border-bottom: 2px solid transparent;
+  transition: color 0.15s, border-color 0.15s;
+}
+.tab svg {
+  flex: none;
+  color: var(--text-3);
+  transition: color 0.15s;
 }
 .tab:hover {
   color: var(--text);
   text-decoration: none;
+  border-bottom-color: var(--border);
+}
+.tab:hover svg,
+.tab.active svg {
+  color: var(--accent);
 }
 .tab.active {
   color: var(--text);
   font-weight: 600;
   border-bottom-color: var(--accent);
 }
-@media (max-width: 520px) {
-  .header-inner {
-    flex-wrap: wrap;
-    gap: 4px 12px;
-    padding-top: 12px;
+.tab-short,
+.cd-short,
+.header-back {
+  display: none;
+}
+/* Tablette : libellés courts pour que les six rubriques tiennent sur une ligne. */
+@media (max-width: 960px) {
+  .tabs {
+    gap: 4px 22px;
   }
-  .brand {
-    font-size: 26px;
-  }
-  .brand small {
+  .tab-long {
     display: none;
   }
-  .countdown {
-    margin-left: 0;
-    font-size: 14px;
-    order: 3;
-    flex-basis: 100%;
-  }
-  .theme-btn {
-    margin-left: auto;
-    width: 34px;
-    height: 34px;
+  .tab-short {
+    display: inline;
   }
 }
 
-/* Barre d'onglets du bas (téléphone) : toutes les rubriques visibles, à portée de pouce. */
+/* Plan du site en pied de page */
+.footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 22px;
+  margin-bottom: 14px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+  font-family: var(--sans);
+  font-style: normal;
+  font-size: 13.5px;
+  font-weight: 500;
+}
+.footer-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 34px;
+  color: var(--text);
+}
+
+/* Entrée d'une nouvelle rubrique */
+.page-enter {
+  animation: page-in 0.22s ease-out;
+}
+@keyframes page-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* ───── Téléphone : en-tête compact qui s'efface à la lecture, barre d'onglets en bas à portée de pouce ───── */
 .bottom-nav {
   display: none;
 }
 @media (max-width: 680px) {
   :root {
-    --bottom-nav-h: calc(60px + env(safe-area-inset-bottom));
+    --bottom-nav-h: calc(62px + env(safe-area-inset-bottom));
+  }
+  body.kb-open {
+    --bottom-nav-h: 0px;
   }
   .tabs {
     display: none;
   }
-  .header-inner {
-    padding-bottom: 10px;
+  .header {
+    padding-top: env(safe-area-inset-top);
+    border-bottom-width: 1.5px;
   }
+  .header.is-hidden:not(:focus-within) {
+    transform: translateY(-100%);
+  }
+  .header-inner {
+    align-items: center;
+    gap: 10px;
+    min-height: 56px;
+    padding: 6px 12px 6px 16px;
+  }
+  .brand {
+    font-size: 24px;
+  }
+  .brand small {
+    display: none;
+  }
+  .brand.has-back {
+    display: none;
+  }
+  .header-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 2px;
+    min-height: 44px;
+    margin-left: -8px;
+    padding: 0 10px 0 4px;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text);
+    -webkit-tap-highlight-color: transparent;
+  }
+  .header-back svg {
+    color: var(--accent);
+  }
+  .header-back:hover {
+    text-decoration: none;
+  }
+  .countdown {
+    margin-left: auto;
+    font-size: 14px;
+  }
+  .install-btn {
+    min-height: 36px;
+    padding: 4px 10px;
+  }
+  .install-long,
+  .cd-long {
+    display: none;
+  }
+  .cd-short {
+    display: inline;
+    font-variant-numeric: tabular-nums;
+  }
+  .theme-btn {
+    width: 40px;
+    height: 40px;
+  }
+  .main {
+    padding-top: 24px;
+  }
+  /* Le bouton retour de l'en-tête remplace celui de la page. */
+  .back.page-back {
+    display: none;
+  }
+  .footer-nav {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 16px;
+  }
+  .footer-nav a {
+    min-height: 44px;
+  }
+
   .bottom-nav {
     display: grid;
-    grid-template-columns: repeat(6, 1fr);
+    grid-template-columns: repeat(var(--n, 6), minmax(0, 1fr));
     position: fixed;
     left: 0;
     right: 0;
@@ -317,37 +435,78 @@ a.brand:hover {
     height: var(--bottom-nav-h);
     padding-bottom: env(safe-area-inset-bottom);
     background: var(--bg);
-    border-top: 2px solid var(--ink-rule);
+    background: color-mix(in srgb, var(--bg) 90%, transparent);
+    -webkit-backdrop-filter: saturate(1.4) blur(12px);
+    backdrop-filter: saturate(1.4) blur(12px);
+    border-top: 1.5px solid var(--ink-rule);
+  }
+  body.kb-open .bottom-nav {
+    display: none;
+  }
+  .bn-indicator {
+    position: absolute;
+    top: -1.5px;
+    left: 0;
+    width: calc(100% / var(--n, 6));
+    height: 3px;
+    display: flex;
+    justify-content: center;
+    pointer-events: none;
+    transition: transform 0.32s cubic-bezier(0.3, 0.7, 0.2, 1);
+  }
+  .bn-indicator::before {
+    content: '';
+    width: 36px;
+    height: 3px;
+    background: var(--accent);
   }
   .bottom-nav a {
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 3px;
+    gap: 4px;
+    height: 62px;
     min-width: 0;
+    padding: 0 2px;
     color: var(--text-2);
-    font-size: 10.5px;
+    font-size: 11px;
     font-weight: 500;
-    border-top: 3px solid transparent;
-    margin-top: -2px;
+    letter-spacing: -0.005em;
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+    user-select: none;
   }
   .bottom-nav a:hover {
     text-decoration: none;
   }
+  .bottom-nav svg {
+    transition: transform 0.15s ease, color 0.15s;
+  }
+  .bottom-nav a:active svg {
+    transform: scale(0.86);
+  }
   .bottom-nav a.active {
     color: var(--text);
     font-weight: 700;
-    border-top-color: var(--accent);
   }
   .bottom-nav a.active svg {
     color: var(--accent);
+    stroke-width: 2.2px;
   }
   .bottom-nav span {
     max-width: 100%;
     overflow: hidden;
     text-overflow: ellipsis;
     white-space: nowrap;
+  }
+}
+@media (max-width: 360px) {
+  .brand {
+    font-size: 21px;
+  }
+  .bottom-nav a {
+    font-size: 10px;
   }
 }
 

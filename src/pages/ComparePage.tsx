@@ -48,13 +48,13 @@ export default function ComparePage({ nav, id }: { nav: Nav; id?: string }) {
 
   return (
     <>
-      <a className="back" href={hrefFor('candidats')}>
+      <a className="back page-back" href={hrefFor('candidats')}>
         ← Tous les candidats
       </a>
       <h1 className="page-title">Comparer deux candidats</h1>
       <p className="page-sub">Leurs positions côte à côte, sujet par sujet, avec les points d'accord et les vraies lignes de fracture.</p>
 
-      <div className="compare-head">
+      <div className="compare-head" data-nav-anchor>
         {[a, b].map((c, i) => (
           <div key={i} className="compare-pick" style={{ ['--c' as string]: c.color }}>
             <Avatar c={c} size={64} />

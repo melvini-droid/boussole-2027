@@ -205,7 +205,7 @@ function IdeaDetail({ id, nav }: { id: string; nav: Nav }) {
 
   return (
     <>
-      <button className="back" onClick={() => nav('idees')}>
+      <button className="back page-back" onClick={() => nav('idees')}>
         ← Toutes les idées
       </button>
       <div className="kicker">{i.theme}</div>

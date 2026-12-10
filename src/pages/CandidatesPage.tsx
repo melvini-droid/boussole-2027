@@ -245,7 +245,7 @@ function CandidateDetail({ id, nav, stats }: { id: string; nav: Nav; stats: Poll
 
   return (
     <>
-      <button className="back" onClick={() => nav('candidats')}>
+      <button className="back page-back" onClick={() => nav('candidats')}>
         ← Tous les candidats
       </button>
 

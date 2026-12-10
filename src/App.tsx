@@ -1,6 +1,7 @@
-import { lazy, Suspense, useEffect, useState, type ReactNode } from 'react';
+import { lazy, Suspense, useEffect, useRef, useState, type MouseEvent, type ReactNode } from 'react';
 import { formatDate } from './lib/format';
 import { hrefFor, type Nav, type Route } from './lib/route';
+import { parentOf, useHideOnScroll, useKeyboardOpen, useScrollMemory, type Location } from './lib/navigation';
 import { useInstallPrompt, useUpdateAvailable } from './lib/pwa';
 import { useTheme } from './lib/theme';
 
@@ -59,17 +60,6 @@ const TABS: { key: Route; label: string; short: string; icon: ReactNode }[] = [
     icon: <path d="M3 20h18M4 16l5-6 4 3 7-8" />,
   },
   {
-    key: 'quiz',
-    label: 'Quiz',
-    short: 'Quiz',
-    icon: (
-      <>
-        <rect x="4" y="3" width="16" height="18" />
-        <path d="M8 9l2 2 4-4M8 16h8" />
-      </>
-    ),
-  },
-  {
     key: 'idees',
     label: 'Idées & histoire',
     short: 'Idées',
@@ -81,12 +71,23 @@ const TABS: { key: Route; label: string; short: string; icon: ReactNode }[] = [
     short: 'Chiffres',
     icon: <path d="M4 20V10M10 20V4M16 20v-7M22 20H2" />,
   },
+  {
+    key: 'quiz',
+    label: 'Quiz',
+    short: 'Quiz',
+    icon: (
+      <>
+        <rect x="4" y="3" width="16" height="18" />
+        <path d="M8 9l2 2 4-4M8 16h8" />
+      </>
+    ),
+  },
 ];
 
 // Premier tour annoncé (cf. context.firstRound dans candidates.json, lu à la compilation).
 const ELECTION = new Date(__FIRST_ROUND__ + 'T08:00:00+02:00');
 
-function parseHash(): { route: Route; id?: string } {
+function parseHash(): Location {
   const [, r, id] = window.location.hash.split('/');
   const route = ROUTES.includes(r as Route) ? (r as Route) : 'boussole';
   return { route, id: id ? decodeURIComponent(id) : undefined };
@@ -103,20 +104,32 @@ function useDaysLeft() {
 }
 
 export default function App() {
-  const [{ route, id }, setLoc] = useState(parseHash);
+  const [loc, setLoc] = useState(parseHash);
+  const { route, id } = loc;
   const { canInstall, install } = useInstallPrompt();
   const { updateReady, reload } = useUpdateAvailable();
   const { theme, toggle: toggleTheme } = useTheme();
   const days = useDaysLeft();
+  const headerHidden = useHideOnScroll(route + '/' + (id ?? ''));
+  const keyboardOpen = useKeyboardOpen();
+  const mainRef = useRef<HTMLElement>(null);
 
   useEffect(() => {
-    const on = () => {
-      setLoc(parseHash());
-      window.scrollTo({ top: 0 });
-    };
+    const on = () => setLoc(parseHash());
     window.addEventListener('hashchange', on);
     return () => window.removeEventListener('hashchange', on);
   }, []);
+
+  useScrollMemory(loc);
+
+  // Changement de rubrique (ou liste ↔ fiche) : le focus passe au contenu, pour les lecteurs d'écran et le clavier.
+  const lastFocus = useRef(loc);
+  useEffect(() => {
+    const before = lastFocus.current;
+    lastFocus.current = loc;
+    const changed = before.route !== loc.route || (before.id !== loc.id && (loc.route === 'candidats' || loc.route === 'idees'));
+    if (changed) mainRef.current?.focus({ preventScroll: true });
+  }, [loc]);
 
   // Une fois la page affichée, on précharge les autres onglets pendant que le navigateur est inactif.
   useEffect(() => {
@@ -126,21 +139,44 @@ export default function App() {
     return () => clearTimeout(t);
   }, []);
 
+  useEffect(() => {
+    document.body.classList.toggle('kb-open', keyboardOpen);
+  }, [keyboardOpen]);
+
   const nav: Nav = (r, i) => {
     window.location.hash = hrefFor(r, i).slice(1);
   };
 
-  // L'onglet actif : la page « comparer » fait partie des candidats.
-  const activeTab: Route = route === 'comparer' ? 'candidats' : route;
+  // L'onglet actif : la page « comparer » fait partie des candidats ; « méthode » n'a pas d'onglet.
+  const activeTab: Route | undefined = route === 'comparer' ? 'candidats' : route === 'methode' ? undefined : route;
+  const activeIdx = TABS.findIndex((t) => t.key === activeTab);
+  const parent = parentOf(loc);
+
+  // Toucher l'onglet déjà actif : retour à l'accueil de la rubrique depuis une fiche, sinon remontée en haut de page.
+  const onTab = (e: MouseEvent, key: Route) => {
+    if (key !== activeTab) return;
+    e.preventDefault();
+    if (route !== key || (id && key !== 'chiffres')) nav(key);
+    else window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+  const preload = (key: Route) => void PAGES[key]().catch(() => undefined);
 
   return (
     <>
       <a className="skip-link" href="#contenu">
         Aller au contenu
       </a>
-      <header className="header">
+      <header className={'header' + (headerHidden ? ' is-hidden' : '')}>
         <div className="header-inner">
-          <a className="brand" href="#/boussole">
+          {parent && (
+            <a className="header-back" href={hrefFor(parent.route)}>
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M15 5l-7 7 7 7" />
+              </svg>
+              {parent.label}
+            </a>
+          )}
+          <a className={'brand' + (parent ? ' has-back' : '')} href="#/boussole" onClick={(e) => onTab(e, 'boussole')}>
             <div>
               Boussole <span className="yr">2027</span>
               <small>Présidentielle · comprendre et se situer</small>
@@ -148,11 +184,16 @@ export default function App() {
           </a>
           {canInstall && (
             <button className="install-btn" onClick={install} title="Installer Boussole 2027 sur cet appareil (fonctionne hors ligne)">
-              Installer l'application
+              Installer<span className="install-long"> l'application</span>
             </button>
           )}
-          <div className="countdown">
-            1ᵉʳ tour dans <b>{days} jours</b>
+          <div className="countdown" role="text" aria-label={`Premier tour dans ${days} jours`}>
+            <span className="cd-long" aria-hidden="true">
+              1ᵉʳ tour dans <b>{days} jours</b>
+            </span>
+            <span className="cd-short" aria-hidden="true" title={`Premier tour dans ${days} jours`}>
+              J−<b>{days}</b>
+            </span>
           </div>
           <button
             className="theme-btn"
@@ -174,8 +215,21 @@ export default function App() {
         </div>
         <nav className="tabs" aria-label="Rubriques">
           {TABS.map((t) => (
-            <a key={t.key} href={hrefFor(t.key)} className={'tab' + (activeTab === t.key ? ' active' : '')} aria-current={activeTab === t.key ? 'page' : undefined}>
-              {t.label}
+            <a
+              key={t.key}
+              href={hrefFor(t.key)}
+              className={'tab' + (activeTab === t.key ? ' active' : '')}
+              aria-current={activeTab === t.key ? 'page' : undefined}
+              onClick={(e) => onTab(e, t.key)}
+              onPointerEnter={() => preload(t.key)}
+            >
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">
+                {t.icon}
+              </svg>
+              <span className="tab-long">{t.label}</span>
+              <span className="tab-short" aria-hidden="true">
+                {t.short}
+              </span>
             </a>
           ))}
         </nav>
@@ -190,22 +244,32 @@ export default function App() {
         </div>
       )}
 
-      <main className="main" id="contenu" tabIndex={-1}>
-        <Suspense fallback={<div className="page-loading" aria-busy="true">Chargement…</div>}>
-          {route === 'boussole' && <CompassPage nav={nav} />}
-          {route === 'candidats' && <CandidatesPage nav={nav} id={id} />}
-          {route === 'comparer' && <ComparePage nav={nav} id={id} />}
-          {route === 'sondages' && <PollsPage nav={nav} />}
-          {route === 'quiz' && <QuizPage nav={nav} />}
-          {route === 'idees' && <IdeasPage nav={nav} id={id} />}
-          {route === 'chiffres' && <FiguresPage nav={nav} id={id} />}
-          {route === 'methode' && <MethodPage />}
-        </Suspense>
+      <main className="main" id="contenu" tabIndex={-1} ref={mainRef}>
+        <div className="page-enter" key={route}>
+          <Suspense fallback={<div className="page-loading" aria-busy="true">Chargement…</div>}>
+            {route === 'boussole' && <CompassPage nav={nav} />}
+            {route === 'candidats' && <CandidatesPage nav={nav} id={id} />}
+            {route === 'comparer' && <ComparePage nav={nav} id={id} />}
+            {route === 'sondages' && <PollsPage nav={nav} />}
+            {route === 'quiz' && <QuizPage nav={nav} />}
+            {route === 'idees' && <IdeasPage nav={nav} id={id} />}
+            {route === 'chiffres' && <FiguresPage nav={nav} id={id} />}
+            {route === 'methode' && <MethodPage />}
+          </Suspense>
+        </div>
       </main>
       <footer className="footer">
+        <nav className="footer-nav" aria-label="Plan du site">
+          {TABS.map((t) => (
+            <a key={t.key} href={hrefFor(t.key)}>
+              {t.label}
+            </a>
+          ))}
+          <a href={hrefFor('comparer')}>Comparateur</a>
+          <a href={hrefFor('methode')}>Méthode & sources</a>
+        </nav>
         Outil indépendant et non partisan, à but pédagogique. Positions estimées à partir des programmes et déclarations publiques ;
-        sondages : {__POLLS_SOURCE__} (mis à jour le {formatDate(__POLLS_UPDATED_AT__)}).{' '}
-        <a href="#/methode">Méthode & sources</a>
+        sondages : {__POLLS_SOURCE__} (mis à jour le {formatDate(__POLLS_UPDATED_AT__)}).
         <div className="app-version">
           Version {__APP_VERSION__}
           {__APP_COMMIT__ ? ` · ${__APP_COMMIT__}` : ''} · compilée le {formatDate(__APP_BUILD_DATE__)}
@@ -213,9 +277,17 @@ export default function App() {
       </footer>
 
       {/* Barre d'onglets du bas, sur téléphone */}
-      <nav className="bottom-nav" aria-label="Rubriques">
+      <nav className="bottom-nav" aria-label="Rubriques" style={{ ['--n' as string]: TABS.length }}>
+        {activeIdx >= 0 && <span className="bn-indicator" aria-hidden="true" style={{ transform: `translateX(${activeIdx * 100}%)` }} />}
         {TABS.map((t) => (
-          <a key={t.key} href={hrefFor(t.key)} className={activeTab === t.key ? 'active' : ''} aria-current={activeTab === t.key ? 'page' : undefined}>
+          <a
+            key={t.key}
+            href={hrefFor(t.key)}
+            className={activeTab === t.key ? 'active' : ''}
+            aria-current={activeTab === t.key ? 'page' : undefined}
+            onClick={(e) => onTab(e, t.key)}
+            onTouchStart={() => preload(t.key)}
+          >
             <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
               {t.icon}
             </svg>
