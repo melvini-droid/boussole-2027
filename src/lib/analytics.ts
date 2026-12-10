@@ -39,13 +39,26 @@ function isLocal(): boolean {
   return location.protocol === 'file:' || /^(localhost|127\.|\[::1\]|0\.0\.0\.0)/.test(location.hostname);
 }
 
+export type CountStatus = 'off' | 'local' | 'browser' | 'optout' | 'on';
+
+/** Les visites de cet appareil sont-elles comptées, et sinon pourquoi (affiché dans « Méthode & sources »). */
+export function countStatus(): CountStatus {
+  if (!ANALYTICS_ON) return 'off';
+  if (isLocal()) return 'local';
+  if (isOptedOut()) return 'optout';
+  if (browserRefuses()) return 'browser';
+  return 'on';
+}
+
 let first = true;
+// Les images en cours d'envoi sont gardées jusqu'à leur chargement, pour que le navigateur n'abandonne pas la requête.
+const pending = new Set<HTMLImageElement>();
 
 /** Compte une page vue. `path` est l'adresse de la rubrique (« /quiz », « /candidats/… »), sans aucune donnée de l'utilisateur. */
 export function countPageView(path: string) {
   const isFirst = first;
   first = false;
-  if (!ANALYTICS_ON || isLocal() || browserRefuses() || isOptedOut()) return;
+  if (countStatus() !== 'on') return;
   const params = new URLSearchParams({ p: path, rnd: Math.random().toString(36).slice(2) });
   // Site d'où vient le visiteur (son domaine seulement), à la première page (lien partagé sur WhatsApp, X…).
   if (isFirst && document.referrer) {
@@ -57,6 +70,8 @@ export function countPageView(path: string) {
     }
   }
   const img = new Image();
+  pending.add(img);
+  img.onload = img.onerror = () => pending.delete(img);
   img.referrerPolicy = 'strict-origin';
   img.src = `https://${CODE}.goatcounter.com/count?${params}`;
 }

@@ -3,7 +3,7 @@ import { NEWS_UPDATED_AT } from '../lib/news';
 import { POLLS } from '../lib/pollsData';
 import { parseFuzzyDate } from '../lib/agenda';
 import { useState } from 'react';
-import { ANALYTICS_ON, isOptedOut, setOptedOut } from '../lib/analytics';
+import { ANALYTICS_ON, countStatus, isOptedOut, setOptedOut } from '../lib/analytics';
 import { useTitle } from '../lib/useTitle';
 
 export default function MethodPage() {
@@ -165,6 +165,15 @@ function PrivacySection() {
           Ne pas compter mes visites sur cet appareil
         </label>
       )}
+      {ANALYTICS_ON && <p className="tiny" style={{ marginTop: -8 }}>Sur cet appareil : {STATUS_TEXT[out ? 'optout' : countStatus()]}</p>}
     </>
   );
 }
+
+const STATUS_TEXT: Record<ReturnType<typeof countStatus>, string> = {
+  off: 'aucune mesure d’audience.',
+  local: 'version de développement, les visites ne sont pas comptées.',
+  optout: 'vos visites ne sont pas comptées (vous l’avez refusé).',
+  browser: 'vos visites ne sont pas comptées, car votre navigateur demande à ne pas être suivi (Do Not Track ou Global Privacy Control).',
+  on: 'vos visites sont comptées de façon anonyme (sauf si un bloqueur de publicité ou le réseau bloque goatcounter.com).',
+};
