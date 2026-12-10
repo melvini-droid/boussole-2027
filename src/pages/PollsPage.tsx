@@ -166,12 +166,15 @@ export default function PollsPage({ nav }: { nav: Nav }) {
       <div className="grid-2">
         <div className="card">
           <div className="section-title">Derniers sondages publiés (1ᵉʳ tour, moyenne des hypothèses)</div>
+          <div className="scroll-hint" aria-hidden="true">
+            Faites glisser le tableau pour voir tous les candidats →
+          </div>
           <div className="table-scroll">
             <table className="poll-table">
               <thead>
                 <tr>
                   <th>Institut</th>
-                  <th>Date</th>
+                  <th className="col-date">Date</th>
                   {tableNames.map((n) => (
                     <th key={n} style={{ color: colorFor(n) }}>
                       {n.split(' ').slice(-1)[0]}
@@ -183,10 +186,13 @@ export default function PollsPage({ nav }: { nav: Nav }) {
                 {latestPolls.map((p, i) => (
                   <tr key={i}>
                     <td>
-                      <b>{p.institute}</b>
+                      {/* Sur téléphone, seul le nom de l'institut est gardé (« Ipsos ») et la date passe dessous. */}
+                      <b>{p.institute.split(' pour ')[0]}</b>
+                      {p.institute.includes(' pour ') && <b className="poll-sponsor"> pour {p.institute.split(' pour ').slice(1).join(' pour ')}</b>}
                       {p.n > 1 && <span className="tiny"> · {p.n} hyp.</span>}
+                      <div className="poll-date-m tiny">{formatDate(p.fieldEnd, { day: 'numeric', month: 'short' })}</div>
                     </td>
-                    <td className="muted">{formatDate(p.fieldEnd, { day: 'numeric', month: 'short' })}</td>
+                    <td className="muted col-date">{formatDate(p.fieldEnd, { day: 'numeric', month: 'short' })}</td>
                     {tableNames.map((n) => (
                       <td key={n}>{p.results[n] !== undefined ? p.results[n] : <span className="tiny">–</span>}</td>
                     ))}

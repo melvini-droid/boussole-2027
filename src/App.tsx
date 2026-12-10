@@ -1,6 +1,7 @@
 import { lazy, Suspense, useEffect, useRef, useState, type MouseEvent, type ReactNode } from 'react';
 import { formatDate } from './lib/format';
 import { hrefFor, type Nav, type Route } from './lib/route';
+import { countPageView } from './lib/analytics';
 import { parentOf, useHideOnScroll, useKeyboardOpen, useScrollMemory, type Location } from './lib/navigation';
 import { useInstallPrompt, useUpdateAvailable } from './lib/pwa';
 import { useTheme } from './lib/theme';
@@ -121,6 +122,11 @@ export default function App() {
   }, []);
 
   useScrollMemory(loc);
+
+  // Mesure d'audience anonyme : seule l'adresse de la rubrique est comptée (voir lib/analytics.ts).
+  useEffect(() => {
+    countPageView('/' + loc.route + (loc.id ? '/' + loc.id : ''));
+  }, [loc]);
 
   // Changement de rubrique (ou liste ↔ fiche) : le focus passe au contenu, pour les lecteurs d'écran et le clavier.
   const lastFocus = useRef(loc);

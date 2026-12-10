@@ -2,6 +2,8 @@ import { CANDIDATES, CONTEXT, formatDate, PHOTOS } from '../lib/data';
 import { NEWS_UPDATED_AT } from '../lib/news';
 import { POLLS } from '../lib/pollsData';
 import { parseFuzzyDate } from '../lib/agenda';
+import { useState } from 'react';
+import { ANALYTICS_ON, isOptedOut, setOptedOut } from '../lib/analytics';
 import { useTitle } from '../lib/useTitle';
 
 export default function MethodPage() {
@@ -115,6 +117,8 @@ export default function MethodPage() {
             );
           })}
         </p>
+        <h3>🔒 Confidentialité</h3>
+        <PrivacySection />
         <h3>⚖️ Neutralité</h3>
         <p className="small" style={{ marginBottom: 0 }}>
           Cet outil ne soutient aucun candidat. Tout positionnement sur deux axes simplifie la réalité : des candidats proches sur la
@@ -123,5 +127,44 @@ export default function MethodPage() {
         </p>
       </div>
     </div>
+  );
+}
+
+/** Ce que le site garde et ce qu'il mesure, avec la possibilité de ne pas être compté. */
+function PrivacySection() {
+  const [out, setOut] = useState(isOptedOut);
+  return (
+    <>
+      <p className="small">
+        Pas de compte, pas de cookie, pas de publicité. Les réponses et le profil du quiz, le thème choisi et les préférences
+        d'affichage restent dans votre navigateur et ne sont jamais envoyés.
+        {ANALYTICS_ON ? (
+          <>
+            {' '}
+            Pour savoir quelles rubriques sont utiles, le site compte les visites de façon anonyme avec{' '}
+            <a href="https://www.goatcounter.com/" target="_blank" rel="noreferrer">
+              GoatCounter
+            </a>{' '}
+            : seuls l'adresse de la page vue (« /quiz », « /sondages »…) et le site d'où vous venez sont transmis, sans cookie ni
+            identifiant. Les demandes « Do Not Track » et « Global Privacy Control » de votre navigateur sont respectées.
+          </>
+        ) : (
+          ' Aucune mesure d’audience n’est faite.'
+        )}
+      </p>
+      {ANALYTICS_ON && (
+        <label className="toggle small" style={{ marginBottom: 16 }}>
+          <input
+            type="checkbox"
+            checked={out}
+            onChange={(e) => {
+              setOptedOut(e.target.checked);
+              setOut(e.target.checked);
+            }}
+          />
+          Ne pas compter mes visites sur cet appareil
+        </label>
+      )}
+    </>
   );
 }

@@ -6,6 +6,7 @@ declare const __APP_BUILD_DATE__: string;
 declare const __POLLS_SOURCE__: string;
 declare const __POLLS_UPDATED_AT__: string;
 declare const __FIRST_ROUND__: string;
+declare const __GOATCOUNTER__: string;
 
 /** Index des dossiers d'idées, généré à la compilation (vite.config.ts). */
 declare module 'virtual:issue-summary' {

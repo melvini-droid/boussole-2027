@@ -17,8 +17,9 @@ import {
 } from '../lib/quiz';
 import { Avatar } from '../components/ui';
 import { shareResult, type ShareOutcome } from '../lib/shareResult';
+import { ANALYTICS_ON } from '../lib/analytics';
 import Compass from '../components/Compass';
-import type { Nav } from '../lib/route';
+import { hrefFor, type Nav } from '../lib/route';
 import { useTitle } from '../lib/useTitle';
 
 const LENGTHS = [
@@ -71,9 +72,9 @@ export default function QuizPage({ nav }: { nav: Nav }) {
         <h1 className="page-title">Quel candidat me correspond ?</h1>
         <p className="page-sub">
           Des affirmations sur les grands sujets de la campagne. Pour chacune, dites si vous êtes d'accord. Les questions changent à
-          chaque quiz, et chaque nouveau quiz affine votre profil : vos réponses précédentes sont gardées. Vos réponses restent sur
-          votre appareil, rien n'est envoyé.
+          chaque quiz, et chaque nouveau quiz affine votre profil : vos réponses précédentes sont gardées.
         </p>
+        <PrivacyNote />
         <div className="card">
           {nbQuizzes > 0 && (
             <div className="notice small" style={{ marginBottom: 14 }}>
@@ -223,6 +224,43 @@ export default function QuizPage({ nav }: { nav: Nav }) {
         </button>
       </div>
     </div>
+  );
+}
+
+function LockIcon() {
+  return (
+    <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+      <rect x="5" y="11" width="14" height="10" />
+      <path d="M8 11V8a4 4 0 0 1 8 0v3" />
+    </svg>
+  );
+}
+
+/** Mention de confidentialité : ce que le quiz garde, où, et ce qui peut en sortir. */
+function PrivacyNote() {
+  return (
+    <section className="privacy-note" aria-labelledby="privacy-title">
+      <h2 id="privacy-title">
+        <LockIcon /> Vos réponses restent privées
+      </h2>
+      <ul>
+        <li>
+          Elles sont enregistrées <b>uniquement dans ce navigateur</b>, sur cet appareil : pas de compte, pas de cookie, rien n'est
+          envoyé à un serveur. Personne d'autre, y compris l'auteur du site, ne peut les voir.
+        </li>
+        <li>
+          Le bouton « Partager mon résultat » ne fait rien sans vous : il prépare une image et un texte (votre podium et votre profil
+          général, sans le détail de vos réponses) que vous choisissez d'envoyer ou non. Le lien partagé mène au quiz vierge.
+        </li>
+        <li>Sur un appareil partagé, « Oublier mon profil » efface tout. En navigation privée, rien n'est gardé après la fermeture.</li>
+        {ANALYTICS_ON && (
+          <li>
+            Le site compte ses visites de façon anonyme (quelle page est vue, jamais vos réponses).{' '}
+            <a href={hrefFor('methode')}>En savoir plus (Méthode & sources)</a>
+          </li>
+        )}
+      </ul>
+    </section>
   );
 }
 
@@ -413,6 +451,10 @@ function Results({
               soc={socLabel(pos.soc)}
             />
           </div>
+          <p className="tiny privacy-hint">
+            <LockIcon /> Votre profil n'est enregistré que dans ce navigateur. Le partage n'envoie que votre podium et votre profil
+            général, seulement si vous le décidez.
+          </p>
           <div style={{ marginTop: 12 }}>
             <ForgetButton nbQuizzes={nbQuizzes} onForget={onForget} />
           </div>

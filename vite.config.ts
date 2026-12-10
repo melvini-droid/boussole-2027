@@ -13,6 +13,8 @@ const candidates = JSON.parse(readFileSync(new URL('./src/data/candidates.json',
 
 // Adresse publique du site (aperçu des liens partagés) : package.json → homepage, ou variable SITE_URL.
 const SITE_URL = (process.env.SITE_URL || pkg.homepage || '').replace(/\/?$/, '/');
+// Identifiant du compte GoatCounter (mesure d'audience anonyme) : package.json → goatcounter, ou variable GOATCOUNTER_CODE.
+const GOATCOUNTER = (process.env.GOATCOUNTER_CODE ?? pkg.goatcounter ?? '').trim();
 
 const git = (cmd: string) => {
   try {
@@ -168,6 +170,7 @@ export default defineConfig({
     __POLLS_SOURCE__: JSON.stringify(polls.source ?? ''),
     __POLLS_UPDATED_AT__: JSON.stringify(polls.updatedAt ?? ''),
     __FIRST_ROUND__: JSON.stringify(candidates.context?.firstRound ?? '2027-04-18'),
+    __GOATCOUNTER__: JSON.stringify(GOATCOUNTER),
   },
   test: {
     environment: 'node',
