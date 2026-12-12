@@ -1,10 +1,109 @@
 {
  "source": "Wikipédia — Liste de sondages sur la présidentielle 2027 (Commission des sondages)",
  "sourceUrl": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
- "revid": 242166960,
+ "revid": 242226437,
  "license": "Contenu Wikipédia sous licence CC BY-SA 4.0",
- "updatedAt": "2026-12-11",
+ "updatedAt": "2026-12-12",
  "firstRound": [
+  {
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
+   "fieldStart": "2026-12-10",
+   "fieldEnd": "2026-12-11",
+   "sample": 1420,
+   "scenario": "Hyp. 1/5 : Le Pen, Mélenchon, Lisnard, Glucksmann, Philippe, Attal, Dupont-Aignan, Zemmour, Retailleau, Villepin, Roussel, Tondelier, Polony, Riner, Arthaud",
+   "results": {
+    "Nathalie Arthaud": 1.0,
+    "Jean-Luc Mélenchon": 17.0,
+    "Fabien Roussel": 1.5,
+    "Marine Tondelier": 1.5,
+    "Raphaël Glucksmann": 11.5,
+    "Gabriel Attal": 3.0,
+    "Édouard Philippe": 6.5,
+    "Dominique de Villepin": 2.0,
+    "Bruno Retailleau": 2.5,
+    "David Lisnard": 14.5,
+    "Nicolas Dupont-Aignan": 3.0,
+    "Marine Le Pen": 30.0,
+    "Éric Zemmour": 3.0,
+    "Natacha Polony": 1.5,
+    "Teddy Riner": 1.5
+   },
+   "sourceUrl": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/"
+  },
+  {
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
+   "fieldStart": "2026-12-10",
+   "fieldEnd": "2026-12-11",
+   "sample": 1420,
+   "scenario": "Hyp. 2/5 : Le Pen, Mélenchon, Lisnard, Glucksmann, Philippe, Zemmour, Dupont-Aignan, Roussel, Arthaud",
+   "results": {
+    "Nathalie Arthaud": 1.5,
+    "Jean-Luc Mélenchon": 18.5,
+    "Fabien Roussel": 2.0,
+    "Raphaël Glucksmann": 13.0,
+    "Édouard Philippe": 9.5,
+    "David Lisnard": 18.0,
+    "Nicolas Dupont-Aignan": 3.0,
+    "Marine Le Pen": 31.0,
+    "Éric Zemmour": 3.5
+   },
+   "sourceUrl": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/"
+  },
+  {
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
+   "fieldStart": "2026-12-10",
+   "fieldEnd": "2026-12-11",
+   "sample": 1420,
+   "scenario": "Hyp. 3/5 : Le Pen, Mélenchon, Lisnard, Philippe, Hollande, Roussel, Dupont-Aignan, Zemmour, Arthaud",
+   "results": {
+    "Nathalie Arthaud": 1.0,
+    "Jean-Luc Mélenchon": 20.0,
+    "Fabien Roussel": 3.0,
+    "François Hollande": 8.0,
+    "Édouard Philippe": 10.5,
+    "David Lisnard": 19.5,
+    "Nicolas Dupont-Aignan": 3.0,
+    "Marine Le Pen": 32.0,
+    "Éric Zemmour": 3.0
+   },
+   "sourceUrl": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/"
+  },
+  {
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
+   "fieldStart": "2026-12-10",
+   "fieldEnd": "2026-12-11",
+   "sample": 1420,
+   "scenario": "Hyp. 4/5 : Le Pen, Lisnard, Mélenchon, Glucksmann, Dupont-Aignan, Zemmour, Roussel, Arthaud",
+   "results": {
+    "Nathalie Arthaud": 1.0,
+    "Jean-Luc Mélenchon": 19.0,
+    "Fabien Roussel": 2.5,
+    "Raphaël Glucksmann": 17.0,
+    "David Lisnard": 21.0,
+    "Nicolas Dupont-Aignan": 3.5,
+    "Marine Le Pen": 33.0,
+    "Éric Zemmour": 3.0
+   },
+   "sourceUrl": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/"
+  },
+  {
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
+   "fieldStart": "2026-12-10",
+   "fieldEnd": "2026-12-11",
+   "sample": 1420,
+   "scenario": "Hyp. 5/5 : Le Pen, Mélenchon, Glucksmann, Philippe, Zemmour, Dupont-Aignan, Roussel, Arthaud",
+   "results": {
+    "Nathalie Arthaud": 1.0,
+    "Jean-Luc Mélenchon": 19.0,
+    "Fabien Roussel": 3.0,
+    "Raphaël Glucksmann": 15.5,
+    "Édouard Philippe": 15.5,
+    "Nicolas Dupont-Aignan": 3.5,
+    "Marine Le Pen": 38.5,
+    "Éric Zemmour": 4.0
+   },
+   "sourceUrl": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/"
+  },
   {
    "institute": "OpinionWay pour Les Échos et Radio Classique",
    "fieldStart": "2026-12-08",
@@ -6852,6 +6951,58 @@
   }
  ],
  "secondRound": [
+  {
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
+   "fieldEnd": "2026-12-11",
+   "matchup": [
+    "Raphaël Glucksmann",
+    "Marine Le Pen"
+   ],
+   "results": {
+    "Raphaël Glucksmann": 44.0,
+    "Marine Le Pen": 56.0
+   },
+   "sourceUrl": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/"
+  },
+  {
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
+   "fieldEnd": "2026-12-11",
+   "matchup": [
+    "David Lisnard",
+    "Marine Le Pen"
+   ],
+   "results": {
+    "David Lisnard": 50.5,
+    "Marine Le Pen": 49.5
+   },
+   "sourceUrl": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/"
+  },
+  {
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
+   "fieldEnd": "2026-12-11",
+   "matchup": [
+    "Jean-Luc Mélenchon",
+    "Marine Le Pen"
+   ],
+   "results": {
+    "Jean-Luc Mélenchon": 32.5,
+    "Marine Le Pen": 67.5
+   },
+   "sourceUrl": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/"
+  },
+  {
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
+   "fieldEnd": "2026-12-11",
+   "matchup": [
+    "Édouard Philippe",
+    "Marine Le Pen"
+   ],
+   "results": {
+    "Édouard Philippe": 44.0,
+    "Marine Le Pen": 56.0
+   },
+   "sourceUrl": "https://elabe.fr/fichier-pdf/13479-20261212_elabe_bfmtv_la-tribune-dimanche_les-francais-et-lelection-presidentielle-2027/"
+  },
   {
    "institute": "Ifop",
    "fieldEnd": "2026-12-09",
