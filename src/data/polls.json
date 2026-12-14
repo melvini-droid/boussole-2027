@@ -1,9 +1,9 @@
 {
  "source": "Wikipédia — Liste de sondages sur la présidentielle 2027 (Commission des sondages)",
  "sourceUrl": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
- "revid": 242272994,
+ "revid": 242306329,
  "license": "Contenu Wikipédia sous licence CC BY-SA 4.0",
- "updatedAt": "2026-12-13",
+ "updatedAt": "2026-12-14",
  "firstRound": [
   {
    "institute": "Elabe pour BFM TV et La Tribune Dimanche",
@@ -6952,7 +6952,7 @@
  ],
  "secondRound": [
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldEnd": "2026-12-11",
    "matchup": [
     "Raphaël Glucksmann",
@@ -6965,7 +6965,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldEnd": "2026-12-11",
    "matchup": [
     "David Lisnard",
@@ -6978,7 +6978,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldEnd": "2026-12-11",
    "matchup": [
     "Jean-Luc Mélenchon",
@@ -6991,7 +6991,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldEnd": "2026-12-11",
    "matchup": [
     "Édouard Philippe",
@@ -7004,7 +7004,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI et Sud Radio",
    "fieldEnd": "2026-12-09",
    "matchup": [
     "Raphaël Glucksmann",
@@ -7017,7 +7017,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI et Sud Radio",
    "fieldEnd": "2026-12-09",
    "matchup": [
     "David Lisnard",
@@ -7030,7 +7030,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI et Sud Radio",
    "fieldEnd": "2026-12-09",
    "matchup": [
     "Jean-Luc Mélenchon",
@@ -7043,7 +7043,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI et Sud Radio",
    "fieldEnd": "2026-12-09",
    "matchup": [
     "Édouard Philippe",
@@ -7056,7 +7056,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf"
   },
   {
-   "institute": "Odoxa",
+   "institute": "Odoxa pour la presse régionale, Public Sénat et Le Nouvel Obs",
    "fieldEnd": "2026-12-03",
    "matchup": [
     "Raphaël Glucksmann",
@@ -7069,7 +7069,7 @@
    "sourceUrl": "https://www.odoxa.fr/sondage/aujourdhui-david-lisnard-battrait-marine-le-pen-au-second-tour/"
   },
   {
-   "institute": "Odoxa",
+   "institute": "Odoxa pour la presse régionale, Public Sénat et Le Nouvel Obs",
    "fieldEnd": "2026-12-03",
    "matchup": [
     "Jean-Luc Mélenchon",
@@ -7082,7 +7082,7 @@
    "sourceUrl": "https://www.odoxa.fr/sondage/aujourdhui-david-lisnard-battrait-marine-le-pen-au-second-tour/"
   },
   {
-   "institute": "Odoxa",
+   "institute": "Odoxa pour la presse régionale, Public Sénat et Le Nouvel Obs",
    "fieldEnd": "2026-12-03",
    "matchup": [
     "Édouard Philippe",
@@ -7095,7 +7095,7 @@
    "sourceUrl": "https://www.odoxa.fr/sondage/aujourdhui-david-lisnard-battrait-marine-le-pen-au-second-tour/"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6, RTL et L'Express",
    "fieldEnd": "2026-12-03",
    "matchup": [
     "David Lisnard",
@@ -7108,7 +7108,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldEnd": "2026-12-03",
    "matchup": [
     "Jean-Luc Mélenchon",
@@ -7121,7 +7121,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10414-pres-iv-toluna-harris-interactive-rtl-6-decembre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldEnd": "2026-11-30",
    "matchup": [
     "Gabriel Attal",
@@ -7134,7 +7134,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldEnd": "2026-11-30",
    "matchup": [
     "Raphaël Glucksmann",
@@ -7147,7 +7147,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldEnd": "2026-11-30",
    "matchup": [
     "David Lisnard",
@@ -7160,7 +7160,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldEnd": "2026-11-30",
    "matchup": [
     "Jean-Luc Mélenchon",
@@ -7173,7 +7173,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldEnd": "2026-11-30",
    "matchup": [
     "Édouard Philippe",
@@ -7186,7 +7186,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldEnd": "2026-11-30",
    "matchup": [
     "Bruno Retailleau",
@@ -7199,7 +7199,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
   },
   {
-   "institute": "OpinionWay",
+   "institute": "OpinonWay pour CNews",
    "fieldEnd": "2026-11-26",
    "matchup": [
     "Raphaël Glucksmann",
@@ -7212,7 +7212,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf"
   },
   {
-   "institute": "OpinionWay",
+   "institute": "OpinonWay pour CNews",
    "fieldEnd": "2026-11-26",
    "matchup": [
     "David Lisnard",
@@ -7225,7 +7225,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf"
   },
   {
-   "institute": "OpinionWay",
+   "institute": "OpinonWay pour CNews",
    "fieldEnd": "2026-11-26",
    "matchup": [
     "Jean-Luc Mélenchon",
@@ -7238,7 +7238,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf"
   },
   {
-   "institute": "OpinionWay",
+   "institute": "OpinonWay pour CNews",
    "fieldEnd": "2026-11-26",
    "matchup": [
     "Édouard Philippe",
@@ -7251,7 +7251,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10400-pres-iv-vague-5-opinionway-26-novembre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldEnd": "2026-11-19",
    "matchup": [
     "Jean-Luc Mélenchon",
@@ -7264,7 +7264,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10393-pres-iv-vague-10-toluna-harris-interactive-23-novembre.pdf"
   },
   {
-   "institute": "YouGov",
+   "institute": "YouGov pour Le HuffPost",
    "fieldEnd": "2026-11-17",
    "matchup": [
     "Gabriel Attal",
@@ -7277,7 +7277,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
   },
   {
-   "institute": "YouGov",
+   "institute": "YouGov pour Le HuffPost",
    "fieldEnd": "2026-11-17",
    "matchup": [
     "Raphaël Glucksmann",
@@ -7290,7 +7290,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
   },
   {
-   "institute": "YouGov",
+   "institute": "YouGov pour Le HuffPost",
    "fieldEnd": "2026-11-17",
    "matchup": [
     "Jean-Luc Mélenchon",
@@ -7303,7 +7303,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
   },
   {
-   "institute": "YouGov",
+   "institute": "YouGov pour Le HuffPost",
    "fieldEnd": "2026-11-17",
    "matchup": [
     "Édouard Philippe",
@@ -7316,7 +7316,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
   },
   {
-   "institute": "YouGov",
+   "institute": "YouGov pour Le HuffPost",
    "fieldEnd": "2026-11-17",
    "matchup": [
     "Jean-Luc Mélenchon",
@@ -7329,7 +7329,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10382-pres-iv-yougov-le-huffpost-19-novembre.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldEnd": "2026-11-13",
    "matchup": [
     "Raphaël Glucksmann",
@@ -7342,7 +7342,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldEnd": "2026-11-13",
    "matchup": [
     "Jean-Luc Mélenchon",
@@ -7355,7 +7355,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldEnd": "2026-11-13",
    "matchup": [
     "Édouard Philippe",
@@ -7368,7 +7368,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf"
   },
   {
-   "institute": "OpinionWay",
+   "institute": "OpinionWay pour CNews",
    "fieldEnd": "2026-11-12",
    "matchup": [
     "Raphaël Glucksmann",
@@ -7381,7 +7381,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10371-pres-iv-opinionway-cnews-12-novembre.pdf"
   },
   {
-   "institute": "OpinionWay",
+   "institute": "OpinionWay pour CNews",
    "fieldEnd": "2026-11-12",
    "matchup": [
     "Jean-Luc Mélenchon",
@@ -7394,7 +7394,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10371-pres-iv-opinionway-cnews-12-novembre.pdf"
   },
   {
-   "institute": "OpinionWay",
+   "institute": "OpinionWay pour CNews",
    "fieldEnd": "2026-11-12",
    "matchup": [
     "Édouard Philippe",
@@ -7407,7 +7407,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10371-pres-iv-opinionway-cnews-12-novembre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldEnd": "2026-11-05",
    "matchup": [
     "Raphaël Glucksmann",
@@ -7420,7 +7420,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldEnd": "2026-11-05",
    "matchup": [
     "Jean-Luc Mélenchon",
@@ -7433,7 +7433,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldEnd": "2026-11-05",
    "matchup": [
     "Édouard Philippe",
@@ -7446,7 +7446,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10362-pres-iv-toluna-harris-interactive-9-novembre.pdf"
   },
   {
-   "institute": "OpinionWay",
+   "institute": "OpinionWay pour CNews",
    "fieldEnd": "2026-10-22",
    "matchup": [
     "Raphaël Glucksmann",
@@ -7459,7 +7459,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10333-pres-iv-opinionway-cnews-22-octobre.pdf"
   },
   {
-   "institute": "OpinionWay",
+   "institute": "OpinionWay pour CNews",
    "fieldEnd": "2026-10-22",
    "matchup": [
     "Jean-Luc Mélenchon",
@@ -7472,7 +7472,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10333-pres-iv-opinionway-cnews-22-octobre.pdf"
   },
   {
-   "institute": "OpinionWay",
+   "institute": "OpinionWay pour CNews",
    "fieldEnd": "2026-10-22",
    "matchup": [
     "Édouard Philippe",
@@ -7485,7 +7485,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10333-pres-iv-opinionway-cnews-22-octobre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldEnd": "2026-10-21",
    "matchup": [
     "Raphaël Glucksmann",
@@ -7498,7 +7498,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10332-pres-iv-toluna-harris-interactive-23-octobre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldEnd": "2026-10-21",
    "matchup": [
     "Jean-Luc Mélenchon",
@@ -7511,7 +7511,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10332-pres-iv-toluna-harris-interactive-23-octobre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldEnd": "2026-10-21",
    "matchup": [
     "Édouard Philippe",
@@ -7524,7 +7524,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10332-pres-iv-toluna-harris-interactive-23-octobre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldEnd": "2026-10-19",
    "matchup": [
     "Gabriel Attal",
@@ -7537,7 +7537,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldEnd": "2026-10-19",
    "matchup": [
     "Raphaël Glucksmann",
@@ -7550,7 +7550,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldEnd": "2026-10-19",
    "matchup": [
     "François Hollande",
@@ -7563,7 +7563,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldEnd": "2026-10-19",
    "matchup": [
     "Jean-Luc Mélenchon",
@@ -7576,7 +7576,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldEnd": "2026-10-19",
    "matchup": [
     "Édouard Philippe",
@@ -7589,7 +7589,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10327-pres-barometre-election-v7-ifop-20-octobre.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldEnd": "2026-10-16",
    "matchup": [
     "Raphaël Glucksmann",
@@ -7602,7 +7602,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10324-pres-iv-elabe-17-octobre.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldEnd": "2026-10-16",
    "matchup": [
     "Jean-Luc Mélenchon",
@@ -7615,7 +7615,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10324-pres-iv-elabe-17-octobre.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldEnd": "2026-10-16",
    "matchup": [
     "Édouard Philippe",
@@ -7628,7 +7628,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10324-pres-iv-elabe-17-octobre.pdf"
   },
   {
-   "institute": "YouGov",
+   "institute": "YouGov pour Le HuffPost",
    "fieldEnd": "2026-10-15",
    "matchup": [
     "Gabriel Attal",
@@ -7641,7 +7641,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf"
   },
   {
-   "institute": "YouGov",
+   "institute": "YouGov pour Le HuffPost",
    "fieldEnd": "2026-10-15",
    "matchup": [
     "Raphaël Glucksmann",
@@ -7654,7 +7654,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf"
   },
   {
-   "institute": "YouGov",
+   "institute": "YouGov pour Le HuffPost",
    "fieldEnd": "2026-10-15",
    "matchup": [
     "François Hollande",
@@ -7667,7 +7667,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf"
   },
   {
-   "institute": "YouGov",
+   "institute": "YouGov pour Le HuffPost",
    "fieldEnd": "2026-10-15",
    "matchup": [
     "Jean-Luc Mélenchon",
@@ -7680,7 +7680,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf"
   },
   {
-   "institute": "YouGov",
+   "institute": "YouGov pour Le HuffPost",
    "fieldEnd": "2026-10-15",
    "matchup": [
     "Édouard Philippe",
@@ -7693,7 +7693,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf"
   },
   {
-   "institute": "YouGov",
+   "institute": "YouGov pour Le HuffPost",
    "fieldEnd": "2026-10-15",
    "matchup": [
     "Jean-Luc Mélenchon",
@@ -7706,7 +7706,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10323-pres-iv-yougov-le-huffpost-18-octobre.pdf"
   },
   {
-   "institute": "OpinionWay",
+   "institute": "OpinionWay pour CNews",
    "fieldEnd": "2026-10-14",
    "matchup": [
     "Raphaël Glucksmann",
@@ -7719,7 +7719,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10319-pres-iv-opinionway-cnews-15-octobre.pdf"
   },
   {
-   "institute": "OpinionWay",
+   "institute": "OpinionWay pour CNews",
    "fieldEnd": "2026-10-14",
    "matchup": [
     "Jean-Luc Mélenchon",
@@ -7732,7 +7732,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10319-pres-iv-opinionway-cnews-15-octobre.pdf"
   },
   {
-   "institute": "OpinionWay",
+   "institute": "OpinionWay pour CNews",
    "fieldEnd": "2026-10-14",
    "matchup": [
     "Édouard Philippe",
@@ -7745,7 +7745,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10319-pres-iv-opinionway-cnews-15-octobre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldEnd": "2026-10-08",
    "matchup": [
     "Jean-Luc Mélenchon",
@@ -7758,7 +7758,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10305-pres-iv-toluna-harris-interactive-12-octobre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldEnd": "2026-10-08",
    "matchup": [
     "Édouard Philippe",
@@ -7771,7 +7771,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/octobre/10305-pres-iv-toluna-harris-interactive-12-octobre.pdf"
   },
   {
-   "institute": "Odoxa",
+   "institute": "Odoxa pour la presse régionale, Public Sénat et Le Nouvel Obs",
    "fieldEnd": "2026-10-07",
    "matchup": [
     "Jean-Luc Mélenchon",
@@ -7784,7 +7784,7 @@
    "sourceUrl": "https://www.odoxa.fr/sondage/melenchon-est-passe-devant-philippe-au-premier-tour-marine-le-pen-est-plus-que-jamais-la-grande-favorite-pour-2027-a-la-fois-au-premier-et-au-second-tour/"
   },
   {
-   "institute": "Odoxa",
+   "institute": "Odoxa pour la presse régionale, Public Sénat et Le Nouvel Obs",
    "fieldEnd": "2026-10-07",
    "matchup": [
     "Édouard Philippe",
@@ -7797,7 +7797,7 @@
    "sourceUrl": "https://www.odoxa.fr/sondage/melenchon-est-passe-devant-philippe-au-premier-tour-marine-le-pen-est-plus-que-jamais-la-grande-favorite-pour-2027-a-la-fois-au-premier-et-au-second-tour/"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldEnd": "2026-09-24",
    "matchup": [
     "Jean-Luc Mélenchon",
@@ -7810,7 +7810,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10277-pres-toluna-harris-interactive-rtl-28-septembre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldEnd": "2026-09-24",
    "matchup": [
     "Édouard Philippe",
@@ -7823,7 +7823,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10277-pres-toluna-harris-interactive-rtl-28-septembre.pdf"
   },
   {
-   "institute": "YouGov",
+   "institute": "YouGov pour Le HuffPost",
    "fieldEnd": "2026-09-21",
    "matchup": [
     "Gabriel Attal",
@@ -7836,7 +7836,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf"
   },
   {
-   "institute": "YouGov",
+   "institute": "YouGov pour Le HuffPost",
    "fieldEnd": "2026-09-21",
    "matchup": [
     "Raphaël Glucksmann",
@@ -7849,7 +7849,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf"
   },
   {
-   "institute": "YouGov",
+   "institute": "YouGov pour Le HuffPost",
    "fieldEnd": "2026-09-21",
    "matchup": [
     "François Hollande",
@@ -7862,7 +7862,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf"
   },
   {
-   "institute": "YouGov",
+   "institute": "YouGov pour Le HuffPost",
    "fieldEnd": "2026-09-21",
    "matchup": [
     "Jean-Luc Mélenchon",
@@ -7875,7 +7875,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf"
   },
   {
-   "institute": "YouGov",
+   "institute": "YouGov pour Le HuffPost",
    "fieldEnd": "2026-09-21",
    "matchup": [
     "Édouard Philippe",
@@ -7888,7 +7888,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf"
   },
   {
-   "institute": "YouGov",
+   "institute": "YouGov pour Le HuffPost",
    "fieldEnd": "2026-09-21",
    "matchup": [
     "Jean-Luc Mélenchon",
@@ -7901,7 +7901,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10270-pres-iv-yougov-huffpost-23-septembre.pdf"
   },
   {
-   "institute": "OpinionWay",
+   "institute": "OpinionWay pour CNews",
    "fieldEnd": "2026-09-10",
    "matchup": [
     "Jean-Luc Mélenchon",
@@ -7914,7 +7914,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10260-pres-iv-opinionway-cnews-11-septembre.pdf"
   },
   {
-   "institute": "OpinionWay",
+   "institute": "OpinionWay pour CNews",
    "fieldEnd": "2026-09-10",
    "matchup": [
     "Édouard Philippe",
@@ -7927,7 +7927,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10260-pres-iv-opinionway-cnews-11-septembre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldEnd": "2026-09-10",
    "matchup": [
     "Gabriel Attal",
@@ -7940,7 +7940,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10263-pres-iv-toluna-harris-interactive-rtl-14-septembre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldEnd": "2026-09-10",
    "matchup": [
     "Jean-Luc Mélenchon",
@@ -7953,7 +7953,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10263-pres-iv-toluna-harris-interactive-rtl-14-septembre.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldEnd": "2026-09-10",
    "matchup": [
     "Édouard Philippe",
@@ -7966,7 +7966,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10263-pres-iv-toluna-harris-interactive-rtl-14-septembre.pdf"
   },
   {
-   "institute": "OpinionWay",
+   "institute": "OpinionWay pour Le Journal du dimanche",
    "fieldEnd": "2026-09-03",
    "matchup": [
     "Gabriel Attal",
@@ -7979,7 +7979,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10252-pres-iv-opinionway-jdd-7-septembre.pdf"
   },
   {
-   "institute": "OpinionWay",
+   "institute": "OpinionWay pour Le Journal du dimanche",
    "fieldEnd": "2026-09-03",
    "matchup": [
     "Jean-Luc Mélenchon",
@@ -7992,7 +7992,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10252-pres-iv-opinionway-jdd-7-septembre.pdf"
   },
   {
-   "institute": "OpinionWay",
+   "institute": "OpinionWay pour Le Journal du dimanche",
    "fieldEnd": "2026-09-03",
    "matchup": [
     "Édouard Philippe",
@@ -8005,7 +8005,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/septembre/10252-pres-iv-opinionway-jdd-7-septembre.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldEnd": "2026-08-28",
    "matchup": [
     "Gabriel Attal",
@@ -8018,7 +8018,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10245-pres-iv-elabe-29-aout.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldEnd": "2026-08-28",
    "matchup": [
     "Raphaël Glucksmann",
@@ -8031,7 +8031,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10245-pres-iv-elabe-29-aout.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldEnd": "2026-08-28",
    "matchup": [
     "Jean-Luc Mélenchon",
@@ -8044,7 +8044,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10245-pres-iv-elabe-29-aout.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldEnd": "2026-08-28",
    "matchup": [
     "Édouard Philippe",
@@ -8057,7 +8057,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10245-pres-iv-elabe-29-aout.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldEnd": "2026-08-25",
    "matchup": [
     "Gabriel Attal",
@@ -8070,7 +8070,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10242-pres-barometre-election-pres-iv-v5-ifop-26-aout.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldEnd": "2026-08-25",
    "matchup": [
     "Raphaël Glucksmann",
@@ -8083,7 +8083,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10242-pres-barometre-election-pres-iv-v5-ifop-26-aout.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldEnd": "2026-08-25",
    "matchup": [
     "François Hollande",
@@ -8096,7 +8096,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10242-pres-barometre-election-pres-iv-v5-ifop-26-aout.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldEnd": "2026-08-25",
    "matchup": [
     "Jean-Luc Mélenchon",
@@ -8109,7 +8109,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10242-pres-barometre-election-pres-iv-v5-ifop-26-aout.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldEnd": "2026-08-25",
    "matchup": [
     "Édouard Philippe",
@@ -8122,7 +8122,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10242-pres-barometre-election-pres-iv-v5-ifop-26-aout.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldEnd": "2026-08-25",
    "matchup": [
     "Bruno Retailleau",
@@ -8135,7 +8135,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10242-pres-barometre-election-pres-iv-v5-ifop-26-aout.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldEnd": "2026-08-19",
    "matchup": [
     "Gabriel Attal",
@@ -8148,7 +8148,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10239-pres-toluna-harris-interactive-rtl-24-aout.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldEnd": "2026-08-19",
    "matchup": [
     "Jean-Luc Mélenchon",
@@ -8161,7 +8161,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10239-pres-toluna-harris-interactive-rtl-24-aout.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldEnd": "2026-08-19",
    "matchup": [
     "Édouard Philippe",
@@ -8174,7 +8174,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10239-pres-toluna-harris-interactive-rtl-24-aout.pdf"
   },
   {
-   "institute": "Cluster17",
+   "institute": "Cluster17 pour Le Grand Continent",
    "fieldEnd": "2026-07-24",
    "matchup": [
     "Gabriel Attal",
@@ -8187,7 +8187,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10246-pres-cluster17-le-grand-continent-31-aout.pdf"
   },
   {
-   "institute": "Cluster17",
+   "institute": "Cluster17 pour Le Grand Continent",
    "fieldEnd": "2026-07-24",
    "matchup": [
     "Raphaël Glucksmann",
@@ -8200,7 +8200,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10246-pres-cluster17-le-grand-continent-31-aout.pdf"
   },
   {
-   "institute": "Cluster17",
+   "institute": "Cluster17 pour Le Grand Continent",
    "fieldEnd": "2026-07-24",
    "matchup": [
     "Jean-Luc Mélenchon",
@@ -8213,7 +8213,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10246-pres-cluster17-le-grand-continent-31-aout.pdf"
   },
   {
-   "institute": "Cluster17",
+   "institute": "Cluster17 pour Le Grand Continent",
    "fieldEnd": "2026-07-24",
    "matchup": [
     "Édouard Philippe",
@@ -8226,7 +8226,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10246-pres-cluster17-le-grand-continent-31-aout.pdf"
   },
   {
-   "institute": "Cluster17",
+   "institute": "Cluster17 pour Le Grand Continent",
    "fieldEnd": "2026-07-24",
    "matchup": [
     "Bruno Retailleau",
@@ -8239,7 +8239,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/aout/10246-pres-cluster17-le-grand-continent-31-aout.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldEnd": "2026-07-10",
    "matchup": [
     "Gabriel Attal",
@@ -8252,7 +8252,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juillet/10226-pres-elabe-11-juillet.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldEnd": "2026-07-10",
    "matchup": [
     "Raphaël Glucksmann",
@@ -8265,7 +8265,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juillet/10226-pres-elabe-11-juillet.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldEnd": "2026-07-10",
    "matchup": [
     "Jean-Luc Mélenchon",
@@ -8278,7 +8278,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juillet/10226-pres-elabe-11-juillet.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldEnd": "2026-07-10",
    "matchup": [
     "Édouard Philippe",
@@ -8291,7 +8291,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juillet/10226-pres-elabe-11-juillet.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldEnd": "2026-07-10",
    "matchup": [
     "Bruno Retailleau",
@@ -8304,7 +8304,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juillet/10226-pres-elabe-11-juillet.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI et Le Figaro",
    "fieldEnd": "2026-07-08",
    "matchup": [
     "Gabriel Attal",
@@ -8317,7 +8317,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juillet/10222-pres-ifop-le-figaro-8-juillet.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI et Le Figaro",
    "fieldEnd": "2026-07-08",
    "matchup": [
     "Jean-Luc Mélenchon",
@@ -8330,7 +8330,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juillet/10222-pres-ifop-le-figaro-8-juillet.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour LCI et Le Figaro",
    "fieldEnd": "2026-07-08",
    "matchup": [
     "Édouard Philippe",
@@ -8343,7 +8343,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juillet/10222-pres-ifop-le-figaro-8-juillet.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldEnd": "2026-07-08",
    "matchup": [
     "Gabriel Attal",
@@ -8356,7 +8356,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juillet/10223-pres-iv-toluna-harris-interactive-rtl-8-juillet.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldEnd": "2026-07-08",
    "matchup": [
     "Jean-Luc Mélenchon",
@@ -8369,7 +8369,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juillet/10223-pres-iv-toluna-harris-interactive-rtl-8-juillet.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldEnd": "2026-07-08",
    "matchup": [
     "Édouard Philippe",
@@ -8382,7 +8382,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/juillet/10223-pres-iv-toluna-harris-interactive-rtl-8-juillet.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldEnd": "2026-05-27",
    "matchup": [
     "Gabriel Attal",
@@ -8395,7 +8395,7 @@
    "sourceUrl": "https://tolunacorporate.com/wp-content/uploads/2026/05/Rapport-Toluna-Barometre-Presidentielle-2027-Vague-2-M6-RTL-Mai-2026.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldEnd": "2026-05-27",
    "matchup": [
     "Jean-Luc Mélenchon",
@@ -8408,7 +8408,7 @@
    "sourceUrl": "https://tolunacorporate.com/wp-content/uploads/2026/05/Rapport-Toluna-Barometre-Presidentielle-2027-Vague-2-M6-RTL-Mai-2026.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldEnd": "2026-05-27",
    "matchup": [
     "Édouard Philippe",
@@ -8421,7 +8421,7 @@
    "sourceUrl": "https://tolunacorporate.com/wp-content/uploads/2026/05/Rapport-Toluna-Barometre-Presidentielle-2027-Vague-2-M6-RTL-Mai-2026.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldEnd": "2026-05-27",
    "matchup": [
     "Gabriel Attal",
@@ -8434,7 +8434,7 @@
    "sourceUrl": "https://tolunacorporate.com/wp-content/uploads/2026/05/Rapport-Toluna-Barometre-Presidentielle-2027-Vague-2-M6-RTL-Mai-2026.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldEnd": "2026-05-27",
    "matchup": [
     "Jean-Luc Mélenchon",
@@ -8447,7 +8447,7 @@
    "sourceUrl": "https://tolunacorporate.com/wp-content/uploads/2026/05/Rapport-Toluna-Barometre-Presidentielle-2027-Vague-2-M6-RTL-Mai-2026.pdf"
   },
   {
-   "institute": "Harris Interactive",
+   "institute": "Harris pour M6 et RTL",
    "fieldEnd": "2026-05-27",
    "matchup": [
     "Édouard Philippe",
@@ -8460,7 +8460,7 @@
    "sourceUrl": "https://tolunacorporate.com/wp-content/uploads/2026/05/Rapport-Toluna-Barometre-Presidentielle-2027-Vague-2-M6-RTL-Mai-2026.pdf"
   },
   {
-   "institute": "Odoxa",
+   "institute": "Odoxa pour Public Sénat et la presse régionale",
    "fieldEnd": "2026-05-21",
    "matchup": [
     "Édouard Philippe",
@@ -8473,7 +8473,7 @@
    "sourceUrl": "https://www.odoxa.fr/sondage/philippe-seffondre-melenchon-decolle-bardella-simpose/"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldEnd": "2026-03-27",
    "matchup": [
     "Gabriel Attal",
@@ -8486,7 +8486,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/mars/10166-pres-elabe-28-mars.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldEnd": "2026-03-27",
    "matchup": [
     "Édouard Philippe",
@@ -8499,7 +8499,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/mars/10166-pres-elabe-28-mars.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldEnd": "2026-03-27",
    "matchup": [
     "Raphaël Glucksmann",
@@ -8512,7 +8512,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/mars/10166-pres-elabe-28-mars.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldEnd": "2026-03-27",
    "matchup": [
     "Jean-Luc Mélenchon",
@@ -8525,7 +8525,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/mars/10166-pres-elabe-28-mars.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldEnd": "2026-03-27",
    "matchup": [
     "Édouard Philippe",
@@ -8538,7 +8538,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/mars/10166-pres-elabe-28-mars.pdf"
   },
   {
-   "institute": "Elabe",
+   "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldEnd": "2026-03-27",
    "matchup": [
     "Bruno Retailleau",
@@ -8551,7 +8551,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/mars/10166-pres-elabe-28-mars.pdf"
   },
   {
-   "institute": "Odoxa",
+   "institute": "Odoxa pour Public Sénat et la presse régionale",
    "fieldEnd": "2026-03-26",
    "matchup": [
     "Édouard Philippe",
@@ -8564,7 +8564,7 @@
    "sourceUrl": "https://www.odoxa.fr/sondage/spectaculaire-come-back-dedouard-philippe-il-remporterait-aujourdhui-la-presidentielle/"
   },
   {
-   "institute": "Odoxa",
+   "institute": "Odoxa pour Public Sénat et la presse régionale",
    "fieldEnd": "2025-11-20",
    "matchup": [
     "Gabriel Attal",
@@ -8577,7 +8577,7 @@
    "sourceUrl": "https://www.odoxa.fr/sondage/jordan-bardella-est-la-personnalite-politique-preferee-des-francais-et-remporterait-la-presidentielle-si-elle-avait-lieu-dimanche-prochain/"
   },
   {
-   "institute": "Odoxa",
+   "institute": "Odoxa pour Public Sénat et la presse régionale",
    "fieldEnd": "2025-11-20",
    "matchup": [
     "Raphaël Glucksmann",
@@ -8590,7 +8590,7 @@
    "sourceUrl": "https://www.odoxa.fr/sondage/jordan-bardella-est-la-personnalite-politique-preferee-des-francais-et-remporterait-la-presidentielle-si-elle-avait-lieu-dimanche-prochain/"
   },
   {
-   "institute": "Odoxa",
+   "institute": "Odoxa pour Public Sénat et la presse régionale",
    "fieldEnd": "2025-11-20",
    "matchup": [
     "Jean-Luc Mélenchon",
@@ -8603,7 +8603,7 @@
    "sourceUrl": "https://www.odoxa.fr/sondage/jordan-bardella-est-la-personnalite-politique-preferee-des-francais-et-remporterait-la-presidentielle-si-elle-avait-lieu-dimanche-prochain/"
   },
   {
-   "institute": "Odoxa",
+   "institute": "Odoxa pour Public Sénat et la presse régionale",
    "fieldEnd": "2025-11-20",
    "matchup": [
     "Édouard Philippe",
@@ -8616,7 +8616,7 @@
    "sourceUrl": "https://www.odoxa.fr/sondage/jordan-bardella-est-la-personnalite-politique-preferee-des-francais-et-remporterait-la-presidentielle-si-elle-avait-lieu-dimanche-prochain/"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour Hexagone",
    "fieldEnd": "2025-04-30",
    "matchup": [
     "Édouard Philippe",
@@ -8629,7 +8629,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/mai/9930-pres-ifop-hexagone-5-mai.pdf"
   },
   {
-   "institute": "Odoxa",
+   "institute": "Odoxa pour Public Sénat et la presse régionale",
    "fieldEnd": "2025-04-24",
    "matchup": [
     "Édouard Philippe",
@@ -8642,7 +8642,7 @@
    "sourceUrl": "https://www.odoxa.fr/sondage/presidentielle-le-pen-ou-bardella-seraient-en-tete-au-premier-tour-mais-battus-par-philippe-au-second/"
   },
   {
-   "institute": "Odoxa",
+   "institute": "Odoxa pour Public Sénat et la presse régionale",
    "fieldEnd": "2025-04-24",
    "matchup": [
     "Édouard Philippe",
@@ -8655,7 +8655,7 @@
    "sourceUrl": "https://www.odoxa.fr/sondage/presidentielle-le-pen-ou-bardella-seraient-en-tete-au-premier-tour-mais-battus-par-philippe-au-second/"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour Hexagone",
    "fieldEnd": "2025-04-18",
    "matchup": [
     "Gabriel Attal",
@@ -8668,7 +8668,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/mai/9930-pres-ifop-hexagone-5-mai.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour Hexagone",
    "fieldEnd": "2025-04-18",
    "matchup": [
     "Jean-Luc Mélenchon",
@@ -8681,7 +8681,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/mai/9930-pres-ifop-hexagone-5-mai.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour Hexagone",
    "fieldEnd": "2025-04-18",
    "matchup": [
     "Édouard Philippe",
@@ -8694,7 +8694,7 @@
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2025/mai/9930-pres-ifop-hexagone-5-mai.pdf"
   },
   {
-   "institute": "Ifop",
+   "institute": "Ifop pour Hexagone",
    "fieldEnd": "2025-04-18",
    "matchup": [
     "Bruno Retailleau",
