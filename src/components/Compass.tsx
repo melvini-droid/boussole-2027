@@ -10,6 +10,8 @@ interface Props {
   onSelect?: (id: string) => void;
   onHover?: (id: string | null) => void;
   user?: { eco: number; soc: number } | null;
+  /** Second point (profil d'un proche, comparaison de quiz). */
+  friend?: { eco: number; soc: number; label: string } | null;
   /** Taille des pastilles : peut refléter les sondages. */
   sizeBy?: Record<string, number>;
   compact?: boolean;
@@ -122,7 +124,7 @@ function placeLabels(items: { id: string; cx: number; cy: number; r: number; lab
   return out;
 }
 
-export default function Compass({ candidates, withDrift, selected, hovered, onSelect, onHover, user, sizeBy, compact }: Props) {
+export default function Compass({ candidates, withDrift, selected, hovered, onSelect, onHover, user, friend, sizeBy, compact }: Props) {
   const wrap = useRef<HTMLDivElement>(null);
   const u = useScaleUp(wrap);
   // Identifiants SVG propres à cette boussole : plusieurs boussoles peuvent cohabiter dans la page.
@@ -182,7 +184,7 @@ export default function Compass({ candidates, withDrift, selected, hovered, onSe
 
   return (
     <div className="compass" ref={wrap}>
-      <svg viewBox={`0 0 ${S} ${S}`} role="img" aria-label="Boussole politique : axe économique horizontal, axe sociétal vertical">
+      <svg viewBox={`0 0 ${S} ${S}`} role="group" aria-label="Boussole politique : axe économique horizontal, axe sociétal vertical">
         <defs>
           <marker id={uid + "-arrow"} viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
             <path d="M 0 0 L 10 5 L 0 10 z" fill="var(--text-3)" />
@@ -258,6 +260,16 @@ export default function Compass({ candidates, withDrift, selected, hovered, onSe
               </g>
             );
           })}
+
+        {/* Proche (comparaison de quiz) */}
+        {friend && (
+          <g>
+            <circle cx={x(friend.eco)} cy={y(friend.soc)} r={12 * u} fill="var(--info)" stroke="white" strokeWidth={3 * u} filter={`url(#${uid}-shadow)`} />
+            <text x={x(friend.eco)} y={y(friend.soc) - 20 * u} textAnchor="middle" fontSize={12 * u} fontWeight="800" fill="var(--info)">
+              {friend.label.toUpperCase()}
+            </text>
+          </g>
+        )}
 
         {/* Utilisateur */}
         {user && (

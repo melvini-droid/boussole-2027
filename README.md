@@ -11,7 +11,11 @@ Application web gratuite pour comprendre la présidentielle française de 2027 :
 | **Quiz** | Banque de 88 affirmations (4 formulations par sujet) ; chaque quiz en tire 10, 16 ou 22, différentes à chaque fois. Les quiz successifs s'additionnent dans un profil gardé sur l'appareil, effaçable avec « Oublier mon profil ». Réponses en 5 niveaux + « important pour moi ». Résultat : affinité en % avec chaque candidat, points d'accord / de désaccord, votre position sur la boussole, et **partage du résultat** (image + texte avec le lien du quiz, via le partage du téléphone ; sur ordinateur, texte copié et image téléchargée). |
 | **Idées & histoire** | Trois façons de parcourir : **les dossiers**, **« Qui pense quoi »** (tableau idées × candidats, de « fortement pour » à « fortement contre », `#/idees/tableau`) et **« Par candidat »** (idées soutenues, partagées et rejetées par un candidat, avec ses mesures, `#/idees/par-candidat,<id>`). Pour chaque grande idée, un dossier : enjeu, variantes proposées par les candidats, débat, coût, gagnants / perdants, faisabilité juridique, **précédents** (objectif affiché, résultat, justification du verdict, leçon pour 2027) et synthèse. |
 | **La France en chiffres** | Six écrans de chiffres officiels pour comprendre le pays : compteur de la dette publique en temps réel (extrapolé du dernier chiffre Insee), camembert des dépenses (budget de l'État 2026 et toute la dépense publique 2025), PIB et croissance, actifs / chômeurs / retraités, délits et crimes enregistrés, immigration. Chaque écran explique les chiffres et cite ses sources, et propose **« Comparer dans le temps »** : les mêmes indicateurs décennie par décennie depuis les années 60 (séries longues dans `src/data/france-history.ts`, avec les ruptures de méthode signalées). |
-| **Confidentialité** | Pas de compte, pas de cookie : les réponses au quiz restent dans le navigateur (mention sur la page du quiz et dans « Méthode & sources »). Mesure d'audience anonyme facultative avec **GoatCounter** : renseigner l'identifiant du compte dans `package.json` → `goatcounter` (vide = aucune mesure). Seule l'adresse de la page vue est envoyée ; Do Not Track / Global Privacy Control respectés, et chacun peut refuser d'être compté depuis « Méthode & sources ». |
+| **Confidentialité** | Pas de compte, pas de cookie : les réponses au quiz restent dans le navigateur (mention sur la page du quiz et dans « Méthode & sources »). Mesure d'audience anonyme facultative avec **GoatCounter** : renseigner l'identifiant du compte dans `package.json` → `goatcounter` (vide = aucune mesure). Seule l'adresse de la page vue est envoyée (aucun cookie, aucun identifiant) ; chacun peut refuser d'être compté depuis « Méthode & sources », qui indique aussi si les visites de l'appareil sont comptées. |
+| **Recherche** | Loupe dans l'en-tête (ou touche `/`, Ctrl + K) : candidats, idées, mesures des candidats, chiffres clés et rubriques, sans accents ni majuscules. |
+| **Ce qui a bougé** | Journal des changements de position (`src/data/history.json`, tenu chaque jour par `scripts/record-history.mjs`) : déplacements sur la boussole avec la justification de l'IA, changements de position sur un sujet. Sur l'accueil et sur chaque fiche candidat. |
+| **Partage** | Bouton « Partager » sur les fiches candidats et les dossiers : le lien (`c/<id>/`, `i/<clé>/`) a son propre aperçu (titre, texte, image), généré à la compilation. Quiz : « Me comparer à un proche » crée un lien qui ne contient que la position sur les deux axes et le podium (jamais les réponses) ; le proche voit les deux profils sur la boussole. |
+| **Ordre des candidats** | Sondages ou alphabétique, au choix (tableau « Qui pense quoi », vue par candidat, comparateur, liste des candidats) : gardé sur l'appareil. |
 | **Mode clair / sombre** | Bouton soleil / lune dans l’en-tête. Suit le réglage de l’appareil tant que l’utilisateur n’a rien choisi, puis mémorise son choix. |
 
 ## 💸 Coût : 0 €
@@ -35,7 +39,7 @@ npm run dev
 
 Puis ouvrir http://localhost:5173.
 
-Lancer les tests (calcul du quiz, moyenne des sondages, agenda, contrôle des données) et la vérification du code :
+Lancer les tests (calcul du quiz, moyenne des sondages, agenda, contrôle des données, journal des positions) et la vérification du code :
 
 ```powershell
 npm test
@@ -43,6 +47,22 @@ npm test
 
 ```powershell
 npm run lint
+```
+
+Tests de bout en bout dans un vrai navigateur (Playwright, téléphone et ordinateur) : aucune page ne déborde à 375 px, navigation et retour arrière, quiz complet, aucune donnée envoyée, accessibilité (axe, thèmes clair et sombre). Une fois pour installer le navigateur de test :
+
+```powershell
+npm run test:e2e:install
+```
+
+```powershell
+npm run test:e2e
+```
+
+Après l'ajout d'une photo de candidat (`npm run update:photos`), régénérer les miniatures WebP :
+
+```powershell
+npm run update:thumbs
 ```
 
 Actualiser les données à la main :
@@ -70,6 +90,7 @@ npm run update:news
 4. Adresse du site : `https://<votre-compte>.github.io/boussole-2027/`
 
 > **IA NVIDIA Nemotron (prioritaire)** : ajouter un secret `NVIDIA_API_KEY` (clé build.nvidia.com) — `gh secret set NVIDIA_API_KEY`.
+> Si la clé est refusée (401/403) ou le quota épuisé (429), le script passe tout seul à GitHub Models, puis à Gemini. Chaque mise à jour ne peut déplacer un candidat que de ±0,5 point par axe, et le contrôle des données refuse un saut de plus d'un point ou un revirement complet sur un sujet (les données de la veille sont alors gardées).
 > Le modèle se change avec la variable `NVIDIA_MODEL` (défaut : `nvidia/nemotron-3.5-super-vl-120b-a12b`, Nemotron 3.5 Super VL).
 > En local : `$env:NVIDIA_API_KEY="..."; npm run update:positions`.
 >

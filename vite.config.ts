@@ -6,6 +6,7 @@ import { createHash } from 'node:crypto';
 import { readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { ISSUES } from './src/data/issues';
 
 const pkg = JSON.parse(readFileSync(new URL('./package.json', import.meta.url), 'utf8'));
 const polls = JSON.parse(readFileSync(new URL('./src/data/polls.json', import.meta.url), 'utf8'));
@@ -106,6 +107,78 @@ function siteUrl(): Plugin {
 }
 
 /**
+ * Pages de partage : une petite page HTML par candidat (c/<id>/) et par idée (i/<clé>/), avec son propre titre,
+ * son texte et son image pour l'aperçu des liens (WhatsApp, X, LinkedIn…), qui renvoie aussitôt vers l'application.
+ * Les adresses en « #/… » ne permettent pas d'aperçu propre à chaque page : les robots ne lisent pas ce qui suit le #.
+ */
+function sharePages(): Plugin {
+  const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  const cut = (s: string, n = 200) => (s.length > n ? s.slice(0, n - 1).replace(/\s\S*$/, '') + '…' : s);
+  const page = (o: { title: string; desc: string; image: string; large: boolean; path: string; target: string }) => `<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(o.title)}</title>
+<meta name="description" content="${esc(o.desc)}">
+<link rel="canonical" href="${SITE_URL}${o.path}">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Boussole 2027">
+<meta property="og:title" content="${esc(o.title)}">
+<meta property="og:description" content="${esc(o.desc)}">
+<meta property="og:url" content="${SITE_URL}${o.path}">
+<meta property="og:image" content="${o.image}">
+<meta name="twitter:card" content="${o.large ? 'summary_large_image' : 'summary'}">
+<meta http-equiv="refresh" content="0; url=../../${o.target}">
+<script>location.replace('../../${o.target}');</script>
+<style>body{font-family:Georgia,serif;background:#f6f2ea;color:#16130f;padding:40px 20px;text-align:center}a{color:#b2321e}</style>
+</head>
+<body>
+<p><a href="../../${o.target}">${esc(o.title)} — ouvrir dans Boussole 2027</a></p>
+</body>
+</html>
+`;
+  return {
+    name: 'boussole-share-pages',
+    apply: 'build',
+    generateBundle() {
+      if (!SITE_URL || SITE_URL === '/') return;
+      const photos = JSON.parse(readFileSync(new URL('./src/data/photos.json', import.meta.url), 'utf8')) as Record<string, { file: string }>;
+      for (const c of candidates.candidates as { id: string; name: string; party: string; summary?: string; status: string }[]) {
+        if (c.status !== 'déclaré') continue;
+        this.emitFile({
+          type: 'asset',
+          fileName: `c/${c.id}/index.html`,
+          source: page({
+            title: `${c.name} (${c.party}) · Boussole 2027`,
+            desc: cut(`${c.summary ?? ''} Positions sur 22 sujets, mesures, sondages.`.trim()),
+            image: photos[c.id] ? SITE_URL + photos[c.id].file : SITE_URL + 'og-image.png',
+            large: !photos[c.id],
+            path: `c/${c.id}/`,
+            target: `#/candidats/${c.id}`,
+          }),
+        });
+      }
+      for (const i of ISSUES) {
+        this.emitFile({
+          type: 'asset',
+          fileName: `i/${i.key}/index.html`,
+          source: page({
+            title: `${i.title} · Boussole 2027`,
+            desc: cut(`${i.summary} Qui est pour, qui est contre, coût et bilan des précédents.`),
+            image: SITE_URL + 'og-image.png',
+            large: true,
+            path: `i/${i.key}/`,
+            target: `#/idees/${i.key}`,
+          }),
+        });
+      }
+    },
+  };
+}
+
+/**
  * Service worker : après la compilation, inscrit dans dist/sw.js une version unique
  * (empreinte des fichiers) et la liste des fichiers à mettre en cache pour le hors-ligne.
  */
@@ -129,7 +202,11 @@ function serviceWorkerManifest(): Plugin {
       walk(outDir);
       // Polices : seuls les jeux latins servent au français (les autres alphabets ne sont jamais téléchargés).
       const precache = files
+        // Les portraits JPEG ne servent que de secours aux miniatures WebP : inutile de les télécharger d'avance.
         .filter((f) => f !== 'sw.js' && !f.endsWith('.map') && f !== 'icons/maskable-512.png' && f !== 'og-image.png' && !/-(cyrillic|greek|vietnamese)/.test(f))
+        .filter((f) => !(f.startsWith('candidats/') && f.endsWith('.jpg') && files.includes(f.replace(/\.jpg$/, '.webp'))))
+        // Pages de partage : simples renvois vers l'application, inutiles hors ligne.
+        .filter((f) => !/^(c|i)\//.test(f))
         .sort();
       const hash = createHash('sha256');
       for (const f of precache) hash.update(f).update(readFileSync(join(outDir, f)));
@@ -146,7 +223,7 @@ function serviceWorkerManifest(): Plugin {
 // base './' : le site fonctionne aussi bien sur GitHub Pages (sous-dossier)
 // que sur Netlify / Cloudflare Pages / en local.
 export default defineConfig({
-  plugins: [slimPolls(), dataModules(), react(), siteUrl(), serviceWorkerManifest()],
+  plugins: [slimPolls(), dataModules(), react(), siteUrl(), sharePages(), serviceWorkerManifest()],
   base: './',
   build: {
     rollupOptions: {

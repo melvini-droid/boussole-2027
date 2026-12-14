@@ -1,7 +1,8 @@
 import { useMemo, useState } from 'react';
 import { ISSUES, ISSUE_BY_KEY } from '../data/issues';
 import { QUESTION_BY_ID } from '../data/quizBank';
-import { CANDIDATES, ecoLabel, socLabel } from '../lib/data';
+import { CANDIDATES, CANDIDATE_BY_ID, ecoLabel, socLabel } from '../lib/data';
+import { decodeDuo, encodeDuo, type DuoProfile } from '../lib/duo';
 import {
   affinities,
   aggregate,
@@ -32,8 +33,10 @@ type View = 'intro' | 'quiz' | 'results';
 
 const plural = (n: number, word: string) => `${n} ${word}${n > 1 ? 's' : ''}`;
 
-export default function QuizPage({ nav }: { nav: Nav }) {
-  useTitle('Quiz');
+const DUO_KEY = 'boussole-duo';
+
+export default function QuizPage({ nav, id }: { nav: Nav; id?: string }) {
+  useTitle(id?.startsWith('duo,') ? 'Comparer nos profils' : 'Quiz');
   const [profile, setProfile] = useState<Profile>(() => loadProfile());
   const [view, setView] = useState<View>(() => (profile.quizzes.length > 0 && !profile.draft ? 'results' : 'intro'));
   const [step, setStep] = useState(0);
@@ -59,7 +62,36 @@ export default function QuizPage({ nav }: { nav: Nav }) {
   const finish = () => {
     update(commitDraft(profile));
     setView('results');
+    // Quiz fait depuis le lien d'un proche : on revient à la comparaison.
+    let pending: string | null = null;
+    try {
+      pending = sessionStorage.getItem(DUO_KEY);
+      sessionStorage.removeItem(DUO_KEY);
+    } catch {
+      /* stockage indisponible */
+    }
+    if (pending) nav('quiz', 'duo,' + pending);
   };
+
+  if (id?.startsWith('duo,')) {
+    const code = id.slice(4);
+    return (
+      <DuoView
+        friend={decodeDuo(code, new Set(CANDIDATES.map((c) => c.id)))}
+        profile={profile}
+        onStart={() => {
+          try {
+            sessionStorage.setItem(DUO_KEY, code);
+          } catch {
+            /* stockage indisponible */
+          }
+          start();
+          nav('quiz');
+        }}
+        nav={nav}
+      />
+    );
+  }
 
   const nbQuizzes = profile.quizzes.length;
   const nbAnswers = profile.quizzes.reduce((s, q) => s + q.answers.filter((a) => a.value !== null).length, 0);
@@ -450,6 +482,7 @@ function Results({
               eco={ecoLabel(pos.eco)}
               soc={socLabel(pos.soc)}
             />
+            <DuoButton profile={{ eco: pos.eco, soc: pos.soc, top: ranking.slice(0, 3).map((r) => ({ id: r.candidate.id, score: r.score })) }} />
           </div>
           <p className="tiny privacy-hint">
             <LockIcon /> Votre profil n'est enregistré que dans ce navigateur. Le partage n'envoie que votre podium et votre profil
@@ -463,7 +496,7 @@ function Results({
       <div className="spacer" />
       <div className="card">
         <div className="section-title">Le détail, sujet par sujet</div>
-        <div className="table-scroll">
+        <div className="table-scroll" tabIndex={0} role="region" aria-label="Détail de vos réponses, sujet par sujet">
           <table className="poll-table">
             <thead>
               <tr>
@@ -548,6 +581,125 @@ function ShareButton(props: { top: { name: string; score: number; color: string 
           {msg}
         </div>
       )}
+    </>
+  );
+}
+
+/** Lien pour qu'un proche compare son profil au vôtre (contient seulement le profil résumé, pas les réponses). */
+function DuoButton({ profile }: { profile: DuoProfile }) {
+  const [copied, setCopied] = useState(false);
+  const url = location.origin + location.pathname + hrefFor('quiz', 'duo,' + encodeDuo(profile));
+  const share = async () => {
+    const text = 'Fais le quiz Boussole 2027 et compare ton profil politique au mien (seul mon profil général est dans le lien, pas mes réponses) :';
+    if (navigator.share) {
+      try {
+        await navigator.share({ title: 'Comparons nos profils · Boussole 2027', text, url });
+        return;
+      } catch (e) {
+        if ((e as Error)?.name === 'AbortError') return;
+      }
+    }
+    try {
+      await navigator.clipboard.writeText(`${text} ${url}`);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2500);
+    } catch {
+      window.prompt('Copiez ce lien :', url);
+    }
+  };
+  return (
+    <button className="btn" onClick={share} title="Le lien contient votre position sur les deux axes et votre podium, jamais vos réponses">
+      {copied ? 'Lien copié ✓' : 'Me comparer à un proche'}
+    </button>
+  );
+}
+
+/** Comparaison avec le profil d'un proche reçu par lien. */
+function DuoView({ friend, profile, onStart, nav }: { friend: DuoProfile | null; profile: Profile; onStart: () => void; nav: Nav }) {
+  const answers = useMemo(() => aggregate(profile.quizzes), [profile]);
+  const mine = useMemo(() => {
+    if (!profile.quizzes.length) return null;
+    const pos = userPosition(answers, ISSUES);
+    const top = affinities(answers, CANDIDATES, ISSUES)
+      .slice(0, 3)
+      .map((r) => ({ id: r.candidate.id, score: r.score }));
+    return { eco: pos.eco, soc: pos.soc, top };
+  }, [answers, profile.quizzes.length]);
+
+  if (!friend)
+    return (
+      <div className="quiz-card">
+        <h1 className="page-title">Lien de comparaison illisible</h1>
+        <p className="page-sub">Ce lien semble incomplet. Demandez à votre proche de vous le renvoyer, ou faites le quiz de votre côté.</p>
+        <button className="btn primary" onClick={() => nav('quiz')}>
+          Aller au quiz
+        </button>
+      </div>
+    );
+
+  const dist = mine ? Math.hypot(mine.eco - friend.eco, mine.soc - friend.soc) : 0;
+  const closeness = dist < 2.5 ? 'très proches' : dist < 5 ? 'assez proches' : dist < 9 ? 'plutôt éloignés' : 'aux antipodes';
+  const shared = mine ? mine.top.filter((t) => friend.top.some((f) => f.id === t.id)).map((t) => CANDIDATE_BY_ID[t.id]?.name) : [];
+  const Podium = ({ p, title }: { p: DuoProfile; title: string }) => (
+    <div className="duo-col">
+      <div className="section-title">{title}</div>
+      <p className="small" style={{ marginTop: 0 }}>
+        <b>{ecoLabel(p.eco)}</b> sur l'économie, <b>{socLabel(p.soc).toLowerCase()}</b> sur la société.
+      </p>
+      <ol className="duo-top">
+        {p.top.map((t) => {
+          const c = CANDIDATE_BY_ID[t.id];
+          return c ? (
+            <li key={t.id}>
+              <Avatar c={c} size={28} />
+              <a href={hrefFor('candidats', c.id)}>{c.name}</a>
+              <span className="muted">{t.score} %</span>
+            </li>
+          ) : null;
+        })}
+      </ol>
+    </div>
+  );
+
+  return (
+    <>
+      <h1 className="page-title">{mine ? 'Vos deux profils' : 'Le profil de votre proche'}</h1>
+      <p className="page-sub">
+        {mine ? (
+          <>
+            Sur la boussole, vous êtes <b>{closeness}</b>.
+            {shared.length > 0 ? <> Candidat{shared.length > 1 ? 's' : ''} en commun dans vos podiums : <b>{shared.join(', ')}</b>.</> : ' Vos podiums n’ont aucun candidat en commun.'}
+          </>
+        ) : (
+          'Faites le quiz pour voir où vous vous situez par rapport à votre proche. Vos réponses restent sur votre appareil.'
+        )}
+      </p>
+      <div className="grid-2">
+        <div className="card">
+          <Compass candidates={CANDIDATES} withDrift user={mine} friend={{ eco: friend.eco, soc: friend.soc, label: 'Proche' }} compact />
+        </div>
+        <div className="card">
+          <div className="duo-cols">
+            {mine && <Podium p={mine} title="Vous" />}
+            <Podium p={friend} title="Votre proche" />
+          </div>
+          <div className="row wrap" style={{ gap: 8, marginTop: 14 }}>
+            {mine ? (
+              <button className="btn" onClick={() => nav('quiz')}>
+                Voir mon profil détaillé
+              </button>
+            ) : (
+              <button className="btn primary" onClick={onStart}>
+                Faire le quiz (≈ 5 min)
+              </button>
+            )}
+          </div>
+          <p className="tiny" style={{ marginBottom: 0 }}>
+            Le lien ne contient que la position de votre proche sur les deux axes et ses trois candidats les plus proches, jamais ses
+            réponses.
+          </p>
+        </div>
+      </div>
     </>
   );
 }

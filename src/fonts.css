@@ -1,0 +1,28 @@
+/*
+ * Polices hébergées avec le site (paquets @fontsource-variable), en version allégée :
+ * - jeu de caractères latin seul (le français y est entier ; les rares exposants comme « ᵉ » de « 1ᵉʳ »
+ *   s'affichent avec la police de secours, sans télécharger un fichier de plus) ;
+ * - Newsreader avec le seul axe de graisse (sans l'axe de taille optique) : 3 fois plus léger.
+ * Gain : environ 300 Ko au premier affichage par rapport aux feuilles de style complètes du paquet.
+ */
+@font-face {
+  font-family: 'Inter Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 100 900;
+  src: url('../node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2') format('woff2-variations');
+}
+@font-face {
+  font-family: 'Newsreader Variable';
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200 800;
+  src: url('../node_modules/@fontsource-variable/newsreader/files/newsreader-latin-wght-normal.woff2') format('woff2-variations');
+}
+@font-face {
+  font-family: 'Newsreader Variable';
+  font-style: italic;
+  font-display: swap;
+  font-weight: 200 800;
+  src: url('../node_modules/@fontsource-variable/newsreader/files/newsreader-latin-wght-italic.woff2') format('woff2-variations');
+}

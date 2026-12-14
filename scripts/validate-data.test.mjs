@@ -47,6 +47,13 @@ describe('checkCandidates', () => {
   const cand = (o = {}) => ({ id: 'x', name: 'X', color: '#000', eco: 1, soc: -1, issues: { a: 2 }, ...o });
   it('accepte des positions dans les bornes', () => expect(checkCandidates({ candidates: [cand()] }, { candidates: [cand()] })).toEqual([]));
   it('signale un candidat disparu', () => expect(checkCandidates({ candidates: [] }, { candidates: [cand()] }).join()).toMatch(/disparu/));
+  it('rejette un saut brusque d’inflexion et un revirement complet sur un sujet', () => {
+    const before = { candidates: [cand({ drift: { eco: 0, soc: 0 }, issues: { a: 1.5 } })] };
+    expect(checkCandidates({ candidates: [cand({ drift: { eco: 0.5, soc: 0 }, issues: { a: 1 } })] }, before)).toEqual([]);
+    const errors = checkCandidates({ candidates: [cand({ drift: { eco: 1.6, soc: 0 }, issues: { a: -1.5 } })] }, before);
+    expect(errors.join()).toMatch(/bouge de 1.6/);
+    expect(errors.join()).toMatch(/revirement suspect sur a/);
+  });
   it('rejette une inflexion au-delà de ±2 et des positions hors bornes', () => {
     const errors = checkCandidates({ candidates: [cand({ eco: 12, drift: { eco: 3, soc: 0 }, issues: { a: 5 } })] }, null);
     expect(errors).toHaveLength(3);

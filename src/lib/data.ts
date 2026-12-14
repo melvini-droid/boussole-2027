@@ -38,6 +38,17 @@ export function candidateByName(name: string): Candidate | undefined {
 }
 
 const FALLBACK_COLORS = ['#8b8f98', '#a1887f', '#90a4ae', '#b39ddb', '#80cbc4', '#ffab91', '#c5e1a5'];
+/** Couleur de texte lisible sur un fond de la couleur donnée (blanc ou encre, selon la luminance). */
+export function textOn(hex: string): string {
+  const m = /^#?([0-9a-f]{6})$/i.exec(hex.trim());
+  if (!m) return '#fff';
+  const n = parseInt(m[1], 16);
+  const lin = (v: number) => ((v /= 255) <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4);
+  const L = 0.2126 * lin((n >> 16) & 255) + 0.7152 * lin((n >> 8) & 255) + 0.0722 * lin(n & 255);
+  // Contraste avec le blanc (1.05 / (L + 0.05)) contre contraste avec l'encre #16130f (L + 0.05) / 0.057.
+  return 1.05 / (L + 0.05) >= (L + 0.05) / 0.057 ? '#fff' : '#16130f';
+}
+
 export function colorFor(name: string): string {
   const c = candidateByName(name);
   if (c) return c.color;
@@ -52,12 +63,14 @@ export interface PhotoCredit {
   license: string;
   licenseUrl?: string;
   source: string;
+  /** Miniature WebP (scripts/make-thumbs.py), bien plus légère : c'est elle qu'on affiche. */
+  thumb?: string;
 }
 /** Portraits sous licence libre (Wikimedia Commons), récupérés par scripts/fetch-photos.mjs. */
 export const PHOTOS = photosJson as Record<string, PhotoCredit>;
-export function photoUrl(id: string | undefined) {
+export function photoUrl(id: string | undefined, full = false) {
   const p = id ? PHOTOS[id] : undefined;
-  return p ? import.meta.env.BASE_URL + p.file : undefined;
+  return p ? import.meta.env.BASE_URL + (full ? p.file : (p.thumb ?? p.file)) : undefined;
 }
 
 export function initials(name: string) {

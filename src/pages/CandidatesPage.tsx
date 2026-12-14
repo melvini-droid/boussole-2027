@@ -6,6 +6,9 @@ import PositionExplainer, { DirectionTag } from '../components/PositionExplainer
 import { AXES, CANDIDATES, CANDIDATE_BY_ID, driftSummary, ecoLabel, fmtScore, formatDate, position, socLabel } from '../lib/data';
 import { NEWS_UPDATED_AT, useNews } from '../lib/news';
 import { computePollStats, type PollStat } from '../lib/polls';
+import { getOrder, surnameKey } from '../lib/order';
+import { SharePage } from '../components/SharePage';
+import RecentChanges from '../components/RecentChanges';
 import { stanceLabel } from '../lib/quiz';
 import { ISSUES, THEMES } from '../data/issues';
 import type { Candidate, Proposal } from '../types';
@@ -21,7 +24,7 @@ function flagships(c: Candidate): Proposal[] {
 
 export default function CandidatesPage({ nav, id }: { nav: Nav; id?: string }) {
   const stats = useMemo(() => computePollStats(), []);
-  const [sort, setSort] = useState<Sort>('polls');
+  const [sort, setSort] = useState<Sort>(() => (getOrder() === 'alpha' ? 'name' : 'polls'));
   const [reversed, setReversed] = useState(false);
   useTitle(id && CANDIDATE_BY_ID[id] ? CANDIDATE_BY_ID[id].name : 'Candidats');
   if (id && CANDIDATE_BY_ID[id]) return <CandidateDetail id={id} nav={nav} stats={stats} />;
@@ -29,7 +32,7 @@ export default function CandidatesPage({ nav, id }: { nav: Nav; id?: string }) {
   const sorted = [...CANDIDATES].sort((a, b) => {
     if (sort === 'eco') return a.eco - b.eco;
     if (sort === 'soc') return a.soc - b.soc;
-    if (sort === 'name') return a.name.split(' ').slice(-1)[0].localeCompare(b.name.split(' ').slice(-1)[0], 'fr');
+    if (sort === 'name') return surnameKey(a.name).localeCompare(surnameKey(b.name), 'fr');
     return (shareOf(b.id)?.latest ?? -1) - (shareOf(a.id)?.latest ?? -1);
   });
   if (reversed) sorted.reverse();
@@ -269,7 +272,7 @@ function CandidateDetail({ id, nav, stats }: { id: string; nav: Nav; stats: Poll
           {s && (
             <div className="fact">
               <span className="fact-label">Intentions de vote (moyenne)</span>
-              <span className="fact-value" style={{ color: c.color }}>
+              <span className="fact-value fact-accent" style={{ ['--c' as string]: c.color }}>
                 {s.latest.toFixed(1)} %
               </span>
               <span className="small">
@@ -296,9 +299,12 @@ function CandidateDetail({ id, nav, stats }: { id: string; nav: Nav; stats: Poll
         </div>
         <div className="row wrap" style={{ marginTop: 12, justifyContent: 'space-between' }}>
           <span className="tiny">Statut : {c.statusNote}</span>
-          <a className="btn" href={hrefFor('comparer', c.id)}>
-            Comparer avec un autre candidat
-          </a>
+          <span className="row wrap" style={{ gap: 8 }}>
+            <SharePage path={`c/${c.id}/`} title={c.name} text={`${c.name} : positions, mesures et sondages.`} />
+            <a className="btn" href={hrefFor('comparer', c.id)}>
+              Comparer avec un autre candidat
+            </a>
+          </span>
         </div>
       </section>
 
@@ -405,6 +411,12 @@ function CandidateDetail({ id, nav, stats }: { id: string; nav: Nav; stats: Poll
             </div>
           );
         })}
+      </div>
+
+      {/* Évolution des positions */}
+      <h2 className="block-title">Ce qui a bougé récemment</h2>
+      <div className="card">
+        <RecentChanges candidate={c.id} days={90} limit={12} />
       </div>
 
       {/* Sondages */}

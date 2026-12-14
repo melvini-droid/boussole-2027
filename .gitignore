@@ -5,3 +5,9 @@ dist
 .env
 
 .claude/settings.local.json
+
+# Playwright (tests de bout en bout)
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/

@@ -5,8 +5,9 @@ import { stanceLabel } from '../lib/quiz';
 
 /** Portrait du candidat cerclé de la couleur de son parti ; initiales si la photo manque. */
 export function Avatar({ c, size = 40 }: { c: Pick<Candidate, 'name' | 'color'> & { id?: string }; size?: number }) {
-  const [failed, setFailed] = useState(false);
-  const src = failed ? undefined : photoUrl(c.id);
+  // Miniature WebP, puis photo d'origine si elle manque, puis initiales.
+  const [failed, setFailed] = useState(0);
+  const src = failed === 0 ? photoUrl(c.id) : failed === 1 ? photoUrl(c.id, true) : undefined;
   const ring = Math.max(2, Math.round(size / 18));
   return (
     <span
@@ -14,7 +15,7 @@ export function Avatar({ c, size = 40 }: { c: Pick<Candidate, 'name' | 'color'> 
       style={{ width: size, height: size, background: c.color, fontSize: size * 0.38, ...(src ? { padding: ring } : {}) }}
       aria-hidden
     >
-      {src ? <img src={src} alt="" loading="lazy" decoding="async" onError={() => setFailed(true)} /> : initials(c.name)}
+      {src ? <img src={src} alt="" loading="lazy" decoding="async" onError={() => setFailed((f) => f + 1)} /> : initials(c.name)}
     </span>
   );
 }

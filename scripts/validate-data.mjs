@@ -81,6 +81,19 @@ export function checkCandidates(data, previous) {
     for (const k of ['eco', 'soc']) if (!isNum(c?.[k]) || Math.abs(c[k]) > 10) errors.push(`${who} : ${k} hors de −10…+10`);
     if (c?.drift) for (const k of ['eco', 'soc']) if (!isNum(c.drift[k]) || Math.abs(c.drift[k]) > 2) errors.push(`${who} : inflexion ${k} hors de ±2`);
     for (const [k, v] of Object.entries(c?.issues ?? {})) if (!isNum(v) || Math.abs(v) > 2) errors.push(`${who} : sujet ${k} hors de −2…+2`);
+    // Garde-fou contre les mises à jour aberrantes (IA comprise) : pas de saut brusque en un jour.
+    const before = previous?.candidates?.find((p) => p?.id === c?.id);
+    if (before) {
+      for (const k of ['eco', 'soc']) {
+        const d = (c?.drift?.[k] ?? 0) - (before.drift?.[k] ?? 0);
+        if (isNum(d) && Math.abs(d) > 1) errors.push(`${who} : inflexion ${k} qui bouge de ${d.toFixed(1)} en une mise à jour (max ±1)`);
+      }
+      for (const [k, v] of Object.entries(c?.issues ?? {})) {
+        const p = before.issues?.[k];
+        if (isNum(p) && isNum(v) && ((p >= 1 && v <= -1) || (p <= -1 && v >= 1)))
+          errors.push(`${who} : revirement suspect sur ${k} (${p} → ${v}) — à confirmer à la main`);
+      }
+    }
   }
   return errors;
 }

@@ -146,7 +146,7 @@ function PrivacySection() {
               GoatCounter
             </a>{' '}
             : seuls l'adresse de la page vue (« /quiz », « /sondages »…) et le site d'où vous venez sont transmis, sans cookie ni
-            identifiant. Les demandes « Do Not Track » et « Global Privacy Control » de votre navigateur sont respectées.
+            identifiant : ces chiffres ne permettent de reconnaître personne. Vous pouvez refuser d’être compté ci-dessous.
           </>
         ) : (
           ' Aucune mesure d’audience n’est faite.'
@@ -174,6 +174,6 @@ const STATUS_TEXT: Record<ReturnType<typeof countStatus>, string> = {
   off: 'aucune mesure d’audience.',
   local: 'version de développement, les visites ne sont pas comptées.',
   optout: 'vos visites ne sont pas comptées (vous l’avez refusé).',
-  browser: 'vos visites ne sont pas comptées, car votre navigateur demande à ne pas être suivi (Do Not Track ou Global Privacy Control).',
+  robot: 'navigateur automatisé, les visites ne sont pas comptées.',
   on: 'vos visites sont comptées de façon anonyme (sauf si un bloqueur de publicité ou le réseau bloque goatcounter.com).',
 };

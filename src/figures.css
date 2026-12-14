@@ -33,7 +33,10 @@
   font-family: var(--serif);
   font-style: italic;
   font-size: 13px;
-  opacity: 0.7;
+  color: var(--text-3);
+}
+.screen-tab.on .screen-num {
+  color: inherit;
 }
 .screen-pager {
   display: flex;

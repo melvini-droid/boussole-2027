@@ -5,6 +5,26 @@ import { stanceLabel } from '../lib/quiz';
 import { hrefFor } from '../lib/route';
 import { Avatar, StanceBar } from './ui';
 import type { Candidate, Issue } from '../types';
+import { setOrder, useCandOrder } from '../lib/order';
+import { SharePage } from './SharePage';
+
+/** Choix de l'ordre des candidats (sondages ou alphabétique), commun à toutes les pages. */
+export function OrderToggle() {
+  const order = useCandOrder();
+  return (
+    <div className="order-toggle">
+      <span className="small muted">Ordre des candidats :</span>
+      <div className="segmented" role="group" aria-label="Ordre des candidats">
+        <button className={order === 'sondages' ? 'on' : ''} aria-pressed={order === 'sondages'} onClick={() => setOrder('sondages')}>
+          Sondages
+        </button>
+        <button className={order === 'alpha' ? 'on' : ''} aria-pressed={order === 'alpha'} onClick={() => setOrder('alpha')}>
+          Alphabétique
+        </button>
+      </div>
+    </div>
+  );
+}
 
 /** « Marine Le Pen » → « Le Pen », « Dominique de Villepin » → « de Villepin ». */
 export const shortName = (c: Pick<Candidate, 'name'>) => c.name.split(' ').slice(1).join(' ') || c.name;
@@ -52,14 +72,15 @@ export function StanceMatrix({ list, order }: { list: Issue[]; order: Candidate[
   return (
     <>
       <p className="small muted" style={{ margin: '0 0 10px' }}>
-        Une ligne par idée, une colonne par candidat (classés selon les sondages). Touchez une idée pour ouvrir son dossier, un candidat
-        pour voir toutes ses positions.
+        Une ligne par idée, une colonne par candidat. Touchez une idée pour ouvrir son dossier, un candidat pour voir toutes ses
+        positions.
       </p>
+      <OrderToggle />
       <StanceLegend />
       <div className="scroll-hint" aria-hidden="true">
         Faites glisser le tableau pour voir tous les candidats →
       </div>
-      <div className="table-scroll sm-scroll">
+      <div className="table-scroll sm-scroll" tabIndex={0} role="region" aria-label="Tableau des positions">
         <table className="stance-matrix">
           <thead>
             <tr>
@@ -134,6 +155,7 @@ export function ByCandidate({ cid, order }: { cid?: string; order: Candidate[] }
   const nAgainst = ISSUES.filter((i) => isAgainst(c.issues[i.key])).length;
   return (
     <>
+      <OrderToggle />
       <nav className="cand-picker" aria-label="Choisir un candidat">
         {order.map((x) => (
           <a key={x.id} href={hrefFor('idees', 'par-candidat,' + x.id)} className={'cand-pick' + (x.id === c.id ? ' on' : '')} aria-current={x.id === c.id ? 'page' : undefined}>
@@ -158,6 +180,7 @@ export function ByCandidate({ cid, order }: { cid?: string; order: Candidate[] }
             <a className="btn" href={hrefFor('comparer', c.id)}>
               Comparer avec un autre candidat
             </a>
+            <SharePage path={`c/${c.id}/`} title={c.name} text={`${c.name} : positions, mesures et sondages.`} />
           </div>
         </div>
       </div>

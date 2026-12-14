@@ -8,6 +8,8 @@
 // Garde-fous :
 //  - l'IA voit la position « programme », les déclarations datées du candidat (60 derniers jours) et les titres d'articles récents ;
 //  - le déplacement proposé est plafonné à ±2 points et lissé (50 % ancien / 50 % nouveau) ;
+//  - d'une mise à jour à l'autre, la position ne bouge pas de plus de ±0,5 point par axe (pas de saut brusque) ;
+//  - si une clé est refusée (401/403) ou épuisée (429), on passe au fournisseur suivant ;
 //  - sans jeton, le script ne modifie rien.
 import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
@@ -18,6 +20,7 @@ const CANDS = path.join(ROOT, 'src/data/candidates.json');
 const NEWS = path.join(ROOT, 'src/data/news.json');
 const MAX_DRIFT = 2;
 const SMOOTH = 0.5; // 50 % ancien / 50 % nouveau : réactif sans sauts brusques
+const MAX_STEP = 0.5; // déplacement maximal par axe et par mise à jour
 
 const GH_TOKEN = process.env.GITHUB_TOKEN || process.env.GH_MODELS_TOKEN;
 const GEMINI = process.env.GEMINI_API_KEY;
@@ -25,14 +28,34 @@ const GH_MODEL = process.env.GH_MODEL || 'openai/gpt-4.1-mini';
 const NVIDIA = process.env.NVIDIA_API_KEY;
 const NVIDIA_MODEL = process.env.NVIDIA_MODEL || 'nvidia/nemotron-3.5-super-vl-120b-a12b';
 
-const PROVIDER = NVIDIA ? 'nvidia' : GH_TOKEN ? 'github' : GEMINI ? 'gemini' : null;
-const MODEL_NAME = { nvidia: NVIDIA_MODEL, github: GH_MODEL, gemini: 'gemini-2.0-flash' }[PROVIDER];
+// Fournisseurs disponibles, par ordre de priorité ; un fournisseur dont la clé est refusée est écarté pour la suite.
+const providers = [NVIDIA && 'nvidia', GH_TOKEN && 'github', GEMINI && 'gemini'].filter(Boolean);
+const MODEL_NAMES = { nvidia: NVIDIA_MODEL, github: GH_MODEL, gemini: 'gemini-2.0-flash' };
 
-if (!PROVIDER) {
+if (!providers.length) {
   console.log('Aucun jeton IA (NVIDIA_API_KEY, GITHUB_TOKEN ou GEMINI_API_KEY) : positions inchangées.');
   process.exit(0);
 }
-console.log(`IA utilisée : ${PROVIDER} (${MODEL_NAME})`);
+console.log(`IA utilisée : ${providers[0]} (${MODEL_NAMES[providers[0]]}), puis en secours : ${providers.slice(1).join(', ') || 'aucun'}`);
+
+/** Interroge le premier fournisseur disponible ; bascule sur le suivant si la clé est refusée ou le quota épuisé. */
+async function ask(user) {
+  while (providers.length) {
+    const p = providers[0];
+    try {
+      const raw = p === 'nvidia' ? await askNvidia(user) : p === 'github' ? await askGitHub(user) : await askGemini(user);
+      return { raw, model: MODEL_NAMES[p] };
+    } catch (e) {
+      if (/HTTP (401|403|429)/.test(e.message)) {
+        console.warn(`⚠ ${p} indisponible (${e.message.slice(0, 80)}) : passage au fournisseur suivant.`);
+        providers.shift();
+        continue;
+      }
+      throw e;
+    }
+  }
+  throw new Error('aucun fournisseur IA disponible');
+}
 
 async function askNvidia(user) {
   const res = await fetch('https://integrate.api.nvidia.com/v1/chat/completions', {
@@ -139,17 +162,24 @@ Justification : ${c.ecoWhy} ${c.socWhy}
 Titres récents :
 ${items.map((n) => `- [${n.date}] ${n.title} (${n.source || ''})`).join('\n')}`;
   try {
-    const raw = PROVIDER === 'nvidia' ? await askNvidia(user) : PROVIDER === 'github' ? await askGitHub(user) : await askGemini(user);
+    const { raw, model } = await ask(user);
     const r = parseJson(raw);
     const prev = c.drift ?? { eco: 0, soc: 0 };
-    const eco = round1(clamp((1 - SMOOTH) * prev.eco + SMOOTH * clamp(+r.eco || 0, MAX_DRIFT), MAX_DRIFT));
-    const soc = round1(clamp((1 - SMOOTH) * prev.soc + SMOOTH * clamp(+r.soc || 0, MAX_DRIFT), MAX_DRIFT));
+    // Lissage, puis plafond du déplacement depuis la dernière mise à jour.
+    const step = (from, proposed) => {
+      const target = clamp((1 - SMOOTH) * from + SMOOTH * clamp(+proposed || 0, MAX_DRIFT), MAX_DRIFT);
+      const limited = from + clamp(target - from, MAX_STEP);
+      if (Math.abs(target - from) > MAX_STEP) console.log(`  ↳ déplacement plafonné (${round1(target - from)} → ${round1(limited - from)})`);
+      return round1(clamp(limited, MAX_DRIFT));
+    };
+    const eco = step(prev.eco, r.eco);
+    const soc = step(prev.soc, r.soc);
     c.drift = {
       eco,
       soc,
       note: String(r.note || '').slice(0, 400),
       updatedAt: new Date().toISOString().slice(0, 10),
-      model: MODEL_NAME,
+      model,
     };
     changed++;
     console.log(`✔ ${c.name} : dérive eco ${eco}, soc ${soc}`);

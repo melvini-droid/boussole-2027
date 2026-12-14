@@ -29,24 +29,23 @@ export function setOptedOut(out: boolean) {
   }
 }
 
-/** Le navigateur demande à ne pas être suivi (Do Not Track, Global Privacy Control) : on respecte. */
-function browserRefuses(): boolean {
-  const n = navigator as Navigator & { globalPrivacyControl?: boolean; doNotTrack?: string | null };
-  return n.globalPrivacyControl === true || n.doNotTrack === '1' || n.webdriver === true;
+/** Navigateur piloté par un programme (robot d'indexation, tests automatiques) : pas une vraie visite. */
+function isAutomated(): boolean {
+  return navigator.webdriver === true;
 }
 
 function isLocal(): boolean {
   return location.protocol === 'file:' || /^(localhost|127\.|\[::1\]|0\.0\.0\.0)/.test(location.hostname);
 }
 
-export type CountStatus = 'off' | 'local' | 'browser' | 'optout' | 'on';
+export type CountStatus = 'off' | 'local' | 'robot' | 'optout' | 'on';
 
 /** Les visites de cet appareil sont-elles comptées, et sinon pourquoi (affiché dans « Méthode & sources »). */
 export function countStatus(): CountStatus {
   if (!ANALYTICS_ON) return 'off';
   if (isLocal()) return 'local';
   if (isOptedOut()) return 'optout';
-  if (browserRefuses()) return 'browser';
+  if (isAutomated()) return 'robot';
   return 'on';
 }
 

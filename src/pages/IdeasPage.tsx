@@ -7,7 +7,9 @@ import { Avatar, OUTCOME_INFO, OUTCOMES, OutcomeBadge, outcomeClass, StanceBar }
 import type { Issue, IssueDetail, Outcome, Precedent } from '../types';
 import { hrefFor, isIdeaView, type Nav } from '../lib/route';
 import { latestShareById } from '../lib/polls';
+import { sortCandidates, useCandOrder } from '../lib/order';
 import { ByCandidate, StanceMatrix } from '../components/IdeaViews';
+import { SharePage } from '../components/SharePage';
 import { useTitle } from '../lib/useTitle';
 
 const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
@@ -41,11 +43,10 @@ const VIEWS = [
 export default function IdeasPage({ nav, id }: { nav: Nav; id?: string }) {
   const [q, setQ] = useState('');
   const [theme, setTheme] = useState('');
-  // Candidats classés selon les sondages (colonnes du tableau, sélecteur de la vue « par candidat »).
-  const order = useMemo(() => {
-    const share = latestShareById();
-    return [...CANDIDATES].sort((a, b) => (share[b.id] ?? -1) - (share[a.id] ?? -1));
-  }, []);
+  // Candidats classés selon les sondages ou par ordre alphabétique (colonnes du tableau, sélecteur « par candidat »).
+  const sortPref = useCandOrder();
+  const share = useMemo(() => latestShareById(), []);
+  const order = useMemo(() => sortCandidates(CANDIDATES, sortPref, share), [sortPref, share]);
   const view = id === 'tableau' ? 'tableau' : isIdeaView(id) ? 'candidat' : 'dossiers';
   const cid = view === 'candidat' ? id?.split(',')[1] : undefined;
   useTitle(
@@ -89,7 +90,15 @@ export default function IdeasPage({ nav, id }: { nav: Nav; id?: string }) {
 
           <div className="row wrap" style={{ gap: 10, margin: '20px 0 8px' }}>
             <input className="search" placeholder="Rechercher une idée (retraite, cannabis, Europe…)" value={q} onChange={(e) => setQ(e.target.value)} />
-            <div className="row wrap" style={{ gap: 6 }}>
+            <select className="search theme-select" aria-label="Thème" value={theme} onChange={(e) => setTheme(e.target.value)}>
+              <option value="">Tous les thèmes</option>
+              {THEMES.map((t) => (
+                <option key={t} value={t}>
+                  {t}
+                </option>
+              ))}
+            </select>
+            <div className="row wrap theme-chips" style={{ gap: 6 }}>
               <button className={'chip' + (!theme ? ' on' : '')} onClick={() => setTheme('')}>
                 Tous les thèmes
               </button>
@@ -249,9 +258,12 @@ function IdeaDetail({ id, nav }: { id: string; nav: Nav }) {
       </button>
       <div className="kicker">{i.theme}</div>
       <h1 className="page-title">{i.title}</h1>
-      <p className="page-sub" style={{ marginBottom: 18 }}>
+      <p className="page-sub" style={{ marginBottom: 12 }}>
         {i.summary}
       </p>
+      <div style={{ marginBottom: 18 }}>
+        <SharePage path={`i/${i.key}/`} title={i.title} text={`${i.title} : qui est pour, qui est contre, et ce que ça a donné ailleurs.`} />
+      </div>
 
       {/* Fiche synthèse */}
       <div className="brief">

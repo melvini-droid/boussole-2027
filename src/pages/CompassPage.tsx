@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import Compass from '../components/Compass';
 import Agenda from '../components/Agenda';
+import RecentChanges from '../components/RecentChanges';
 import { Avatar } from '../components/ui';
 import PositionExplainer from '../components/PositionExplainer';
 import { CANDIDATES, CANDIDATE_BY_ID, driftSummary, ecoLabel, formatDate, position, socLabel } from '../lib/data';
@@ -165,6 +166,15 @@ export default function CompassPage({ nav }: { nav: Nav }) {
       </div>
       <div className="spacer" />
       <Agenda />
+      <div className="spacer" />
+      <section className="card">
+        <div className="section-title">Ce qui a bougé</div>
+        <p className="small muted" style={{ marginTop: 0 }}>
+          Les changements de position notés ces dernières semaines : sur la boussole (d'après les déclarations récentes) et sujet par
+          sujet.
+        </p>
+        <RecentChanges />
+      </section>
     </>
   );
 }

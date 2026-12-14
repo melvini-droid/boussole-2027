@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import LineChart from '../components/LineChart';
 import { Delta } from '../components/ui';
-import { candidateByName, colorFor, DAY_MS, formatDate, toTime } from '../lib/data';
+import { candidateByName, colorFor, textOn, DAY_MS, formatDate, toTime } from '../lib/data';
 import { POLLS } from '../lib/pollsData';
 import { computePollStats, institutes } from '../lib/polls';
 import type { Nav } from '../lib/route';
@@ -169,14 +169,15 @@ export default function PollsPage({ nav }: { nav: Nav }) {
           <div className="scroll-hint" aria-hidden="true">
             Faites glisser le tableau pour voir tous les candidats →
           </div>
-          <div className="table-scroll">
+          <div className="table-scroll" tabIndex={0} role="region" aria-label="Tableau des derniers sondages">
             <table className="poll-table">
               <thead>
                 <tr>
                   <th>Institut</th>
                   <th className="col-date">Date</th>
                   {tableNames.map((n) => (
-                    <th key={n} style={{ color: colorFor(n) }}>
+                    <th key={n}>
+                      <span className="th-dot" style={{ background: colorFor(n) }} aria-hidden="true" />
                       {n.split(' ').slice(-1)[0]}
                     </th>
                   ))}
@@ -212,10 +213,10 @@ export default function PollsPage({ nav }: { nav: Nav }) {
                 <span>{m.b}</span>
               </div>
               <div className="row" style={{ gap: 0, height: 26, borderRadius: 8, overflow: 'hidden', marginTop: 4 }}>
-                <div style={{ width: `${(m.va / (m.va + m.vb)) * 100}%`, background: colorFor(m.a), color: 'white', fontWeight: 700, fontSize: 13, display: 'flex', alignItems: 'center', paddingLeft: 8, height: '100%' }}>
+                <div style={{ width: `${(m.va / (m.va + m.vb)) * 100}%`, background: colorFor(m.a), color: textOn(colorFor(m.a)), fontWeight: 700, fontSize: 13, display: 'flex', alignItems: 'center', paddingLeft: 8, height: '100%' }}>
                   {m.va.toFixed(0)} %
                 </div>
-                <div style={{ flex: 1, background: colorFor(m.b), color: 'white', fontWeight: 700, fontSize: 13, display: 'flex', alignItems: 'center', justifyContent: 'flex-end', paddingRight: 8, height: '100%' }}>
+                <div style={{ flex: 1, background: colorFor(m.b), color: textOn(colorFor(m.b)), fontWeight: 700, fontSize: 13, display: 'flex', alignItems: 'center', justifyContent: 'flex-end', paddingRight: 8, height: '100%' }}>
                   {m.vb.toFixed(0)} %
                 </div>
               </div>

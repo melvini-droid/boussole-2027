@@ -589,3 +589,27 @@
   .cand-idea { grid-template-columns: minmax(0, 1fr); padding: 12px 2px; }
   .ci-title { font-size: 17px; }
 }
+
+/* Ordre des candidats (sondages / alphabétique) */
+.order-toggle { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 0 0 12px; }
+/* Filtre des thèmes : liste déroulante sur téléphone, pastilles ailleurs */
+.theme-select { display: none; }
+@media (max-width: 680px) {
+  .theme-select { display: block; width: 100%; }
+  .theme-chips { display: none !important; }
+}
+
+/* « Ce qui a bougé » : journal des changements de position */
+.changes { list-style: none; margin: 0; padding: 0; }
+.change { display: flex; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--border); }
+.change:last-child { border-bottom: none; }
+.change-who { flex: none; }
+.change-body { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.change-note { font-family: var(--serif); font-style: italic; font-size: 14px; color: var(--text-2); line-height: 1.4; margin-top: 2px; }
+
+/* Quiz : comparaison avec un proche */
+.duo-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; }
+.duo-top { list-style: none; margin: 0; padding: 0; counter-reset: duo; }
+.duo-top li { display: flex; align-items: center; gap: 8px; padding: 6px 0; border-bottom: 1px solid var(--border); font-size: 14px; }
+.duo-top li::before { counter-increment: duo; content: counter(duo); font-weight: 800; width: 14px; color: var(--text-3); }
+.duo-top li .muted { margin-left: auto; }

@@ -2,6 +2,7 @@ import { useMemo } from 'react';
 import { Avatar, StanceBar } from '../components/ui';
 import { CANDIDATES, CANDIDATE_BY_ID, ecoLabel, fmtScore, socLabel } from '../lib/data';
 import { computePollStats } from '../lib/polls';
+import { getOrder, sortCandidates } from '../lib/order';
 import { stanceLabel } from '../lib/quiz';
 import { ISSUES, THEMES } from '../data/issues';
 import type { Candidate } from '../types';
@@ -37,6 +38,11 @@ export default function ComparePage({ nav, id }: { nav: Nav; id?: string }) {
     () => [...CANDIDATES].sort((x, y) => (stats.find((s) => s.id === y.id)?.latest ?? -1) - (stats.find((s) => s.id === x.id)?.latest ?? -1)).map((c) => c.id),
     [stats],
   );
+  // Liste des sélecteurs : ordre choisi par l'utilisateur (le duo par défaut reste celui des deux premiers des sondages).
+  const options = useMemo(() => {
+    const share = Object.fromEntries(stats.filter((s) => s.id).map((s) => [s.id as string, s.latest]));
+    return sortCandidates(CANDIDATES, getOrder(), share).map((c) => c.id);
+  }, [stats]);
   const [aId, bId] = parsePair(id, byPolls);
   const a = CANDIDATE_BY_ID[aId];
   const b = CANDIDATE_BY_ID[bId];
@@ -61,7 +67,7 @@ export default function ComparePage({ nav, id }: { nav: Nav; id?: string }) {
             <label className="compare-select">
               <span className="sr-only">{i === 0 ? 'Premier candidat' : 'Second candidat'}</span>
               <select className="search" value={c.id} onChange={(e) => set(i as 0 | 1, e.target.value)}>
-                {byPolls.map((cid) => (
+                {options.map((cid) => (
                   <option key={cid} value={cid}>
                     {CANDIDATE_BY_ID[cid].name}
                   </option>

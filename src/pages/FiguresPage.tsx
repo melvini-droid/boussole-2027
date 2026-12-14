@@ -568,7 +568,7 @@ function SecurityScreen() {
 
 function CrimeTable({ items }: { items: CrimeStat[] }) {
   return (
-    <div className="table-scroll">
+    <div className="table-scroll" tabIndex={0} role="region" aria-label="Tableau des chiffres">
       <table className="poll-table crime-table">
         <thead>
           <tr>

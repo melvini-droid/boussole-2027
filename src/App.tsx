@@ -5,18 +5,19 @@ import { countPageView } from './lib/analytics';
 import { parentOf, useHideOnScroll, useKeyboardOpen, useScrollMemory, type Location } from './lib/navigation';
 import { useInstallPrompt, useUpdateAvailable } from './lib/pwa';
 import { useTheme } from './lib/theme';
+import { ErrorBoundary, withRetry } from './components/ErrorBoundary';
 
 // Chaque onglet est un fichier JS séparé, chargé à la demande : la première page s'affiche
 // sans attendre les sondages, les chiffres ou les dossiers des autres onglets.
 const PAGES = {
-  boussole: () => import('./pages/CompassPage'),
-  candidats: () => import('./pages/CandidatesPage'),
-  comparer: () => import('./pages/ComparePage'),
-  sondages: () => import('./pages/PollsPage'),
-  quiz: () => import('./pages/QuizPage'),
-  idees: () => import('./pages/IdeasPage'),
-  chiffres: () => import('./pages/FiguresPage'),
-  methode: () => import('./pages/MethodPage'),
+  boussole: withRetry(() => import('./pages/CompassPage')),
+  candidats: withRetry(() => import('./pages/CandidatesPage')),
+  comparer: withRetry(() => import('./pages/ComparePage')),
+  sondages: withRetry(() => import('./pages/PollsPage')),
+  quiz: withRetry(() => import('./pages/QuizPage')),
+  idees: withRetry(() => import('./pages/IdeasPage')),
+  chiffres: withRetry(() => import('./pages/FiguresPage')),
+  methode: withRetry(() => import('./pages/MethodPage')),
 } satisfies Record<Route, () => Promise<{ default: unknown }>>;
 const CompassPage = lazy(PAGES.boussole);
 const CandidatesPage = lazy(PAGES.candidats);
@@ -26,6 +27,7 @@ const QuizPage = lazy(PAGES.quiz);
 const IdeasPage = lazy(PAGES.idees);
 const FiguresPage = lazy(PAGES.chiffres);
 const MethodPage = lazy(PAGES.methode);
+const SearchDialog = lazy(withRetry(() => import('./components/SearchDialog')));
 
 export type { Nav, Route };
 
@@ -114,6 +116,26 @@ export default function App() {
   const headerHidden = useHideOnScroll(route + '/' + (id ?? ''));
   const keyboardOpen = useKeyboardOpen();
   const mainRef = useRef<HTMLElement>(null);
+  const [searchOpen, setSearchOpen] = useState(false);
+  const searchBtn = useRef<HTMLButtonElement>(null);
+
+  // Recherche : « / » ou Ctrl/⌘ + K, hors des champs de saisie.
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      const el = e.target as HTMLElement;
+      const typing = el.isContentEditable || ['INPUT', 'TEXTAREA', 'SELECT'].includes(el.tagName);
+      if ((e.key === 'k' && (e.ctrlKey || e.metaKey)) || (e.key === '/' && !typing && !e.ctrlKey && !e.metaKey && !e.altKey)) {
+        e.preventDefault();
+        setSearchOpen(true);
+      }
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, []);
+  const closeSearch = () => {
+    setSearchOpen(false);
+    searchBtn.current?.focus({ preventScroll: true });
+  };
 
   useEffect(() => {
     const on = () => setLoc(parseHash());
@@ -203,6 +225,19 @@ export default function App() {
             </span>
           </div>
           <button
+            ref={searchBtn}
+            className="theme-btn search-btn"
+            onClick={() => setSearchOpen(true)}
+            onPointerEnter={() => void import('./components/SearchDialog')}
+            aria-label="Rechercher dans le site"
+            title="Rechercher (touche « / » ou Ctrl + K)"
+          >
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round">
+              <circle cx="11" cy="11" r="7" />
+              <path d="M20 20l-4-4" />
+            </svg>
+          </button>
+          <button
             className="theme-btn"
             onClick={toggleTheme}
             aria-label={theme === 'dark' ? 'Passer en mode clair' : 'Passer en mode sombre'}
@@ -253,16 +288,18 @@ export default function App() {
 
       <main className="main" id="contenu" tabIndex={-1} ref={mainRef}>
         <div className="page-enter" key={route}>
-          <Suspense fallback={<div className="page-loading" aria-busy="true">Chargement…</div>}>
-            {route === 'boussole' && <CompassPage nav={nav} />}
-            {route === 'candidats' && <CandidatesPage nav={nav} id={id} />}
-            {route === 'comparer' && <ComparePage nav={nav} id={id} />}
-            {route === 'sondages' && <PollsPage nav={nav} />}
-            {route === 'quiz' && <QuizPage nav={nav} />}
-            {route === 'idees' && <IdeasPage nav={nav} id={id} />}
-            {route === 'chiffres' && <FiguresPage nav={nav} id={id} />}
-            {route === 'methode' && <MethodPage />}
-          </Suspense>
+          <ErrorBoundary resetKey={route + '/' + (id ?? '')}>
+            <Suspense fallback={<div className="page-loading" aria-busy="true">Chargement…</div>}>
+              {route === 'boussole' && <CompassPage nav={nav} />}
+              {route === 'candidats' && <CandidatesPage nav={nav} id={id} />}
+              {route === 'comparer' && <ComparePage nav={nav} id={id} />}
+              {route === 'sondages' && <PollsPage nav={nav} />}
+              {route === 'quiz' && <QuizPage nav={nav} id={id} />}
+              {route === 'idees' && <IdeasPage nav={nav} id={id} />}
+              {route === 'chiffres' && <FiguresPage nav={nav} id={id} />}
+              {route === 'methode' && <MethodPage />}
+            </Suspense>
+          </ErrorBoundary>
         </div>
       </main>
       <footer className="footer">
@@ -282,6 +319,14 @@ export default function App() {
           {__APP_COMMIT__ ? ` · ${__APP_COMMIT__}` : ''} · compilée le {formatDate(__APP_BUILD_DATE__)}
         </div>
       </footer>
+
+      {searchOpen && (
+        <Suspense fallback={null}>
+          <ErrorBoundary>
+            <SearchDialog onClose={closeSearch} />
+          </ErrorBoundary>
+        </Suspense>
+      )}
 
       {/* Barre d'onglets du bas, sur téléphone */}
       <nav className="bottom-nav" aria-label="Rubriques" style={{ ['--n' as string]: TABS.length }}>

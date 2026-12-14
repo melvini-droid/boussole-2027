@@ -66,25 +66,44 @@ export function useScrollMemory(loc: Location) {
     cancel.current();
 
     if (saved !== undefined) {
-      // Retour arrière : la page est chargée à la demande, on attend qu'elle soit assez haute pour y revenir.
+      // Retour arrière : la page est chargée à la demande et peut encore grandir (images, graphiques) après
+      // une première remise en place. On réapplique la position tant que la hauteur de la page bouge
+      // (jusqu'à 1,5 s, et 400 ms de stabilité), sauf si l'utilisateur fait défiler entre-temps.
       let stopped = false;
+      const events = ['wheel', 'touchstart', 'keydown', 'mousedown'] as const;
       const stop = () => {
         stopped = true;
+        events.forEach((ev) => window.removeEventListener(ev, stop));
       };
       const started = performance.now();
+      let lastHeight = -1;
+      let stableSince = performance.now();
+      const html = document.documentElement;
+      const prevAnchor = html.style.overflowAnchor;
+      html.style.overflowAnchor = 'none'; // pas de correction automatique du navigateur pendant la remise en place
       const tryRestore = () => {
-        if (stopped) return;
-        const max = document.documentElement.scrollHeight - window.innerHeight;
-        window.scrollTo({ top: Math.min(saved, Math.max(0, max)) });
-        if (max >= saved || performance.now() - started > 1500) stop();
-        else requestAnimationFrame(tryRestore);
+        if (stopped) {
+          html.style.overflowAnchor = prevAnchor;
+          return;
+        }
+        const now = performance.now();
+        const height = html.scrollHeight;
+        if (height !== lastHeight) {
+          lastHeight = height;
+          stableSince = now;
+        }
+        const target = Math.min(saved, Math.max(0, height - window.innerHeight));
+        if (Math.abs(window.scrollY - target) > 1) window.scrollTo({ top: target });
+        const reached = height - window.innerHeight >= saved;
+        if ((reached && now - stableSince > 400) || now - started > 1500) {
+          stop();
+          html.style.overflowAnchor = prevAnchor;
+        } else requestAnimationFrame(tryRestore);
       };
-      window.addEventListener('wheel', stop, { passive: true, once: true });
-      window.addEventListener('touchstart', stop, { passive: true, once: true });
+      events.forEach((ev) => window.addEventListener(ev, stop, { passive: true }));
       cancel.current = () => {
         stop();
-        window.removeEventListener('wheel', stop);
-        window.removeEventListener('touchstart', stop);
+        html.style.overflowAnchor = prevAnchor;
       };
       tryRestore();
       return;
