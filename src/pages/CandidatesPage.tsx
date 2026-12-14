@@ -363,7 +363,10 @@ function CandidateDetail({ id, nav, stats }: { id: string; nav: Nav; stats: Poll
 
       {/* Positions sur les sujets */}
       <h2 className="block-title">Sa position sur les {known.length} grands sujets de la campagne</h2>
-      <p className="block-sub">De « fortement contre » à « fortement pour ». Cliquez sur un sujet pour comprendre l'idée, ses enjeux et ses précédents.</p>
+      <p className="block-sub">
+        De « fortement contre » à « fortement pour ». Cliquez sur un sujet pour comprendre l'idée, ses enjeux et ses précédents, ou{' '}
+        <a href={hrefFor('idees', 'par-candidat,' + c.id)}>voyez ses idées classées entre soutenues et rejetées, avec ses mesures</a>.
+      </p>
       <div className="card">
         <div className="stance-head">
           <span />

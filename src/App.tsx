@@ -1,6 +1,6 @@
 import { lazy, Suspense, useEffect, useRef, useState, type MouseEvent, type ReactNode } from 'react';
 import { formatDate } from './lib/format';
-import { hrefFor, type Nav, type Route } from './lib/route';
+import { hrefFor, isIdeaView, type Nav, type Route } from './lib/route';
 import { countPageView } from './lib/analytics';
 import { parentOf, useHideOnScroll, useKeyboardOpen, useScrollMemory, type Location } from './lib/navigation';
 import { useInstallPrompt, useUpdateAvailable } from './lib/pwa';
@@ -133,7 +133,8 @@ export default function App() {
   useEffect(() => {
     const before = lastFocus.current;
     lastFocus.current = loc;
-    const changed = before.route !== loc.route || (before.id !== loc.id && (loc.route === 'candidats' || loc.route === 'idees'));
+    const ideaViews = loc.route === 'idees' && (!before.id || isIdeaView(before.id)) && (!loc.id || isIdeaView(loc.id));
+    const changed = before.route !== loc.route || (before.id !== loc.id && (loc.route === 'candidats' || (loc.route === 'idees' && !ideaViews)));
     if (changed) mainRef.current?.focus({ preventScroll: true });
   }, [loc]);
 
@@ -162,7 +163,7 @@ export default function App() {
   const onTab = (e: MouseEvent, key: Route) => {
     if (key !== activeTab) return;
     e.preventDefault();
-    if (route !== key || (id && key !== 'chiffres')) nav(key);
+    if (route !== key || (id && key !== 'chiffres' && !isIdeaView(id))) nav(key);
     else window.scrollTo({ top: 0, behavior: 'smooth' });
   };
   const preload = (key: Route) => void PAGES[key]().catch(() => undefined);

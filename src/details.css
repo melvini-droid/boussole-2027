@@ -493,3 +493,99 @@
   flex: none;
   margin-top: 1px;
 }
+
+/* ───── Idées : façons de parcourir (dossiers, qui pense quoi, par candidat) ───── */
+.view-switch {
+  display: inline-flex;
+  border: 1.5px solid var(--ink-rule);
+  margin: 4px 0 18px;
+}
+.view-switch a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 42px;
+  padding: 6px 16px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-2);
+  text-align: center;
+}
+.view-switch a + a { border-left: 1.5px solid var(--ink-rule); }
+.view-switch a:hover { text-decoration: none; color: var(--text); }
+.view-switch a.on { background: var(--text); color: var(--bg); }
+@media (max-width: 680px) {
+  .view-switch { display: grid; grid-template-columns: repeat(3, 1fr); width: 100%; }
+  .view-switch a { padding: 6px 6px; font-size: 13px; line-height: 1.2; }
+}
+
+/* Qui pense quoi : tableau idées × candidats */
+.sm-legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 12px; color: var(--text-2); margin-bottom: 12px; }
+.sm-legend > span { display: inline-flex; align-items: center; gap: 6px; }
+.sm-cell {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 24px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  font-variant-numeric: tabular-nums;
+}
+.sm-cell.pp { background: var(--good); color: var(--bg); }
+.sm-cell.p { background: var(--good-soft); color: var(--good); }
+.sm-cell.z { background: var(--surface-2); color: var(--text-3); }
+.sm-cell.n { background: var(--bad-soft); color: var(--bad); }
+.sm-cell.nn { background: var(--bad); color: var(--bg); }
+.sm-cell.unk { border: 1px dashed var(--border); color: var(--text-3); font-weight: 500; }
+/* Le tableau défile dans son cadre : l'en-tête (candidats) et la colonne des idées restent visibles. */
+.sm-scroll { max-height: min(78vh, 900px); overflow: auto; border-top: 2px solid var(--ink-rule); border-bottom: 1px solid var(--border); background: var(--surface); }
+.stance-matrix { border-collapse: separate; border-spacing: 0; font-size: 13px; width: 100%; }
+.stance-matrix th,
+.stance-matrix td { padding: 5px 4px; border-bottom: 1px solid var(--border); background: var(--surface); }
+.stance-matrix td { text-align: center; }
+.stance-matrix thead th { position: sticky; top: 0; z-index: 2; border-bottom: 2px solid var(--ink-rule); vertical-align: bottom; }
+.stance-matrix .sm-idea { position: sticky; left: 0; z-index: 1; text-align: left; min-width: 220px; max-width: 300px; padding: 7px 12px 7px 8px; box-shadow: 1px 0 0 var(--border); font-weight: 400; }
+.stance-matrix thead .sm-idea { z-index: 3; font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-2); font-weight: 600; }
+.sm-idea a { color: var(--text); font-weight: 600; line-height: 1.3; }
+.sm-count { display: block; font-size: 11px; margin-top: 2px; color: var(--text-3); }
+.sm-count .pos { color: var(--good); }
+.sm-count .neg { color: var(--bad); }
+.sm-cand a { display: flex; flex-direction: column; align-items: center; gap: 4px; width: 62px; margin: 0 auto; font-size: 11px; font-weight: 600; color: var(--text); line-height: 1.15; text-align: center; }
+.sm-cand a:hover { text-decoration: none; }
+.sm-cand a:hover span:last-child { text-decoration: underline; }
+.sm-theme th { background: var(--surface-2); padding: 6px 0; font-size: 11px; text-transform: uppercase; letter-spacing: 0.12em; font-weight: 700; color: var(--accent); text-align: left; }
+.sm-theme th span { position: sticky; left: 8px; }
+.stance-matrix tbody tr:not(.sm-theme):hover td,
+.stance-matrix tbody tr:not(.sm-theme):hover th { background: var(--surface-2); }
+@media (max-width: 680px) {
+  .stance-matrix .sm-idea { min-width: 128px; max-width: 150px; padding: 6px 8px 6px 4px; font-size: 12.5px; }
+  .sm-cand a { width: 52px; font-size: 10.5px; }
+  .sm-cell { width: 28px; height: 22px; }
+}
+
+/* Par candidat */
+.cand-picker { display: grid; grid-template-columns: repeat(auto-fill, minmax(78px, 1fr)); gap: 4px; margin-bottom: 8px; }
+.cand-pick { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 8px 2px; border: 1.5px solid transparent; font-size: 12px; font-weight: 500; color: var(--text-2); text-align: center; line-height: 1.15; }
+.cand-pick:hover { text-decoration: none; color: var(--text); background: var(--surface); }
+.cand-pick.on { border-color: var(--ink-rule); background: var(--surface); color: var(--text); font-weight: 700; }
+.cand-head { display: flex; align-items: center; gap: 18px; margin: 18px 0 8px; padding: 18px 0; border-top: 3px solid var(--c); border-bottom: 1px solid var(--border); }
+.cand-name { font-size: clamp(26px, 4vw, 34px); }
+.cand-group { margin-top: 26px; }
+.cand-group > .camp-label { display: block; font-size: 12px; padding-bottom: 6px; border-bottom: 2px solid var(--ink-rule); }
+.cand-idea { display: grid; grid-template-columns: minmax(0, 1fr) 230px; gap: 8px 24px; padding: 14px 6px; border-bottom: 1px solid var(--border); color: var(--text); }
+.cand-idea:hover { text-decoration: none; background: var(--surface); }
+.cand-idea:hover .ci-title { text-decoration: underline; text-underline-offset: 3px; }
+.ci-main { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.ci-theme { font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; font-weight: 700; color: var(--text-3); }
+.ci-title { font-family: var(--serif); font-size: 18px; font-weight: 700; line-height: 1.25; }
+.ci-measures { margin: 4px 0 0; padding-left: 18px; font-size: 13.5px; color: var(--text-2); line-height: 1.45; }
+.ci-side { display: flex; flex-direction: column; gap: 8px; }
+.ci-stance { display: flex; flex-direction: column; gap: 4px; }
+.ci-allies { display: flex; flex-direction: column; gap: 3px; }
+@media (max-width: 680px) {
+  .cand-head { gap: 12px; }
+  .cand-idea { grid-template-columns: minmax(0, 1fr); padding: 12px 2px; }
+  .ci-title { font-size: 17px; }
+}

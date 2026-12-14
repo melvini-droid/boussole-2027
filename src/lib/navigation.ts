@@ -1,5 +1,5 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
-import type { Route } from './route';
+import { isIdeaView, type Route } from './route';
 
 export type Location = { route: Route; id?: string };
 
@@ -7,7 +7,7 @@ export type Location = { route: Route; id?: string };
 export function parentOf({ route, id }: Location): { route: Route; label: string } | null {
   if (route === 'comparer') return { route: 'candidats', label: 'Candidats' };
   if (route === 'candidats' && id) return { route: 'candidats', label: 'Candidats' };
-  if (route === 'idees' && id) return { route: 'idees', label: 'Idées' };
+  if (route === 'idees' && id && !isIdeaView(id)) return { route: 'idees', label: 'Idées' };
   if (route === 'methode') return { route: 'boussole', label: 'Accueil' };
   return null;
 }
@@ -27,6 +27,7 @@ export function useScrollMemory(loc: Location) {
   const current = useRef<string | undefined>(undefined);
   const prev = useRef<Location>(loc);
   const cancel = useRef<() => void>(() => undefined);
+  const hadAnchor = useRef(false);
 
   // Clé de l'entrée courante, et défilement géré par l'application plutôt que par le navigateur.
   useEffect(() => {
@@ -42,6 +43,7 @@ export function useScrollMemory(loc: Location) {
     // sa position exacte est notée même si le dernier événement de défilement n'a pas encore été traité.
     const onLeave = () => {
       if (current.current) positions.current.set(current.current, window.scrollY);
+      hadAnchor.current = !!document.querySelector('[data-nav-anchor]');
       current.current = undefined;
     };
     window.addEventListener('scroll', onScroll, { passive: true });
@@ -89,8 +91,9 @@ export function useScrollMemory(loc: Location) {
     }
 
     if (before.route === loc.route) {
-      // Même rubrique (écran suivant des chiffres, autre duo du comparateur) : on ne remonte que jusqu'aux onglets de la page.
-      const anchor = document.querySelector('[data-nav-anchor]');
+      // Même rubrique, d'un onglet de page à l'autre (écrans des chiffres, duos du comparateur, vues des idées) :
+      // on ne remonte que jusqu'à ces onglets. Depuis une fiche (sans onglets), retour en haut.
+      const anchor = hadAnchor.current ? document.querySelector('[data-nav-anchor]') : null;
       const y = anchor ? anchor.getBoundingClientRect().top + window.scrollY - HEADER_OFFSET : 0;
       if (window.scrollY > y) window.scrollTo({ top: Math.max(0, y) });
       return;

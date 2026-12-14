@@ -1,11 +1,13 @@
-import { useState } from 'react';
+import { useMemo, useState } from 'react';
 import { ISSUES, ISSUE_BY_KEY, THEMES } from '../data/issues';
 import { ISSUE_SUMMARY, useIssueDetail } from '../lib/issueDetails';
 import { CANDIDATES, CANDIDATE_BY_ID } from '../lib/data';
 import { stanceLabel } from '../lib/quiz';
 import { Avatar, OUTCOME_INFO, OUTCOMES, OutcomeBadge, outcomeClass, StanceBar } from '../components/ui';
 import type { Issue, IssueDetail, Outcome, Precedent } from '../types';
-import type { Nav } from '../lib/route';
+import { hrefFor, isIdeaView, type Nav } from '../lib/route';
+import { latestShareById } from '../lib/polls';
+import { ByCandidate, StanceMatrix } from '../components/IdeaViews';
 import { useTitle } from '../lib/useTitle';
 
 const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
@@ -30,10 +32,31 @@ const DIFFICULTY: Record<string, { label: string; n: number }> = {
   élevée: { label: 'Mise en œuvre difficile', n: 3 },
 };
 
+const VIEWS = [
+  { key: 'dossiers', label: 'Les dossiers', id: undefined },
+  { key: 'tableau', label: 'Qui pense quoi', id: 'tableau' },
+  { key: 'candidat', label: 'Par candidat', id: 'par-candidat' },
+] as const;
+
 export default function IdeasPage({ nav, id }: { nav: Nav; id?: string }) {
   const [q, setQ] = useState('');
   const [theme, setTheme] = useState('');
-  useTitle(id && ISSUE_BY_KEY[id] ? ISSUE_BY_KEY[id].title : 'Idées & histoire');
+  // Candidats classés selon les sondages (colonnes du tableau, sélecteur de la vue « par candidat »).
+  const order = useMemo(() => {
+    const share = latestShareById();
+    return [...CANDIDATES].sort((a, b) => (share[b.id] ?? -1) - (share[a.id] ?? -1));
+  }, []);
+  const view = id === 'tableau' ? 'tableau' : isIdeaView(id) ? 'candidat' : 'dossiers';
+  const cid = view === 'candidat' ? id?.split(',')[1] : undefined;
+  useTitle(
+    id && ISSUE_BY_KEY[id]
+      ? ISSUE_BY_KEY[id].title
+      : view === 'tableau'
+        ? 'Qui pense quoi · Idées'
+        : view === 'candidat'
+          ? `${CANDIDATE_BY_ID[cid ?? '']?.name ?? order[0].name} · Ses idées`
+          : 'Idées & histoire',
+  );
   if (id && ISSUE_BY_KEY[id]) return <IdeaDetail key={id} id={id} nav={nav} />;
 
   const list = ISSUES.filter(
@@ -50,33 +73,49 @@ export default function IdeasPage({ nav, id }: { nav: Nav; id?: string }) {
         en France et à l'étranger.
       </p>
 
-      <VerdictLegend />
+      <nav className="view-switch" aria-label="Façons de parcourir les idées" data-nav-anchor>
+        {VIEWS.map((v) => (
+          <a key={v.key} href={hrefFor('idees', v.id)} className={view === v.key ? 'on' : ''} aria-current={view === v.key ? 'page' : undefined}>
+            {v.label}
+          </a>
+        ))}
+      </nav>
 
-      <div className="row wrap" style={{ gap: 10, margin: '20px 0 8px' }}>
-        <input className="search" placeholder="Rechercher une idée (retraite, cannabis, Europe…)" value={q} onChange={(e) => setQ(e.target.value)} />
-        <div className="row wrap" style={{ gap: 6 }}>
-          <button className={'chip' + (!theme ? ' on' : '')} onClick={() => setTheme('')}>
-            Tous les thèmes
-          </button>
-          {THEMES.map((t) => (
-            <button key={t} className={'chip' + (theme === t ? ' on' : '')} onClick={() => setTheme(theme === t ? '' : t)}>
-              {t}
-            </button>
-          ))}
-        </div>
-      </div>
+      {view === 'candidat' ? (
+        <ByCandidate cid={cid} order={order} />
+      ) : (
+        <>
+          {view === 'dossiers' && <VerdictLegend />}
 
-      {themes.map((t) => (
-        <section key={t} className="dossier-section">
-          <h2 className="dossier-theme">{t}</h2>
-          {list
-            .filter((i) => i.theme === t)
-            .map((i) => (
-              <IdeaRow key={i.key} i={i} nav={nav} />
+          <div className="row wrap" style={{ gap: 10, margin: '20px 0 8px' }}>
+            <input className="search" placeholder="Rechercher une idée (retraite, cannabis, Europe…)" value={q} onChange={(e) => setQ(e.target.value)} />
+            <div className="row wrap" style={{ gap: 6 }}>
+              <button className={'chip' + (!theme ? ' on' : '')} onClick={() => setTheme('')}>
+                Tous les thèmes
+              </button>
+              {THEMES.map((t) => (
+                <button key={t} className={'chip' + (theme === t ? ' on' : '')} onClick={() => setTheme(theme === t ? '' : t)}>
+                  {t}
+                </button>
+              ))}
+            </div>
+          </div>
+
+          {view === 'tableau' && list.length > 0 && <StanceMatrix list={list} order={order} />}
+          {view === 'dossiers' &&
+            themes.map((t) => (
+              <section key={t} className="dossier-section">
+                <h2 className="dossier-theme">{t}</h2>
+                {list
+                  .filter((i) => i.theme === t)
+                  .map((i) => (
+                    <IdeaRow key={i.key} i={i} nav={nav} />
+                  ))}
+              </section>
             ))}
-        </section>
-      ))}
-      {list.length === 0 && <p className="muted">Aucune idée ne correspond à la recherche.</p>}
+          {list.length === 0 && <p className="muted">Aucune idée ne correspond à la recherche.</p>}
+        </>
+      )}
     </>
   );
 }
