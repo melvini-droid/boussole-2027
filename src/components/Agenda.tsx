@@ -28,6 +28,9 @@ export default function Agenda({ limit = 4 }: { limit?: number }) {
               </li>
             ))}
           </ol>
+          <a className="btn" href={hrefFor('voter')} style={{ marginTop: 10 }}>
+            Inscription, procuration, dates limites : tout pour voter →
+          </a>
           <a className="tiny" href={hrefFor('methode')}>
             Tout le calendrier et l'état de la course →
           </a>

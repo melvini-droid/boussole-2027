@@ -1,4 +1,4 @@
-export type Route = 'boussole' | 'candidats' | 'comparer' | 'sondages' | 'quiz' | 'idees' | 'chiffres' | 'methode';
+export type Route = 'boussole' | 'candidats' | 'comparer' | 'sondages' | 'quiz' | 'idees' | 'chiffres' | 'methode' | 'voter';
 export type Nav = (route: Route, id?: string) => void;
 
 /**

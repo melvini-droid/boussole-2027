@@ -18,6 +18,7 @@ const PAGES = {
   idees: withRetry(() => import('./pages/IdeasPage')),
   chiffres: withRetry(() => import('./pages/FiguresPage')),
   methode: withRetry(() => import('./pages/MethodPage')),
+  voter: withRetry(() => import('./pages/VotePage')),
 } satisfies Record<Route, () => Promise<{ default: unknown }>>;
 const CompassPage = lazy(PAGES.boussole);
 const CandidatesPage = lazy(PAGES.candidats);
@@ -27,6 +28,7 @@ const QuizPage = lazy(PAGES.quiz);
 const IdeasPage = lazy(PAGES.idees);
 const FiguresPage = lazy(PAGES.chiffres);
 const MethodPage = lazy(PAGES.methode);
+const VotePage = lazy(PAGES.voter);
 const SearchDialog = lazy(withRetry(() => import('./components/SearchDialog')));
 
 export type { Nav, Route };
@@ -86,6 +88,10 @@ const TABS: { key: Route; label: string; short: string; icon: ReactNode }[] = [
     ),
   },
 ];
+
+/** Mode intégration (iframe sur un autre site, adresse avec ?embed) : la page seule, sans en-tête ni barres de navigation. */
+const EMBED = new URLSearchParams(window.location.search).has('embed');
+if (EMBED) document.documentElement.classList.add('embed');
 
 // Premier tour annoncé (cf. context.firstRound dans candidates.json, lu à la compilation).
 const ELECTION = new Date(__FIRST_ROUND__ + 'T08:00:00+02:00');
@@ -177,7 +183,7 @@ export default function App() {
   };
 
   // L'onglet actif : la page « comparer » fait partie des candidats ; « méthode » n'a pas d'onglet.
-  const activeTab: Route | undefined = route === 'comparer' ? 'candidats' : route === 'methode' ? undefined : route;
+  const activeTab: Route | undefined = route === 'comparer' ? 'candidats' : route === 'methode' || route === 'voter' ? undefined : route;
   const activeIdx = TABS.findIndex((t) => t.key === activeTab);
   const parent = parentOf(loc);
 
@@ -195,6 +201,14 @@ export default function App() {
       <a className="skip-link" href="#contenu">
         Aller au contenu
       </a>
+      {EMBED ? (
+        <div className="embed-bar">
+          <a href={location.origin + location.pathname + location.hash} target="_blank" rel="noreferrer">
+            Boussole <span className="yr">2027</span> ↗
+          </a>
+          <span className="tiny">Comprendre la présidentielle, sans parti pris</span>
+        </div>
+      ) : (
       <header className={'header' + (headerHidden ? ' is-hidden' : '')}>
         <div className="header-inner">
           {parent && (
@@ -276,6 +290,7 @@ export default function App() {
           ))}
         </nav>
       </header>
+      )}
 
       {updateReady && (
         <div className="update-banner" role="status">
@@ -298,10 +313,12 @@ export default function App() {
               {route === 'idees' && <IdeasPage nav={nav} id={id} />}
               {route === 'chiffres' && <FiguresPage nav={nav} id={id} />}
               {route === 'methode' && <MethodPage />}
+              {route === 'voter' && <VotePage />}
             </Suspense>
           </ErrorBoundary>
         </div>
       </main>
+      {!EMBED && (
       <footer className="footer">
         <nav className="footer-nav" aria-label="Plan du site">
           {TABS.map((t) => (
@@ -310,7 +327,9 @@ export default function App() {
             </a>
           ))}
           <a href={hrefFor('comparer')}>Comparateur</a>
+          <a href={hrefFor('voter')}>Voter : inscription, procuration</a>
           <a href={hrefFor('methode')}>Méthode & sources</a>
+          <a href="./feed.xml">Flux RSS</a>
         </nav>
         Outil indépendant et non partisan, à but pédagogique. Positions estimées à partir des programmes et déclarations publiques ;
         sondages : {__POLLS_SOURCE__} (mis à jour le {formatDate(__POLLS_UPDATED_AT__)}).
@@ -319,6 +338,7 @@ export default function App() {
           {__APP_COMMIT__ ? ` · ${__APP_COMMIT__}` : ''} · compilée le {formatDate(__APP_BUILD_DATE__)}
         </div>
       </footer>
+      )}
 
       {searchOpen && (
         <Suspense fallback={null}>
@@ -329,6 +349,7 @@ export default function App() {
       )}
 
       {/* Barre d'onglets du bas, sur téléphone */}
+      {!EMBED && (
       <nav className="bottom-nav" aria-label="Rubriques" style={{ ['--n' as string]: TABS.length }}>
         {activeIdx >= 0 && <span className="bn-indicator" aria-hidden="true" style={{ transform: `translateX(${activeIdx * 100}%)` }} />}
         {TABS.map((t) => (
@@ -347,6 +368,7 @@ export default function App() {
           </a>
         ))}
       </nav>
+      )}
     </>
   );
 }

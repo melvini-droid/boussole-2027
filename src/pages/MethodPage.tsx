@@ -117,6 +117,8 @@ export default function MethodPage() {
             );
           })}
         </p>
+        <h3>🧩 Intégrer sur votre site</h3>
+        <EmbedCode />
         <h3>🔒 Confidentialité</h3>
         <PrivacySection />
         <h3>⚖️ Neutralité</h3>
@@ -177,3 +179,51 @@ const STATUS_TEXT: Record<ReturnType<typeof countStatus>, string> = {
   robot: 'navigateur automatisé, les visites ne sont pas comptées.',
   on: 'vos visites sont comptées de façon anonyme (sauf si un bloqueur de publicité ou le réseau bloque goatcounter.com).',
 };
+
+const EMBEDS: [string, string][] = [
+  ['#/sondages', 'Sondages, chances de qualification et simulateur de second tour'],
+  ['#/idees/tableau', 'Qui pense quoi : tableau des positions'],
+  ['#/boussole', 'La boussole des candidats'],
+  ['#/quiz', 'Le quiz'],
+  ['#/voter', 'Voter : inscription, procuration, dates'],
+];
+
+/** Code d'intégration (iframe) d'une page du site, pour un média, un blog ou une association. */
+function EmbedCode() {
+  const [page, setPage] = useState(EMBEDS[0][0]);
+  const [copied, setCopied] = useState(false);
+  const base = location.origin + location.pathname;
+  const code = `<iframe src="${base}?embed${page}" title="Boussole 2027" width="100%" height="720" style="border:0;max-width:100%" loading="lazy"></iframe>`;
+  return (
+    <>
+      <p className="small">
+        Médias, blogs, associations : affichez une page de Boussole 2027 chez vous, sans en-tête ni menus, avec un lien vers le site
+        complet. Gratuit, sans inscription ; merci de laisser le lien visible.
+      </p>
+      <div className="row wrap" style={{ gap: 8, marginBottom: 8 }}>
+        <select className="search" aria-label="Page à intégrer" value={page} onChange={(e) => setPage(e.target.value)}>
+          {EMBEDS.map(([h, l]) => (
+            <option key={h} value={h}>
+              {l}
+            </option>
+          ))}
+        </select>
+        <button
+          className="btn"
+          onClick={() =>
+            navigator.clipboard?.writeText(code).then(
+              () => (setCopied(true), setTimeout(() => setCopied(false), 2500)),
+              () => window.prompt('Copiez ce code :', code),
+            )
+          }
+        >
+          {copied ? 'Code copié ✓' : 'Copier le code'}
+        </button>
+        <a className="btn" href={`${base}?embed${page}`} target="_blank" rel="noreferrer">
+          Aperçu ↗
+        </a>
+      </div>
+      <textarea className="search embed-code" readOnly value={code} rows={3} aria-label="Code d’intégration" onFocus={(e) => e.target.select()} />
+    </>
+  );
+}

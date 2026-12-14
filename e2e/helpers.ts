@@ -23,6 +23,7 @@ export const ROUTES = [
   '#/chiffres/immigration',
   '#/quiz',
   '#/methode',
+  '#/voter',
 ] as const;
 
 /** Attend que la page (chargée à la demande) soit affichée : titre présent, plus d'indicateur de chargement, polices prêtes. */

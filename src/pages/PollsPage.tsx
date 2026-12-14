@@ -4,6 +4,7 @@ import { Delta } from '../components/ui';
 import { candidateByName, colorFor, textOn, DAY_MS, formatDate, toTime } from '../lib/data';
 import { POLLS } from '../lib/pollsData';
 import { computePollStats, institutes } from '../lib/polls';
+import { QualifyChances, RunoffSimulator } from '../components/Runoff';
 import type { Nav } from '../lib/route';
 import { useTitle } from '../lib/useTitle';
 
@@ -27,6 +28,8 @@ export default function PollsPage({ nav }: { nav: Nav }) {
   const days = PERIODS.find((p) => p.key === period)!.days;
   // on calcule la tendance sur toutes les données puis on coupe à l'affichage, pour que le lissage soit correct en bord de fenêtre
   const statsAll = useMemo(() => computePollStats({ institute: institute || undefined }), [institute]);
+  // Simulations : toujours sur l'ensemble des instituts, quel que soit le filtre du graphique.
+  const statsEvery = useMemo(() => computePollStats(), []);
   const since = days ? lastT - days * DAY_MS : 0;
   const stats = statsAll.map((s) => ({
     ...s,
@@ -226,6 +229,12 @@ export default function PollsPage({ nav }: { nav: Nav }) {
             </div>
           ))}
         </div>
+      </div>
+
+      <div className="spacer" />
+      <div className="grid-2 even">
+        <QualifyChances stats={statsEvery} />
+        <RunoffSimulator stats={statsEvery} />
       </div>
     </>
   );

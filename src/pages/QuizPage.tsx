@@ -503,7 +503,8 @@ function Results({
                 <th>Sujet</th>
                 <th>Vous</th>
                 {ranking.slice(0, 5).map((r) => (
-                  <th key={r.candidate.id} style={{ color: r.candidate.color }}>
+                  <th key={r.candidate.id}>
+                    <span className="th-dot" style={{ background: r.candidate.color }} aria-hidden="true" />
                     {r.candidate.name.split(' ').slice(-1)[0]}
                   </th>
                 ))}
@@ -546,7 +547,57 @@ function Results({
           nombre de vos réponses sur ce sujet. En vert : vous êtes proches.
         </div>
       </div>
+      <div className="spacer" />
+      <div className="card">
+        <div className="section-title">Pourquoi ils répondent ça</div>
+        <p className="small muted" style={{ marginTop: 0 }}>
+          Pour chaque sujet : votre réponse, la position de chaque candidat et la mesure concrète qui la fonde.
+        </p>
+        {ISSUES.map((is) => {
+          const a = answers[is.key];
+          const mine = a && a.value !== null ? ANSWER_LABELS.find((l) => l.value === Math.round(a.value!))?.label : 'pas de réponse';
+          return (
+            <details key={is.key} className="why">
+              <summary>
+                <span className="why-title">{is.title}</span>
+                <span className="tiny">Vous : {mine?.toLowerCase()}</span>
+              </summary>
+              <WhyList issueKey={is.key} userValue={a?.value ?? null} />
+            </details>
+          );
+        })}
+      </div>
     </>
+  );
+}
+
+/** Position de chaque candidat sur un sujet, avec sa mesure concrète, du plus proche au plus éloigné de vous. */
+function WhyList({ issueKey, userValue }: { issueKey: string; userValue: number | null }) {
+  const list = CANDIDATES.filter((c) => c.issues[issueKey] !== undefined).sort((x, y) =>
+    userValue === null ? y.issues[issueKey] - x.issues[issueKey] : Math.abs(x.issues[issueKey] - userValue) - Math.abs(y.issues[issueKey] - userValue),
+  );
+  return (
+    <ul className="why-list">
+      {list.map((c) => {
+        const v = c.issues[issueKey];
+        const measure = c.proposals.find((p) => p.issue === issueKey);
+        const close = userValue !== null && Math.abs(v - userValue) <= 1;
+        return (
+          <li key={c.id}>
+            <Avatar c={c} size={26} />
+            <div>
+              <div className="small">
+                <a href={hrefFor('candidats', c.id)}>{c.name}</a> · <span style={{ color: close ? 'var(--good)' : undefined, fontWeight: close ? 700 : 400 }}>{stanceLabel(v).toLowerCase()}</span>
+              </div>
+              {measure ? <div className="why-measure">{measure.text}</div> : <div className="tiny">Pas de mesure précise sur ce sujet : position déduite de ses déclarations et de sa ligne générale.</div>}
+            </div>
+          </li>
+        );
+      })}
+      <li className="why-more">
+        <a href={hrefFor('idees', issueKey)}>Le dossier complet : enjeux, coût, précédents →</a>
+      </li>
+    </ul>
   );
 }
 

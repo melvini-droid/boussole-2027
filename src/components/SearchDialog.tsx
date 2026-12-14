@@ -32,6 +32,8 @@ const PAGES: [string, string, string][] = [
   [hrefFor('comparer'), 'Comparer deux candidats', 'comparer comparateur duel'],
   [hrefFor('idees', 'tableau'), 'Qui pense quoi : toutes les positions', 'tableau positions pour contre qui pense quoi'],
   [hrefFor('methode'), 'Méthode, sources et confidentialité', 'methode sources confidentialite donnees credits'],
+  [hrefFor('voter'), 'Voter : inscription, procuration, dates', 'voter vote inscription listes electorales procuration bureau date limite agenda'],
+  [hrefFor('sondages'), 'Simulateur de second tour', 'simulateur second tour duel report voix chances qualification probabilite'],
 ];
 
 function buildIndex(): Hit[] {

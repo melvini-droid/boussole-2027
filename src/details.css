@@ -613,3 +613,47 @@
 .duo-top li { display: flex; align-items: center; gap: 8px; padding: 6px 0; border-bottom: 1px solid var(--border); font-size: 14px; }
 .duo-top li::before { counter-increment: duo; content: counter(duo); font-weight: 800; width: 14px; color: var(--text-3); }
 .duo-top li .muted { margin-left: auto; }
+
+/* Sondages : chances de qualification et simulateur de second tour */
+.chance-row { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr) 52px; align-items: center; gap: 10px; padding: 5px 0; }
+.chance-who { display: flex; align-items: center; gap: 8px; min-width: 0; color: var(--text); font-size: 14px; font-weight: 600; }
+.chance-who span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.chance-bar { height: 10px; }
+.chance-val { text-align: right; font-variant-numeric: tabular-nums; font-size: 14px; }
+.runoff-pick { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 14px; }
+.runoff-pick .search { width: 100%; max-width: none; }
+.runoff-result { margin-bottom: 14px; }
+.runoff-bar { display: flex; height: 34px; margin-bottom: 6px; }
+.runoff-bar span { display: flex; align-items: center; padding: 0 8px; font-weight: 800; font-size: 14px; white-space: nowrap; overflow: hidden; transition: width 0.25s ease; }
+.runoff-bar span + span { justify-content: flex-end; }
+.runoff-abst { display: flex; flex-direction: column; gap: 4px; margin-bottom: 10px; }
+.runoff-row { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) 76px; align-items: center; gap: 10px; padding: 4px 0; border-bottom: 1px solid var(--border); }
+.runoff-who { display: flex; align-items: center; gap: 6px; font-size: 13px; min-width: 0; }
+.runoff-split { text-align: right; font-variant-numeric: tabular-nums; }
+.runoff input[type='range'] { width: 100%; accent-color: var(--accent); }
+@media (max-width: 680px) {
+  .runoff-row { grid-template-columns: minmax(0, 1fr) 70px; }
+  .runoff-row input[type='range'] { grid-column: 1 / -1; grid-row: 2; }
+  .runoff-pick { grid-template-columns: 1fr; }
+}
+
+/* Quiz : « Pourquoi ils répondent ça » */
+.why { border-bottom: 1px solid var(--border); }
+.why summary { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 11px 0; cursor: pointer; list-style: none; }
+.why summary::-webkit-details-marker { display: none; }
+.why summary::before { content: '+'; font-weight: 800; color: var(--accent); width: 14px; flex: none; }
+.why[open] summary::before { content: '−'; }
+.why-title { flex: 1; font-weight: 600; }
+.why-list { list-style: none; margin: 0 0 12px; padding: 0 0 0 26px; }
+.why-list li { display: flex; gap: 10px; padding: 7px 0; border-top: 1px dashed var(--border); }
+.why-measure { font-family: var(--serif); font-size: 15px; color: var(--text-2); line-height: 1.4; }
+.why-more { border-top: none !important; }
+
+/* Page « Voter » */
+.vote-dates { list-style: none; margin: 0 0 14px; padding: 0; }
+.vote-dates li { display: flex; flex-direction: column; gap: 2px; padding: 10px 0 10px 14px; border-left: 3px solid var(--accent); margin-bottom: 8px; }
+.vote-dates li.past { border-left-color: var(--border); opacity: 0.6; }
+.vote-date { font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; font-weight: 700; color: var(--accent); }
+.vote-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
+.vote-step-title { font-size: 21px; margin-bottom: 8px; }
+.embed-code { width: 100%; max-width: none; font-family: ui-monospace, Consolas, monospace; font-size: 12px; margin-bottom: 16px; resize: vertical; }

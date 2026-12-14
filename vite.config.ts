@@ -179,6 +179,76 @@ function sharePages(): Plugin {
 }
 
 /**
+ * Flux RSS (feed.xml) : changements de position des candidats (history.json) et derniers sondages publiés.
+ * Permet de suivre la campagne dans un lecteur de flux, sans compte ni serveur.
+ */
+function rssFeed(): Plugin {
+  const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  const rfc822 = (iso: string) => new Date(iso.slice(0, 10) + 'T07:00:00Z').toUTCString();
+  return {
+    name: 'boussole-rss',
+    apply: 'build',
+    generateBundle() {
+      if (!SITE_URL || SITE_URL === '/') return;
+      const history = JSON.parse(readFileSync(new URL('./src/data/history.json', import.meta.url), 'utf8')) as {
+        changes: { date: string; id: string; kind: string; key?: string; from: number; to: number; note?: string }[];
+      };
+      const names: Record<string, string> = Object.fromEntries(candidates.candidates.map((c: { id: string; name: string }) => [c.id, c.name]));
+      const titles: Record<string, string> = Object.fromEntries(ISSUES.map((i) => [i.key, i.title]));
+      const stance = (v: number) => (v >= 1.5 ? 'fortement pour' : v >= 0.5 ? 'plutôt pour' : v > -0.5 ? 'partagé' : v > -1.5 ? 'plutôt contre' : 'fortement contre');
+      const items: { date: string; title: string; text: string; link: string; guid: string }[] = [];
+      for (const ch of history.changes.slice(0, 40)) {
+        const who = names[ch.id] ?? ch.id;
+        const title =
+          ch.kind === 'issue'
+            ? `${who} : ${titles[ch.key ?? ''] ?? ch.key}, ${stance(ch.from)} → ${stance(ch.to)}`
+            : `${who} se déplace vers ${ch.to > ch.from ? (ch.kind === 'eco' ? 'plus libéral' : 'plus conservateur') : ch.kind === 'eco' ? 'plus interventionniste' : 'plus progressiste'} (${ch.kind === 'eco' ? 'économie' : 'société'})`;
+        items.push({ date: ch.date, title, text: ch.note ?? title, link: `${SITE_URL}c/${ch.id}/`, guid: `${ch.date}-${ch.id}-${ch.kind}-${ch.key ?? ''}` });
+      }
+      const seen = new Set<string>();
+      const recentPolls = [...polls.firstRound]
+        .sort((a: { fieldEnd: string }, b: { fieldEnd: string }) => b.fieldEnd.localeCompare(a.fieldEnd))
+        .filter((p: { institute: string; fieldEnd: string }) => !seen.has(p.institute + p.fieldEnd) && seen.add(p.institute + p.fieldEnd))
+        .slice(0, 20);
+      for (const p of recentPolls as { institute: string; fieldEnd: string; results: Record<string, number> }[]) {
+        const top = Object.entries(p.results)
+          .filter(([, v]) => typeof v === 'number')
+          .sort((a, b) => b[1] - a[1])
+          .slice(0, 4)
+          .map(([n, v]) => `${n} ${String(v).replace(".", ",")} %`)
+          .join(', ');
+        items.push({ date: p.fieldEnd, title: `Sondage ${p.institute.split(' pour ')[0]} : ${top}`, text: `${p.institute}, terrain achevé le ${p.fieldEnd}. ${top}.`, link: `${SITE_URL}#/sondages`, guid: `poll-${p.institute}-${p.fieldEnd}` });
+      }
+      items.sort((a, b) => b.date.localeCompare(a.date));
+      const xml = `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Boussole 2027 : ce qui bouge dans la campagne</title>
+<link>${SITE_URL}</link>
+<atom:link href="${SITE_URL}feed.xml" rel="self" type="application/rss+xml"/>
+<description>Changements de position des candidats à la présidentielle 2027 et derniers sondages publiés.</description>
+<language>fr-fr</language>
+${items
+  .slice(0, 50)
+  .map(
+    (it) => `<item>
+<title>${esc(it.title)}</title>
+<link>${esc(it.link)}</link>
+<guid isPermaLink="false">${esc(it.guid)}</guid>
+<pubDate>${rfc822(it.date)}</pubDate>
+<description>${esc(it.text)}</description>
+</item>`,
+  )
+  .join('\n')}
+</channel>
+</rss>
+`;
+      this.emitFile({ type: 'asset', fileName: 'feed.xml', source: xml });
+    },
+  };
+}
+
+/**
  * Service worker : après la compilation, inscrit dans dist/sw.js une version unique
  * (empreinte des fichiers) et la liste des fichiers à mettre en cache pour le hors-ligne.
  */
@@ -206,7 +276,7 @@ function serviceWorkerManifest(): Plugin {
         .filter((f) => f !== 'sw.js' && !f.endsWith('.map') && f !== 'icons/maskable-512.png' && f !== 'og-image.png' && !/-(cyrillic|greek|vietnamese)/.test(f))
         .filter((f) => !(f.startsWith('candidats/') && f.endsWith('.jpg') && files.includes(f.replace(/\.jpg$/, '.webp'))))
         // Pages de partage : simples renvois vers l'application, inutiles hors ligne.
-        .filter((f) => !/^(c|i)\//.test(f))
+        .filter((f) => !/^(c|i)\//.test(f) && f !== 'feed.xml')
         .sort();
       const hash = createHash('sha256');
       for (const f of precache) hash.update(f).update(readFileSync(join(outDir, f)));
@@ -223,7 +293,7 @@ function serviceWorkerManifest(): Plugin {
 // base './' : le site fonctionne aussi bien sur GitHub Pages (sous-dossier)
 // que sur Netlify / Cloudflare Pages / en local.
 export default defineConfig({
-  plugins: [slimPolls(), dataModules(), react(), siteUrl(), sharePages(), serviceWorkerManifest()],
+  plugins: [slimPolls(), dataModules(), react(), siteUrl(), sharePages(), rssFeed(), serviceWorkerManifest()],
   base: './',
   build: {
     rollupOptions: {

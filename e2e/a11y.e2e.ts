@@ -14,6 +14,7 @@ const PAGES = [
   '#/chiffres/dette',
   '#/quiz',
   '#/methode',
+  '#/voter',
 ];
 const THEMES = ['light', 'dark'] as const;
 const BLOCKING = new Set(['serious', 'critical']);

@@ -8,7 +8,7 @@ export function parentOf({ route, id }: Location): { route: Route; label: string
   if (route === 'comparer') return { route: 'candidats', label: 'Candidats' };
   if (route === 'candidats' && id) return { route: 'candidats', label: 'Candidats' };
   if (route === 'idees' && id && !isIdeaView(id)) return { route: 'idees', label: 'Idées' };
-  if (route === 'methode') return { route: 'boussole', label: 'Accueil' };
+  if (route === 'methode' || route === 'voter') return { route: 'boussole', label: 'Accueil' };
   return null;
 }
 

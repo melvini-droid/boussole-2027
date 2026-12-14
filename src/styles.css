@@ -1628,3 +1628,30 @@ a.brand:hover {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
+
+/* Mode intégration (iframe) */
+:root.embed {
+  --bottom-nav-h: 0px;
+}
+.embed .main {
+  padding-top: 16px;
+  padding-bottom: 24px;
+}
+.embed-bar {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 10px 16px;
+  border-bottom: 2px solid var(--ink-rule);
+}
+.embed-bar a {
+  font-family: var(--serif);
+  font-weight: 800;
+  font-size: 20px;
+  color: var(--text);
+}
+.embed-bar .yr {
+  color: var(--accent);
+}
