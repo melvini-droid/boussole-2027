@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14",
+ "updatedAt": "2026-12-15",
  "since": "2026-12-08",
  "last": {
   "marine-le-pen": {
@@ -59,7 +59,7 @@
    }
   },
   "david-lisnard": {
-   "eco": 7.9,
+   "eco": 8,
    "soc": 6,
    "issues": {
     "retraite_62": -2,
@@ -274,8 +274,8 @@
    }
   },
   "nicolas-dupont-aignan": {
-   "eco": -1.2,
-   "soc": 8,
+   "eco": -1.1,
+   "soc": 8.3,
    "issues": {
     "retraite_62": 1,
     "baisse_depenses": 1,
@@ -299,6 +299,14 @@
   }
  },
  "changes": [
+  {
+   "date": "2026-12-15",
+   "id": "nicolas-dupont-aignan",
+   "kind": "soc",
+   "from": 8,
+   "to": 8.3,
+   "note": "En tant que maire de Yerres, il a annoncé la suspension des aides aux jeunes « délinquants », une mesure de fermeté qui accentue son marqueur conservateur et sécuritaire sans modifier son positionnement économique souverainiste."
+  },
   {
    "date": "2026-12-09",
    "id": "nicolas-dupont-aignan",
