@@ -66,7 +66,7 @@ async function askNvidia(user) {
     body: JSON.stringify({
       model: NVIDIA_MODEL,
       temperature: 0.1,
-      max_tokens: 2500, // marge si le modèle raisonne avant de répondre
+      max_tokens: 4000, // marge si le modèle raisonne avant de répondre
       messages: [
         // les modèles Nemotron à raisonnement acceptent cette consigne pour répondre directement
         { role: 'system', content: 'detailed thinking off\n\n' + SYSTEM },
@@ -164,8 +164,20 @@ Justification : ${c.ecoWhy} ${c.socWhy}
 Titres récents :
 ${items.map((n) => `- [${n.date}] ${n.title} (${n.source || ''})`).join('\n')}`;
   try {
-    const { raw, model } = await ask(user);
-    const r = parseJson(raw);
+    // Une réponse coupée ou sans JSON arrive parfois : une seconde tentative avant d'abandonner ce candidat.
+    let model, r;
+    for (let attempt = 1; ; attempt++) {
+      const out = await ask(user);
+      model = out.model;
+      try {
+        r = parseJson(out.raw);
+        break;
+      } catch (e) {
+        if (attempt >= 2) throw e;
+        console.log(`  ↳ réponse incomplète, nouvelle tentative`);
+        await new Promise((res) => setTimeout(res, 2000));
+      }
+    }
     const prev = c.drift ?? { eco: 0, soc: 0 };
     // Lissage, puis plafond du déplacement depuis la dernière mise à jour.
     const step = (from, proposed) => {
