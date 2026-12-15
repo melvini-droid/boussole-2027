@@ -46,7 +46,9 @@ async function ask(user) {
       const raw = p === 'nvidia' ? await askNvidia(user) : p === 'github' ? await askGitHub(user) : await askGemini(user);
       return { raw, model: MODEL_NAMES[p] };
     } catch (e) {
-      if (/HTTP (401|403|429)/.test(e.message)) {
+      // Clé refusée, quota épuisé, service indisponible ou réponse qui n'est pas du JSON (ex. « OK » renvoyé par un
+      // service en panne) : on passe au fournisseur suivant plutôt que d'échouer candidat par candidat.
+      if (/HTTP (401|403|404|429|5\d\d)|réponse inattendue/.test(e.message)) {
         console.warn(`⚠ ${p} indisponible (${e.message.slice(0, 80)}) : passage au fournisseur suivant.`);
         providers.shift();
         continue;

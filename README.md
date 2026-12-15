@@ -28,7 +28,7 @@ Application web gratuite pour comprendre la présidentielle française de 2027 :
 | Sondages | Page Wikipédia « Liste de sondages sur l'élection présidentielle française de 2027 », analysée chaque jour |
 | Actualités | Flux RSS publics de Google Actualités |
 | IA (actualisation des positions) | **GitHub Models** via le jeton fourni automatiquement par GitHub Actions — aucune clé, aucun compte payant. Option : clé gratuite Google Gemini |
-| Planification | GitHub Actions (cron quotidien, gratuit pour les dépôts publics) |
+| Planification | GitHub Actions (trois passages par jour, gratuit pour les dépôts publics) |
 | Données du quiz | Stockées uniquement dans le navigateur de l'utilisateur |
 | Polices | Inter et Newsreader hébergées avec le site (paquets `@fontsource-variable`) : aucun appel à Google Fonts |
 
@@ -87,7 +87,7 @@ npm run update:news
    git remote add origin https://github.com/<votre-compte>/boussole-2027.git; git push -u origin main
    ```
 2. Sur GitHub : **Settings → Pages → Source : GitHub Actions**.
-3. Le site est publié à chaque push, puis **actualisé chaque jour à 5h UTC** (sondages, actualités, positions).
+3. Le site est publié à chaque push, puis **actualisé trois fois par jour** (vers 4 h 23, 10 h 41 et 16 h 17 UTC : sondages et actualités ; analyse des positions par l'IA au premier passage). GitHub peut décaler ces horaires de plusieurs heures quand ses serveurs sont chargés.
    On peut aussi lancer la mise à jour à la main : **Actions → « Actualiser les données et publier » → Run workflow**.
 4. Adresse du site : `https://<votre-compte>.github.io/boussole-2027/`
 
@@ -97,7 +97,7 @@ npm run update:news
 > En local : `$env:NVIDIA_API_KEY="..."; npm run update:positions`.
 >
 > **Dépôt privé** : la publication GitHub Pages est désactivée par défaut (variable `DEPLOY_PAGES=true` pour l'activer, compte payant requis pour un dépôt privé).
-> La mise à jour quotidienne des données fonctionne quand même (GitHub Actions gratuit sur dépôt privé : 2 000 min/mois, ce script en utilise ~2 par jour).
+> La mise à jour quotidienne des données fonctionne quand même (GitHub Actions gratuit sur dépôt privé : 2 000 min/mois, ce script en utilise ~6 par jour).
 >
 > L'IA GitHub Models nécessite que la fonctionnalité soit disponible sur votre compte (gratuite avec quota journalier).
 > Si elle ne l'est pas, ajoutez un secret `GEMINI_API_KEY` (clé gratuite sur aistudio.google.com) ; sans aucune des deux,

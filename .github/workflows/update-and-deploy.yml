@@ -1,8 +1,12 @@
 name: Actualiser les données et publier
 
 on:
+  # GitHub lance les tâches programmées avec beaucoup de retard aux heures chargées (souvent 15 h et plus) :
+  # trois passages par jour, à des minutes peu demandées, pour que sondages et actualités arrivent dans la journée.
   schedule:
-    - cron: '0 5 * * *' # chaque jour à 5h UTC
+    - cron: '23 4 * * *' # passage principal (avec l'analyse des positions par l'IA)
+    - cron: '41 10 * * *' # sondages et actualités
+    - cron: '17 16 * * *' # sondages et actualités
   workflow_dispatch: {}
   push:
     branches: [main]
@@ -36,6 +40,8 @@ jobs:
         run: node scripts/update-news.mjs
         continue-on-error: true
       - name: Positions selon les déclarations (IA gratuite)
+        # Une fois par jour (passage principal ou lancement manuel), pour ménager les quotas des fournisseurs d'IA.
+        if: github.event_name != 'schedule' || github.event.schedule == '23 4 * * *'
         run: node scripts/update-positions.mjs
         continue-on-error: true
         env:
