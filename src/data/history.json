@@ -165,8 +165,8 @@
    }
   },
   "bruno-retailleau": {
-   "eco": 5,
-   "soc": 8,
+   "eco": 5.3,
+   "soc": 8.3,
    "issues": {
     "retraite_62": -2,
     "smic_hausse": -1,
@@ -274,8 +274,8 @@
    }
   },
   "nicolas-dupont-aignan": {
-   "eco": -1.1,
-   "soc": 8.3,
+   "eco": -1,
+   "soc": 8.2,
    "issues": {
     "retraite_62": 1,
     "baisse_depenses": 1,
@@ -299,6 +299,22 @@
   }
  },
  "changes": [
+  {
+   "date": "2026-12-16",
+   "id": "bruno-retailleau",
+   "kind": "eco",
+   "from": 5,
+   "to": 5.3,
+   "note": "La promesse de supprimer 400 000 postes dans la fonction publique sans licenciement accentue sa ligne libérale de réduction de l'État, tandis que son combat contre la « nicotine numérique » des enfants renforce un marqueur conservateur de protection de l'enfance, cohérent avec son programme sociétal."
+  },
+  {
+   "date": "2026-12-16",
+   "id": "bruno-retailleau",
+   "kind": "soc",
+   "from": 8,
+   "to": 8.3,
+   "note": "La promesse de supprimer 400 000 postes dans la fonction publique sans licenciement accentue sa ligne libérale de réduction de l'État, tandis que son combat contre la « nicotine numérique » des enfants renforce un marqueur conservateur de protection de l'enfance, cohérent avec son programme sociétal."
+  },
   {
    "date": "2026-12-15",
    "id": "nicolas-dupont-aignan",

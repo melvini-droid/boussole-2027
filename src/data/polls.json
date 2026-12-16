@@ -1,7 +1,7 @@
 {
  "source": "Wikipédia — Liste de sondages sur la présidentielle 2027 (Commission des sondages)",
  "sourceUrl": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
- "revid": 242342296,
+ "revid": 242361495,
  "license": "Contenu Wikipédia sous licence CC BY-SA 4.0",
  "updatedAt": "2026-12-16",
  "firstRound": [
@@ -32,7 +32,7 @@
    "fieldStart": "2026-12-10",
    "fieldEnd": "2026-12-11",
    "sample": 1420,
-   "scenario": "Hyp. 1/5 : Le Pen, Mélenchon, Lisnard, Glucksmann, Philippe, Attal, Dupont-Aignan, Zemmour, Retailleau, Villepin, Roussel, Tondelier, Polony, Riner, Arthaud",
+   "scenario": "Hyp. 1/5 : Le Pen, Mélenchon, Lisnard, Glucksmann, Philippe, Attal, Dupont-Aignan, Zemmour, Retailleau, Villepin, Roussel, Tondelier, Riner, Polony, Arthaud",
    "results": {
     "Nathalie Arthaud": 1.0,
     "Jean-Luc Mélenchon": 17.0,
@@ -47,8 +47,8 @@
     "Nicolas Dupont-Aignan": 3.0,
     "Marine Le Pen": 30.0,
     "Éric Zemmour": 3.0,
-    "Natacha Polony": 1.5,
-    "Teddy Riner": 1.5
+    "Teddy Riner": 1.5,
+    "Natacha Polony": 1.5
    },
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10430-pres-les-francais-et-l-election-presidentielle-elabe-12-decembre.pdf"
   },
@@ -211,8 +211,8 @@
     "Nicolas Dupont-Aignan": 1.5,
     "Marine Le Pen": 31.0,
     "Éric Zemmour": 3.0,
-    "Natacha Polony": 1.0,
-    "Teddy Riner": 1.5
+    "Teddy Riner": 1.5,
+    "Natacha Polony": 1.0
    },
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10423-pres-iv-ifop-lci-10-decembre.pdf"
   },
@@ -375,8 +375,8 @@
     "Nicolas Dupont-Aignan": 2.0,
     "Marine Le Pen": 29.5,
     "Éric Zemmour": 3.0,
-    "Natacha Polony": 1.0,
-    "Teddy Riner": 1.5
+    "Teddy Riner": 1.5,
+    "Natacha Polony": 1.0
    },
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10415-pres-enquete-electorale-v4-ipsos-bva-6-decembre.pdf"
   },
@@ -625,9 +625,9 @@
     "Nicolas Dupont-Aignan": 1.5,
     "Marine Le Pen": 34.0,
     "Éric Zemmour": 2.0,
+    "Teddy Riner": 1.5,
     "Karim Bouamrane": 0.0,
-    "Natacha Polony": 1.0,
-    "Teddy Riner": 1.5
+    "Natacha Polony": 1.0
    },
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
   },
@@ -881,7 +881,7 @@
    "fieldStart": "2026-11-24",
    "fieldEnd": "2026-11-26",
    "sample": 1534,
-   "scenario": "Hyp. 5/5 : Le Pen, Mélenchon, Lisnard, Glucksmann, Philippe, Retailleau, Villepin, Attal, Roussel, Tondelier, Dupont-Aignan, Zemmour, Polony, Riner, Asselineau, Arthaud",
+   "scenario": "Hyp. 5/5 : Le Pen, Mélenchon, Lisnard, Glucksmann, Philippe, Retailleau, Villepin, Attal, Roussel, Tondelier, Dupont-Aignan, Zemmour, Riner, Polony, Asselineau, Arthaud",
    "results": {
     "Nathalie Arthaud": 0.5,
     "Jean-Luc Mélenchon": 20.0,
@@ -896,9 +896,9 @@
     "Nicolas Dupont-Aignan": 2.0,
     "Marine Le Pen": 28.5,
     "Éric Zemmour": 2.0,
+    "Teddy Riner": 2.0,
     "François Asselineau": 1.5,
-    "Natacha Polony": 2.0,
-    "Teddy Riner": 2.0
+    "Natacha Polony": 2.0
    },
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf"
   },
@@ -1098,8 +1098,8 @@
     "Nicolas Dupont-Aignan": 1.5,
     "Marine Le Pen": 32.0,
     "Éric Zemmour": 3.0,
-    "Natacha Polony": 1.0,
     "Teddy Riner": 4.0,
+    "Natacha Polony": 1.0,
     "François Ruffin": 2.0
    },
    "sourceUrl": "https://www.ifopgroup.com/wp-content/uploads/2026/11/122919-petit-dejeuner-electoral-intentions-de-vote-et-determinants-du-vote.pdf"
@@ -1331,8 +1331,8 @@
     "Nicolas Dupont-Aignan": 2.0,
     "Marine Le Pen": 31.0,
     "Éric Zemmour": 3.0,
-    "Natacha Polony": 1.5,
-    "Teddy Riner": 4.5
+    "Teddy Riner": 4.5,
+    "Natacha Polony": 1.5
    },
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf"
   },
@@ -1529,10 +1529,10 @@
     "Nicolas Dupont-Aignan": 2.0,
     "Marine Le Pen": 27.0,
     "Éric Zemmour": 2.0,
+    "Teddy Riner": 2.0,
     "François Asselineau": 1.0,
     "Christine Lagarde": 8.0,
     "Natacha Polony": 2.5,
-    "Teddy Riner": 2.0,
     "François Ruffin": 1.5
    },
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf"

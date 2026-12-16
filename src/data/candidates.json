@@ -370,8 +370,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "À Mayotte, elle a réaffirmé ses fondamentaux sur l'immigration et la sécurité, notamment en appelant à « élever la voix » envers les Comores contre l'immigration clandestine, conformément à son programme ; aucun récent positionnement économique n'est signalé.",
-    "updatedAt": "2026-12-15",
+    "note": "Les titres récents portent principalement sur la procédure judiciaire (à exclure) ou sur des déplacements de campagne sans contenu programmatique. Aucune proposition économique ou sociétale nouvelle ne modifie son positionnement (éco=-2, soc=8).",
+    "updatedAt": "2026-12-16",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -694,8 +694,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Les récents titres portent sur des alliances, des meetings et des polémiques sans contenu programmatique précis. Aucune nouvelle proposition fiscale, sociale ou sociétale n'infléchit ses positions économiques très interventionnistes ni sociétales très progressistes.",
-    "updatedAt": "2026-12-15",
+    "note": "Les récents déplacements, réponses à des adversaires et polémiques sur l'antisémitisme ne contiennent aucune nouvelle mesure économique ou sociétale. Ses positions restent conformes à son programme très interventionniste et très progressiste.",
+    "updatedAt": "2026-12-16",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -884,8 +884,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Ses récentes propositions — fin du statut de fonctionnaire pour les nouveaux enseignants, baisse des normes et détails sur la fonction publique, la Sécu et le droit du travail — reprennent des mesures déjà annoncées dans son programme ; aucun nouveau marqueur n'apparaît sur les axes économique ou sociétal.",
-    "updatedAt": "2026-12-15",
+    "note": "Ses récentes déclarations sur la baisse des normes, le contrat de travail unique et la réduction de la fonction publique reprennent les mesures déjà inscrites dans son programme. Aucun signal récent n'indique un déplacement sur les axes économique ou sociétal.",
+    "updatedAt": "2026-12-16",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1080,8 +1080,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Ses récentes interventions portent sur la proportionnelle, l'Europe puissante et la politique étrangère (Ukraine), sans nouvelle mesure fiscale, migratoire ou sociétale ; elles restent conformes à son programme.",
-    "updatedAt": "2026-12-08",
+    "note": "Les titres récents portent sur des événements de campagne, des soutiens et des commentaires sur son positionnement, sans nouvelle mesure fiscale, sociale ou sociétale ; ils ne modifient donc ni son ancrage interventionniste/redistributeur ni sa ligne progressiste nuancée.",
+    "updatedAt": "2026-12-16",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1266,8 +1266,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Lors de ses récents déplacements (Berlin, Mayenne, Ille-et-Vilaine), Édouard Philippe a réaffirmé son attachement à l’Allemagne et à l’Europe sans avancer de nouvelle mesure fiscale, migratoire ou sécuritaire ; ces déclarations confirment son programme existant sans déplacer les curseurs eco ou soc.",
-    "updatedAt": "2026-12-15",
+    "note": "Aucune des déclarations récentes n'introduit de nouvelle mesure économique ou sociétale ; son propos sur l'école publique confirme son positionnement modéré déjà présent dans son programme, sans infléchir ses axes.",
+    "updatedAt": "2026-12-16",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1451,8 +1451,8 @@
    "drift": {
     "eco": 0.1,
     "soc": 0,
-    "note": "Les récents titres portent principalement sur le maintien de sa candidature et l'absence de primaire, sans contenu programmatique nouveau. Ses annonces sectorielles (ministre du Tourisme de plein exercice, renouveau en santé) n'infléchissent ni son cap économique libéral ni son positionnement sociétal.",
-    "updatedAt": "2026-12-15",
+    "note": "Ses récentes prises de parole portent sur le maintien de sa candidature et la défense de son projet économique devant l'U2P, sans nouvelle mesure fiscale, migratoire, pénale ou sociétale ; elles restent donc conformes à son programme initial.",
+    "updatedAt": "2026-12-16",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1636,10 +1636,10 @@
     }
    ],
    "drift": {
-    "eco": 0,
-    "soc": 0,
-    "note": "Les récents titres concernent principalement son agenda de campagne, ses soutiens et d'éventuelles alliances, sans nouvelle mesure économique ou sociale de nature à déplacer son positionnement par rapport à son programme.",
-    "updatedAt": "2026-12-15",
+    "eco": 0.3,
+    "soc": 0.3,
+    "note": "La promesse de supprimer 400 000 postes dans la fonction publique sans licenciement accentue sa ligne libérale de réduction de l'État, tandis que son combat contre la « nicotine numérique » des enfants renforce un marqueur conservateur de protection de l'enfance, cohérent avec son programme sociétal.",
+    "updatedAt": "2026-12-16",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1807,8 +1807,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Les récents articles ne rapportent aucune nouvelle proposition économique ou sociétale d'Éric Zemmour, mais surtout des éléments sur sa vie privée, ses parrainages ou des polémiques médiatiques. Son positionnement reste donc conforme à son programme : libéralisme intérieur tempéré par un protectionnisme commercial, et fermeté migratoire associée à un conservatisme sociétal.",
-    "updatedAt": "2026-12-15",
+    "note": "Les récents déplacements de campagne et la proposition d'élargir les compétences des pharmaciens ne constituent pas un nouveau marqueur programmatique ; ils restent conformes à son positionnement sans infléchir les axes éco ou soc.",
+    "updatedAt": "2026-12-16",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1946,8 +1946,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Ses récents déplacements de campagne (marché d'Épernay, annonce d'un voyage en Outre-mer) et sa réaction aux propos de Vladimir Poutine ne comportent aucune nouvelle proposition économique ou sociétale ; son positionnement reste conforme à son programme initial.",
-    "updatedAt": "2026-12-15",
+    "note": "Les récents déplacements (défense de l'industrie française à Toulouse, écoute sur un marché de la Marne) ne contiennent pas de nouvelles mesures fiscales, sociales ou sociétales ; la couverture porte surtout sur sa campagne, ses sondages et son silence, sans contenu programmatique de nature à déplacer les axes.",
+    "updatedAt": "2026-12-16",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -2103,8 +2103,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Aucune des déclarations récentes (refus de mettre LFI et RN sur le même plan, « gaullisme du XXIe siècle », critique de David Lisnard) n'apporte de nouvelle mesure fiscale, sociale ou sociétale ; elles prolongent son positionnement programme sans inflexion.",
-    "updatedAt": "2026-12-15",
+    "note": "Aucune nouvelle mesure économique n'apparaît dans ses récents déplacements et déclarations. Ses positions sur l'Outre-mer (statut sur-mesure, réformes institutionnelles) et son refus d'équivaler extrême gauche et extrême droite restent conformes à son programme humaniste et délibératif.",
+    "updatedAt": "2026-12-16",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -2274,8 +2274,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Ses récents appels à privilégier les salaires plutôt que les allocations et à pérenniser les financements de l'Anah prolongent son programme interventionniste et pro-emploi, sans nouvelle mesure fiscale ni durcissement sociétal.",
-    "updatedAt": "2026-12-15",
+    "note": "Roussel a récemment affirmé préférer \"la France du travail\" à \"la France des allocations\" et vouloir verser des salaires plutôt que des allocations, des propos cohérents avec son programme d'emplois publics et de réduction du temps de travail. Aucune déclaration récente sur l'immigration, la sécurité ou les libertés individuelles ne vient infléchir son positionnement sociétal.",
+    "updatedAt": "2026-12-16",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -2431,10 +2431,10 @@
     }
    ],
    "drift": {
-    "eco": -0.1,
-    "soc": 0.3,
-    "note": "En tant que maire de Yerres, il a annoncé la suspension des aides aux jeunes « délinquants », une mesure de fermeté qui accentue son marqueur conservateur et sécuritaire sans modifier son positionnement économique souverainiste.",
-    "updatedAt": "2026-12-15",
+    "eco": 0,
+    "soc": 0.2,
+    "note": "Ses récentes déclarations (suppression des péages, taxe sur les camions étrangers, fonds public de capitalisation sans recul de l'âge de la retraite, sortie de l'UE, suspension des aides municipales aux délinquants) prolongent son programme souverainiste et conservateur sans en modifier l'équilibre.",
+    "updatedAt": "2026-12-16",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
