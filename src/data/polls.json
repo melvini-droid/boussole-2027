@@ -1,10 +1,32 @@
 {
  "source": "Wikipédia — Liste de sondages sur la présidentielle 2027 (Commission des sondages)",
  "sourceUrl": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
- "revid": 242306329,
+ "revid": 242342296,
  "license": "Contenu Wikipédia sous licence CC BY-SA 4.0",
- "updatedAt": "2026-12-15",
+ "updatedAt": "2026-12-16",
  "firstRound": [
+  {
+   "institute": "OpinionWay pour CNews",
+   "fieldStart": "2026-12-14",
+   "fieldEnd": "2026-12-15",
+   "sample": 1032,
+   "scenario": "Hyp. 1/1 : Le Pen, Mélenchon, Lisnard, Glucksmann, Philippe, Retailleau, Attal, Villepin, Zemmour, Roussel, Dupont-Aignan, Riner",
+   "results": {
+    "Jean-Luc Mélenchon": 19.0,
+    "Fabien Roussel": 1.0,
+    "Raphaël Glucksmann": 12.0,
+    "Gabriel Attal": 2.0,
+    "Édouard Philippe": 7.0,
+    "Dominique de Villepin": 2.0,
+    "Bruno Retailleau": 3.0,
+    "David Lisnard": 18.0,
+    "Nicolas Dupont-Aignan": 1.0,
+    "Marine Le Pen": 32.0,
+    "Éric Zemmour": 2.0,
+    "Teddy Riner": 1.0
+   },
+   "sourceUrl": "https://www.cnews.fr/france/2026-12-15/sondage-david-lisnard-donne-vainqueur-face-marine-le-pen-au-second-tour-de-la"
+  },
   {
    "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldStart": "2026-12-10",
@@ -6951,6 +6973,45 @@
   }
  ],
  "secondRound": [
+  {
+   "institute": "OpinonWay pour CNews",
+   "fieldEnd": "2026-12-15",
+   "matchup": [
+    "Raphaël Glucksmann",
+    "Marine Le Pen"
+   ],
+   "results": {
+    "Raphaël Glucksmann": 45.0,
+    "Marine Le Pen": 55.0
+   },
+   "sourceUrl": "https://www.cnews.fr/france/2026-12-15/sondage-david-lisnard-donne-vainqueur-face-marine-le-pen-au-second-tour-de-la"
+  },
+  {
+   "institute": "OpinonWay pour CNews",
+   "fieldEnd": "2026-12-15",
+   "matchup": [
+    "David Lisnard",
+    "Marine Le Pen"
+   ],
+   "results": {
+    "David Lisnard": 51.0,
+    "Marine Le Pen": 49.0
+   },
+   "sourceUrl": "https://www.cnews.fr/france/2026-12-15/sondage-david-lisnard-donne-vainqueur-face-marine-le-pen-au-second-tour-de-la"
+  },
+  {
+   "institute": "OpinonWay pour CNews",
+   "fieldEnd": "2026-12-15",
+   "matchup": [
+    "Jean-Luc Mélenchon",
+    "Marine Le Pen"
+   ],
+   "results": {
+    "Jean-Luc Mélenchon": 32.0,
+    "Marine Le Pen": 68.0
+   },
+   "sourceUrl": "https://www.cnews.fr/france/2026-12-15/sondage-david-lisnard-donne-vainqueur-face-marine-le-pen-au-second-tour-de-la"
+  },
   {
    "institute": "Elabe pour BFM TV et La Tribune Dimanche",
    "fieldEnd": "2026-12-11",
