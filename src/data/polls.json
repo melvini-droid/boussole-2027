@@ -1,10 +1,90 @@
 {
  "source": "Wikipédia — Liste de sondages sur la présidentielle 2027 (Commission des sondages)",
  "sourceUrl": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
- "revid": 242361495,
+ "revid": 242368892,
  "license": "Contenu Wikipédia sous licence CC BY-SA 4.0",
  "updatedAt": "2026-12-16",
  "firstRound": [
+  {
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
+   "fieldStart": "2026-12-14",
+   "fieldEnd": "2026-12-16",
+   "sample": 1605,
+   "scenario": "Hyp. 1/4 : Le Pen, Mélenchon, Lisnard, Glucksmann, Philippe, Attal, Retailleau, Zemmour, Roussel, Villepin, Dupont-Aignan, Riner, Polony, Arthaud",
+   "results": {
+    "Nathalie Arthaud": 0.5,
+    "Jean-Luc Mélenchon": 19.0,
+    "Fabien Roussel": 2.0,
+    "Raphaël Glucksmann": 11.5,
+    "Gabriel Attal": 3.0,
+    "Édouard Philippe": 6.0,
+    "Dominique de Villepin": 1.5,
+    "Bruno Retailleau": 2.5,
+    "David Lisnard": 17.0,
+    "Nicolas Dupont-Aignan": 1.0,
+    "Marine Le Pen": 31.5,
+    "Éric Zemmour": 2.5,
+    "Teddy Riner": 1.0,
+    "Natacha Polony": 1.0
+   },
+   "sourceUrl": "https://www.sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance"
+  },
+  {
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
+   "fieldStart": "2026-12-14",
+   "fieldEnd": "2026-12-16",
+   "sample": 1605,
+   "scenario": "Hyp. 2/4 : Le Pen, Mélenchon, Lisnard, Glucksmann, Philippe, Zemmour, Roussel, Villepin, Dupont-Aignan, Arthaud",
+   "results": {
+    "Nathalie Arthaud": 0.0,
+    "Jean-Luc Mélenchon": 20.0,
+    "Fabien Roussel": 2.5,
+    "Raphaël Glucksmann": 12.0,
+    "Édouard Philippe": 9.0,
+    "Dominique de Villepin": 2.0,
+    "David Lisnard": 18.5,
+    "Nicolas Dupont-Aignan": 1.0,
+    "Marine Le Pen": 33.0,
+    "Éric Zemmour": 3.0
+   },
+   "sourceUrl": "https://www.sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance"
+  },
+  {
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
+   "fieldStart": "2026-12-14",
+   "fieldEnd": "2026-12-16",
+   "sample": 1605,
+   "scenario": "Hyp. 3/4 : Le Pen, Mélenchon, Philippe, Glucksmann, Zemmour, Roussel, Dupont-Aignan, Arthaud",
+   "results": {
+    "Nathalie Arthaud": 0.5,
+    "Jean-Luc Mélenchon": 21.5,
+    "Fabien Roussel": 3.0,
+    "Raphaël Glucksmann": 15.5,
+    "Édouard Philippe": 16.5,
+    "Nicolas Dupont-Aignan": 2.5,
+    "Marine Le Pen": 35.5,
+    "Éric Zemmour": 5.0
+   },
+   "sourceUrl": "https://www.sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance"
+  },
+  {
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
+   "fieldStart": "2026-12-14",
+   "fieldEnd": "2026-12-16",
+   "sample": 1605,
+   "scenario": "Hyp. 4/4 : Le Pen, Lisnard, Mélenchon, Glucksmann, Roussel, Zemmour, Dupont-Aignan, Arthaud",
+   "results": {
+    "Nathalie Arthaud": 0.0,
+    "Jean-Luc Mélenchon": 21.5,
+    "Fabien Roussel": 3.0,
+    "Raphaël Glucksmann": 15.0,
+    "David Lisnard": 23.0,
+    "Nicolas Dupont-Aignan": 2.0,
+    "Marine Le Pen": 33.0,
+    "Éric Zemmour": 2.5
+   },
+   "sourceUrl": "https://www.sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance"
+  },
   {
    "institute": "OpinionWay pour CNews",
    "fieldStart": "2026-12-14",
@@ -25,7 +105,7 @@
     "Éric Zemmour": 2.0,
     "Teddy Riner": 1.0
    },
-   "sourceUrl": "https://www.cnews.fr/france/2026-12-15/sondage-david-lisnard-donne-vainqueur-face-marine-le-pen-au-second-tour-de-la"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10433-pres-iv-opinionway-cnews-15-decembre.pdf"
   },
   {
    "institute": "Elabe pour BFM TV et La Tribune Dimanche",
@@ -6974,6 +7054,58 @@
  ],
  "secondRound": [
   {
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
+   "fieldEnd": "2026-12-16",
+   "matchup": [
+    "Raphaël Glucksmann",
+    "Marine Le Pen"
+   ],
+   "results": {
+    "Raphaël Glucksmann": 45.0,
+    "Marine Le Pen": 55.0
+   },
+   "sourceUrl": "https://www.sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance"
+  },
+  {
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
+   "fieldEnd": "2026-12-16",
+   "matchup": [
+    "David Lisnard",
+    "Marine Le Pen"
+   ],
+   "results": {
+    "David Lisnard": 49.0,
+    "Marine Le Pen": 51.0
+   },
+   "sourceUrl": "https://www.sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance"
+  },
+  {
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
+   "fieldEnd": "2026-12-16",
+   "matchup": [
+    "Jean-Luc Mélenchon",
+    "Marine Le Pen"
+   ],
+   "results": {
+    "Jean-Luc Mélenchon": 34.0,
+    "Marine Le Pen": 66.0
+   },
+   "sourceUrl": "https://www.sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance"
+  },
+  {
+   "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
+   "fieldEnd": "2026-12-16",
+   "matchup": [
+    "Édouard Philippe",
+    "Marine Le Pen"
+   ],
+   "results": {
+    "Édouard Philippe": 43.0,
+    "Marine Le Pen": 57.0
+   },
+   "sourceUrl": "https://www.sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance"
+  },
+  {
    "institute": "OpinonWay pour CNews",
    "fieldEnd": "2026-12-15",
    "matchup": [
@@ -6984,7 +7116,7 @@
     "Raphaël Glucksmann": 45.0,
     "Marine Le Pen": 55.0
    },
-   "sourceUrl": "https://www.cnews.fr/france/2026-12-15/sondage-david-lisnard-donne-vainqueur-face-marine-le-pen-au-second-tour-de-la"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10433-pres-iv-opinionway-cnews-15-decembre.pdf"
   },
   {
    "institute": "OpinonWay pour CNews",
@@ -6997,7 +7129,7 @@
     "David Lisnard": 51.0,
     "Marine Le Pen": 49.0
    },
-   "sourceUrl": "https://www.cnews.fr/france/2026-12-15/sondage-david-lisnard-donne-vainqueur-face-marine-le-pen-au-second-tour-de-la"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10433-pres-iv-opinionway-cnews-15-decembre.pdf"
   },
   {
    "institute": "OpinonWay pour CNews",
@@ -7010,7 +7142,7 @@
     "Jean-Luc Mélenchon": 32.0,
     "Marine Le Pen": 68.0
    },
-   "sourceUrl": "https://www.cnews.fr/france/2026-12-15/sondage-david-lisnard-donne-vainqueur-face-marine-le-pen-au-second-tour-de-la"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10433-pres-iv-opinionway-cnews-15-decembre.pdf"
   },
   {
    "institute": "Elabe pour BFM TV et La Tribune Dimanche",
