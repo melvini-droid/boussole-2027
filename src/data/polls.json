@@ -1,7 +1,7 @@
 {
  "source": "Wikipédia — Liste de sondages sur la présidentielle 2027 (Commission des sondages)",
  "sourceUrl": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
- "revid": 242386672,
+ "revid": 242391289,
  "license": "Contenu Wikipédia sous licence CC BY-SA 4.0",
  "updatedAt": "2026-12-17",
  "firstRound": [
@@ -84,6 +84,134 @@
     "Éric Zemmour": 2.5
    },
    "sourceUrl": "https://www.sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance"
+  },
+  {
+   "institute": "YouGov pour Le HuffPost",
+   "fieldStart": "2026-12-09",
+   "fieldEnd": "2026-12-15",
+   "sample": 1045,
+   "scenario": "Hyp. 1/6 : Le Pen, Lisnard, Mélenchon, Glucksmann, Philippe, Retailleau, Zemmour, Attal, Roussel, Tondelier, Villepin, Dupont-Aignan, Arthaud, Riner, Polony",
+   "results": {
+    "Nathalie Arthaud": 1.0,
+    "Jean-Luc Mélenchon": 13.0,
+    "Fabien Roussel": 2.0,
+    "Marine Tondelier": 2.0,
+    "Raphaël Glucksmann": 12.0,
+    "Gabriel Attal": 3.0,
+    "Édouard Philippe": 6.0,
+    "Dominique de Villepin": 2.0,
+    "Bruno Retailleau": 4.0,
+    "David Lisnard": 14.0,
+    "Nicolas Dupont-Aignan": 2.0,
+    "Marine Le Pen": 32.0,
+    "Éric Zemmour": 4.0,
+    "Teddy Riner": 1.0,
+    "Natacha Polony": 1.0
+   },
+   "sourceUrl": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html"
+  },
+  {
+   "institute": "YouGov pour Le HuffPost",
+   "fieldStart": "2026-12-09",
+   "fieldEnd": "2026-12-15",
+   "sample": 1045,
+   "scenario": "Hyp. 2/6 : Le Pen, Lisnard, Mélenchon, Glucksmann, Philippe, Villepin, Zemmour, Roussel, Arthaud, Tondelier, Dupont-Aignan",
+   "results": {
+    "Nathalie Arthaud": 2.0,
+    "Jean-Luc Mélenchon": 14.0,
+    "Fabien Roussel": 3.0,
+    "Marine Tondelier": 2.0,
+    "Raphaël Glucksmann": 12.0,
+    "Édouard Philippe": 7.0,
+    "Dominique de Villepin": 4.0,
+    "David Lisnard": 17.0,
+    "Nicolas Dupont-Aignan": 2.0,
+    "Marine Le Pen": 33.0,
+    "Éric Zemmour": 4.0
+   },
+   "sourceUrl": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html"
+  },
+  {
+   "institute": "YouGov pour Le HuffPost",
+   "fieldStart": "2026-12-09",
+   "fieldEnd": "2026-12-15",
+   "sample": 1045,
+   "scenario": "Hyp. 3/6 : Le Pen, Lisnard, Mélenchon, Glucksmann, Villepin, Zemmour, Roussel, Dupont-Aignan, Arthaud",
+   "results": {
+    "Nathalie Arthaud": 1.0,
+    "Jean-Luc Mélenchon": 16.0,
+    "Fabien Roussel": 3.0,
+    "Raphaël Glucksmann": 14.0,
+    "Dominique de Villepin": 5.0,
+    "David Lisnard": 20.0,
+    "Nicolas Dupont-Aignan": 3.0,
+    "Marine Le Pen": 35.0,
+    "Éric Zemmour": 4.0
+   },
+   "sourceUrl": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html"
+  },
+  {
+   "institute": "YouGov pour Le HuffPost",
+   "fieldStart": "2026-12-09",
+   "fieldEnd": "2026-12-15",
+   "sample": 1045,
+   "scenario": "Hyp. 4/6 : Le Pen, Mélenchon, Glucksmann, Philippe, Villepin, Zemmour, Dupont-Aignan, Roussel, Arthaud",
+   "results": {
+    "Nathalie Arthaud": 2.0,
+    "Jean-Luc Mélenchon": 16.0,
+    "Fabien Roussel": 3.0,
+    "Raphaël Glucksmann": 15.0,
+    "Édouard Philippe": 12.0,
+    "Dominique de Villepin": 5.0,
+    "Nicolas Dupont-Aignan": 4.0,
+    "Marine Le Pen": 39.0,
+    "Éric Zemmour": 5.0
+   },
+   "sourceUrl": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html"
+  },
+  {
+   "institute": "YouGov pour Le HuffPost",
+   "fieldStart": "2026-12-09",
+   "fieldEnd": "2026-12-15",
+   "sample": 1045,
+   "scenario": "Hyp. 5/6 : Le Pen, Lisnard, Mélenchon, Glucksmann, Attal, Zemmour, Roussel, Tondelier, Villepin, Dupont-Aignan, Arthaud",
+   "results": {
+    "Nathalie Arthaud": 1.0,
+    "Jean-Luc Mélenchon": 15.0,
+    "Fabien Roussel": 3.0,
+    "Marine Tondelier": 3.0,
+    "Raphaël Glucksmann": 12.0,
+    "Gabriel Attal": 5.0,
+    "Dominique de Villepin": 3.0,
+    "David Lisnard": 18.0,
+    "Nicolas Dupont-Aignan": 2.0,
+    "Marine Le Pen": 34.0,
+    "Éric Zemmour": 4.0
+   },
+   "sourceUrl": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html"
+  },
+  {
+   "institute": "YouGov pour Le HuffPost",
+   "fieldStart": "2026-12-09",
+   "fieldEnd": "2026-12-15",
+   "sample": 1045,
+   "scenario": "Hyp. 6/6 : Le Pen, Mélenchon, Lisnard, Glucksmann, Philippe, Attal, Retailleau, Roussel, Dupont-Aignan, Zemmour, Arthaud, Tondelier, Villepin",
+   "results": {
+    "Nathalie Arthaud": 2.0,
+    "Jean-Luc Mélenchon": 15.0,
+    "Fabien Roussel": 3.0,
+    "Marine Tondelier": 2.0,
+    "Raphaël Glucksmann": 12.0,
+    "Gabriel Attal": 4.0,
+    "Édouard Philippe": 5.0,
+    "Dominique de Villepin": 2.0,
+    "Bruno Retailleau": 4.0,
+    "David Lisnard": 15.0,
+    "Nicolas Dupont-Aignan": 3.0,
+    "Marine Le Pen": 31.0,
+    "Éric Zemmour": 3.0
+   },
+   "sourceUrl": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html"
   },
   {
    "institute": "OpinionWay pour CNews",
@@ -705,9 +833,9 @@
     "Nicolas Dupont-Aignan": 1.5,
     "Marine Le Pen": 34.0,
     "Éric Zemmour": 2.0,
-    "Teddy Riner": 1.5,
     "Karim Bouamrane": 0.0,
-    "Natacha Polony": 1.0
+    "Natacha Polony": 1.0,
+    "Teddy Riner": 1.5
    },
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10405-pres-iv-ifop-1er-decembre.pdf"
   },
@@ -961,7 +1089,7 @@
    "fieldStart": "2026-11-24",
    "fieldEnd": "2026-11-26",
    "sample": 1534,
-   "scenario": "Hyp. 5/5 : Le Pen, Mélenchon, Lisnard, Glucksmann, Philippe, Retailleau, Villepin, Attal, Roussel, Tondelier, Dupont-Aignan, Zemmour, Riner, Polony, Asselineau, Arthaud",
+   "scenario": "Hyp. 5/5 : Le Pen, Mélenchon, Lisnard, Glucksmann, Philippe, Retailleau, Villepin, Attal, Roussel, Tondelier, Dupont-Aignan, Zemmour, Polony, Riner, Asselineau, Arthaud",
    "results": {
     "Nathalie Arthaud": 0.5,
     "Jean-Luc Mélenchon": 20.0,
@@ -976,9 +1104,9 @@
     "Nicolas Dupont-Aignan": 2.0,
     "Marine Le Pen": 28.5,
     "Éric Zemmour": 2.0,
-    "Teddy Riner": 2.0,
     "François Asselineau": 1.5,
-    "Natacha Polony": 2.0
+    "Natacha Polony": 2.0,
+    "Teddy Riner": 2.0
    },
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10404-pres-iv-cluster17-politico-30-novembre.pdf"
   },
@@ -1178,8 +1306,8 @@
     "Nicolas Dupont-Aignan": 1.5,
     "Marine Le Pen": 32.0,
     "Éric Zemmour": 3.0,
-    "Teddy Riner": 4.0,
     "Natacha Polony": 1.0,
+    "Teddy Riner": 4.0,
     "François Ruffin": 2.0
    },
    "sourceUrl": "https://www.ifopgroup.com/wp-content/uploads/2026/11/122919-petit-dejeuner-electoral-intentions-de-vote-et-determinants-du-vote.pdf"
@@ -1411,8 +1539,8 @@
     "Nicolas Dupont-Aignan": 2.0,
     "Marine Le Pen": 31.0,
     "Éric Zemmour": 3.0,
-    "Teddy Riner": 4.5,
-    "Natacha Polony": 1.5
+    "Natacha Polony": 1.5,
+    "Teddy Riner": 4.5
    },
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10375-pres-iv-elabe-14-novembre.pdf"
   },
@@ -1609,10 +1737,10 @@
     "Nicolas Dupont-Aignan": 2.0,
     "Marine Le Pen": 27.0,
     "Éric Zemmour": 2.0,
-    "Teddy Riner": 2.0,
     "François Asselineau": 1.0,
     "Christine Lagarde": 8.0,
     "Natacha Polony": 2.5,
+    "Teddy Riner": 2.0,
     "François Ruffin": 1.5
    },
    "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/novembre/10368-pres-iv-cluster17-politico-11-novembre.pdf"
@@ -7104,6 +7232,84 @@
     "Marine Le Pen": 57.0
    },
    "sourceUrl": "https://www.sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance"
+  },
+  {
+   "institute": "YouGov pour Le HuffPost",
+   "fieldEnd": "2026-12-15",
+   "matchup": [
+    "Gabriel Attal",
+    "Marine Le Pen"
+   ],
+   "results": {
+    "Gabriel Attal": 40.0,
+    "Marine Le Pen": 60.0
+   },
+   "sourceUrl": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html"
+  },
+  {
+   "institute": "YouGov pour Le HuffPost",
+   "fieldEnd": "2026-12-15",
+   "matchup": [
+    "Raphaël Glucksmann",
+    "Marine Le Pen"
+   ],
+   "results": {
+    "Raphaël Glucksmann": 44.0,
+    "Marine Le Pen": 56.0
+   },
+   "sourceUrl": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html"
+  },
+  {
+   "institute": "YouGov pour Le HuffPost",
+   "fieldEnd": "2026-12-15",
+   "matchup": [
+    "David Lisnard",
+    "Marine Le Pen"
+   ],
+   "results": {
+    "David Lisnard": 47.0,
+    "Marine Le Pen": 53.0
+   },
+   "sourceUrl": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html"
+  },
+  {
+   "institute": "YouGov pour Le HuffPost",
+   "fieldEnd": "2026-12-15",
+   "matchup": [
+    "Jean-Luc Mélenchon",
+    "Marine Le Pen"
+   ],
+   "results": {
+    "Jean-Luc Mélenchon": 33.0,
+    "Marine Le Pen": 67.0
+   },
+   "sourceUrl": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html"
+  },
+  {
+   "institute": "YouGov pour Le HuffPost",
+   "fieldEnd": "2026-12-15",
+   "matchup": [
+    "Édouard Philippe",
+    "Marine Le Pen"
+   ],
+   "results": {
+    "Édouard Philippe": 42.0,
+    "Marine Le Pen": 58.0
+   },
+   "sourceUrl": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html"
+  },
+  {
+   "institute": "YouGov pour Le HuffPost",
+   "fieldEnd": "2026-12-15",
+   "matchup": [
+    "Jean-Luc Mélenchon",
+    "Édouard Philippe"
+   ],
+   "results": {
+    "Jean-Luc Mélenchon": 38.0,
+    "Édouard Philippe": 62.0
+   },
+   "sourceUrl": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html"
   },
   {
    "institute": "OpinonWay pour CNews",
