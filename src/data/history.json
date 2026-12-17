@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16",
+ "updatedAt": "2026-12-17",
  "since": "2026-12-08",
  "last": {
   "marine-le-pen": {
@@ -60,7 +60,7 @@
   },
   "david-lisnard": {
    "eco": 8,
-   "soc": 6,
+   "soc": 6.3,
    "issues": {
     "retraite_62": -2,
     "smic_hausse": -1,
@@ -165,8 +165,8 @@
    }
   },
   "bruno-retailleau": {
-   "eco": 5.3,
-   "soc": 8.3,
+   "eco": 5.4,
+   "soc": 8.4,
    "issues": {
     "retraite_62": -2,
     "smic_hausse": -1,
@@ -275,7 +275,7 @@
   },
   "nicolas-dupont-aignan": {
    "eco": -1,
-   "soc": 8.2,
+   "soc": 8.1,
    "issues": {
     "retraite_62": 1,
     "baisse_depenses": 1,
@@ -299,6 +299,14 @@
   }
  },
  "changes": [
+  {
+   "date": "2026-12-17",
+   "id": "david-lisnard",
+   "kind": "soc",
+   "from": 6,
+   "to": 6.3,
+   "note": "Ses récentes interventions sur la baisse des normes et la réduction de la fonction publique prolongent son programme libéral sans inflexion économique notable. En revanche, sa remise sur la table de la déchéance de nationalité constitue un nouveau marqueur conservateur qui accentue sa ligne sécuritaire et identitaire par rapport à son programme initial."
+  },
   {
    "date": "2026-12-16",
    "id": "bruno-retailleau",
