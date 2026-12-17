@@ -53,3 +53,15 @@ describe('computePollStats (données réelles)', () => {
     expect(Object.keys(POLLS.firstRound[0]).sort()).toEqual(['fieldEnd', 'institute', 'results']);
   });
 });
+
+describe('regroupement des instituts', () => {
+  it('ramène chaque libellé à son institut', async () => {
+    const { instituteName, institutes } = await import('../polls');
+    expect(instituteName('Ifop pour LCI, Le Figaro et Sud Radio')).toBe('Ifop');
+    expect(instituteName('Cluster17 pour Le Point')).toBe('Cluster 17');
+    expect(instituteName('Cluster 17 pour Politico')).toBe('Cluster 17');
+    const names = institutes().map((i) => i.name);
+    expect(new Set(names).size).toBe(names.length);
+    expect(names.every((n) => !n.includes(' pour '))).toBe(true);
+  });
+});

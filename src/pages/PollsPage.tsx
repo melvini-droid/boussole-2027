@@ -3,7 +3,7 @@ import LineChart from '../components/LineChart';
 import { Delta } from '../components/ui';
 import { candidateByName, colorFor, textOn, DAY_MS, formatDate, toTime } from '../lib/data';
 import { POLLS } from '../lib/pollsData';
-import { computePollStats, institutes } from '../lib/polls';
+import { computePollStats, instituteName, institutes } from '../lib/polls';
 import { QualifyChances, RunoffSimulator } from '../components/Runoff';
 import type { Nav } from '../lib/route';
 import { useTitle } from '../lib/useTitle';
@@ -125,7 +125,9 @@ export default function PollsPage({ nav }: { nav: Nav }) {
           <select className="search" style={{ maxWidth: 220 }} aria-label="Institut de sondage" value={institute} onChange={(e) => setInstitute(e.target.value)}>
             <option value="">Tous les instituts</option>
             {institutes().map((i) => (
-              <option key={i}>{i}</option>
+              <option key={i.name} value={i.name}>
+                {i.name} ({i.count} sondage{i.count > 1 ? 's' : ''})
+              </option>
             ))}
           </select>
         </div>
@@ -166,14 +168,13 @@ export default function PollsPage({ nav }: { nav: Nav }) {
       </div>
 
       <div className="spacer" />
-      <div className="grid-2">
-        <div className="card">
+      <div className="card">
           <div className="section-title">Derniers sondages publiés (1ᵉʳ tour, moyenne des hypothèses)</div>
           <div className="scroll-hint" aria-hidden="true">
             Faites glisser le tableau pour voir tous les candidats →
           </div>
           <div className="table-scroll" tabIndex={0} role="region" aria-label="Tableau des derniers sondages">
-            <table className="poll-table">
+            <table className="poll-table latest-polls">
               <thead>
                 <tr>
                   <th>Institut</th>
@@ -190,23 +191,37 @@ export default function PollsPage({ nav }: { nav: Nav }) {
                 {latestPolls.map((p, i) => (
                   <tr key={i}>
                     <td>
-                      {/* Sur téléphone, seul le nom de l'institut est gardé (« Ipsos ») et la date passe dessous. */}
-                      <b>{p.institute.split(' pour ')[0]}</b>
-                      {p.institute.includes(' pour ') && <b className="poll-sponsor"> pour {p.institute.split(' pour ').slice(1).join(' pour ')}</b>}
+                      {/* Nom court de l'institut (« Ipsos »), commanditaires en petit dessous ; sur téléphone, la date aussi. */}
+                      <b>{instituteName(p.institute)}</b>
                       {p.n > 1 && <span className="tiny"> · {p.n} hyp.</span>}
+                      {p.institute.includes(' pour ') && (
+                        <span className="poll-sponsor" title={p.institute}>
+                          pour {p.institute.split(' pour ').slice(1).join(' pour ')}
+                        </span>
+                      )}
                       <div className="poll-date-m tiny">{formatDate(p.fieldEnd, { day: 'numeric', month: 'short' })}</div>
                     </td>
                     <td className="muted col-date">{formatDate(p.fieldEnd, { day: 'numeric', month: 'short' })}</td>
-                    {tableNames.map((n) => (
-                      <td key={n}>{p.results[n] !== undefined ? p.results[n] : <span className="tiny">–</span>}</td>
-                    ))}
+                    {(() => {
+                      const best = Math.max(...tableNames.map((n) => p.results[n] ?? -1));
+                      return tableNames.map((n) => (
+                        <td key={n} className="num">
+                          {p.results[n] !== undefined ? (
+                            p.results[n] === best ? <b>{String(p.results[n]).replace('.', ',')}</b> : String(p.results[n]).replace('.', ',')
+                          ) : (
+                            <span className="tiny">–</span>
+                          )}
+                        </td>
+                      ));
+                    })()}
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
-        </div>
-        <div className="card">
+      </div>
+      <div className="spacer" />
+      <div className="card">
           <div className="section-title">Second tour : hypothèses testées</div>
           {secondRound.length === 0 && <div className="small muted">Pas de sondage de second tour disponible.</div>}
           {secondRound.map((m) => (
@@ -229,7 +244,6 @@ export default function PollsPage({ nav }: { nav: Nav }) {
             </div>
           ))}
         </div>
-      </div>
 
       <div className="spacer" />
       <div className="grid-2 even">

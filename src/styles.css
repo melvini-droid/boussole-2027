@@ -1655,3 +1655,41 @@ a.brand:hover {
 .embed-bar .yr {
   color: var(--accent);
 }
+
+/* Derniers sondages : institut en nom court, commanditaires en petit dessous, chiffres alignés */
+.latest-polls td:first-child {
+  white-space: normal;
+  min-width: 150px;
+  max-width: 230px;
+  line-height: 1.3;
+}
+.latest-polls .poll-sponsor {
+  display: block;
+  font-size: 11.5px;
+  font-weight: 400;
+  color: var(--text-3);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 220px;
+}
+.latest-polls th:not(:first-child),
+.latest-polls td.num {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.latest-polls td.num b {
+  color: var(--text);
+}
+@media (max-width: 680px) {
+  .latest-polls td:first-child {
+    min-width: 92px;
+    max-width: 112px;
+  }
+  .latest-polls .poll-sponsor {
+    display: none;
+  }
+  .latest-polls td:first-child .tiny {
+    white-space: normal;
+  }
+}

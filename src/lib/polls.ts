@@ -20,7 +20,7 @@ export function computePollStats(opts: { since?: number; institute?: string } = 
   // sur les hypothèses d'un même sondage, pour qu'un sondage = un point.
   const groups: Record<string, { t: number; institute: string; vals: Record<string, number[]> }> = {};
   for (const p of POLLS.firstRound) {
-    if (opts.institute && p.institute !== opts.institute) continue;
+    if (opts.institute && instituteName(p.institute) !== opts.institute) continue;
     const t = toTime(p.fieldEnd);
     if (opts.since && t < opts.since) continue;
     const g = (groups[p.institute + '|' + p.fieldEnd] ??= { t, institute: p.institute, vals: {} });
@@ -62,8 +62,24 @@ export function computePollStats(opts: { since?: number; institute?: string } = 
     .sort((a, b) => b.latest - a.latest);
 }
 
-export function institutes(): string[] {
-  return Array.from(new Set(POLLS.firstRound.map((p) => p.institute))).sort();
+/**
+ * Nom de l'institut, sans ses commanditaires : « Ifop pour LCI et Sud Radio » → « Ifop ».
+ * Les variantes d'écriture d'un même institut sont rapprochées (« Cluster17 » → « Cluster 17 »).
+ */
+export function instituteName(raw: string): string {
+  const base = raw.split(' pour ')[0].trim();
+  return base.replace(/^cluster\s*17$/i, 'Cluster 17').replace(/^harris( interactive)?$/i, 'Harris');
+}
+
+/** Instituts (regroupés par nom) avec leur nombre de sondages, par ordre alphabétique. */
+export function institutes(): { name: string; count: number }[] {
+  const counts = new Map<string, Set<string>>();
+  for (const p of POLLS.firstRound) {
+    const n = instituteName(p.institute);
+    // un sondage = un institut + une date de fin de terrain (ses hypothèses ne comptent qu'une fois)
+    (counts.get(n) ?? counts.set(n, new Set()).get(n)!).add(p.institute + '|' + p.fieldEnd);
+  }
+  return [...counts.entries()].map(([name, s]) => ({ name, count: s.size })).sort((a, b) => a.name.localeCompare(b.name, 'fr'));
 }
 
 /** Intentions de vote moyennes récentes par id de candidat (pour la taille des pastilles). */
