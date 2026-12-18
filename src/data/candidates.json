@@ -370,8 +370,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Les récents titres portent quasi exclusivement sur ses contentieux judiciaires (QPC, Cour de cassation, calendrier) et une polémique sur l'esclavage à La Réunion, sans contenu programmatique nouveau. Aucune déclaration ou mesure récente n'infléchit ses axes économique (-2) ou sociétal (8), restés conformes à son programme.",
-    "updatedAt": "2026-12-17",
+    "note": "Aucune des récentes publications ne propose de nouvelle mesure économique ou sociétale : elles traitent principalement de son calendrier judiciaire et d'une visite de site industriel, de sorte que ses positions récentes restent conformes à son programme (éco=-2, soc=8).",
+    "updatedAt": "2026-12-18",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -694,8 +694,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Aucune des déclarations récentes (Martinique, esclavage, réponse à David Lisnard) n'introduit de nouvelle mesure économique ou sociétale ; elles restent conformes à son programme interventionniste, redistributif et anti-colonialiste.",
-    "updatedAt": "2026-12-17",
+    "note": "Aucune déclaration récente ne propose de nouvelle mesure économique ou sociétale. Ses interventions en Outre-mer et sur le calendrier électoral restent conformes à son programme existant.",
+    "updatedAt": "2026-12-18",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -883,9 +883,9 @@
    ],
    "drift": {
     "eco": 0,
-    "soc": 0.3,
-    "note": "Ses récentes interventions sur la baisse des normes et la réduction de la fonction publique prolongent son programme libéral sans inflexion économique notable. En revanche, sa remise sur la table de la déchéance de nationalité constitue un nouveau marqueur conservateur qui accentue sa ligne sécuritaire et identitaire par rapport à son programme initial.",
-    "updatedAt": "2026-12-17",
+    "soc": 0.4,
+    "note": "Aucune inflexion économique n'est détectée dans les titres récents. Sur le plan sociétal, la remise sur la table de la déchéance de nationalité (LCP) et les critiques de l'« écototalitarisme » et du « wokisme » (Reporterre) accentuent légèrement le marqueur conservateur déjà présent dans son programme.",
+    "updatedAt": "2026-12-18",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1080,8 +1080,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Aucune des prises de position récentes (soutiens, meeting de La Villette, « cahier de Noël ») ne contient de proposition économique ou sociétale nouvelle ; son positionnement reste conforme à son programme, entre redistribution encadrée et progressisme sociétal nuancé par le service civique obligatoire.",
-    "updatedAt": "2026-12-17",
+    "note": "Ses récents déplacements à Florange et ses appels à la réindustrialisation et à la relance de l'industrie française s'inscrivent dans la continuité de son programme d'investissement public et de politique industrielle européenne, sans nouvelle mesure fiscale ni changement d'axe. Aucun signal récent ne modifie son positionnement sociétal progressiste.",
+    "updatedAt": "2026-12-18",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1266,8 +1266,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Ses déclarations récentes sur le Code du travail (« il ne faut pas jeter le bébé avec l'eau du bain ») et l'école publique (« je ne veux pas casser l'école publique ») n'introduisent aucune nouvelle mesure fiscale ni durcissement sociétal ; elles confirment son positionnement programme plutôt qu'elles ne l'infléchissent.",
-    "updatedAt": "2026-12-17",
+    "note": "Ses récents propos sur les retraites (mise en garde contre un « scénario grec ») et sur le Code du travail (« il ne faut pas jeter le bébé avec l’eau du bain ») ne constituent pas de nouvelles propositions et restent conformes à son programme libéral modéré ; aucun signal récent ne modifie son positionnement sur l’immigration ou la sécurité.",
+    "updatedAt": "2026-12-18",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1451,8 +1451,8 @@
    "drift": {
     "eco": 0.1,
     "soc": 0,
-    "note": "Les récents titres portent principalement sur le maintien de sa candidature et la campagne, sans nouvelle mesure programmatique. Ses interventions économiques devant l'U2P et son positionnement pour une Europe souveraine restent conformes à son programme initial.",
-    "updatedAt": "2026-12-17",
+    "note": "Ses récentes propositions sur la fusion nucléaire et l'Europe souveraine prolongent son volontarisme industriel et son fédéralisme déjà inscrits au programme, tandis que les autres titres relèvent de la stratégie de campagne ou de la politique étrangère sans infléchir ses axes économique et sociétal.",
+    "updatedAt": "2026-12-18",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1636,10 +1636,10 @@
     }
    ],
    "drift": {
-    "eco": 0.4,
-    "soc": 0.4,
-    "note": "Bruno Retailleau annonce vouloir supprimer 400 000 postes dans la fonction publique sans licenciement, une mesure libérale qui accentue sa volonté de réduire le poids de l'État au-delà de son programme, et promet de s'attaquer à la 'nicotine numérique' qui rend les enfants accros, un nouveau marqueur conservateur dans la continuité de son socle autorité.",
-    "updatedAt": "2026-12-17",
+    "eco": 0.5,
+    "soc": 0.2,
+    "note": "L'annonce de supprimer 400 000 postes dans la fonction publique sans licenciement accentue son orientation libérale sur la réduction de l'État ; ses déclarations sur l'ordre et l'enseignement supérieur confirment sa ligne conservatrice sans en modifier le curseur.",
+    "updatedAt": "2026-12-18",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1805,10 +1805,10 @@
     }
    ],
    "drift": {
-    "eco": 0,
+    "eco": 0.3,
     "soc": 0,
-    "note": "Éric Zemmour a récemment proposé d'élargir les compétences des pharmaciens (16 décembre 2026), mesure libérale de dérégulation sanitaire conforme à son programme de baisse des normes ; ses autres prises de position récentes relèvent de réunions publiques, de réactions à des manifestations ou de spéculations d'alliance sans contenu programmatique nouveau sur les axes économique ou sociétal.",
-    "updatedAt": "2026-12-17",
+    "note": "Éric Zemmour a récemment proposé d'élargir les compétences des pharmaciens, une mesure de libéralisation des professions de santé cohérente avec son programme pro-marché et anti-normes ; ses autres actualités récentes relèvent de stratégie d'alliance ou de polémiques sans contenu programmatique, ne modifiant pas son positionnement sociétal.",
+    "updatedAt": "2026-12-18",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1946,8 +1946,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Ses récents déplacements et communications (défense de l'industrie française à Toulouse, relance de campagne, lettre aux Français) ne comportent aucune mesure programmatique précise ; ils ne modifient donc ni son positionnement économique modérément libéral, ni son positionnement sociétal centré.",
-    "updatedAt": "2026-12-17",
+    "note": "Ses récents déplacements (défense de l'industrie française à Toulouse) et sa lettre aux Français ne contiennent pas de nouvelles mesures programmatiques précises. Ils restent conformes à son positionnement initial de centre droit sans inflexion détectable sur les axes économique ou sociétal.",
+    "updatedAt": "2026-12-18",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -2103,8 +2103,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Ses déclarations récentes (refus de mettre sur un même plan l’extrême gauche et l’extrême droite, ouverture à LFI mais exclusion du RN, critique du « populisme » de David Lisnard) confirment son positionnement gaulliste-social et républicain sans nouvelle mesure fiscale ni durcissement sociétal, restant conforme à son programme.",
-    "updatedAt": "2026-12-17",
+    "note": "Ses récents appels à un « capitalisme européen humaniste » et sa stratégie pour les Outre-mer confirment son orientation gaulliste-social, tandis que son refus d'équivalencer l'extrême gauche et l'extrême droite reste cohérent avec son positionnement progressiste ; aucune proposition nouvelle n'infléchit ses axes.",
+    "updatedAt": "2026-12-18",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -2273,9 +2273,9 @@
    ],
    "drift": {
     "eco": 0,
-    "soc": 0,
-    "note": "Ses récentes propositions (remplacer le RSA par un emploi ou une formation) et son discours (« France du travail » contre « France des allocations ») accentuent son marqueur traditionnel sur le travail sans modifier son orientation interventionniste et redistributive, ni ses positions sociétales ; elles restent conformes à son programme.",
-    "updatedAt": "2026-12-17",
+    "soc": 0.3,
+    "note": "Fabien Roussel a proposé de remplacer le RSA par un emploi ou une formation et affirmé préférer « la France du travail » à « la France des allocations », accentuant son marqueur sur l’ordre républicain et la valeur travail sans modifier son orientation économique interventionniste.",
+    "updatedAt": "2026-12-18",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -2433,8 +2433,8 @@
    "drift": {
     "eco": 0,
     "soc": 0.1,
-    "note": "Ses récentes annonces (refus de reculer l'âge de la retraite, fonds public de capitalisation, suppression des péages couplée à une taxe sur les camions étrangers, 10 000 euros par nouveau-né) prolongent son programme souverainiste sans en modifier l'équilibre. Ses positions sur l'UE, l'immigration et la délinquance, comme la suspension des aides municipales aux délinquants, restent conformes à son",
-    "updatedAt": "2026-12-17",
+    "note": "Ses récentes propositions — suppression des péages, prime de 10 000 euros à la naissance, fonds public de capitalisation des retraites — s'inscrivent dans la continuité de son programme économique souverainiste. Ses déclarations sur l'Union européenne, l'immigration et la délinquance confirment par ailleurs son positionnement conservateur et autoritaire sans inflexion notable.",
+    "updatedAt": "2026-12-18",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },

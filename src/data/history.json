@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17",
+ "updatedAt": "2026-12-18",
  "since": "2026-12-08",
  "last": {
   "marine-le-pen": {
@@ -60,7 +60,7 @@
   },
   "david-lisnard": {
    "eco": 8,
-   "soc": 6.3,
+   "soc": 6.4,
    "issues": {
     "retraite_62": -2,
     "smic_hausse": -1,
@@ -165,8 +165,8 @@
    }
   },
   "bruno-retailleau": {
-   "eco": 5.4,
-   "soc": 8.4,
+   "eco": 5.5,
+   "soc": 8.2,
    "issues": {
     "retraite_62": -2,
     "smic_hausse": -1,
@@ -193,7 +193,7 @@
    }
   },
   "eric-zemmour": {
-   "eco": 5,
+   "eco": 5.3,
    "soc": 10,
    "issues": {
     "retraite_62": -1,
@@ -249,7 +249,7 @@
   },
   "fabien-roussel": {
    "eco": -8,
-   "soc": -3,
+   "soc": -2.7,
    "issues": {
     "retraite_62": 2,
     "smic_hausse": 2,
@@ -299,6 +299,30 @@
   }
  },
  "changes": [
+  {
+   "date": "2026-12-18",
+   "id": "bruno-retailleau",
+   "kind": "soc",
+   "from": 8.4,
+   "to": 8.2,
+   "note": "L'annonce de supprimer 400 000 postes dans la fonction publique sans licenciement accentue son orientation libérale sur la réduction de l'État ; ses déclarations sur l'ordre et l'enseignement supérieur confirment sa ligne conservatrice sans en modifier le curseur."
+  },
+  {
+   "date": "2026-12-18",
+   "id": "eric-zemmour",
+   "kind": "eco",
+   "from": 5,
+   "to": 5.3,
+   "note": "Éric Zemmour a récemment proposé d'élargir les compétences des pharmaciens, une mesure de libéralisation des professions de santé cohérente avec son programme pro-marché et anti-normes ; ses autres actualités récentes relèvent de stratégie d'alliance ou de polémiques sans contenu programmatique, ne modifiant pas son positionnement sociétal."
+  },
+  {
+   "date": "2026-12-18",
+   "id": "fabien-roussel",
+   "kind": "soc",
+   "from": -3,
+   "to": -2.7,
+   "note": "Fabien Roussel a proposé de remplacer le RSA par un emploi ou une formation et affirmé préférer « la France du travail » à « la France des allocations », accentuant son marqueur sur l’ordre républicain et la valeur travail sans modifier son orientation économique interventionniste."
+  },
   {
    "date": "2026-12-17",
    "id": "david-lisnard",
