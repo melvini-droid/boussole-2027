@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18",
+ "updatedAt": "2026-12-19",
  "since": "2026-12-08",
  "last": {
   "marine-le-pen": {
@@ -60,7 +60,7 @@
   },
   "david-lisnard": {
    "eco": 8,
-   "soc": 6.4,
+   "soc": 6.2,
    "issues": {
     "retraite_62": -2,
     "smic_hausse": -1,
@@ -165,8 +165,8 @@
    }
   },
   "bruno-retailleau": {
-   "eco": 5.5,
-   "soc": 8.2,
+   "eco": 5.3,
+   "soc": 8.1,
    "issues": {
     "retraite_62": -2,
     "smic_hausse": -1,
@@ -193,7 +193,7 @@
    }
   },
   "eric-zemmour": {
-   "eco": 5.3,
+   "eco": 5.4,
    "soc": 10,
    "issues": {
     "retraite_62": -1,
@@ -249,7 +249,7 @@
   },
   "fabien-roussel": {
    "eco": -8,
-   "soc": -2.7,
+   "soc": -2.8,
    "issues": {
     "retraite_62": 2,
     "smic_hausse": 2,
@@ -275,7 +275,7 @@
   },
   "nicolas-dupont-aignan": {
    "eco": -1,
-   "soc": 8.1,
+   "soc": 8.3,
    "issues": {
     "retraite_62": 1,
     "baisse_depenses": 1,
@@ -299,6 +299,30 @@
   }
  },
  "changes": [
+  {
+   "date": "2026-12-19",
+   "id": "david-lisnard",
+   "kind": "soc",
+   "from": 6.4,
+   "to": 6.2,
+   "note": "Ses récentes références au modèle néerlandais pour l'assurance-maladie et à la suppression des ARS prolongent son programme libéral sans en modifier l'orientation (eco=8). De même, ses critiques du wokisme et de l'écototalitarisme s'inscrivent dans la ligne conservatrice déjà annoncée (soc=6), sans nouveau marqueur ni virage."
+  },
+  {
+   "date": "2026-12-19",
+   "id": "bruno-retailleau",
+   "kind": "eco",
+   "from": 5.5,
+   "to": 5.3,
+   "note": "Aucune nouvelle mesure économique n'apparaît dans ses récents déplacements et déclarations ; son refus d'« empathie vis-à-vis de ceux qui cassent » (La Provence) illustre sa ligne programme sur l'autorité sans en modifier le curseur."
+  },
+  {
+   "date": "2026-12-19",
+   "id": "nicolas-dupont-aignan",
+   "kind": "soc",
+   "from": 8.1,
+   "to": 8.3,
+   "note": "Ses récentes annonces (suppression des péages, maintien de l'âge de la retraite, fonds public de capitalisation) restent conformes à son programme économique souverainiste légèrement interventionniste. En revanche, son doublement du budget de la Justice, ses 40 000 places de prison promises et sa volonté de suspendre les aides municipales aux délinquants accentuent légèrement son positionnement co"
+  },
   {
    "date": "2026-12-18",
    "id": "bruno-retailleau",

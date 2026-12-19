@@ -370,8 +370,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Aucune des récentes publications ne propose de nouvelle mesure économique ou sociétale : elles traitent principalement de son calendrier judiciaire et d'une visite de site industriel, de sorte que ses positions récentes restent conformes à son programme (éco=-2, soc=8).",
-    "updatedAt": "2026-12-18",
+    "note": "Aucune nouvelle mesure économique ou sociétale n'a été annoncée récemment : la visite du site de lithium d'Arverne en Alsace et le banquet identitaire de Colmar restent des opérations de terrain sans incidence programmatique, conformes à son positionnement existant.",
+    "updatedAt": "2026-12-19",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -694,8 +694,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Aucune déclaration récente ne propose de nouvelle mesure économique ou sociétale. Ses interventions en Outre-mer et sur le calendrier électoral restent conformes à son programme existant.",
-    "updatedAt": "2026-12-18",
+    "note": "Aucune des déclarations récentes (meetings en Guadeloupe et Martinique, réactions à la décision de justice concernant Marine Le Pen) n'introduit de proposition nouvelle sur l'économie ou la société ; elles relèvent du calendrier électoral, des alliances ou de polémiques judiciaires, hors champ des deux axes. Ses positions restent donc conformes à son programme.",
+    "updatedAt": "2026-12-19",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -883,9 +883,9 @@
    ],
    "drift": {
     "eco": 0,
-    "soc": 0.4,
-    "note": "Aucune inflexion économique n'est détectée dans les titres récents. Sur le plan sociétal, la remise sur la table de la déchéance de nationalité (LCP) et les critiques de l'« écototalitarisme » et du « wokisme » (Reporterre) accentuent légèrement le marqueur conservateur déjà présent dans son programme.",
-    "updatedAt": "2026-12-18",
+    "soc": 0.2,
+    "note": "Ses récentes références au modèle néerlandais pour l'assurance-maladie et à la suppression des ARS prolongent son programme libéral sans en modifier l'orientation (eco=8). De même, ses critiques du wokisme et de l'écototalitarisme s'inscrivent dans la ligne conservatrice déjà annoncée (soc=6), sans nouveau marqueur ni virage.",
+    "updatedAt": "2026-12-19",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1080,8 +1080,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Ses récents déplacements à Florange et ses appels à la réindustrialisation et à la relance de l'industrie française s'inscrivent dans la continuité de son programme d'investissement public et de politique industrielle européenne, sans nouvelle mesure fiscale ni changement d'axe. Aucun signal récent ne modifie son positionnement sociétal progressiste.",
-    "updatedAt": "2026-12-18",
+    "note": "Ses récentes déclarations (siège européen à l’ONU, critique du bilan industriel de Hollande à Florange) prolongent son programme sans nouvelle mesure fiscale ni durcissement sociétal ; les soutiens de Cazeneuve et les spéculations sur Hollande relèvent de la stratégie d’alliance.",
+    "updatedAt": "2026-12-19",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1266,8 +1266,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Ses récents propos sur les retraites (mise en garde contre un « scénario grec ») et sur le Code du travail (« il ne faut pas jeter le bébé avec l’eau du bain ») ne constituent pas de nouvelles propositions et restent conformes à son programme libéral modéré ; aucun signal récent ne modifie son positionnement sur l’immigration ou la sécurité.",
-    "updatedAt": "2026-12-18",
+    "note": "Ses récentes interventions sur les retraites (mise en garde contre un « scénario grec ») et sur le Code du travail (« il ne faut pas jeter le bébé avec l'eau du bain » face à David Lisnard) n'apportent pas de nouvelle mesure. Elles restent conformes à son programme libéral modéré et conservateur.",
+    "updatedAt": "2026-12-19",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1451,8 +1451,8 @@
    "drift": {
     "eco": 0.1,
     "soc": 0,
-    "note": "Ses récentes propositions sur la fusion nucléaire et l'Europe souveraine prolongent son volontarisme industriel et son fédéralisme déjà inscrits au programme, tandis que les autres titres relèvent de la stratégie de campagne ou de la politique étrangère sans infléchir ses axes économique et sociétal.",
-    "updatedAt": "2026-12-18",
+    "note": "Ses récentes interventions (soutien à l'Ukraine, Europe souveraine, projet pour l'École, amende contre TikTok) ne modifient ni son cap économique libéral ni son équilibre sociétal, déjà fixé par son programme.",
+    "updatedAt": "2026-12-19",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1636,10 +1636,10 @@
     }
    ],
    "drift": {
-    "eco": 0.5,
-    "soc": 0.2,
-    "note": "L'annonce de supprimer 400 000 postes dans la fonction publique sans licenciement accentue son orientation libérale sur la réduction de l'État ; ses déclarations sur l'ordre et l'enseignement supérieur confirment sa ligne conservatrice sans en modifier le curseur.",
-    "updatedAt": "2026-12-18",
+    "eco": 0.3,
+    "soc": 0.1,
+    "note": "Aucune nouvelle mesure économique n'apparaît dans ses récents déplacements et déclarations ; son refus d'« empathie vis-à-vis de ceux qui cassent » (La Provence) illustre sa ligne programme sur l'autorité sans en modifier le curseur.",
+    "updatedAt": "2026-12-19",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1805,10 +1805,10 @@
     }
    ],
    "drift": {
-    "eco": 0.3,
+    "eco": 0.4,
     "soc": 0,
-    "note": "Éric Zemmour a récemment proposé d'élargir les compétences des pharmaciens, une mesure de libéralisation des professions de santé cohérente avec son programme pro-marché et anti-normes ; ses autres actualités récentes relèvent de stratégie d'alliance ou de polémiques sans contenu programmatique, ne modifiant pas son positionnement sociétal.",
-    "updatedAt": "2026-12-18",
+    "note": "Éric Zemmour a récemment proposé d'élargir les compétences des pharmaciens, une mesure libérale de dérégulation des professions de santé qui accentue légèrement son positionnement économique ; aucun récent propos sur l'immigration, la CEDH ou les questions sociétales ne modifie son axe soc=10.",
+    "updatedAt": "2026-12-19",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1946,8 +1946,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Ses récents déplacements (défense de l'industrie française à Toulouse) et sa lettre aux Français ne contiennent pas de nouvelles mesures programmatiques précises. Ils restent conformes à son positionnement initial de centre droit sans inflexion détectable sur les axes économique ou sociétal.",
-    "updatedAt": "2026-12-18",
+    "note": "Ses récentes interventions (défense de l'industrie française à Toulouse, lettre aux Français, travail sur ses lignes de programme) ne contiennent aucune mesure économique ou sociétale nouvelle ; elles restent compatibles avec son programme (éco=2, soc=1) sans inflexion détectable.",
+    "updatedAt": "2026-12-19",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -2103,8 +2103,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Ses récents appels à un « capitalisme européen humaniste » et sa stratégie pour les Outre-mer confirment son orientation gaulliste-social, tandis que son refus d'équivalencer l'extrême gauche et l'extrême droite reste cohérent avec son positionnement progressiste ; aucune proposition nouvelle n'infléchit ses axes.",
-    "updatedAt": "2026-12-18",
+    "note": "Ses récents propos sur un « capitalisme européen humaniste » et ses orientations pour les Outre-mer prolongent son programme sans nouvelle mesure fiscale ni durcissement sur l'immigration, restant donc conformes à ses positions initiales.",
+    "updatedAt": "2026-12-19",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -2273,9 +2273,9 @@
    ],
    "drift": {
     "eco": 0,
-    "soc": 0.3,
-    "note": "Fabien Roussel a proposé de remplacer le RSA par un emploi ou une formation et affirmé préférer « la France du travail » à « la France des allocations », accentuant son marqueur sur l’ordre républicain et la valeur travail sans modifier son orientation économique interventionniste.",
-    "updatedAt": "2026-12-18",
+    "soc": 0.2,
+    "note": "Roussel réaffirme récemment son programme sur l'industrie, la vie chère et l'emploi public à Échirolles et Grenoble, et distingue \"la France du travail\" de \"la France des allocations\" (BFM, 14/12) sans nouvelle mesure fiscale ni de dépense. Aucun propos récent ne fait évoluer son positionnement sociétal progressiste avec accents sécuritaires.",
+    "updatedAt": "2026-12-19",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -2432,9 +2432,9 @@
    ],
    "drift": {
     "eco": 0,
-    "soc": 0.1,
-    "note": "Ses récentes propositions — suppression des péages, prime de 10 000 euros à la naissance, fonds public de capitalisation des retraites — s'inscrivent dans la continuité de son programme économique souverainiste. Ses déclarations sur l'Union européenne, l'immigration et la délinquance confirment par ailleurs son positionnement conservateur et autoritaire sans inflexion notable.",
-    "updatedAt": "2026-12-18",
+    "soc": 0.3,
+    "note": "Ses récentes annonces (suppression des péages, maintien de l'âge de la retraite, fonds public de capitalisation) restent conformes à son programme économique souverainiste légèrement interventionniste. En revanche, son doublement du budget de la Justice, ses 40 000 places de prison promises et sa volonté de suspendre les aides municipales aux délinquants accentuent légèrement son positionnement co",
+    "updatedAt": "2026-12-19",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
