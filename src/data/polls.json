@@ -1,10 +1,77 @@
 {
  "source": "Wikipédia — Liste de sondages sur la présidentielle 2027 (Commission des sondages)",
  "sourceUrl": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
- "revid": 242421972,
+ "revid": 242509411,
  "license": "Contenu Wikipédia sous licence CC BY-SA 4.0",
- "updatedAt": "2026-12-19",
+ "updatedAt": "2026-12-20",
  "firstRound": [
+  {
+   "institute": "Harris pour M6, RTL et L'Express",
+   "fieldStart": "2026-12-15",
+   "fieldEnd": "2026-12-17",
+   "sample": 2059,
+   "scenario": "Hyp. 1/3 : Le Pen, Mélenchon, Lisnard, Glucksmann, Philippe, Attal, Retailleau, Zemmour, Villepin, Arthaud, Roussel, Dupont-Aignan, Riner",
+   "results": {
+    "Nathalie Arthaud": 1.0,
+    "Jean-Luc Mélenchon": 19.0,
+    "Fabien Roussel": 1.0,
+    "Raphaël Glucksmann": 10.0,
+    "Gabriel Attal": 5.0,
+    "Édouard Philippe": 6.0,
+    "Dominique de Villepin": 2.0,
+    "Bruno Retailleau": 3.0,
+    "David Lisnard": 17.0,
+    "Nicolas Dupont-Aignan": 1.0,
+    "Marine Le Pen": 31.0,
+    "Éric Zemmour": 3.0,
+    "Teddy Riner": 1.0
+   },
+   "sourceUrl": "https://www.rtl.fr/actu/politique/sondage-rtl-presidentielle-2027-melenchon-en-legere-progression-et-lisnard-solide-les-candidats-au-coude-a-coude-pour-le-second-tour-7900709381"
+  },
+  {
+   "institute": "Harris pour M6, RTL et L'Express",
+   "fieldStart": "2026-12-15",
+   "fieldEnd": "2026-12-17",
+   "sample": 2059,
+   "scenario": "Hyp. 2/3 : Le Pen, Mélenchon, Lisnard, Glucksmann, Philippe, Zemmour, Retailleau, Roussel, Villepin, Arthaud, Dupont-Aignan, Riner",
+   "results": {
+    "Nathalie Arthaud": 1.0,
+    "Jean-Luc Mélenchon": 19.0,
+    "Fabien Roussel": 2.0,
+    "Raphaël Glucksmann": 10.0,
+    "Édouard Philippe": 8.0,
+    "Dominique de Villepin": 2.0,
+    "Bruno Retailleau": 3.0,
+    "David Lisnard": 18.0,
+    "Nicolas Dupont-Aignan": 1.0,
+    "Marine Le Pen": 31.0,
+    "Éric Zemmour": 4.0,
+    "Teddy Riner": 1.0
+   },
+   "sourceUrl": "https://www.rtl.fr/actu/politique/sondage-rtl-presidentielle-2027-melenchon-en-legere-progression-et-lisnard-solide-les-candidats-au-coude-a-coude-pour-le-second-tour-7900709381"
+  },
+  {
+   "institute": "Harris pour M6, RTL et L'Express",
+   "fieldStart": "2026-12-15",
+   "fieldEnd": "2026-12-17",
+   "sample": 2059,
+   "scenario": "Hyp. 3/3 : Le Pen, Mélenchon, Lisnard, Glucksmann, Attal, Retailleau, Zemmour, Roussel, Villepin, Arthaud, Dupont-Aignan, Riner",
+   "results": {
+    "Nathalie Arthaud": 1.0,
+    "Jean-Luc Mélenchon": 18.0,
+    "Fabien Roussel": 2.0,
+    "Raphaël Glucksmann": 11.0,
+    "Gabriel Attal": 6.0,
+    "Dominique de Villepin": 2.0,
+    "Bruno Retailleau": 4.0,
+    "David Lisnard": 18.0,
+    "Nicolas Dupont-Aignan": 1.0,
+    "Marine Le Pen": 32.0,
+    "Éric Zemmour": 4.0,
+    "Teddy Riner": 1.0
+   },
+   "sourceUrl": "https://www.rtl.fr/actu/politique/sondage-rtl-presidentielle-2027-melenchon-en-legere-progression-et-lisnard-solide-les-candidats-au-coude-a-coude-pour-le-second-tour-7900709381"
+  },
   {
    "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldStart": "2026-12-14",

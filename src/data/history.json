@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19",
+ "updatedAt": "2026-12-20",
  "since": "2026-12-08",
  "last": {
   "marine-le-pen": {
@@ -60,7 +60,7 @@
   },
   "david-lisnard": {
    "eco": 8,
-   "soc": 6.2,
+   "soc": 6.1,
    "issues": {
     "retraite_62": -2,
     "smic_hausse": -1,
@@ -165,7 +165,7 @@
    }
   },
   "bruno-retailleau": {
-   "eco": 5.3,
+   "eco": 5.2,
    "soc": 8.1,
    "issues": {
     "retraite_62": -2,
@@ -193,7 +193,7 @@
    }
   },
   "eric-zemmour": {
-   "eco": 5.4,
+   "eco": 5.5,
    "soc": 10,
    "issues": {
     "retraite_62": -1,
@@ -249,7 +249,7 @@
   },
   "fabien-roussel": {
    "eco": -8,
-   "soc": -2.8,
+   "soc": -2.9,
    "issues": {
     "retraite_62": 2,
     "smic_hausse": 2,
@@ -275,7 +275,7 @@
   },
   "nicolas-dupont-aignan": {
    "eco": -1,
-   "soc": 8.3,
+   "soc": 8.2,
    "issues": {
     "retraite_62": 1,
     "baisse_depenses": 1,
