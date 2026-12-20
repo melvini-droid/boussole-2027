@@ -1,7 +1,7 @@
 {
  "source": "Wikipédia — Liste de sondages sur la présidentielle 2027 (Commission des sondages)",
  "sourceUrl": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
- "revid": 242509411,
+ "revid": 242513967,
  "license": "Contenu Wikipédia sous licence CC BY-SA 4.0",
  "updatedAt": "2026-12-20",
  "firstRound": [
@@ -7248,6 +7248,32 @@
   }
  ],
  "secondRound": [
+  {
+   "institute": "Harris pour M6, RTL et L'Express",
+   "fieldEnd": "2026-12-17",
+   "matchup": [
+    "David Lisnard",
+    "Marine Le Pen"
+   ],
+   "results": {
+    "David Lisnard": 50.0,
+    "Marine Le Pen": 50.0
+   },
+   "sourceUrl": "https://www.cnews.fr/france/2026-12-20/presidentielle-2027-jean-luc-melenchon-et-david-lisnard-se-talonnent-pour-acceder"
+  },
+  {
+   "institute": "Harris pour M6, RTL et L'Express",
+   "fieldEnd": "2026-12-17",
+   "matchup": [
+    "Jean-Luc Mélenchon",
+    "Marine Le Pen"
+   ],
+   "results": {
+    "Jean-Luc Mélenchon": 34.0,
+    "Marine Le Pen": 66.0
+   },
+   "sourceUrl": "https://www.cnews.fr/france/2026-12-20/presidentielle-2027-jean-luc-melenchon-et-david-lisnard-se-talonnent-pour-acceder"
+  },
   {
    "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
    "fieldEnd": "2026-12-16",
