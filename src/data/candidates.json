@@ -370,8 +370,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Ses récents déplacements (banquet de Colmar, site lithium d'Arverne) et la présentation de son « Europe des nations » réaffirment des marqueurs identitaires et productivistes déjà présents dans son programme, sans nouvelle mesure fiscale, migratoire ou pénale. Les autres actualités récentes sont judiciaires, sondagères ou stratégiques et ne constituent pas un infléchissement programmatique.",
-    "updatedAt": "2026-12-20",
+    "note": "Les éléments récents fournis relèvent de affaires judiciaires, de sondages, de stratégie interne ou de polémiques sans mesure programmatique (banquet de Noël, « fatwas »). Aucun propos ou proposition récente ne modifie son positionnement : elle reste sur un programme éco légèrement interventionniste et soc très conservateur.",
+    "updatedAt": "2026-12-21",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -694,8 +694,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Ses récents déplacements en Guadeloupe et Martinique et ses réactions à la décision de la Cour de cassation concernant Marine Le Pen ne contiennent aucune proposition nouvelle sur l'économie ou la société ; ils relèvent du calendrier électoral et de l'actualité judiciaire, sans inflexion sur les axes eco ou soc.",
-    "updatedAt": "2026-12-20",
+    "note": "Aucune des déclarations récentes ne contient de proposition économique ou sociétale nouvelle : ses interventions portent sur le calendrier électoral, le soutien de Matthieu Pigasse et une alliance en Martinique, sans contenu programmatique de nature à déplacer ses axes.",
+    "updatedAt": "2026-12-21",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -884,8 +884,8 @@
    "drift": {
     "eco": 0,
     "soc": 0.1,
-    "note": "Aucune proposition récente ne modifie son cap : ses références au modèle néerlandais d'assurance-maladie et à la réduction de la fonction publique prolongent son programme libéral, tandis qu'aucun nouveau durcissement sur l'immigration, la sécurité ou l'identité n'est annoncé.",
-    "updatedAt": "2026-12-20",
+    "note": "Ses récents prises de parole confirment son programme : libéralisme économique (réseaux Madelin, référence à Javier Milei, réduction de la fonction publique) et ligne autoritaire (« libéralisme autoritaire »), sans nouvelle mesure fiscale, migratoire ou pénale déplaçant les curseurs ; les polémiques sur François Bayrou ou l’extrême droite relèvent de la stratégie d’alliance.",
+    "updatedAt": "2026-12-21",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1080,8 +1080,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Aucune récente prise de position n'introduit de nouvelle mesure économique ou sociétale. Son projet institutionnel (proportionnelle, saut fédéral européen) et sa défense d'un siège européen à l'ONU prolongent son attachement à l'intégration européenne, conformément à son programme.",
-    "updatedAt": "2026-12-20",
+    "note": "Ses récents développements sur le scrutin proportionnel, le fédéralisme européen et un siège européen à l’ONU prolongent son programme pro-européen sans modifier ses marqueurs économiques ni sociétaux.",
+    "updatedAt": "2026-12-21",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1266,8 +1266,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Ses récents propos sur les retraites (« scénario grec »), l’école (« il ne faut pas casser l’école ») et le Code du travail (« il ne faut pas jeter le bébé avec l’eau du bain » face à David Lisnard) confirment son programme libéral modéré sans nouvelle proposition infléchissant les axes.",
-    "updatedAt": "2026-12-20",
+    "note": "Ses récentes interventions sur les retraites (mise en garde contre un « scénario grec ») et sur l’école (« il ne faut pas casser l’école ») prolongent son programme sans nouvelle mesure fiscale, sociale ou sociétale de nature à déplacer son positionnement.",
+    "updatedAt": "2026-12-21",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1451,8 +1451,8 @@
    "drift": {
     "eco": 0.1,
     "soc": 0,
-    "note": "Ses récents déplacements en Ukraine et déclarations sur l'IA ou l'école n'introduisent aucune nouvelle mesure fiscale, sociale ou sociétale. Ils restent conformes à son programme sans inflexion notable sur les deux axes.",
-    "updatedAt": "2026-12-20",
+    "note": "Ses récentes interventions sur l'Ukraine, l'intelligence artificielle dans les services publics et sa campagne ne contiennent aucune nouvelle proposition fiscale, budgétaire, pénale ou migratoire ; elles ne modifient donc pas son positionnement programme.",
+    "updatedAt": "2026-12-21",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1636,10 +1636,10 @@
     }
    ],
    "drift": {
-    "eco": 0.2,
+    "eco": 0.1,
     "soc": 0.1,
-    "note": "Aucune nouvelle mesure économique ni aucun durcissement programmatique sur l'immigration, la laïcité ou l'autorité ne figure dans ses récents déplacements et émissions télévisés ; il y réaffirme des thèmes déjà inscrits dans son programme, sans modifier son positionnement.",
-    "updatedAt": "2026-12-20",
+    "note": "Ses récents déplacements de campagne et comparaisons de programmes ne contiennent aucune nouvelle proposition fiscale, sociale ou sociétale ; ils restent conformes à son programme sans inflexion détectable sur les deux axes.",
+    "updatedAt": "2026-12-21",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1805,10 +1805,10 @@
     }
    ],
    "drift": {
-    "eco": 0.5,
+    "eco": 0.3,
     "soc": 0,
-    "note": "Sa seule mesure récente identifiable est l'élargissement des compétences des pharmaciens (Le Moniteur des pharmacies, 16/12/2026), une inflexion libérale mineure cohérente avec sa volonté de réduire les normes ; aucun nouveau positionnement sociétal n'apparaît dans les titres récents.",
-    "updatedAt": "2026-12-20",
+    "note": "Les éléments récents ne rapportent aucune nouvelle proposition programmatique d'Éric Zemmour ; ses interventions publiques et les comparaisons de programmes restent conformes à sa ligne libérale sur l'économique et conservatrice sur le sociétal.",
+    "updatedAt": "2026-12-21",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1946,8 +1946,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Aucune mesure programmatique récente n'est rapportée : ses interventions (défense de l'industrie française à Toulouse, lettre aux Français) ne modifient ni son orientation modérément libérale, ni son positionnement sociétal centré.",
-    "updatedAt": "2026-12-20",
+    "note": "Ses récentes interventions (défense de l'industrie française à Toulouse, lettre aux Français, travail sur ses lignes de programme) ne comportent aucune nouvelle mesure fiscale, sociale ou sociétale ; elles restent conformes à son positionnement programme sans inflexion détectable sur les deux axes.",
+    "updatedAt": "2026-12-21",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -2103,8 +2103,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Ses récents propos sur un « capitalisme européen humaniste » et ses orientations pour l'Outre-mer prolongent son programme sans nouvelle mesure fiscale ni durcissement sociétal ; aucune inflexion notable sur les deux axes.",
-    "updatedAt": "2026-12-20",
+    "note": "Ses récents déplacements en Outre-mer et ses déclarations sur le rôle de l'État dans ces territoires ne modifient ni son positionnement économique ni son positionnement sociétal ; ils restent conformes à son programme initial.",
+    "updatedAt": "2026-12-21",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -2274,8 +2274,8 @@
    "drift": {
     "eco": 0,
     "soc": 0.1,
-    "note": "Roussel réaffirme son programme interventionniste (industrie, vie chère, emplois publics, jeunesse) lors de ses déplacements en Isère. Sa proposition de remplacer le RSA par un emploi ou une formation s'inscrit dans sa logique d'emploi public et ne modifie ni son positionnement économique, ni sociétal.",
-    "updatedAt": "2026-12-20",
+    "note": "Ses récentes déclarations — maintien des investissements nucléaires, reconstruction de la filière industrielle, défense du pouvoir d'achat des commerçants et amnistie ciblée pour les manifestants non violents — restent conformes à son programme interventionniste et à son équilibre entre ordre républicain et libertés, sans inflexion notable sur aucun des deux axes.",
+    "updatedAt": "2026-12-21",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -2431,10 +2431,10 @@
     }
    ],
    "drift": {
-    "eco": 0,
-    "soc": 0.2,
-    "note": "Ses récentes annonces — doublement du budget de la Justice, création de 40 000 places de prison, sortie de l'espace Schengen et suspension des aides municipales aux délinquants à Yerres — reprennent ses orientations programmatiques souverainistes et sécuritaires. Aucun de ces propos récents ne modifie son positionnement sur les deux axes.",
-    "updatedAt": "2026-12-20",
+    "eco": -0.2,
+    "soc": 0.1,
+    "note": "Il défend récemment un fonds public de capitalisation à la norvégienne versant 10 000 euros à chaque enfant à la naissance, une proposition interventionniste qui renforce son profil protectionniste et redistributeur (eco : -0,5). Aucun récent positionnement sociétal ne vient infléchir son programme conservateur et sécuritaire (soc : 0).",
+    "updatedAt": "2026-12-21",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },

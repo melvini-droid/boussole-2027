@@ -1,9 +1,9 @@
 {
  "source": "Wikipédia — Liste de sondages sur la présidentielle 2027 (Commission des sondages)",
  "sourceUrl": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2027",
- "revid": 242513967,
+ "revid": 242557558,
  "license": "Contenu Wikipédia sous licence CC BY-SA 4.0",
- "updatedAt": "2026-12-20",
+ "updatedAt": "2026-12-21",
  "firstRound": [
   {
    "institute": "Harris pour M6, RTL et L'Express",
@@ -26,7 +26,7 @@
     "Éric Zemmour": 3.0,
     "Teddy Riner": 1.0
    },
-   "sourceUrl": "https://www.rtl.fr/actu/politique/sondage-rtl-presidentielle-2027-melenchon-en-legere-progression-et-lisnard-solide-les-candidats-au-coude-a-coude-pour-le-second-tour-7900709381"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10442-pres-iv-toluna-harris-interactive-20-decembre.pdf"
   },
   {
    "institute": "Harris pour M6, RTL et L'Express",
@@ -48,7 +48,7 @@
     "Éric Zemmour": 4.0,
     "Teddy Riner": 1.0
    },
-   "sourceUrl": "https://www.rtl.fr/actu/politique/sondage-rtl-presidentielle-2027-melenchon-en-legere-progression-et-lisnard-solide-les-candidats-au-coude-a-coude-pour-le-second-tour-7900709381"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10442-pres-iv-toluna-harris-interactive-20-decembre.pdf"
   },
   {
    "institute": "Harris pour M6, RTL et L'Express",
@@ -70,7 +70,7 @@
     "Éric Zemmour": 4.0,
     "Teddy Riner": 1.0
    },
-   "sourceUrl": "https://www.rtl.fr/actu/politique/sondage-rtl-presidentielle-2027-melenchon-en-legere-progression-et-lisnard-solide-les-candidats-au-coude-a-coude-pour-le-second-tour-7900709381"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10442-pres-iv-toluna-harris-interactive-20-decembre.pdf"
   },
   {
    "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
@@ -94,7 +94,7 @@
     "Teddy Riner": 1.0,
     "Natacha Polony": 1.0
    },
-   "sourceUrl": "https://www.sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf"
   },
   {
    "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
@@ -114,7 +114,7 @@
     "Marine Le Pen": 33.0,
     "Éric Zemmour": 3.0
    },
-   "sourceUrl": "https://www.sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf"
   },
   {
    "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
@@ -132,7 +132,7 @@
     "Marine Le Pen": 35.5,
     "Éric Zemmour": 5.0
    },
-   "sourceUrl": "https://www.sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf"
   },
   {
    "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
@@ -150,7 +150,7 @@
     "Marine Le Pen": 33.0,
     "Éric Zemmour": 2.5
    },
-   "sourceUrl": "https://www.sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf"
   },
   {
    "institute": "YouGov pour Le HuffPost",
@@ -175,7 +175,7 @@
     "Teddy Riner": 1.0,
     "Natacha Polony": 1.0
    },
-   "sourceUrl": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf"
   },
   {
    "institute": "YouGov pour Le HuffPost",
@@ -196,7 +196,7 @@
     "Marine Le Pen": 33.0,
     "Éric Zemmour": 4.0
    },
-   "sourceUrl": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf"
   },
   {
    "institute": "YouGov pour Le HuffPost",
@@ -215,7 +215,7 @@
     "Marine Le Pen": 35.0,
     "Éric Zemmour": 4.0
    },
-   "sourceUrl": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf"
   },
   {
    "institute": "YouGov pour Le HuffPost",
@@ -234,7 +234,7 @@
     "Marine Le Pen": 39.0,
     "Éric Zemmour": 5.0
    },
-   "sourceUrl": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf"
   },
   {
    "institute": "YouGov pour Le HuffPost",
@@ -255,7 +255,7 @@
     "Marine Le Pen": 34.0,
     "Éric Zemmour": 4.0
    },
-   "sourceUrl": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf"
   },
   {
    "institute": "YouGov pour Le HuffPost",
@@ -278,7 +278,7 @@
     "Marine Le Pen": 31.0,
     "Éric Zemmour": 3.0
    },
-   "sourceUrl": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf"
   },
   {
    "institute": "OpinionWay pour CNews",
@@ -7259,7 +7259,7 @@
     "David Lisnard": 50.0,
     "Marine Le Pen": 50.0
    },
-   "sourceUrl": "https://www.cnews.fr/france/2026-12-20/presidentielle-2027-jean-luc-melenchon-et-david-lisnard-se-talonnent-pour-acceder"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10442-pres-iv-toluna-harris-interactive-20-decembre.pdf"
   },
   {
    "institute": "Harris pour M6, RTL et L'Express",
@@ -7272,7 +7272,7 @@
     "Jean-Luc Mélenchon": 34.0,
     "Marine Le Pen": 66.0
    },
-   "sourceUrl": "https://www.cnews.fr/france/2026-12-20/presidentielle-2027-jean-luc-melenchon-et-david-lisnard-se-talonnent-pour-acceder"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10442-pres-iv-toluna-harris-interactive-20-decembre.pdf"
   },
   {
    "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
@@ -7285,7 +7285,7 @@
     "Raphaël Glucksmann": 45.0,
     "Marine Le Pen": 55.0
    },
-   "sourceUrl": "https://www.sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf"
   },
   {
    "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
@@ -7298,7 +7298,7 @@
     "David Lisnard": 49.0,
     "Marine Le Pen": 51.0
    },
-   "sourceUrl": "https://www.sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf"
   },
   {
    "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
@@ -7311,7 +7311,7 @@
     "Jean-Luc Mélenchon": 34.0,
     "Marine Le Pen": 66.0
    },
-   "sourceUrl": "https://www.sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf"
   },
   {
    "institute": "Ifop pour LCI, Le Figaro et Sud Radio",
@@ -7324,7 +7324,7 @@
     "Édouard Philippe": 43.0,
     "Marine Le Pen": 57.0
    },
-   "sourceUrl": "https://www.sudradio.fr/sud-radio/exclu-presidentielle-2027-david-lisnard-confirme-la-tendance"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10434-pres-iv-ifop-16-decembre.pdf"
   },
   {
    "institute": "YouGov pour Le HuffPost",
@@ -7337,7 +7337,7 @@
     "Gabriel Attal": 40.0,
     "Marine Le Pen": 60.0
    },
-   "sourceUrl": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf"
   },
   {
    "institute": "YouGov pour Le HuffPost",
@@ -7350,7 +7350,7 @@
     "Raphaël Glucksmann": 44.0,
     "Marine Le Pen": 56.0
    },
-   "sourceUrl": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf"
   },
   {
    "institute": "YouGov pour Le HuffPost",
@@ -7363,7 +7363,7 @@
     "David Lisnard": 47.0,
     "Marine Le Pen": 53.0
    },
-   "sourceUrl": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf"
   },
   {
    "institute": "YouGov pour Le HuffPost",
@@ -7376,7 +7376,7 @@
     "Jean-Luc Mélenchon": 33.0,
     "Marine Le Pen": 67.0
    },
-   "sourceUrl": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf"
   },
   {
    "institute": "YouGov pour Le HuffPost",
@@ -7389,7 +7389,7 @@
     "Édouard Philippe": 42.0,
     "Marine Le Pen": 58.0
    },
-   "sourceUrl": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf"
   },
   {
    "institute": "YouGov pour Le HuffPost",
@@ -7402,7 +7402,7 @@
     "Jean-Luc Mélenchon": 38.0,
     "Édouard Philippe": 62.0
    },
-   "sourceUrl": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html"
+   "sourceUrl": "https://www.commission-des-sondages.fr/files/notices/2026/decembre/10436-pres-iv-yougov-le-huffpost-17-decembre.pdf"
   },
   {
    "institute": "OpinonWay pour CNews",

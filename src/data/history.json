@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20",
+ "updatedAt": "2026-12-21",
  "since": "2026-12-08",
  "last": {
   "marine-le-pen": {
@@ -165,7 +165,7 @@
    }
   },
   "bruno-retailleau": {
-   "eco": 5.2,
+   "eco": 5.1,
    "soc": 8.1,
    "issues": {
     "retraite_62": -2,
@@ -193,7 +193,7 @@
    }
   },
   "eric-zemmour": {
-   "eco": 5.5,
+   "eco": 5.3,
    "soc": 10,
    "issues": {
     "retraite_62": -1,
@@ -274,8 +274,8 @@
    }
   },
   "nicolas-dupont-aignan": {
-   "eco": -1,
-   "soc": 8.2,
+   "eco": -1.2,
+   "soc": 8.1,
    "issues": {
     "retraite_62": 1,
     "baisse_depenses": 1,
@@ -299,6 +299,22 @@
   }
  },
  "changes": [
+  {
+   "date": "2026-12-21",
+   "id": "eric-zemmour",
+   "kind": "eco",
+   "from": 5.5,
+   "to": 5.3,
+   "note": "Les éléments récents ne rapportent aucune nouvelle proposition programmatique d'Éric Zemmour ; ses interventions publiques et les comparaisons de programmes restent conformes à sa ligne libérale sur l'économique et conservatrice sur le sociétal."
+  },
+  {
+   "date": "2026-12-21",
+   "id": "nicolas-dupont-aignan",
+   "kind": "eco",
+   "from": -1,
+   "to": -1.2,
+   "note": "Il défend récemment un fonds public de capitalisation à la norvégienne versant 10 000 euros à chaque enfant à la naissance, une proposition interventionniste qui renforce son profil protectionniste et redistributeur (eco : -0,5). Aucun récent positionnement sociétal ne vient infléchir son programme conservateur et sécuritaire (soc : 0)."
+  },
   {
    "date": "2026-12-19",
    "id": "david-lisnard",
