@@ -114,7 +114,7 @@ function siteUrl(): Plugin {
 function sharePages(): Plugin {
   const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
   const cut = (s: string, n = 200) => (s.length > n ? s.slice(0, n - 1).replace(/\s\S*$/, '') + '…' : s);
-  const page = (o: { title: string; desc: string; image: string; large: boolean; path: string; target: string }) => `<!doctype html>
+  const page = (o: { title: string; desc: string; image: string; large: boolean; path: string; target: string; feed?: boolean }) => `<!doctype html>
 <html lang="fr">
 <head>
 <meta charset="utf-8">
@@ -122,7 +122,7 @@ function sharePages(): Plugin {
 <title>${esc(o.title)}</title>
 <meta name="description" content="${esc(o.desc)}">
 <link rel="canonical" href="${SITE_URL}${o.path}">
-<meta property="og:type" content="article">
+${o.feed ? `<link rel="alternate" type="application/rss+xml" href="${SITE_URL}${o.path}feed.xml">\n` : ''}<meta property="og:type" content="article">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="Boussole 2027">
 <meta property="og:title" content="${esc(o.title)}">
@@ -135,7 +135,9 @@ function sharePages(): Plugin {
 <style>body{font-family:Georgia,serif;background:#f6f2ea;color:#16130f;padding:40px 20px;text-align:center}a{color:#b2321e}</style>
 </head>
 <body>
-<p><a href="../../${o.target}">${esc(o.title)} — ouvrir dans Boussole 2027</a></p>
+<h1>${esc(o.title)}</h1>
+<p>${esc(o.desc)}</p>
+<p><a href="../../${o.target}">Ouvrir dans Boussole 2027</a></p>
 </body>
 </html>
 `;
@@ -157,6 +159,7 @@ function sharePages(): Plugin {
             large: !photos[c.id],
             path: `c/${c.id}/`,
             target: `#/candidats/${c.id}`,
+            feed: true,
           }),
         });
       }
@@ -196,39 +199,41 @@ function rssFeed(): Plugin {
       const names: Record<string, string> = Object.fromEntries(candidates.candidates.map((c: { id: string; name: string }) => [c.id, c.name]));
       const titles: Record<string, string> = Object.fromEntries(ISSUES.map((i) => [i.key, i.title]));
       const stance = (v: number) => (v >= 1.5 ? 'fortement pour' : v >= 0.5 ? 'plutôt pour' : v > -0.5 ? 'partagé' : v > -1.5 ? 'plutôt contre' : 'fortement contre');
-      const items: { date: string; title: string; text: string; link: string; guid: string }[] = [];
-      for (const ch of history.changes.slice(0, 40)) {
+      type Item = { date: string; title: string; text: string; link: string; guid: string; who?: string };
+      const items: Item[] = [];
+      for (const ch of history.changes.slice(0, 200)) {
         const who = names[ch.id] ?? ch.id;
         const title =
           ch.kind === 'issue'
             ? `${who} : ${titles[ch.key ?? ''] ?? ch.key}, ${stance(ch.from)} → ${stance(ch.to)}`
             : `${who} se déplace vers ${ch.to > ch.from ? (ch.kind === 'eco' ? 'plus libéral' : 'plus conservateur') : ch.kind === 'eco' ? 'plus interventionniste' : 'plus progressiste'} (${ch.kind === 'eco' ? 'économie' : 'société'})`;
-        items.push({ date: ch.date, title, text: ch.note ?? title, link: `${SITE_URL}c/${ch.id}/`, guid: `${ch.date}-${ch.id}-${ch.kind}-${ch.key ?? ''}` });
+        items.push({ date: ch.date, title, text: ch.note ?? title, link: `${SITE_URL}c/${ch.id}/`, guid: `${ch.date}-${ch.id}-${ch.kind}-${ch.key ?? ''}`, who: ch.id });
       }
       const seen = new Set<string>();
-      const recentPolls = [...polls.firstRound]
-        .sort((a: { fieldEnd: string }, b: { fieldEnd: string }) => b.fieldEnd.localeCompare(a.fieldEnd))
-        .filter((p: { institute: string; fieldEnd: string }) => !seen.has(p.institute + p.fieldEnd) && seen.add(p.institute + p.fieldEnd))
+      const recentPolls = ([...polls.firstRound] as { institute: string; fieldEnd: string; results: Record<string, number> }[])
+        .sort((a, b) => b.fieldEnd.localeCompare(a.fieldEnd))
+        .filter((p) => !seen.has(p.institute + p.fieldEnd) && seen.add(p.institute + p.fieldEnd))
         .slice(0, 20);
-      for (const p of recentPolls as { institute: string; fieldEnd: string; results: Record<string, number> }[]) {
+      const fr = (v: number) => `${String(v).replace('.', ',')} %`;
+      const pollItems = recentPolls.map((p) => {
         const top = Object.entries(p.results)
           .filter(([, v]) => typeof v === 'number')
           .sort((a, b) => b[1] - a[1])
           .slice(0, 4)
-          .map(([n, v]) => `${n} ${String(v).replace(".", ",")} %`)
+          .map(([n, v]) => `${n} ${fr(v)}`)
           .join(', ');
-        items.push({ date: p.fieldEnd, title: `Sondage ${p.institute.split(' pour ')[0]} : ${top}`, text: `${p.institute}, terrain achevé le ${p.fieldEnd}. ${top}.`, link: `${SITE_URL}#/sondages`, guid: `poll-${p.institute}-${p.fieldEnd}` });
-      }
-      items.sort((a, b) => b.date.localeCompare(a.date));
-      const xml = `<?xml version="1.0" encoding="UTF-8"?>
+        return { p, item: { date: p.fieldEnd, title: `Sondage ${p.institute.split(' pour ')[0]} : ${top}`, text: `${p.institute}, terrain achevé le ${p.fieldEnd}. ${top}.`, link: `${SITE_URL}#/sondages`, guid: `poll-${p.institute}-${p.fieldEnd}` } };
+      });
+      const xmlFor = (title: string, description: string, self: string, link: string, list: Item[]) => `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-<title>Boussole 2027 : ce qui bouge dans la campagne</title>
-<link>${SITE_URL}</link>
-<atom:link href="${SITE_URL}feed.xml" rel="self" type="application/rss+xml"/>
-<description>Changements de position des candidats à la présidentielle 2027 et derniers sondages publiés.</description>
+<title>${esc(title)}</title>
+<link>${esc(link)}</link>
+<atom:link href="${esc(self)}" rel="self" type="application/rss+xml"/>
+<description>${esc(description)}</description>
 <language>fr-fr</language>
-${items
+${[...list]
+  .sort((a, b) => b.date.localeCompare(a.date))
   .slice(0, 50)
   .map(
     (it) => `<item>
@@ -243,7 +248,69 @@ ${items
 </channel>
 </rss>
 `;
-      this.emitFile({ type: 'asset', fileName: 'feed.xml', source: xml });
+      this.emitFile({
+        type: 'asset',
+        fileName: 'feed.xml',
+        source: xmlFor(
+          'Boussole 2027 : ce qui bouge dans la campagne',
+          'Changements de position des candidats à la présidentielle 2027 et derniers sondages publiés.',
+          `${SITE_URL}feed.xml`,
+          SITE_URL,
+          [...items.slice(0, 40), ...pollItems.map((x) => x.item)],
+        ),
+      });
+      // Un flux par candidat (c/<id>/feed.xml) : ses changements de position et son score dans chaque nouveau sondage.
+      for (const c of candidates.candidates as { id: string; name: string; status: string }[]) {
+        if (c.status !== 'déclaré') continue;
+        const own = items.filter((it) => it.who === c.id);
+        for (const { p } of pollItems) {
+          const key = Object.keys(p.results).find((n) => n.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().endsWith(c.name.split(' ').slice(-1)[0].normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()));
+          if (!key || typeof p.results[key] !== 'number') continue;
+          own.push({
+            date: p.fieldEnd,
+            title: `${c.name} : ${fr(p.results[key])} (sondage ${p.institute.split(' pour ')[0]})`,
+            text: `${p.institute}, terrain achevé le ${p.fieldEnd} : ${c.name} à ${fr(p.results[key])}.`,
+            link: `${SITE_URL}c/${c.id}/`,
+            guid: `poll-${c.id}-${p.institute}-${p.fieldEnd}`,
+          });
+        }
+        this.emitFile({
+          type: 'asset',
+          fileName: `c/${c.id}/feed.xml`,
+          source: xmlFor(
+            `${c.name} · Boussole 2027`,
+            `Changements de position de ${c.name} et ses scores dans les derniers sondages.`,
+            `${SITE_URL}c/${c.id}/feed.xml`,
+            `${SITE_URL}c/${c.id}/`,
+            own,
+          ),
+        });
+      }
+    },
+  };
+}
+
+/** Plan du site (sitemap.xml) : l'accueil et les pages de partage des candidats et des idées. */
+function sitemap(): Plugin {
+  return {
+    name: 'boussole-sitemap',
+    apply: 'build',
+    generateBundle() {
+      if (!SITE_URL || SITE_URL === '/') return;
+      const today = new Date().toISOString().slice(0, 10);
+      const paths = [
+        '',
+        ...(candidates.candidates as { id: string; status: string }[]).filter((c) => c.status === 'déclaré').map((c) => `c/${c.id}/`),
+        ...ISSUES.map((i) => `i/${i.key}/`),
+      ];
+      const xml = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${paths.map((p) => `<url><loc>${SITE_URL}${p}</loc><lastmod>${today}</lastmod><changefreq>daily</changefreq></url>`).join('\n')}
+</urlset>
+`;
+      this.emitFile({ type: 'asset', fileName: 'sitemap.xml', source: xml });
+      // Pas de robots.txt : sur GitHub Pages le site est dans un sous-dossier, où les robots ne le lisent pas.
+      // Le plan du site se déclare dans Google Search Console (et via le lien ci-dessous dans index.html).
     },
   };
 }
@@ -276,16 +343,59 @@ function serviceWorkerManifest(): Plugin {
         .filter((f) => f !== 'sw.js' && !f.endsWith('.map') && f !== 'icons/maskable-512.png' && f !== 'og-image.png' && !/-(cyrillic|greek|vietnamese)/.test(f))
         .filter((f) => !(f.startsWith('candidats/') && f.endsWith('.jpg') && files.includes(f.replace(/\.jpg$/, '.webp'))))
         // Pages de partage : simples renvois vers l'application, inutiles hors ligne.
-        .filter((f) => !/^(c|i)\//.test(f) && f !== 'feed.xml')
+        .filter((f) => !/^(c|i)\//.test(f) && !/(^|\/)(feed\.xml|sitemap\.xml|robots\.txt|version\.json)$/.test(f))
+        // Italique : peu de texte l'utilise ; téléchargée à la première lecture (puis gardée), pas d'avance.
+        .filter((f) => !/newsreader-latin-wght-italic/.test(f))
         .sort();
+      // Empreinte de chaque fichier : le service worker ne retélécharge que ceux qui ont changé.
       const hash = createHash('sha256');
-      for (const f of precache) hash.update(f).update(readFileSync(join(outDir, f)));
+      const entries = precache.map((f) => {
+        const body = readFileSync(join(outDir, f));
+        hash.update(f).update(body);
+        return ['./' + f, createHash('sha256').update(body).digest('hex').slice(0, 10)];
+      });
       const version = hash.digest('hex').slice(0, 10);
       const swPath = join(outDir, 'sw.js');
       const sw = readFileSync(swPath, 'utf8')
         .replace(/const VERSION = '[^']*';/, `const VERSION = '${version}';`)
-        .replace(/const PRECACHE = \[[^\]]*\];/, `const PRECACHE = ${JSON.stringify(precache.map((f) => './' + f))};`);
+        .replace(/const PRECACHE = \[[^\]]*\];/, `const PRECACHE = ${JSON.stringify(entries)};`);
+      // Version du code : la page la compare à la sienne pour ne signaler que les vraies mises à jour de l'application
+      // (une simple actualisation des données n'affiche pas de bandeau).
+      writeFileSync(join(outDir, 'version.json'), JSON.stringify({ app: pkg.version }));
       writeFileSync(swPath, sw);
+    },
+  };
+}
+
+/**
+ * Préchargement de la page d'accueil (Boussole) et de ses données : sans cela, le navigateur attend d'avoir exécuté
+ * le script principal pour découvrir qu'il lui faut ces fichiers (un aller-retour réseau de plus, sensible sur mobile).
+ */
+function preloadHome(): Plugin {
+  return {
+    name: 'boussole-preload-home',
+    apply: 'build',
+    transformIndexHtml: {
+      order: 'post',
+      handler(html, ctx) {
+        const bundle = ctx.bundle;
+        if (!bundle) return html;
+        const chunks = Object.values(bundle).filter((c) => c.type === 'chunk');
+        const home = chunks.find((c) => c.type === 'chunk' && c.facadeModuleId?.replace(/\\/g, '/').endsWith('/src/pages/CompassPage.tsx'));
+        if (!home || home.type !== 'chunk') return html;
+        const files = new Set<string>();
+        const visit = (name: string) => {
+          if (files.has(name)) return;
+          files.add(name);
+          const c = bundle[name];
+          if (c?.type === 'chunk') c.imports.forEach(visit);
+        };
+        visit(home.fileName);
+        const tags = [...files]
+          .filter((f) => !html.includes(f))
+          .map((f) => ({ tag: 'link', attrs: { rel: 'modulepreload', crossorigin: '', href: './' + f }, injectTo: 'head' as const }));
+        return { html, tags };
+      },
     },
   };
 }
@@ -293,7 +403,7 @@ function serviceWorkerManifest(): Plugin {
 // base './' : le site fonctionne aussi bien sur GitHub Pages (sous-dossier)
 // que sur Netlify / Cloudflare Pages / en local.
 export default defineConfig({
-  plugins: [slimPolls(), dataModules(), react(), siteUrl(), sharePages(), rssFeed(), serviceWorkerManifest()],
+  plugins: [slimPolls(), dataModules(), react(), siteUrl(), preloadHome(), sharePages(), rssFeed(), sitemap(), serviceWorkerManifest()],
   base: './',
   build: {
     rollupOptions: {
@@ -317,6 +427,7 @@ export default defineConfig({
     __POLLS_SOURCE__: JSON.stringify(polls.source ?? ''),
     __POLLS_UPDATED_AT__: JSON.stringify(polls.updatedAt ?? ''),
     __FIRST_ROUND__: JSON.stringify(candidates.context?.firstRound ?? '2027-04-18'),
+    __SECOND_ROUND__: JSON.stringify(candidates.context?.secondRound ?? ''),
     __GOATCOUNTER__: JSON.stringify(GOATCOUNTER),
   },
   test: {

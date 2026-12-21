@@ -54,6 +54,11 @@ describe('checkCandidates', () => {
     expect(errors.join()).toMatch(/bouge de 1.6/);
     expect(errors.join()).toMatch(/revirement suspect sur a/);
   });
+  it('rejette un déplacement brusque de la position programme', () => {
+    const before = { candidates: [cand({ eco: 1 })] };
+    expect(checkCandidates({ candidates: [cand({ eco: 2.5 })] }, before)).toEqual([]);
+    expect(checkCandidates({ candidates: [cand({ eco: 4 })] }, before).join()).toMatch(/position eco qui bouge de 3.0/);
+  });
   it('rejette une inflexion au-delà de ±2 et des positions hors bornes', () => {
     const errors = checkCandidates({ candidates: [cand({ eco: 12, drift: { eco: 3, soc: 0 }, issues: { a: 5 } })] }, null);
     expect(errors).toHaveLength(3);

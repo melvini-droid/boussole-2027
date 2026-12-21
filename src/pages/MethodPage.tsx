@@ -2,12 +2,25 @@ import { CANDIDATES, CONTEXT, formatDate, PHOTOS } from '../lib/data';
 import { NEWS_UPDATED_AT } from '../lib/news';
 import { POLLS } from '../lib/pollsData';
 import { parseFuzzyDate } from '../lib/agenda';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
+import { GLOSSARY } from '../data/glossary';
 import { ANALYTICS_ON, countStatus, isOptedOut, setOptedOut } from '../lib/analytics';
 import { useTitle } from '../lib/useTitle';
 
-export default function MethodPage() {
-  useTitle('Méthode & sources');
+export default function MethodPage({ id }: { id?: string }) {
+  useTitle(id === 'glossaire' || id?.startsWith('glossaire,') ? 'Glossaire' : 'Méthode & sources');
+  // #/methode/glossaire[,<terme>] : défilement jusqu'au glossaire, ou jusqu'au terme demandé (mis en évidence).
+  useEffect(() => {
+    if (!id?.startsWith('glossaire')) return;
+    const term = id.split(',')[1];
+    const el = document.getElementById(term ? 'gl-' + term : 'glossaire');
+    if (!el) return;
+    const t = setTimeout(() => {
+      el.scrollIntoView({ block: 'start' });
+      if (term) el.classList.add('gl-flash');
+    }, 50);
+    return () => clearTimeout(t);
+  }, [id]);
   return (
     <div style={{ maxWidth: 820 }}>
       <h1 className="page-title">Méthode & sources</h1>
@@ -127,6 +140,20 @@ export default function MethodPage() {
           carte peuvent diverger fortement sur un sujet précis (Europe, nucléaire, Ukraine…). Utilisez la fiche détaillée et le quiz
           pour aller plus loin, et consultez les programmes officiels. Actualités récupérées le {formatDate(NEWS_UPDATED_AT || POLLS.updatedAt)}.
         </p>
+      </div>
+
+      <div className="card" style={{ marginTop: 20 }}>
+        <h2 className="section-title" id="glossaire" style={{ scrollMarginTop: 90 }}>
+          Glossaire
+        </h2>
+        <dl className="glossary">
+          {GLOSSARY.map((g) => (
+            <div key={g.key} id={'gl-' + g.key} className="gl-entry">
+              <dt>{g.term}</dt>
+              <dd>{g.def}</dd>
+            </div>
+          ))}
+        </dl>
       </div>
     </div>
   );

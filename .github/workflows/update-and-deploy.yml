@@ -81,6 +81,13 @@ jobs:
       - run: npm ci
       - run: npm run lint
       - run: npm test
+      # Tests de bout en bout (navigation, quiz, accessibilité, débordements) : à chaque modification du code,
+      # pas aux actualisations programmées des données (trois fois par jour), pour ménager les minutes de CI.
+      - name: Tests de bout en bout
+        if: github.event_name != 'schedule'
+        run: |
+          npx playwright install --with-deps chromium
+          npm run test:e2e
       - run: npm run build
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5

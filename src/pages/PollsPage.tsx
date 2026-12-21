@@ -1,7 +1,8 @@
 import { useMemo, useState } from 'react';
 import LineChart from '../components/LineChart';
+import ElectionResults from '../components/ElectionResults';
 import { Delta } from '../components/ui';
-import { candidateByName, colorFor, textOn, DAY_MS, formatDate, toTime } from '../lib/data';
+import { candidateByName, colorFor, textOn, DAY_MS, formatDate, pct, toTime } from '../lib/data';
 import { POLLS } from '../lib/pollsData';
 import { computePollStats, instituteName, institutes } from '../lib/polls';
 import { QualifyChances, RunoffSimulator } from '../components/Runoff';
@@ -86,6 +87,7 @@ export default function PollsPage({ nav }: { nav: Nav }) {
   return (
     <>
       <h1 className="page-title">Sondages</h1>
+      <ElectionResults />
       <p className="page-sub">
         Moyenne lissée de tous les sondages d'intentions de vote au 1ᵉʳ tour publiés, avec leur dynamique. Chaque point est un
         sondage ; la courbe est la tendance. Un sondage est une photographie de l'opinion à un instant donné, pas une prédiction
@@ -104,7 +106,7 @@ export default function PollsPage({ nav }: { nav: Nav }) {
               <span aria-hidden style={{ width: 10, height: 10, borderRadius: '50%', background: s.color, flexShrink: 0 }} />
               {s.name}
             </span>
-            <span className="value">{s.latest.toFixed(1)}%</span>
+            <span className="value">{pct(s.latest)}</span>
             <span className="small">
               <Delta v={s.delta30} /> <span className="tiny">1 mois</span>
             </span>
@@ -232,10 +234,10 @@ export default function PollsPage({ nav }: { nav: Nav }) {
               </div>
               <div className="row" style={{ gap: 0, height: 26, borderRadius: 8, overflow: 'hidden', marginTop: 4 }}>
                 <div style={{ width: `${(m.va / (m.va + m.vb)) * 100}%`, background: colorFor(m.a), color: textOn(colorFor(m.a)), fontWeight: 700, fontSize: 13, display: 'flex', alignItems: 'center', paddingLeft: 8, height: '100%' }}>
-                  {m.va.toFixed(0)} %
+                  {pct(m.va, 0)}
                 </div>
                 <div style={{ flex: 1, background: colorFor(m.b), color: textOn(colorFor(m.b)), fontWeight: 700, fontSize: 13, display: 'flex', alignItems: 'center', justifyContent: 'flex-end', paddingRight: 8, height: '100%' }}>
-                  {m.vb.toFixed(0)} %
+                  {pct(m.vb, 0)}
                 </div>
               </div>
               <div className="tiny">

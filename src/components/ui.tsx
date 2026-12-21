@@ -1,5 +1,6 @@
 import type { Candidate, Outcome } from '../types';
 import { useState } from 'react';
+import { num } from '../lib/format';
 import { initials, photoUrl } from '../lib/data';
 import { stanceLabel } from '../lib/quiz';
 
@@ -90,9 +91,9 @@ export function Delta({ v, suffix = ' pt' }: { v: number | undefined; suffix?: s
   if (v === undefined || isNaN(v)) return <span className="delta-flat">–</span>;
   if (Math.abs(v) < 0.5) return <span className="delta-flat">= stable</span>;
   return v > 0 ? (
-    <span className="delta-up">▲ +{v.toFixed(1)}{suffix}</span>
+    <span className="delta-up">▲ +{num(v)}{suffix}</span>
   ) : (
-    <span className="delta-down">▼ {v.toFixed(1)}{suffix}</span>
+    <span className="delta-down">▼ {num(v)}{suffix}</span>
   );
 }
 

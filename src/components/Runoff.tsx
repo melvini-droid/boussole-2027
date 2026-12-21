@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { CANDIDATE_BY_ID, position, textOn } from '../lib/data';
+import { CANDIDATE_BY_ID, pct, position, textOn } from '../lib/data';
 import { defaultTransfer, qualifyChances, runoff } from '../lib/forecast';
 import { POLLS } from '../lib/pollsData';
 import { hrefFor } from '../lib/route';
@@ -7,7 +7,7 @@ import type { PollStat } from '../lib/polls';
 import { Avatar } from './ui';
 
 const FIRST_ROUND = new Date(__FIRST_ROUND__ + 'T08:00:00+02:00').getTime();
-const pct = (v: number) => (v >= 0.995 ? '> 99' : v < 0.005 ? '< 1' : Math.round(v * 100).toString());
+const chance = (v: number) => (v >= 0.995 ? '> 99' : v < 0.005 ? '< 1' : Math.round(v * 100).toString());
 
 /** Candidats déclarés suivis par les sondages, avec leur moyenne actuelle. */
 function useField(stats: PollStat[]) {
@@ -46,7 +46,7 @@ export function QualifyChances({ stats }: { stats: PollStat[] }) {
           <span className="bar chance-bar" aria-hidden="true">
             <span style={{ width: `${Math.max(1, chances[f.id] * 100)}%`, background: f.c.color }} />
           </span>
-          <b className="chance-val">{pct(chances[f.id])} %</b>
+          <b className="chance-val">{chance(chances[f.id]) + '\u202f%'}</b>
         </div>
       ))}
       <p className="tiny" style={{ marginBottom: 0 }}>
@@ -112,7 +112,7 @@ export function RunoffSimulator({ stats }: { stats: PollStat[] }) {
             <select className="search" value={w === 'a' ? A.id : B.id} onChange={(e) => pick(w, e.target.value)}>
               {field.map((f) => (
                 <option key={f.id} value={f.id}>
-                  {f.c.name} ({f.mean.toFixed(1).replace('.', ',')} %)
+                  {f.c.name} ({pct(f.mean)})
                 </option>
               ))}
             </select>
@@ -122,8 +122,8 @@ export function RunoffSimulator({ stats }: { stats: PollStat[] }) {
 
       <div className="runoff-result" role="status" aria-live="polite">
         <div className="runoff-bar">
-          <span style={{ width: `${res.a}%`, background: A.c.color, color: textOn(A.c.color) }}>{res.a.toFixed(1).replace('.', ',')} %</span>
-          <span style={{ width: `${res.b}%`, background: B.c.color, color: textOn(B.c.color) }}>{res.b.toFixed(1).replace('.', ',')} %</span>
+          <span style={{ width: `${res.a}%`, background: A.c.color, color: textOn(A.c.color) }}>{pct(res.a)}</span>
+          <span style={{ width: `${res.b}%`, background: B.c.color, color: textOn(B.c.color) }}>{pct(res.b)}</span>
         </div>
         <div className="row" style={{ justifyContent: 'space-between' }}>
           <b>{A.c.name}</b>
@@ -131,7 +131,7 @@ export function RunoffSimulator({ stats }: { stats: PollStat[] }) {
         </div>
         {polled ? (
           <div className="tiny">
-            Pour comparaison, moyenne des {polled.n} derniers sondages de ce duel : {polled.a.toFixed(0)} % – {polled.b.toFixed(0)} %.
+            Pour comparaison, moyenne des {polled.n} derniers sondages de ce duel : {pct(polled.a, 0)} – {pct(polled.b, 0)}.
           </div>
         ) : (
           <div className="tiny">Ce duel n’a pas encore été testé par les instituts de sondage.</div>
@@ -150,7 +150,7 @@ export function RunoffSimulator({ stats }: { stats: PollStat[] }) {
             <div key={o.id} className="runoff-row">
               <span className="runoff-who">
                 <Avatar c={o.c} size={22} />
-                {o.c.name} <span className="tiny">{o.mean.toFixed(1).replace('.', ',')} %</span>
+                {o.c.name} <span className="tiny">{pct(o.mean)}</span>
               </span>
               <input
                 type="range"

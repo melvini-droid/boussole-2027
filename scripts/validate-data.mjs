@@ -74,6 +74,14 @@ export function checkCandidates(data, previous) {
   if (!data || !Array.isArray(data.candidates)) return ['fichier illisible'];
   const errors = [];
   const ids = new Set(data.candidates.map((c) => c?.id));
+  // Résultats du soir de l'élection (saisis à la main) : scores entre 0 et 100, candidats connus.
+  for (const [i, r] of (data.context?.results ?? []).entries()) {
+    if (![1, 2].includes(r?.round) || !isDate(r?.date) || typeof r?.label !== 'string') errors.push(`résultats[${i}] : tour, date ou libellé invalide`);
+    for (const [id, v] of Object.entries(r?.scores ?? {})) {
+      if (!ids.has(id)) errors.push(`résultats[${i}] : candidat inconnu ${id}`);
+      if (!isNum(v) || v < 0 || v > 100) errors.push(`résultats[${i}] : score invalide pour ${id}`);
+    }
+  }
   for (const c of previous?.candidates ?? []) if (!ids.has(c.id)) errors.push(`candidat disparu : ${c.id}`);
   for (const c of data.candidates) {
     const who = c?.id ?? '?';
@@ -85,6 +93,9 @@ export function checkCandidates(data, previous) {
     const before = previous?.candidates?.find((p) => p?.id === c?.id);
     if (before) {
       for (const k of ['eco', 'soc']) {
+        // Position « programme » : elle ne change qu'à la publication d'un programme, jamais de beaucoup d'un coup.
+        const moved = isNum(c?.[k]) && isNum(before[k]) ? c[k] - before[k] : 0;
+        if (Math.abs(moved) > 2) errors.push(`${who} : position ${k} qui bouge de ${moved.toFixed(1)} en une mise à jour (max ±2)`);
         const d = (c?.drift?.[k] ?? 0) - (before.drift?.[k] ?? 0);
         if (isNum(d) && Math.abs(d) > 1) errors.push(`${who} : inflexion ${k} qui bouge de ${d.toFixed(1)} en une mise à jour (max ±1)`);
       }

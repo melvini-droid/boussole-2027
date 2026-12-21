@@ -1,7 +1,7 @@
 import { changes as allChanges, since } from '../data/history.json';
 import { ISSUE_BY_KEY } from '../data/issues';
 import { AXES, CANDIDATE_BY_ID } from '../lib/data';
-import { formatDate } from '../lib/format';
+import { formatDate, num } from '../lib/format';
 import { stanceLabel } from '../lib/quiz';
 import { hrefFor } from '../lib/route';
 import { Avatar } from './ui';
@@ -40,7 +40,7 @@ export default function RecentChanges({ candidate, limit = 8, days = 45 }: { can
           what = (
             <>
               {axis.name} : se déplace vers <b>{toward.toLowerCase()}</b> sur la boussole ({ch.to > ch.from ? '+' : ''}
-              {(ch.to - ch.from).toFixed(1).replace('.', ',')})
+              {num(ch.to - ch.from)})
             </>
           );
         }

@@ -4,7 +4,8 @@ import Agenda from '../components/Agenda';
 import RecentChanges from '../components/RecentChanges';
 import { Avatar } from '../components/ui';
 import PositionExplainer from '../components/PositionExplainer';
-import { CANDIDATES, CANDIDATE_BY_ID, driftSummary, ecoLabel, formatDate, position, socLabel } from '../lib/data';
+import ElectionResults from '../components/ElectionResults';
+import { CANDIDATES, CANDIDATE_BY_ID, driftSummary, ecoLabel, formatDate, pct, position, socLabel } from '../lib/data';
 import { latestShareById } from '../lib/polls';
 import { loadAnswers, userPosition } from '../lib/quiz';
 import { ISSUES } from '../data/issues';
@@ -35,14 +36,15 @@ export default function CompassPage({ nav }: { nav: Nav }) {
 
   return (
     <>
+      <ElectionResults />
       <h1 className="page-title">Où se situent les candidats ?</h1>
       <p className="page-sub">
         Chaque candidat déclaré est placé sur deux axes : <b>l'économie</b> (de l'intervention de l'État au libre marché) et{' '}
-        <b>la société</b> (des libertés individuelles à l'autorité). Cliquez sur un candidat pour voir les mesures qui justifient sa
-        place.
+        <b>la société</b> (des libertés individuelles à l'autorité).
+        <span className="hide-narrow"> Choisissez un candidat pour voir les mesures qui justifient sa place.</span>
       </p>
       <div className="grid-2">
-        <div className="card">
+        <div className="card compass-card">
           <div className="row wrap" style={{ justifyContent: 'space-between', marginBottom: 10 }}>
             <div className="segmented" role="tablist" aria-label="Source du positionnement">
               <button role="tab" aria-selected={mode === 'programme'} className={mode === 'programme' ? 'on' : ''} onClick={() => setMode('programme')}>
@@ -106,7 +108,7 @@ export default function CompassPage({ nav }: { nav: Nav }) {
             user={user}
             sizeBy={sized ? shares : undefined}
           />
-          <div className="tiny" style={{ marginTop: 8 }}>
+          <div className="tiny compass-foot" style={{ marginTop: 8 }}>
             Positions estimées et argumentées, de −10 à +10 sur chaque axe.{' '}
             <a href="#/methode" onClick={(e) => (e.preventDefault(), nav('methode'))}>
               Méthode
@@ -114,7 +116,7 @@ export default function CompassPage({ nav }: { nav: Nav }) {
             {withDrift && model ? ` · Analyse automatique : ${model}` : ''}
           </div>
           {!hasQuiz && (
-            <div className="notice" style={{ marginTop: 12 }}>
+            <div className="notice compass-foot" style={{ marginTop: 12 }}>
               Faites le <a href="#/quiz" onClick={(e) => (e.preventDefault(), nav('quiz'))}>quiz (5 min)</a> pour vous placer vous-même sur cette carte.
             </div>
           )}
@@ -155,7 +157,7 @@ export default function CompassPage({ nav }: { nav: Nav }) {
                           </div>
                         )}
                       </div>
-                      {!withDrift && shares[c.id] !== undefined && <b style={{ fontSize: 15 }}>{shares[c.id].toFixed(0)} %</b>}
+                      {!withDrift && shares[c.id] !== undefined && <b style={{ fontSize: 15 }}>{pct(shares[c.id], 0)}</b>}
                     </button>
                   );
                 })}
@@ -195,7 +197,7 @@ function SelectedPanel({ id, withDrift, share, nav, onClose }: { id: string; wit
           <div className="muted small">{c.party}</div>
           {share !== undefined && (
             <div className="small" style={{ marginTop: 2 }}>
-              ≈ <b>{share.toFixed(1)} %</b> d'intentions de vote (moyenne)
+              ≈ <b>{pct(share)}</b> d'intentions de vote (moyenne)
             </div>
           )}
         </div>

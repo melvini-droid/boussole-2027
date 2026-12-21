@@ -15,6 +15,21 @@ export interface RaceContext {
   events?: { date: string; text: string; url?: string }[];
   upcoming?: { date: string; event: string; source?: string }[];
   sources?: string[];
+  /**
+   * Résultats officiels, à remplir le soir du vote (le plus récent en dernier) : scores en % des suffrages exprimés,
+   * par identifiant de candidat. `final: false` = estimations ou résultats partiels.
+   */
+  results?: ElectionResult[];
+}
+export interface ElectionResult {
+  round: 1 | 2;
+  date: string;
+  final: boolean;
+  /** Ex. « Estimation Ipsos à 20 h », « Ministère de l'Intérieur, 98 % des bulletins dépouillés ». */
+  label: string;
+  source?: string;
+  turnout?: number;
+  scores: Record<string, number>;
 }
 export const CONTEXT = (candidatesJson as unknown as { context?: RaceContext }).context;
 
@@ -87,7 +102,7 @@ export function position(c: Candidate, withDrift: boolean) {
   return { eco: clamp(c.eco + c.drift.eco), soc: clamp(c.soc + c.drift.soc) };
 }
 
-export { formatDate } from './format';
+export { formatDate, num, pct } from './format';
 
 /** Définition des deux axes, affichée partout où une étiquette apparaît. */
 export const AXES = {

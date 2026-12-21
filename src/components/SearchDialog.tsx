@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState, type KeyboardEvent } from 'react';
 import { ISSUES } from '../data/issues';
 import { CANDIDATES } from '../lib/data';
+import { GLOSSARY } from '../data/glossary';
 import { hrefFor } from '../lib/route';
 import { Avatar } from './ui';
 import type { Candidate } from '../types';
@@ -31,6 +32,7 @@ const PAGES: [string, string, string][] = [
   [hrefFor('quiz'), 'Quiz : quel candidat me correspond ?', 'quiz test affinite questionnaire'],
   [hrefFor('comparer'), 'Comparer deux candidats', 'comparer comparateur duel'],
   [hrefFor('idees', 'tableau'), 'Qui pense quoi : toutes les positions', 'tableau positions pour contre qui pense quoi'],
+  [hrefFor('methode', 'glossaire'), 'Glossaire : les mots de la campagne', 'glossaire definitions lexique vocabulaire mots'],
   [hrefFor('methode'), 'Méthode, sources et confidentialité', 'methode sources confidentialite donnees credits'],
   [hrefFor('voter'), 'Voter : inscription, procuration, dates', 'voter vote inscription listes electorales procuration bureau date limite agenda'],
   [hrefFor('sondages'), 'Simulateur de second tour', 'simulateur second tour duel report voix chances qualification probabilite'],
@@ -43,6 +45,8 @@ function buildIndex(): Hit[] {
   for (const i of ISSUES)
     hits.push({ kind: 'Idée', title: i.title, sub: i.theme, href: hrefFor('idees', i.key), text: norm(`${i.title} ${i.theme} ${i.summary}`), weight: 2 });
   for (const [key, title, words] of FIGURES) hits.push({ kind: 'Chiffres', title, href: hrefFor('chiffres', key), text: norm(`${title} ${words}`), weight: 2 });
+  for (const g of GLOSSARY)
+    hits.push({ kind: 'Glossaire', title: g.term, sub: g.def, href: hrefFor('methode', 'glossaire,' + g.key), text: norm(`${g.term} ${g.words ?? ''} glossaire definition`), weight: 2 });
   for (const [href, title, words] of PAGES) hits.push({ kind: 'Rubrique', title, href, text: norm(`${title} ${words}`), weight: 1 });
   for (const c of CANDIDATES)
     for (const p of c.proposals)

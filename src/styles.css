@@ -541,7 +541,8 @@ a.brand:hover {
   padding: 40px 20px 72px;
 }
 .page-loading {
-  min-height: 50vh;
+  /* Toute la hauteur d'écran : le pied de page n'apparaît pas puis ne saute pas vers le bas à l'arrivée de la page. */
+  min-height: 100vh;
   color: var(--text-3);
   font-family: var(--serif);
   font-style: italic;
@@ -1691,5 +1692,42 @@ a.brand:hover {
   }
   .latest-polls td:first-child .tiny {
     white-space: normal;
+  }
+}
+
+/* Impression (et « Enregistrer en PDF ») : la page seule, sur fond blanc, sans navigation ni boutons. */
+@media print {
+  /* Le thème clair est imposé pendant l'impression (lib/theme.ts, événements beforeprint / afterprint). */
+  body {
+    background: #fff !important;
+    color: #000 !important;
+  }
+  .header,
+  .bottom-nav,
+  .footer-nav,
+  .skip-link,
+  .update-banner,
+  .no-print,
+  .compare-swap,
+  .btn {
+    display: none !important;
+  }
+  .main {
+    padding: 0 !important;
+    max-width: none !important;
+  }
+  .card,
+  .compare-row,
+  .compare-theme {
+    break-inside: avoid;
+    box-shadow: none !important;
+  }
+  * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  a {
+    color: inherit;
+    text-decoration: none;
   }
 }

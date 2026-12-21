@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { TrendPoint } from '../lib/data';
-import { formatDate, valueAt } from '../lib/data';
+import { formatDate, pct, valueAt } from '../lib/data';
 
 export interface Series {
   key: string;
@@ -165,7 +165,7 @@ export default function LineChart({ series, height = 380, highlight, onHighlight
               onMouseEnter={() => onHighlight?.(s.key)}
               onMouseLeave={() => onHighlight?.(null)}
             >
-              {v.toFixed(0)}% {shortName(s.label)}
+              {pct(v, 0)} {shortName(s.label)}
             </text>
           ))}
         {hoverT !== null && (
@@ -192,7 +192,7 @@ export default function LineChart({ series, height = 380, highlight, onHighlight
                 <span style={{ width: 8, height: 8, borderRadius: 4, background: s.color, display: 'inline-block' }} />
                 {s.label}
               </span>
-              <b>{(v as number).toFixed(1)} %</b>
+              <b>{pct(v as number)}</b>
             </div>
           ))}
           <div className="tiny" style={{ marginTop: 6 }}>Moyenne lissée des sondages</div>

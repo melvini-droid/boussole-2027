@@ -1,6 +1,6 @@
 import { useMemo } from 'react';
 import { Avatar, StanceBar } from '../components/ui';
-import { CANDIDATES, CANDIDATE_BY_ID, ecoLabel, fmtScore, socLabel } from '../lib/data';
+import { CANDIDATES, CANDIDATE_BY_ID, ecoLabel, fmtScore, pct, socLabel } from '../lib/data';
 import { computePollStats } from '../lib/polls';
 import { getOrder, sortCandidates } from '../lib/order';
 import { stanceLabel } from '../lib/quiz';
@@ -91,6 +91,9 @@ export default function ComparePage({ nav, id }: { nav: Nav; id?: string }) {
         <span className="badge neutral">{count('proche')} nuances</span>
         <span className="badge echec">{count('oppose')} opposés</span>
         {count('inconnu') > 0 && <span className="tiny">{count('inconnu')} sujet(s) sans position connue de l'un des deux</span>}
+        <button className="btn no-print" style={{ marginLeft: 'auto' }} onClick={() => window.print()} title="Imprimer ce comparatif, ou l'enregistrer en PDF depuis la fenêtre d'impression">
+          Imprimer / PDF
+        </button>
       </div>
 
       {THEMES.map((theme) => {
@@ -145,7 +148,7 @@ function Facts({ c, share }: { c: Candidate; share?: number }) {
     <dl className="compare-facts">
       <div>
         <dt>Sondages</dt>
-        <dd>{share !== undefined ? share.toFixed(1) + ' %' : '—'}</dd>
+        <dd>{share !== undefined ? pct(share) : '—'}</dd>
       </div>
       <div>
         <dt>Économie</dt>

@@ -35,8 +35,17 @@ export function registerServiceWorker() {
   let controlled = !!navigator.serviceWorker.controller;
   navigator.serviceWorker.addEventListener('controllerchange', () => {
     if (controlled) {
-      updateReady = true;
-      notify();
+      // Le site est republié plusieurs fois par jour pour les données : on ne propose de recharger que si le code
+      // de l'application a changé (version.json). Sinon, les données fraîches arrivent à la prochaine ouverture.
+      fetch('./version.json', { cache: 'no-store' })
+        .then((r) => (r.ok ? (r.json() as Promise<{ app?: string }>) : null))
+        .then((v) => {
+          if (!v?.app || v.app !== __APP_VERSION__) {
+            updateReady = true;
+            notify();
+          }
+        })
+        .catch(() => undefined);
     }
     controlled = true;
   });

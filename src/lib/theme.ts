@@ -29,6 +29,18 @@ export function useTheme() {
 
   useEffect(() => apply(theme), [theme]);
 
+  // Impression : toujours en clair (encre sur papier blanc), puis retour au thème choisi.
+  useEffect(() => {
+    const before = () => (document.documentElement.dataset.theme = 'light');
+    const after = () => (document.documentElement.dataset.theme = theme);
+    window.addEventListener('beforeprint', before);
+    window.addEventListener('afterprint', after);
+    return () => {
+      window.removeEventListener('beforeprint', before);
+      window.removeEventListener('afterprint', after);
+    };
+  }, [theme]);
+
   // Sans choix mémorisé, on suit les changements du réglage système.
   useEffect(() => {
     const mq = window.matchMedia?.('(prefers-color-scheme: dark)');

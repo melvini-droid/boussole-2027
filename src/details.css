@@ -615,9 +615,9 @@
 .duo-top li .muted { margin-left: auto; }
 
 /* Sondages : chances de qualification et simulateur de second tour */
-.chance-row { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr) 52px; align-items: center; gap: 10px; padding: 5px 0; }
+.chance-row { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr) 60px; align-items: center; gap: 10px; padding: 5px 0; }
 .chance-who { display: flex; align-items: center; gap: 8px; min-width: 0; color: var(--text); font-size: 14px; font-weight: 600; }
-.chance-who span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.chance-who span:last-child { overflow-wrap: anywhere; line-height: 1.2; }
 .chance-bar { height: 10px; }
 .chance-val { text-align: right; font-variant-numeric: tabular-nums; font-size: 14px; }
 .runoff-pick { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 14px; }
@@ -657,3 +657,21 @@
 .vote-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
 .vote-step-title { font-size: 21px; margin-bottom: 8px; }
 .embed-code { width: 100%; max-width: none; font-family: ui-monospace, Consolas, monospace; font-size: 12px; margin-bottom: 16px; resize: vertical; }
+
+/* Boussole sur téléphone : la carte d'abord, l'explication du mode juste en dessous (sinon la carte passe sous le pli). */
+@media (max-width: 680px) {
+  .compass-card { display: flex; flex-direction: column; }
+  .compass-card > .mode-banner { order: 1; margin: 10px 0 0; }
+  .compass-card > .compass-foot { order: 2; }
+  .hide-narrow { display: none; }
+}
+
+/* Glossaire (Méthode & sources) */
+.glossary { margin: 0; }
+.gl-entry { padding: 10px 0; border-bottom: 1px solid var(--border); scroll-margin-top: 90px; }
+.gl-entry:last-child { border-bottom: 0; }
+.gl-entry dt { font-weight: 700; }
+.gl-entry dd { margin: 4px 0 0; color: var(--text-2); font-size: 15px; line-height: 1.5; }
+.gl-flash { animation: gl-flash 2.4s ease-out; }
+@keyframes gl-flash { from { background: var(--accent-soft); } to { background: transparent; } }
+@media (prefers-reduced-motion: reduce) { .gl-flash { animation: none; background: var(--accent-soft); } }

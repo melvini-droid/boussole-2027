@@ -3,7 +3,7 @@ import { AxisScale, Avatar, Delta, StanceBar } from '../components/ui';
 import Compass from '../components/Compass';
 import LineChart from '../components/LineChart';
 import PositionExplainer, { DirectionTag } from '../components/PositionExplainer';
-import { AXES, CANDIDATES, CANDIDATE_BY_ID, driftSummary, ecoLabel, fmtScore, formatDate, position, socLabel } from '../lib/data';
+import { AXES, CANDIDATES, CANDIDATE_BY_ID, driftSummary, ecoLabel, fmtScore, formatDate, pct, position, socLabel } from '../lib/data';
 import { NEWS_UPDATED_AT, useNews } from '../lib/news';
 import { computePollStats, type PollStat } from '../lib/polls';
 import { getOrder, surnameKey } from '../lib/order';
@@ -116,7 +116,7 @@ export default function CandidatesPage({ nav, id }: { nav: Nav; id?: string }) {
                     <div className="small muted">{c.party}</div>
                     {s && (
                       <div className="profile-poll">
-                        <b>{s.latest.toFixed(1)} %</b> <span className="tiny">intentions de vote</span> <Delta v={s.delta90} />{' '}
+                        <b>{pct(s.latest)}</b> <span className="tiny">intentions de vote</span> <Delta v={s.delta90} />{' '}
                         <span className="tiny">sur 3 mois</span>
                       </div>
                     )}
@@ -263,7 +263,7 @@ function CandidateDetail({ id, nav, stats }: { id: string; nav: Nav; stats: Poll
             </h1>
             <div className="muted">
               {c.role}
-              {c.born ? ` · né(e) en ${c.born}` : ''}
+              {c.born ? ` · naissance en ${c.born}` : ''}
             </div>
           </div>
         </div>
@@ -273,7 +273,7 @@ function CandidateDetail({ id, nav, stats }: { id: string; nav: Nav; stats: Poll
             <div className="fact">
               <span className="fact-label">Intentions de vote (moyenne)</span>
               <span className="fact-value fact-accent" style={{ ['--c' as string]: c.color }}>
-                {s.latest.toFixed(1)} %
+                {pct(s.latest)}
               </span>
               <span className="small">
                 <Delta v={s.delta30} /> <span className="tiny">1 mois</span> · <Delta v={s.delta90} /> <span className="tiny">3 mois</span>
@@ -303,6 +303,9 @@ function CandidateDetail({ id, nav, stats }: { id: string; nav: Nav; stats: Poll
             <SharePage path={`c/${c.id}/`} title={c.name} text={`${c.name} : positions, mesures et sondages.`} />
             <a className="btn" href={hrefFor('comparer', c.id)}>
               Comparer avec un autre candidat
+            </a>
+            <a className="btn" href={`./c/${c.id}/feed.xml`} title={`Flux RSS : changements de position de ${c.name} et ses scores dans les nouveaux sondages`}>
+              Suivre (RSS)
             </a>
           </span>
         </div>
@@ -370,7 +373,7 @@ function CandidateDetail({ id, nav, stats }: { id: string; nav: Nav; stats: Poll
       {/* Positions sur les sujets */}
       <h2 className="block-title">Sa position sur les {known.length} grands sujets de la campagne</h2>
       <p className="block-sub">
-        De « fortement contre » à « fortement pour ». Cliquez sur un sujet pour comprendre l'idée, ses enjeux et ses précédents, ou{' '}
+        De « fortement contre » à « fortement pour ». Choisissez un sujet pour comprendre l'idée, ses enjeux et ses précédents, ou{' '}
         <a href={hrefFor('idees', 'par-candidat,' + c.id)}>voyez ses idées classées entre soutenues et rejetées, avec ses mesures</a>.
       </p>
       <div className="card">

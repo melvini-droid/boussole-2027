@@ -5,6 +5,7 @@ import { countPageView } from './lib/analytics';
 import { parentOf, useHideOnScroll, useKeyboardOpen, useScrollMemory, type Location } from './lib/navigation';
 import { useInstallPrompt, useUpdateAvailable } from './lib/pwa';
 import { useTheme } from './lib/theme';
+import { clockLabels, electionClock } from './lib/electionClock';
 import { ErrorBoundary, withRetry } from './components/ErrorBoundary';
 
 // Chaque onglet est un fichier JS séparé, chargé à la demande : la première page s'affiche
@@ -93,8 +94,6 @@ const TABS: { key: Route; label: string; short: string; icon: ReactNode }[] = [
 const EMBED = new URLSearchParams(window.location.search).has('embed');
 if (EMBED) document.documentElement.classList.add('embed');
 
-// Premier tour annoncé (cf. context.firstRound dans candidates.json, lu à la compilation).
-const ELECTION = new Date(__FIRST_ROUND__ + 'T08:00:00+02:00');
 
 function parseHash(): Location {
   const [, r, id] = window.location.hash.split('/');
@@ -102,14 +101,17 @@ function parseHash(): Location {
   return { route, id: id ? decodeURIComponent(id) : undefined };
 }
 
-/** Jours avant le 1er tour, recalculé chaque minute (l'application peut rester ouverte plusieurs jours). */
-function useDaysLeft() {
+/**
+ * Compte à rebours vers le prochain tour (dates de context dans candidates.json, lues à la compilation),
+ * recalculé chaque minute : l'application peut rester ouverte plusieurs jours.
+ */
+function useElectionClock() {
   const [now, setNow] = useState(Date.now);
   useEffect(() => {
     const t = setInterval(() => setNow(Date.now()), 60_000);
     return () => clearInterval(t);
   }, []);
-  return Math.max(0, Math.ceil((ELECTION.getTime() - now) / 86400000));
+  return clockLabels(electionClock(now, __FIRST_ROUND__, __SECOND_ROUND__ || undefined));
 }
 
 export default function App() {
@@ -118,7 +120,7 @@ export default function App() {
   const { canInstall, install } = useInstallPrompt();
   const { updateReady, reload } = useUpdateAvailable();
   const { theme, toggle: toggleTheme } = useTheme();
-  const days = useDaysLeft();
+  const clock = useElectionClock();
   const headerHidden = useHideOnScroll(route + '/' + (id ?? ''));
   const keyboardOpen = useKeyboardOpen();
   const mainRef = useRef<HTMLElement>(null);
@@ -230,12 +232,13 @@ export default function App() {
               Installer<span className="install-long"> l'application</span>
             </button>
           )}
-          <div className="countdown" role="text" aria-label={`Premier tour dans ${days} jours`}>
+          <div className="countdown" role="text" aria-label={clock.aria}>
             <span className="cd-long" aria-hidden="true">
-              1ᵉʳ tour dans <b>{days} jours</b>
+              {clock.long}
+              <b>{clock.bold}</b>
             </span>
-            <span className="cd-short" aria-hidden="true" title={`Premier tour dans ${days} jours`}>
-              J−<b>{days}</b>
+            <span className="cd-short" aria-hidden="true" title={clock.aria}>
+              <b>{clock.short}</b>
             </span>
           </div>
           <button
@@ -312,7 +315,7 @@ export default function App() {
               {route === 'quiz' && <QuizPage nav={nav} id={id} />}
               {route === 'idees' && <IdeasPage nav={nav} id={id} />}
               {route === 'chiffres' && <FiguresPage nav={nav} id={id} />}
-              {route === 'methode' && <MethodPage />}
+              {route === 'methode' && <MethodPage id={id} />}
               {route === 'voter' && <VotePage />}
             </Suspense>
           </ErrorBoundary>
@@ -329,6 +332,7 @@ export default function App() {
           <a href={hrefFor('comparer')}>Comparateur</a>
           <a href={hrefFor('voter')}>Voter : inscription, procuration</a>
           <a href={hrefFor('methode')}>Méthode & sources</a>
+          <a href={hrefFor('methode', 'glossaire')}>Glossaire</a>
           <a href="./feed.xml">Flux RSS</a>
         </nav>
         Outil indépendant et non partisan, à but pédagogique. Positions estimées à partir des programmes et déclarations publiques ;

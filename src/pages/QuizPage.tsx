@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react';
 import { ISSUES, ISSUE_BY_KEY } from '../data/issues';
 import { QUESTION_BY_ID } from '../data/quizBank';
-import { CANDIDATES, CANDIDATE_BY_ID, ecoLabel, socLabel } from '../lib/data';
+import { CANDIDATES, CANDIDATE_BY_ID, ecoLabel, fmtScore, formatDate, socLabel } from '../lib/data';
 import { decodeDuo, encodeDuo, type DuoProfile } from '../lib/duo';
 import {
   affinities,
@@ -391,6 +391,7 @@ function Results({
           </div>
         )}
       </div>
+      {nbQuizzes > 1 && <ProfileHistory profile={profile} />}
       <div className="grid-2">
         <div className="card">
           <div className="section-title">Affinité avec chaque candidat</div>
@@ -598,6 +599,58 @@ function WhyList({ issueKey, userValue }: { issueKey: string; userValue: number 
         <a href={hrefFor('idees', issueKey)}>Le dossier complet : enjeux, coût, précédents →</a>
       </li>
     </ul>
+  );
+}
+
+/** Évolution du profil d'un quiz à l'autre : position sur les deux axes et candidat le plus proche après chaque quiz. */
+function ProfileHistory({ profile }: { profile: Profile }) {
+  const steps = useMemo(
+    () =>
+      profile.quizzes.map((q, i) => {
+        const a = aggregate(profile.quizzes, i + 1);
+        const pos = userPosition(a, ISSUES);
+        const best = affinities(a, CANDIDATES, ISSUES)[0];
+        return { id: q.id, date: q.date, pos, best };
+      }),
+    [profile],
+  );
+  return (
+    <details className="card profile-history" style={{ marginBottom: 16 }}>
+      <summary className="section-title" style={{ cursor: 'pointer', marginBottom: 0 }}>
+        Évolution de votre profil ({steps.length} quiz)
+      </summary>
+      <div className="table-scroll" style={{ marginTop: 12 }} tabIndex={0} role="region" aria-label="Évolution de votre profil">
+        <table className="poll-table">
+          <thead>
+            <tr>
+              <th scope="col">Après le quiz</th>
+              <th scope="col">Économie</th>
+              <th scope="col">Société</th>
+              <th scope="col">Candidat le plus proche</th>
+            </tr>
+          </thead>
+          <tbody>
+            {steps.map((st, i) => (
+              <tr key={st.id}>
+                <td>
+                  n° {i + 1} <span className="tiny">· {formatDate(st.date)}</span>
+                </td>
+                <td>
+                  {fmtScore(st.pos.eco)} <span className="tiny">{ecoLabel(st.pos.eco).toLowerCase()}</span>
+                </td>
+                <td>
+                  {fmtScore(st.pos.soc)} <span className="tiny">{socLabel(st.pos.soc).toLowerCase()}</span>
+                </td>
+                <td>{st.best ? `${st.best.candidate.name} (${st.best.score} %)` : '—'}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p className="tiny" style={{ marginBottom: 0 }}>
+        Chaque ligne recalcule votre profil avec les quiz faits jusque-là. Rien de tout cela ne quitte cet appareil.
+      </p>
+    </details>
   );
 }
 
