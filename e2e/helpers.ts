@@ -17,11 +17,13 @@ export const ROUTES = [
   '#/idees/par-candidat,marine-le-pen',
   '#/chiffres/dette',
   '#/chiffres/budget',
+  '#/chiffres/simulateur',
   '#/chiffres/economie',
   '#/chiffres/travail',
   '#/chiffres/securite',
   '#/chiffres/immigration',
   '#/quiz',
+  '#/quiz/devine',
   '#/methode',
   '#/voter',
 ] as const;

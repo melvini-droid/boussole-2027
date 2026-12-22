@@ -7,6 +7,7 @@ import { useInstallPrompt, useUpdateAvailable } from './lib/pwa';
 import { useTheme } from './lib/theme';
 import { clockLabels, electionClock } from './lib/electionClock';
 import { ErrorBoundary, withRetry } from './components/ErrorBoundary';
+import { EasyToggle } from './components/EasyText';
 
 // Chaque onglet est un fichier JS séparé, chargé à la demande : la première page s'affiche
 // sans attendre les sondages, les chiffres ou les dossiers des autres onglets.
@@ -254,6 +255,7 @@ export default function App() {
               <path d="M20 20l-4-4" />
             </svg>
           </button>
+          <EasyToggle className="theme-btn easy-btn" />
           <button
             className="theme-btn"
             onClick={toggleTheme}

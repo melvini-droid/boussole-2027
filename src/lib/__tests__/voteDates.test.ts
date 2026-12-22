@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { nthWeekdayBefore, toIcs, voteDates } from '../voteDates';
+import { campaignDates, nthWeekdayBefore, procurationReminders, toIcs, voteDates } from '../voteDates';
 
 describe('dates pour voter', () => {
   it('retrouve les dates limites d’inscription de 2022 (scrutin du 10 avril 2022)', () => {
@@ -16,5 +16,17 @@ describe('dates pour voter', () => {
     expect(ics).toContain('DTSTART;VALUE=DATE:20270418');
     expect(ics).toContain('DTEND;VALUE=DATE:20270419');
     expect(ics.match(/BEGIN:VEVENT/g)).toHaveLength(3);
+  });
+  it('ajoute les rappels de procuration et les échéances de campagne', () => {
+    expect(procurationReminders('2027-04-18', '2027-05-02').map((d) => d.date)).toEqual(['2027-04-08', '2027-04-22']);
+    const c = campaignDates([
+      { date: '2027-03-12/14', event: 'Débat' },
+      { date: '2027-01', event: 'Trop vague' },
+    ]);
+    expect(c).toHaveLength(1);
+    const ics = toIcs(c);
+    expect(ics).toContain('DTEND;VALUE=DATE:20270315');
+    expect(ics).toContain('TRIGGER:-P1D');
+    expect(ics).toContain('REFRESH-INTERVAL');
   });
 });

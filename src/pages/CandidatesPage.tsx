@@ -9,11 +9,13 @@ import { computePollStats, type PollStat } from '../lib/polls';
 import { getOrder, surnameKey } from '../lib/order';
 import { SharePage } from '../components/SharePage';
 import RecentChanges from '../components/RecentChanges';
+import PositionTimeline from '../components/PositionTimeline';
 import { stanceLabel } from '../lib/quiz';
 import { ISSUES, THEMES } from '../data/issues';
 import type { Candidate, Proposal } from '../types';
 import { hrefFor, type Nav } from '../lib/route';
 import { useTitle } from '../lib/useTitle';
+import { CandidateSummary } from '../components/EasyText';
 
 type Sort = 'polls' | 'eco' | 'soc' | 'name';
 
@@ -123,7 +125,7 @@ export default function CandidatesPage({ nav, id }: { nav: Nav; id?: string }) {
                   </div>
                 </div>
                 <div className="profile-body">
-                  {(c.summary || c.bio) && <p className="profile-summary">{c.summary ?? c.bio}</p>}
+                  <CandidateSummary c={c} className="profile-summary" fallbackBio />
                   <div className="profile-axes">
                     <div>
                       <div className="axis-caption">
@@ -267,7 +269,7 @@ function CandidateDetail({ id, nav, stats }: { id: string; nav: Nav; stats: Poll
             </div>
           </div>
         </div>
-        {c.summary && <p className="hero-lede">{c.summary}</p>}
+        <CandidateSummary c={c} className="hero-lede" />
         <div className="hero-facts">
           {s && (
             <div className="fact">
@@ -419,6 +421,7 @@ function CandidateDetail({ id, nav, stats }: { id: string; nav: Nav; stats: Poll
       {/* Évolution des positions */}
       <h2 className="block-title">Ce qui a bougé récemment</h2>
       <div className="card">
+        <PositionTimeline c={c} />
         <RecentChanges candidate={c.id} days={90} limit={12} />
       </div>
 

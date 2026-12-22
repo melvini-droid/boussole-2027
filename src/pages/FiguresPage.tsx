@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
+import BudgetSimulator from '../components/BudgetSimulator';
 import DonutChart from '../components/DonutChart';
 import DecadeCompare from '../components/DecadeCompare';
 import { HISTORY } from '../data/france-history';
@@ -36,6 +37,7 @@ const debtAt = (t: number) => DEBT.amount + (t - DEBT_T0) * DEBT_PER_MS;
 const SCREENS = [
   { key: 'dette', label: 'Dette' },
   { key: 'budget', label: 'Où va l’argent' },
+  { key: 'simulateur', label: 'Simulateur de budget' },
   { key: 'economie', label: 'PIB & croissance' },
   { key: 'travail', label: 'Travail & retraites' },
   { key: 'securite', label: 'Délits & crimes' },
@@ -69,6 +71,7 @@ export default function FiguresPage({ nav, id }: { nav: Nav; id?: string }) {
 
       {screen === 'dette' && <DebtScreen />}
       {screen === 'budget' && <BudgetScreen />}
+      {screen === 'simulateur' && <BudgetSimulator />}
       {screen === 'economie' && <EconomyScreen />}
       {screen === 'travail' && <WorkScreen />}
       {screen === 'securite' && <SecurityScreen />}

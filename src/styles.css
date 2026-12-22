@@ -512,6 +512,15 @@ a.brand:hover {
   }
 }
 
+/* Petits téléphones : trois boutons dans l'en-tête (recherche, lecture facile, thème) ; on resserre les espaces
+   plutôt que de réduire les zones tactiles. */
+@media (max-width: 420px) {
+  .header-inner {
+    gap: 6px;
+    padding-left: 12px;
+  }
+}
+
 /* Nouvelle version disponible */
 .update-banner {
   position: fixed;
@@ -1694,6 +1703,39 @@ a.brand:hover {
     white-space: normal;
   }
 }
+
+/* Lecture facile : textes un peu plus grands et plus aérés */
+html.easy body { font-size: 17.5px; }
+html.easy .page-sub, html.easy .hero-lede, html.easy .lede, html.easy .profile-summary, html.easy .dossier-summary { font-size: 1.08em; line-height: 1.65; max-width: 62ch; }
+html.easy .small { font-size: 15px; line-height: 1.55; }
+.easy-btn[aria-pressed='true'] { background: var(--text); color: var(--bg); }
+
+/* Priorités du quiz */
+.priority-picker { border: 0; padding: 0; margin: 0 0 16px; min-width: 0; }
+.priority-picker legend { padding: 0; margin-bottom: 8px; }
+.priorities-intro { margin-bottom: 16px; }
+.priorities-intro > summary { cursor: pointer; min-height: 32px; }
+.priority-picker .chip:disabled { opacity: 0.4; cursor: not-allowed; }
+
+/* ───── Jeu « Qui propose ça ? » ───── */
+.guess-teaser { display: flex; gap: 14px; align-items: center; margin-top: 16px; color: var(--text); text-decoration: none; }
+.guess-teaser:hover { border-color: var(--accent); }
+.guess-teaser-icon { flex: none; width: 44px; height: 44px; display: grid; place-items: center; background: var(--accent); color: #fff; font: 800 26px var(--serif); }
+.guess-h1 { font-size: clamp(24px, 4vw, 34px); margin: 0 0 12px; }
+.guess-statement { font-size: clamp(20px, 3vw, 28px); }
+.guess-options { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+@media (max-width: 620px) { .guess-options { grid-template-columns: 1fr; } }
+.guess-opt { display: flex; gap: 10px; align-items: center; text-align: left; min-height: 60px; padding: 8px 12px; border: 1.5px solid var(--ink-rule); background: transparent; color: var(--text); cursor: pointer; font: inherit; }
+.guess-opt > span { display: flex; flex-direction: column; min-width: 0; }
+.guess-opt:hover:not(:disabled) { border-color: var(--accent); }
+.guess-opt:disabled { cursor: default; }
+.guess-opt.good { border-color: var(--good); background: color-mix(in srgb, var(--good) 14%, transparent); }
+.guess-opt.bad { border-color: var(--accent); background: var(--accent-soft); }
+.guess-opt.dim { opacity: 0.55; }
+.guess-reveal.ok { border-left-color: var(--good); }
+.guess-end { text-align: center; }
+.guess-score { font: 800 64px/1 var(--serif); margin: 6px 0 10px; }
+.guess-score span { font-size: 28px; color: var(--text-3); }
 
 /* Impression (et « Enregistrer en PDF ») : la page seule, sur fond blanc, sans navigation ni boutons. */
 @media print {

@@ -1,4 +1,5 @@
-import { useMemo } from 'react';
+import { useMemo, useState } from 'react';
+import { shareDuel } from '../lib/shareCompare';
 import { Avatar, StanceBar } from '../components/ui';
 import { CANDIDATES, CANDIDATE_BY_ID, ecoLabel, fmtScore, pct, socLabel } from '../lib/data';
 import { computePollStats } from '../lib/polls';
@@ -91,7 +92,18 @@ export default function ComparePage({ nav, id }: { nav: Nav; id?: string }) {
         <span className="badge neutral">{count('proche')} nuances</span>
         <span className="badge echec">{count('oppose')} opposés</span>
         {count('inconnu') > 0 && <span className="tiny">{count('inconnu')} sujet(s) sans position connue de l'un des deux</span>}
-        <button className="btn no-print" style={{ marginLeft: 'auto' }} onClick={() => window.print()} title="Imprimer ce comparatif, ou l'enregistrer en PDF depuis la fenêtre d'impression">
+        <ShareDuelButton
+          input={{
+            a: { name: a.name, party: a.party, color: a.color },
+            b: { name: b.name, party: b.party, color: b.color },
+            same: count('accord'),
+            close: count('proche'),
+            opposed: count('oppose'),
+            fractures: rows.filter((r) => r.v === 'oppose').map((r) => r.is.title),
+            url: location.origin + location.pathname + hrefFor('comparer', `${aId},${bId}`),
+          }}
+        />
+        <button className="btn no-print" onClick={() => window.print()} title="Imprimer ce comparatif, ou l'enregistrer en PDF depuis la fenêtre d'impression">
           Imprimer / PDF
         </button>
       </div>
@@ -163,5 +175,34 @@ function Facts({ c, share }: { c: Candidate; share?: number }) {
         </dd>
       </div>
     </dl>
+  );
+}
+
+/** Partager ce comparatif : image (bilan et fractures) et lien vers ce duel précis. */
+function ShareDuelButton({ input }: { input: Parameters<typeof shareDuel>[0] }) {
+  const [busy, setBusy] = useState(false);
+  const [msg, setMsg] = useState<string | null>(null);
+  return (
+    <>
+      <button
+        className="btn no-print"
+        style={{ marginLeft: 'auto' }}
+        disabled={busy}
+        onClick={async () => {
+          setBusy(true);
+          setMsg(null);
+          const r = await shareDuel(input);
+          setBusy(false);
+          setMsg(r === 'copied' ? 'Texte copié et image téléchargée.' : r === 'downloaded' ? 'Image téléchargée.' : r === 'failed' ? 'Partage indisponible sur cet appareil.' : null);
+        }}
+      >
+        {busy ? 'Préparation…' : 'Partager ce comparatif'}
+      </button>
+      {msg && (
+        <span className="tiny" role="status">
+          {msg}
+        </span>
+      )}
+    </>
   );
 }

@@ -1,0 +1,123 @@
+{
+  "license": "Contenu Wikipédia sous licence CC BY-SA 4.0",
+  "elections": [
+    {
+      "year": 2022,
+      "firstRound": "2022-04-10",
+      "source": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2022",
+      "revid": 240448433,
+      "resultsSource": "https://www.resultats-elections.interieur.gouv.fr/presidentielle-2022/FE.html",
+      "results": {
+        "Emmanuel Macron": 27.85,
+        "Marine Le Pen": 23.15,
+        "Jean-Luc Mélenchon": 21.95,
+        "Éric Zemmour": 7.07,
+        "Valérie Pécresse": 4.78,
+        "Yannick Jadot": 4.63
+      },
+      "snapshots": [
+        {
+          "daysBefore": 120,
+          "date": "2021-12-11",
+          "windowDays": 30,
+          "polls": 15,
+          "values": {
+            "Emmanuel Macron": 24.6,
+            "Marine Le Pen": 17.8,
+            "Jean-Luc Mélenchon": 9.3,
+            "Éric Zemmour": 13.9,
+            "Valérie Pécresse": 13.9,
+            "Yannick Jadot": 7.3
+          }
+        },
+        {
+          "daysBefore": 30,
+          "date": "2022-03-11",
+          "windowDays": 14,
+          "polls": 28,
+          "values": {
+            "Emmanuel Macron": 28.4,
+            "Marine Le Pen": 17.2,
+            "Jean-Luc Mélenchon": 11.3,
+            "Éric Zemmour": 12.7,
+            "Valérie Pécresse": 12.8,
+            "Yannick Jadot": 5.5
+          }
+        },
+        {
+          "daysBefore": 7,
+          "date": "2022-04-03",
+          "windowDays": 14,
+          "polls": 32,
+          "values": {
+            "Emmanuel Macron": 27.9,
+            "Marine Le Pen": 20.0,
+            "Jean-Luc Mélenchon": 14.5,
+            "Éric Zemmour": 10.4,
+            "Valérie Pécresse": 10.2,
+            "Yannick Jadot": 5.4
+          }
+        }
+      ]
+    },
+    {
+      "year": 2017,
+      "firstRound": "2017-04-23",
+      "source": "https://fr.wikipedia.org/wiki/Liste_de_sondages_sur_l%27%C3%A9lection_pr%C3%A9sidentielle_fran%C3%A7aise_de_2017",
+      "revid": 241553082,
+      "resultsSource": "http://elections.interieur.gouv.fr/presidentielle-2017/FE.html",
+      "results": {
+        "Emmanuel Macron": 24.01,
+        "Marine Le Pen": 21.3,
+        "François Fillon": 20.01,
+        "Jean-Luc Mélenchon": 19.58,
+        "Benoît Hamon": 6.36,
+        "Nicolas Dupont-Aignan": 4.7
+      },
+      "snapshots": [
+        {
+          "daysBefore": 120,
+          "date": "2016-12-24",
+          "windowDays": 30,
+          "polls": 5,
+          "values": {
+            "Emmanuel Macron": 15.8,
+            "Marine Le Pen": 24.3,
+            "François Fillon": 27.9,
+            "Jean-Luc Mélenchon": 12.8,
+            "Benoît Hamon": 4.0,
+            "Nicolas Dupont-Aignan": 2.1
+          }
+        },
+        {
+          "daysBefore": 30,
+          "date": "2017-03-24",
+          "windowDays": 14,
+          "polls": 9,
+          "values": {
+            "Emmanuel Macron": 25.7,
+            "Marine Le Pen": 25.4,
+            "François Fillon": 18.0,
+            "Jean-Luc Mélenchon": 12.7,
+            "Benoît Hamon": 11.7,
+            "Nicolas Dupont-Aignan": 4.0
+          }
+        },
+        {
+          "daysBefore": 7,
+          "date": "2017-04-16",
+          "windowDays": 14,
+          "polls": 20,
+          "values": {
+            "Emmanuel Macron": 23.7,
+            "Marine Le Pen": 23.3,
+            "François Fillon": 18.8,
+            "Jean-Luc Mélenchon": 18.1,
+            "Benoît Hamon": 8.8,
+            "Nicolas Dupont-Aignan": 3.6
+          }
+        }
+      ]
+    }
+  ]
+}

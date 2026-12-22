@@ -15,6 +15,10 @@ test.describe('pas de débordement horizontal', () => {
         scrollWidth: document.documentElement.scrollWidth,
         innerWidth: window.innerWidth,
       }));
+      // Sur téléphone, une page trop large élargit aussi la fenêtre de mise en page (innerWidth) : on compare donc
+      // à la largeur réelle de l'écran, sinon le débordement passe inaperçu (barre du bas décalée, page dézoomée).
+      const screen = page.viewportSize()!.width;
+      expect(innerWidth, 'fenêtre élargie par un contenu trop large').toBeLessThanOrEqual(screen + 1);
       expect(scrollWidth, 'largeur du document').toBeLessThanOrEqual(innerWidth + 1);
 
       // Éléments du contenu qui dépassent le bord droit de l'écran (hors zones prévues pour défiler).

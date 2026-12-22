@@ -20,6 +20,7 @@ type Hit = { kind: string; title: string; sub?: string; href: string; cand?: Can
 const FIGURES: [string, string, string][] = [
   ['dette', 'La dette publique', 'dette deficit interets compteur'],
   ['budget', 'Où va l’argent public', 'budget depenses etat retraites sante education defense impots'],
+  ['simulateur', 'Simulateur de budget : et si on appliquait ces mesures ?', 'simulateur budget deficit mesures cout chiffrage financement'],
   ['economie', 'PIB et croissance', 'pib croissance economie richesse inflation'],
   ['travail', 'Travail et retraites', 'emploi chomage actifs retraites retraites travail'],
   ['securite', 'Délits et crimes', 'delinquance securite crimes delits police justice'],
@@ -30,6 +31,7 @@ const PAGES: [string, string, string][] = [
   [hrefFor('boussole'), 'La boussole des candidats', 'boussole carte axes position accueil'],
   [hrefFor('sondages'), 'Sondages', 'sondages intentions vote moyenne second tour instituts'],
   [hrefFor('quiz'), 'Quiz : quel candidat me correspond ?', 'quiz test affinite questionnaire'],
+  [hrefFor('quiz', 'devine'), 'Jeu : qui propose ça ?', 'jeu devine deviner mesure programme qui propose'],
   [hrefFor('comparer'), 'Comparer deux candidats', 'comparer comparateur duel'],
   [hrefFor('idees', 'tableau'), 'Qui pense quoi : toutes les positions', 'tableau positions pour contre qui pense quoi'],
   [hrefFor('methode', 'glossaire'), 'Glossaire : les mots de la campagne', 'glossaire definitions lexique vocabulaire mots'],

@@ -90,9 +90,12 @@ export type ShareOutcome = 'shared' | 'copied' | 'downloaded' | 'cancelled' | 'f
 /** Partage natif (téléphone) avec l'image si possible ; sinon texte copié et image téléchargée. */
 export async function shareResult(input: ShareInput): Promise<ShareOutcome> {
   const url = quizUrl();
-  const text = shareText(input, url);
-  const blob = await renderImage(input);
-  const file = blob ? new File([blob], 'boussole-2027-mon-resultat.png', { type: 'image/png' }) : null;
+  return shareImage(await renderImage(input), shareText(input, url), url, 'boussole-2027-mon-resultat.png');
+}
+
+/** Partage d'une image et d'un texte : feuille de partage du téléphone, sinon texte copié et image téléchargée. */
+export async function shareImage(blob: Blob | null, text: string, url: string, filename: string): Promise<ShareOutcome> {
+  const file = blob ? new File([blob], filename, { type: 'image/png' }) : null;
   try {
     if (file && navigator.canShare?.({ files: [file] })) {
       await navigator.share({ files: [file], text, title: 'Boussole 2027' });
@@ -116,7 +119,7 @@ export async function shareResult(input: ShareInput): Promise<ShareOutcome> {
   if (blob) {
     const a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
-    a.download = 'boussole-2027-mon-resultat.png';
+    a.download = filename;
     a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 5000);
     return copied ? 'copied' : 'downloaded';

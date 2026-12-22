@@ -7,6 +7,10 @@ on:
     - cron: '23 4 * * *' # passage principal (avec l'analyse des positions par l'IA)
     - cron: '41 10 * * *' # sondages et actualités
     - cron: '17 16 * * *' # sondages et actualités
+    # Soirées électorales (1er tour le 18 avril, 2nd tour le 2 mai 2027) : résultats toutes les 10 minutes de 20 h à 2 h,
+    # heure de Paris (18 h à 23 h 50 UTC). Rien ne se passe tant que la variable RESULTS_URL n'est pas renseignée.
+    - cron: '*/10 18-23 18 4 *'
+    - cron: '*/10 18-23 2 5 *'
   workflow_dispatch: {}
   push:
     branches: [main]
@@ -23,7 +27,7 @@ concurrency:
 
 jobs:
   update:
-    if: github.event_name != 'push'
+    if: github.event_name != 'push' && !startsWith(github.event.schedule, '*/10')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -62,13 +66,40 @@ jobs:
           git diff --cached --quiet || git commit -m "Données actualisées $(date -u +%F)"
           git push
 
+  # Soirée électorale : résultats nationaux (scripts/update-results.mjs) → candidates.json → publication.
+  # À régler le jour J : Settings → Secrets and variables → Actions → Variables → RESULTS_URL (adresse du fichier de
+  # résultats), et RESULTS_FINAL = true une fois les résultats définitifs.
+  results:
+    if: startsWith(github.event.schedule, '*/10') && vars.RESULTS_URL != ''
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Résultats
+        run: node scripts/update-results.mjs
+        env:
+          RESULTS_URL: ${{ vars.RESULTS_URL }}
+          RESULTS_FINAL: ${{ vars.RESULTS_FINAL }}
+      - name: Vérifier les données
+        run: node scripts/validate-data.mjs
+      - name: Enregistrer
+        run: |
+          git config user.name "boussole-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/candidates.json
+          git diff --cached --quiet || git commit -m "Résultats $(date -u +%FT%H:%MZ)"
+          git push
+
   # Publication sur GitHub Pages : désactivée par défaut (dépôt privé).
   # Pour l'activer : Settings → Secrets and variables → Actions → Variables → DEPLOY_PAGES = true
   # Deux jobs séparés (modèle officiel GitHub) : le déploiement ne démarre qu'une fois
   # l'artefact entièrement enregistré, sinon deploy-pages peut ne pas le trouver.
   build:
-    needs: [update]
-    if: always() && vars.DEPLOY_PAGES == 'true' && (needs.update.result == 'success' || needs.update.result == 'skipped')
+    needs: [update, results]
+    # Après une actualisation réussie (données ou résultats), ou à chaque modification du code (push).
+    if: always() && vars.DEPLOY_PAGES == 'true' && (needs.update.result == 'success' || needs.results.result == 'success' || github.event_name == 'push')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7

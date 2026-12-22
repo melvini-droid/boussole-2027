@@ -5,6 +5,8 @@ import { toIcs, voteDates } from '../lib/voteDates';
 const FIRST = CONTEXT?.firstRound ?? __FIRST_ROUND__;
 const DATES = voteDates(FIRST, CONTEXT?.secondRound);
 const DAY = 86400000;
+/** Agenda publié avec le site (agenda.ics), en lien « webcal » : l'agenda du téléphone s'y abonne et le relit chaque jour. */
+const SUBSCRIBE_URL = new URL('./agenda.ics', location.href).href.replace(/^https?:/, 'webcal:');
 
 function daysUntil(iso: string) {
   return Math.ceil((new Date(iso + 'T23:59:59').getTime() - Date.now()) / DAY);
@@ -91,11 +93,17 @@ export default function VotePage() {
             );
           })}
         </ol>
-        <button className="btn primary" onClick={downloadIcs}>
-          Ajouter ces dates à mon agenda
-        </button>
+        <div className="row wrap" style={{ gap: 8 }}>
+          <button className="btn primary" onClick={downloadIcs}>
+            Ajouter ces dates à mon agenda
+          </button>
+          <a className="btn" href={SUBSCRIBE_URL} title="L'agenda se met à jour tout seul : dates de vote, rappels de procuration, débats et échéances de campagne">
+            S’abonner à l’agenda de la campagne
+          </a>
+        </div>
         <p className="tiny" style={{ marginBottom: 0 }}>
-          Fichier .ics (Google Agenda, Outlook, Apple Calendrier…), avec un rappel deux jours avant chaque date. Dates d’inscription
+          Fichier .ics (Google Agenda, Outlook, Apple Calendrier…), avec un rappel deux jours avant chaque date. L’abonnement, lui,
+          ajoute les rappels de procuration et les grandes échéances de la campagne, et se met à jour tout seul. Dates d’inscription
           calculées selon les règles en vigueur (6ᵉ mercredi et 6ᵉ vendredi avant le 1er tour) : vérifiez-les sur service-public.fr, qui
           fait foi.
         </p>

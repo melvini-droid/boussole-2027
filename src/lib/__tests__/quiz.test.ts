@@ -112,6 +112,16 @@ describe('affinities', () => {
     expect(r.coverage).toBeCloseTo(0.25);
     expect(r.score).toBe(63);
   });
+
+  it('fait compter double les sujets des thèmes prioritaires', () => {
+    // Candidat d'accord sur le sujet 0, opposé sur le sujet 1 (important, poids 3) : 25 % sans priorité.
+    const mixed = cand('mixed', { [ISSUES[0].key]: 2, [ISSUES[1].key]: 2 });
+    expect(affinities(answers, [mixed], ISSUES)[0].score).toBe(25);
+    // Thème du sujet 0 prioritaire (poids 2 contre 3) : 40 %.
+    const theme = ISSUES[0].theme;
+    const other = ISSUES[1].theme === theme ? [] : [theme];
+    if (other.length) expect(affinities(answers, [mixed], ISSUES, other)[0].score).toBe(40);
+  });
 });
 
 describe('userPosition', () => {

@@ -6,6 +6,7 @@ import { candidateByName, colorFor, textOn, DAY_MS, formatDate, pct, toTime } fr
 import { POLLS } from '../lib/pollsData';
 import { computePollStats, instituteName, institutes } from '../lib/polls';
 import { QualifyChances, RunoffSimulator } from '../components/Runoff';
+import PastPolls from '../components/PastPolls';
 import type { Nav } from '../lib/route';
 import { useTitle } from '../lib/useTitle';
 
@@ -252,6 +253,8 @@ export default function PollsPage({ nav }: { nav: Nav }) {
         <QualifyChances stats={statsEvery} />
         <RunoffSimulator stats={statsEvery} />
       </div>
+      <div className="spacer" />
+      <PastPolls />
     </>
   );
 }

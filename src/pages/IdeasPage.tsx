@@ -11,6 +11,7 @@ import { sortCandidates, useCandOrder } from '../lib/order';
 import { ByCandidate, StanceMatrix } from '../components/IdeaViews';
 import { SharePage } from '../components/SharePage';
 import { useTitle } from '../lib/useTitle';
+import { IssueSummary } from '../components/EasyText';
 
 const norm = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 
@@ -137,7 +138,9 @@ function IdeaRow({ i, nav }: { i: Issue; nav: Nav }) {
     <button className="dossier" onClick={() => nav('idees', i.key)}>
       <div className="dossier-main">
         <h3 className="idea-title">{i.title}</h3>
-        <p className="dossier-summary">{i.summary.length > 230 ? i.summary.slice(0, 227).replace(/\s\S*$/, '') + '…' : i.summary}</p>
+        <p className="dossier-summary">
+          <IssueSummary i={i} max={230} />
+        </p>
         {det?.vehicle && det.difficulty && (
           <div className="dossier-meta">
             <span>
@@ -259,7 +262,7 @@ function IdeaDetail({ id, nav }: { id: string; nav: Nav }) {
       <div className="kicker">{i.theme}</div>
       <h1 className="page-title">{i.title}</h1>
       <p className="page-sub" style={{ marginBottom: 12 }}>
-        {i.summary}
+        <IssueSummary i={i} />
       </p>
       <div style={{ marginBottom: 18 }}>
         <SharePage path={`i/${i.key}/`} title={i.title} text={`${i.title} : qui est pour, qui est contre, et ce que ça a donné ailleurs.`} />

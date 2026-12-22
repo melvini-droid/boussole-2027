@@ -11,6 +11,7 @@ import { loadAnswers, userPosition } from '../lib/quiz';
 import { ISSUES } from '../data/issues';
 import type { Nav } from '../lib/route';
 import { useTitle } from '../lib/useTitle';
+import { CandidateSummary } from '../components/EasyText';
 
 type Mode = 'programme' | 'recent';
 
@@ -202,7 +203,7 @@ function SelectedPanel({ id, withDrift, share, nav, onClose }: { id: string; wit
           )}
         </div>
       </div>
-      {c.summary && <p className="lede">{c.summary}</p>}
+      <CandidateSummary c={c} className="lede" />
       {withDrift && (
         <div className={'mode-banner recent'} style={{ marginTop: 12 }}>
           <b>{d.text}.</b> {c.drift?.note}

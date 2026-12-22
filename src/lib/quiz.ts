@@ -27,7 +27,13 @@ export interface QuizDraft {
 export interface Profile {
   quizzes: QuizRecord[];
   draft?: QuizDraft;
+  /** Thèmes prioritaires choisis par l'utilisateur (3 au plus) : ils comptent double dans l'affinité. */
+  priorities?: string[];
 }
+
+export const MAX_PRIORITIES = 3;
+/** Poids d'un sujet dont le thème fait partie des priorités. */
+const PRIORITY_WEIGHT = 2;
 
 const STORAGE_KEY = 'boussole2027.profile.v2';
 const LEGACY_KEY = 'boussole2027.quiz.v1';
@@ -119,8 +125,10 @@ export function drawQuestions(profile: Profile, issues: Issue[], n: number, rand
       lastSeen[a.q] = i;
     }
   });
+  const priorities = new Set(profile.priorities ?? []);
   const chosenIssues = issues
-    .map((is) => ({ key: is.key, prio: (askedPerIssue[is.key] ?? 0) + rand() * 0.9 }))
+    // Les sujets des thèmes prioritaires passent devant, à nombre de questions déjà posées égal.
+    .map((is) => ({ key: is.key, prio: (askedPerIssue[is.key] ?? 0) + rand() * 0.9 - (priorities.has(is.theme) ? 0.95 : 0) }))
     .sort((a, b) => a.prio - b.prio)
     .slice(0, Math.min(n, issues.length))
     .map((x) => x.key);
@@ -153,6 +161,7 @@ export function commitDraft(profile: Profile): Profile {
   const answers = d.questions.filter((q) => d.answers[q]).map((q) => ({ q, ...d.answers[q] }));
   return {
     quizzes: answers.length ? [...profile.quizzes, { id: d.id, date: new Date().toISOString(), answers }] : profile.quizzes,
+    ...(profile.priorities?.length ? { priorities: profile.priorities } : {}),
   };
 }
 
@@ -188,7 +197,9 @@ export interface Affinity {
 }
 
 /** Affinité = 1 - écart moyen pondéré entre vos réponses et les positions du candidat. */
-export function affinities(answers: Answers, candidates: Candidate[], issues: Issue[]): Affinity[] {
+export function affinities(answers: Answers, candidates: Candidate[], issues: Issue[], priorities: string[] = []): Affinity[] {
+  const prio = new Set(priorities);
+  const weight = (is: Issue, a: Answer) => (a.important ? 3 : 1) * (prio.has(is.theme) ? PRIORITY_WEIGHT : 1);
   return candidates
     .map((c) => {
       let sum = 0,
@@ -199,10 +210,10 @@ export function affinities(answers: Answers, candidates: Candidate[], issues: Is
       let answeredW = 0;
       for (const is of issues) {
         const a = answers[is.key];
-        if (a && a.value !== null) answeredW += a.important ? 3 : 1;
+        if (a && a.value !== null) answeredW += weight(is, a);
         const cv = c.issues[is.key];
         if (!a || a.value === null || cv === undefined || cv === null) continue;
-        const w = a.important ? 3 : 1;
+        const w = weight(is, a);
         const gap = Math.abs(a.value - cv); // 0..4
         sum += (1 - gap / 4) * w;
         wsum += w;

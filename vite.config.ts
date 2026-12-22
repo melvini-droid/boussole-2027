@@ -7,6 +7,7 @@ import { readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { ISSUES } from './src/data/issues';
+import { campaignDates, procurationReminders, toIcs, voteDates } from './src/lib/voteDates';
 
 const pkg = JSON.parse(readFileSync(new URL('./package.json', import.meta.url), 'utf8'));
 const polls = JSON.parse(readFileSync(new URL('./src/data/polls.json', import.meta.url), 'utf8'));
@@ -309,6 +310,14 @@ ${paths.map((p) => `<url><loc>${SITE_URL}${p}</loc><lastmod>${today}</lastmod><c
 </urlset>
 `;
       this.emitFile({ type: 'asset', fileName: 'sitemap.xml', source: xml });
+      // Agenda par abonnement (agenda.ics) : dates pour voter, rappels de procuration, échéances de campagne.
+      const ctx = candidates.context ?? {};
+      if (ctx.firstRound) {
+        const all = [...voteDates(ctx.firstRound, ctx.secondRound), ...procurationReminders(ctx.firstRound, ctx.secondRound), ...campaignDates(ctx.upcoming)];
+        const seen = new Set<string>();
+        const unique = all.filter((d) => !seen.has(d.date + d.title) && seen.add(d.date + d.title)).sort((a, b) => a.date.localeCompare(b.date));
+        this.emitFile({ type: 'asset', fileName: 'agenda.ics', source: toIcs(unique, 'Présidentielle 2027 · Boussole 2027') });
+      }
       // Pas de robots.txt : sur GitHub Pages le site est dans un sous-dossier, où les robots ne le lisent pas.
       // Le plan du site se déclare dans Google Search Console (et via le lien ci-dessous dans index.html).
     },
@@ -343,7 +352,7 @@ function serviceWorkerManifest(): Plugin {
         .filter((f) => f !== 'sw.js' && !f.endsWith('.map') && f !== 'icons/maskable-512.png' && f !== 'og-image.png' && !/-(cyrillic|greek|vietnamese)/.test(f))
         .filter((f) => !(f.startsWith('candidats/') && f.endsWith('.jpg') && files.includes(f.replace(/\.jpg$/, '.webp'))))
         // Pages de partage : simples renvois vers l'application, inutiles hors ligne.
-        .filter((f) => !/^(c|i)\//.test(f) && !/(^|\/)(feed\.xml|sitemap\.xml|robots\.txt|version\.json)$/.test(f))
+        .filter((f) => !/^(c|i)\//.test(f) && !/(^|\/)(feed\.xml|sitemap\.xml|robots\.txt|version\.json|agenda\.ics)$/.test(f))
         // Italique : peu de texte l'utilise ; téléchargée à la première lecture (puis gardée), pas d'avance.
         .filter((f) => !/newsreader-latin-wght-italic/.test(f))
         .sort();

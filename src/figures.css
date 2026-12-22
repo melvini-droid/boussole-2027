@@ -243,3 +243,22 @@
 }
 .decade-fill.neg { background: var(--bad); opacity: 0.75; }
 .decade-row.now .decade-fill.neg { background: var(--bad); opacity: 1; }
+
+/* Simulateur de budget */
+.budget-list { list-style: none; padding: 0; margin: 0 0 16px; }
+.budget-list li + li { border-top: 1px solid var(--border); }
+.budget-item { display: flex; gap: 12px; align-items: flex-start; padding: 10px 0; cursor: pointer; }
+.budget-item input { margin-top: 4px; width: 18px; height: 18px; flex: none; accent-color: var(--accent); }
+.budget-amt { font-variant-numeric: tabular-nums; font-weight: 700; white-space: nowrap; }
+.budget-amt.cost { color: var(--accent); }
+.budget-amt.gain { color: var(--good); }
+.budget-result { padding: 14px; background: var(--surface-2); }
+.budget-bars { display: grid; gap: 8px; }
+.budget-bar { display: grid; grid-template-columns: 120px 1fr; align-items: center; gap: 10px; }
+.bb-track { position: relative; height: 18px; background: var(--surface); }
+.bb-fill { position: absolute; left: 0; top: 0; bottom: 0; transition: width 0.25s; }
+.bb-fill.base { background: var(--text-3); }
+.bb-fill.sim { background: color-mix(in srgb, var(--accent) 45%, transparent); }
+.bb-fill.sim-lo { background: var(--accent); }
+.bb-target { position: absolute; top: -4px; bottom: -4px; width: 2px; background: var(--text); }
+@media (max-width: 620px) { .budget-bar { grid-template-columns: 1fr; gap: 2px; } }

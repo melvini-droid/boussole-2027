@@ -1,5 +1,5 @@
-import { useMemo, useState } from 'react';
-import { ISSUES, ISSUE_BY_KEY } from '../data/issues';
+import { lazy, Suspense, useMemo, useState } from 'react';
+import { ISSUES, ISSUE_BY_KEY, THEMES } from '../data/issues';
 import { QUESTION_BY_ID } from '../data/quizBank';
 import { CANDIDATES, CANDIDATE_BY_ID, ecoLabel, fmtScore, formatDate, socLabel } from '../lib/data';
 import { decodeDuo, encodeDuo, type DuoProfile } from '../lib/duo';
@@ -10,6 +10,7 @@ import {
   commitDraft,
   forgetProfile,
   loadProfile,
+  MAX_PRIORITIES,
   saveProfile,
   stanceLabel,
   startDraft,
@@ -22,6 +23,7 @@ import { ANALYTICS_ON } from '../lib/analytics';
 import Compass from '../components/Compass';
 import { hrefFor, type Nav } from '../lib/route';
 import { useTitle } from '../lib/useTitle';
+import { IssueSummary } from '../components/EasyText';
 
 const LENGTHS = [
   { n: 10, label: 'Court', hint: '≈ 3 min' },
@@ -34,9 +36,10 @@ type View = 'intro' | 'quiz' | 'results';
 const plural = (n: number, word: string) => `${n} ${word}${n > 1 ? 's' : ''}`;
 
 const DUO_KEY = 'boussole-duo';
+const GuessGame = lazy(() => import('../components/GuessGame'));
 
 export default function QuizPage({ nav, id }: { nav: Nav; id?: string }) {
-  useTitle(id?.startsWith('duo,') ? 'Comparer nos profils' : 'Quiz');
+  useTitle(id?.startsWith('duo,') ? 'Comparer nos profils' : id === 'devine' ? 'Qui propose ça ?' : 'Quiz');
   const [profile, setProfile] = useState<Profile>(() => loadProfile());
   const [view, setView] = useState<View>(() => (profile.quizzes.length > 0 && !profile.draft ? 'results' : 'intro'));
   const [step, setStep] = useState(0);
@@ -72,6 +75,13 @@ export default function QuizPage({ nav, id }: { nav: Nav; id?: string }) {
     }
     if (pending) nav('quiz', 'duo,' + pending);
   };
+
+  if (id === 'devine')
+    return (
+      <Suspense fallback={<div className="page-loading">Chargement…</div>}>
+        <GuessGame nav={nav} />
+      </Suspense>
+    );
 
   if (id?.startsWith('duo,')) {
     const code = id.slice(4);
@@ -114,6 +124,15 @@ export default function QuizPage({ nav, id }: { nav: Nav; id?: string }) {
               questions inédites sur les sujets où l'on vous connaît le moins.
             </div>
           )}
+          <details className="priorities-intro" open={!!profile.priorities?.length}>
+            <summary className="small">
+              <b>Mes priorités</b>{' '}
+              <span className="muted">{profile.priorities?.length ? `: ${profile.priorities.join(', ')}` : '(facultatif) : choisir les thèmes qui comptent le plus pour moi'}</span>
+            </summary>
+            <div style={{ marginTop: 10 }}>
+              <PriorityPicker value={profile.priorities ?? []} onChange={(priorities) => update({ ...profile, priorities })} />
+            </div>
+          </details>
           <div className="small muted" style={{ marginBottom: 8 }}>
             Longueur du quiz
           </div>
@@ -155,6 +174,13 @@ export default function QuizPage({ nav, id }: { nav: Nav; id?: string }) {
             leurs programmes et déclarations publiques et peuvent évoluer.
           </p>
         </div>
+        <a className="card guess-teaser" href={hrefFor('quiz', 'devine')}>
+          <span className="guess-teaser-icon" aria-hidden="true">?</span>
+          <span>
+            <b>Jeu : qui propose ça ?</b>
+            <span className="small muted"> Une mesure, quatre candidats : saurez-vous reconnaître l'auteur ? 10 mesures, 2 minutes.</span>
+          </span>
+        </a>
       </div>
     );
   }
@@ -166,6 +192,7 @@ export default function QuizPage({ nav, id }: { nav: Nav; id?: string }) {
         nav={nav}
         onNewQuiz={() => setView('intro')}
         onForget={forget}
+        onPriorities={(priorities) => update({ ...profile, priorities })}
       />
     );
   }
@@ -233,7 +260,7 @@ export default function QuizPage({ nav, id }: { nav: Nav; id?: string }) {
         </div>
         {showExplain && (
           <div className="notice" style={{ marginTop: 14 }}>
-            {issue.summary}
+            <IssueSummary i={issue} />
             <div style={{ marginTop: 6 }}>
               <a href={'#/idees/' + issue.key} target="_blank" rel="noreferrer">
                 Fiche complète (arguments, précédents) ↗
@@ -328,14 +355,16 @@ function Results({
   nav,
   onNewQuiz,
   onForget,
+  onPriorities,
 }: {
   profile: Profile;
   nav: Nav;
   onNewQuiz: () => void;
   onForget: () => void;
+  onPriorities: (p: string[]) => void;
 }) {
   const answers = useMemo(() => aggregate(profile.quizzes), [profile]);
-  const ranking = useMemo(() => affinities(answers, CANDIDATES, ISSUES), [answers]);
+  const ranking = useMemo(() => affinities(answers, CANDIDATES, ISSUES, profile.priorities), [answers, profile.priorities]);
   const pos = useMemo(() => userPosition(answers, ISSUES), [answers]);
   const before = useMemo(
     () => (profile.quizzes.length > 1 ? userPosition(aggregate(profile.quizzes, profile.quizzes.length - 1), ISSUES) : null),
@@ -392,6 +421,14 @@ function Results({
         )}
       </div>
       {nbQuizzes > 1 && <ProfileHistory profile={profile} />}
+      <details className="card priorities-card" style={{ marginBottom: 16 }} open={!!profile.priorities?.length}>
+        <summary className="section-title" style={{ cursor: 'pointer', marginBottom: 0 }}>
+          Vos priorités{profile.priorities?.length ? ` : ${profile.priorities.join(', ')}` : ' (facultatif)'}
+        </summary>
+        <div style={{ marginTop: 12 }}>
+          <PriorityPicker value={profile.priorities ?? []} onChange={onPriorities} />
+        </div>
+      </details>
       <div className="grid-2">
         <div className="card">
           <div className="section-title">Affinité avec chaque candidat</div>
@@ -651,6 +688,29 @@ function ProfileHistory({ profile }: { profile: Profile }) {
         Chaque ligne recalcule votre profil avec les quiz faits jusque-là. Rien de tout cela ne quitte cet appareil.
       </p>
     </details>
+  );
+}
+
+/** Choix de 3 thèmes prioritaires au plus : leurs sujets comptent double dans l'affinité et sont posés en premier. */
+function PriorityPicker({ value, onChange }: { value: string[]; onChange: (v: string[]) => void }) {
+  const full = value.length >= MAX_PRIORITIES;
+  const toggle = (t: string) => onChange(value.includes(t) ? value.filter((x) => x !== t) : full ? value : [...value, t]);
+  return (
+    <fieldset className="priority-picker">
+      <legend className="small muted">
+        Ce qui compte le plus pour vous <span className="tiny">(facultatif, {MAX_PRIORITIES} au plus : ces thèmes comptent double)</span>
+      </legend>
+      <div className="row wrap" style={{ gap: 6 }}>
+        {THEMES.map((t) => {
+          const on = value.includes(t);
+          return (
+            <button key={t} type="button" className={'chip' + (on ? ' on' : '')} aria-pressed={on} disabled={!on && full} onClick={() => toggle(t)}>
+              {t}
+            </button>
+          );
+        })}
+      </div>
+    </fieldset>
   );
 }
 
