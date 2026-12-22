@@ -1718,7 +1718,7 @@ html.easy .small { font-size: 15px; line-height: 1.55; }
 .priority-picker .chip:disabled { opacity: 0.4; cursor: not-allowed; }
 
 /* ───── Jeu « Qui propose ça ? » ───── */
-.guess-teaser { display: flex; gap: 14px; align-items: center; margin-top: 16px; color: var(--text); text-decoration: none; }
+.guess-teaser { display: flex; gap: 14px; align-items: center; margin: 16px 0; color: var(--text); text-decoration: none; }
 .guess-teaser:hover { border-color: var(--accent); }
 .guess-teaser-icon { flex: none; width: 44px; height: 44px; display: grid; place-items: center; background: var(--accent); color: #fff; font: 800 26px var(--serif); }
 .guess-h1 { font-size: clamp(24px, 4vw, 34px); margin: 0 0 12px; }

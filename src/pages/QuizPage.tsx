@@ -174,13 +174,7 @@ export default function QuizPage({ nav, id }: { nav: Nav; id?: string }) {
             leurs programmes et déclarations publiques et peuvent évoluer.
           </p>
         </div>
-        <a className="card guess-teaser" href={hrefFor('quiz', 'devine')}>
-          <span className="guess-teaser-icon" aria-hidden="true">?</span>
-          <span>
-            <b>Jeu : qui propose ça ?</b>
-            <span className="small muted"> Une mesure, quatre candidats : saurez-vous reconnaître l'auteur ? 10 mesures, 2 minutes.</span>
-          </span>
-        </a>
+        <GuessTeaser />
       </div>
     );
   }
@@ -420,6 +414,7 @@ function Results({
           </div>
         )}
       </div>
+      <GuessTeaser />
       {nbQuizzes > 1 && <ProfileHistory profile={profile} />}
       <details className="card priorities-card" style={{ marginBottom: 16 }} open={!!profile.priorities?.length}>
         <summary className="section-title" style={{ cursor: 'pointer', marginBottom: 0 }}>
@@ -711,6 +706,19 @@ function PriorityPicker({ value, onChange }: { value: string[]; onChange: (v: st
         })}
       </div>
     </fieldset>
+  );
+}
+
+/** Lien vers le jeu « Qui propose ça ? », sur l'accueil du quiz et sur l'écran du profil. */
+function GuessTeaser() {
+  return (
+    <a className="card guess-teaser" href={hrefFor('quiz', 'devine')}>
+      <span className="guess-teaser-icon" aria-hidden="true">?</span>
+      <span>
+        <b>Jeu : qui propose ça ?</b>
+        <span className="small muted"> Une mesure, quatre candidats : saurez-vous reconnaître l'auteur ? 10 mesures, 2 minutes.</span>
+      </span>
+    </a>
   );
 }
 
