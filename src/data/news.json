@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22",
+ "updatedAt": "2026-12-23",
  "items": {
   "marine-le-pen": [
    {
@@ -30,7 +30,7 @@
     "date": "2026-12-21",
     "title": "EDITO. Le nouveau coup de pression de Marine Le Pen sur la justice",
     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOczZrMThxX1hHYldkX1VfTUczSGlqZkVjQ2hBN0pVd05KTS01SFlfSTRralJVZ0tIUXpwcXp5ZDBXMXlhMlp2RmVOUk9pSTByV1dpMzcxLS1aZEdvQ1BpdXdLcm9UR2ZpMzZiN0JWcG5zUV90UlMyeE1uQ3hlVDhZamFxQjc5VmVGSzFIcFE4MkNhZy1fSGZXSTdLZkZfQ0JyakJKS0hGWUhkNjNCeXFfWUVVTTlhM1oxR1ZKNlkya0lLVFZGU1FqNjlFeThXSlk0?oc=5",
-    "source": "franceinfo"
+    "source": "Franceinfo"
    },
    {
     "date": "2026-12-21",
@@ -63,6 +63,12 @@
     "source": "Le HuffPost"
    },
    {
+    "date": "2026-12-19",
+    "title": "L'ÉDITO POLITIQUE - Présidentielle: Marine Le Pen lance sa bataille de Noël en s'attaquant à LFI en déplacement à Colmar",
+    "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxPY0lyMzBvclpsYzNlVUFHLThmRkxuc2VJN0ZtOXltVmphSXpQc1U0cU1OMlV3OTc4cHNGcnVsWG5RekljNW1xQWpmeXlvaTZBbWlhNlVZZzRLSGJneDM4U1lBM3lmMEhUMC1uM2RsM01OVjU1NGhVWXJpQXpQTEdhbkpzNk1sUXpjaGtEZjFyTEdqdUZMZUxsS1ZBRTJfY1gzWktRWml0Y20yTWFqRTh6NjI5bkw4UmRuTy1Ha0NmZHdPREkybGdMOUJISFJmQlM2VWloZW52Mk5FcC1CaGFlR1FuUFVVdmV1dERBSGd5YTd5ai1hZnhFeDlNamFUTmktWUl3aTB6Z2U5V0tVYm5SdlcwZVlRSEpEQVZRR1FSclhsTGFyR3VJdg?oc=5",
+    "source": "BFM"
+   },
+   {
     "date": "2026-12-18",
     "title": "Présidentielle 2027 : Marine Le Pen toujours en tête des sondages à quatre mois du premier tour, David Lisnard talonne Jean-Luc Mélenchon",
     "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOQUtuUXRaVF8wdXpGajdRanktV2JteXZwYjN3ZHNwd1NrSThhRGd4c2E2WjlrLWx3R3VNRDdsc1VKTUpYck5vZjZsUi1rVS1SUnpqbGZObmtEenZTeTlzQ0w3OEZZTFItMHlHQUNhaDRWeWtucE9PNnYwM0h6REdfVldTOFl0MlAxMVBiVmlaQlVabHFldDBNcmltT3A3a3diY1NDa2V5X1Y0RHktbHRaeGZMTzZIRTE3dmFQUDI3TVd5SXdBUVVDdXEzd0RNS0VMeWxPOHVIYXpEdVpkbXhKVWRKdzFfR3dibERuMTY0OWZYNXBHbUhKZVo1YXB3eTktMmllU0RiMTAxVnVmQ3J3akc5WHJKaUYzRlJybDl1cUk?oc=5",
@@ -70,41 +76,47 @@
    },
    {
     "date": "2026-12-18",
+    "title": "« Je n’ai aucune raison de le retirer » : Marine Le Pen maintient son pourvoi en cassation",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcHBXbDFOMkZoakV5cTgyV1BoQ0VId292eU0zLWIzNFpENTlEQmhkN1BFd0NCOHc5M0lTSlFvd2IzaHRZNXpLam00TWcxem5VcTNLSVZZY2VWQjIxNDBISkJid2dCSHZ2dXJEdTlWcHgwb1VpQUtHY2tUUFhYX1g4cnBqN3oxLTVpdXhQVjdVNVNWLWctb0s0azNQY3VSVmM5dWtMeEI2MktTQWstMThxWWhGX1FJaDNS?oc=5",
+    "source": "l'Opinion"
+   },
+   {
+    "date": "2026-12-18",
     "title": "Marine Le Pen ne voit \"aucune raison pour l'instant\" de retirer son pourvoi en cassation dans l'affaire des assistants d'eurodéputés du FN",
     "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxOVU9SNVRtUVk1MmRDbURDZ0tDSDAtbjlMRkk0NU5qUFhyOGYtX2h6d2hzZlJaZ3c2M1VwU2lBRHdUdVJlckRZQUowNnJrWVVtSXNXRUN1ZTFlOHdaSVcwNTRjbGk4a0kwczRNRS1FTXZiMnJ4WE41RFRlWm9YaGZFck9PU3dpX190b2gyV0JHbmdHRnhUTk9oRGlBM2lPSzk3Z3RUN25QS1Vjb290TEp4Ykt4dWhvVUJBdW43RGdHcVpPTG5rRTRiWXF4dkltSU04dFNEZXQxOWg0S1hqcGF5YVZ4d294a3g2cjlKVmRwVDgyYmNfRVdRMWlYWW1lTlJ2by0tUkJKZmpKUFJtN0FuSVJWWWhZZXplTWdSWXBTcENKUVR4?oc=5",
-    "source": "franceinfo"
+    "source": "Franceinfo"
    },
    {
     "date": "2026-12-18",
     "title": "Marine Le Pen affirme qu’elle n’a “aucune raison pour l’instant d’envisager de retirer son pourvoi” en cassation",
     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQSjR3WVlyU3Z0aE93TVR5d1ZjaVExSXhZOGdFYkpmZU5DQ1ZUTDNEa2pMUV9rRUs0MXFTS3lGNDgxb3pSMlU5SGZtRmhNb3BFU3JwR0hFc21MeE5XcDBqamRFUVJtQzJFc2Z6dTdEYlpEdEJaTFFZV0VIOUViUE5XbEFrTW84bi1lemJqbGY5SGJmdXdBV1ZXdi1XekFmeUZrckhmMWotUjBDdFZzV3lGdU9vTE96UVkxMWZQUzRUMVZZYU1VWk9CYjJ2U1ltWThwbFNjZ25pR3J5REZoVnJ3bGpFbWI3ZE9KVmludWg3QXhDVVIyTUNmZThHTkpJbndyWE1ZRkpGU0JBNmhBekd2UTFYcTlRM3M?oc=5",
     "source": "BFM"
-   },
-   {
-    "date": "2026-12-18",
-    "title": "Conversation française : Marine Le Pen et Marc Lévy en replay - Conversation française",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVUhsS2pTTzU3OFo2Zi1vWXhGS0VKTHQ3ZlMwNFpHMWdsN29nLWlPNDItT2hOZWNwYmNfc3c4RTdMNTlzSEF5ckxXeDFRVXVTX21ycndOQTNBSHRnWE95RldkdEY3R3FjZVZHSHdIQkVNVGQwRE9ENGZIeDA3dmN3dUJvYjdKZUg5VzA2ZV9ncVJnb1lpc0hmMmY3ZmdIaDZCUDNlNTItUHphc3o2N3NaXw?oc=5",
-    "source": "France TV"
-   },
-   {
-    "date": "2026-12-18",
-    "title": "Les avocats de Marine Le Pen demandent à la Cour de cassation de se prononcer sur son inéligibilité",
-    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWmFrN1hDaTFpNzdpUG03S1FkTlkwalNfeDJSNzVGZnoyUGljNU5qaUJibDVRbVZaNVpHSmNNZ3M4VDJSaS1tR1JHQ2JDdDlpTXRGQlNtSnZYNVU4dkQxelJ4ZGZSbnhrR1h2MUJJU2hrUGpZVzJhMDZEd0w4bGZjOHl6Yy1lRVpaekc4VzlxNzB6aGctRUxfMjBJRE0taHZLVzRQemttVDU5cVZXY1hvRTVHN1dwRi1BelNjazJFMFRURU1RbGlVT3F4N0liUzRWZnptZzBVVW5ieWtuaHZ3UGpHWQ?oc=5",
-    "source": "Le Figaro"
    }
   ],
   "jordan-bardella": [
    {
     "date": "2026-12-22",
-    "title": "Frédéric Chatillon a travaillé pour la campagne européenne de Jordan Bardella, malgré les promesses de Marine Le Pen",
-    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTmF3UVlUZzBJajExdi0yTjhuQnotS3JZd2kxa2IxU0Iwdl9nMWF4X2dEeFljV2J5TGxxSXhVSW9Za09zaUpCaWk5N0gwM1p2eDh1UU9lZ2l5TTlPNkhJcV9ZU3lqejB5d0J2S05yd2had2QtTnhlRDRCUWtLVktfM0JPckJZLWc1R0U1U2pqQ3kxckNOcldCU1dCMUFNVzJsbzJmWkhtSTZoQVNEWnplZTB6Ni1hbWIxTXBsYzZPNDFhbGxiV0dmbUZvUlJBcFQzYXpKcW1pdnNZTXlvMEszN0k2Z2M?oc=5",
-    "source": "Libération"
+    "title": "\"On fait caca sur Bardella\" : cette chanson de manifestants diffusée lors de la fête de Noël d'une école crée la polémique, l'association de parents d'élèves présente ses excuses",
+    "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPRGJDMEp0aWZqM3RBcDFJWnhaM1JMNHRIbWhheGRSM3VqajFfWGJpcVpQaDBvVHVNR2VWOG13TEZwSHdBZTE3dHI1VzFSbWJFbUQtdWRjWVlDaU80dDE3b2xTaFRIVHlDY0d1N2YxSzA4SlQ0Ul95eURJMWI3LTRUU3pTQ2MyZ2Q2a0tqQXRLZ1QxbHBONjI0Z2o0NWtWQkdrbHBIZDNFdFJFeWhCOEY2QkpoZzNPVThxLWRzRmtJRTJjY0NQc090ZVFzU2lYLXNHTTZ3ek1yaTlqMWhyNUtjaVh0U2JvaXYzSHZnM0hMLW1ib3MzWmVuRkJkQXVHVTJvV3JmM1FQQmk1ckcyc3NyV3h5NWJyUlZYQmNpYkZybjhuWnJuR2tQbjROeWQ?oc=5",
+    "source": "France 3 Régions"
    },
    {
     "date": "2026-12-22",
     "title": "Messages antisémites attribués à Bardella : quelles procédures ?",
     "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUXVTZmVBS3RDV0NlVEFsSUQxTVYyVjNNNWpvTjFhc05EU1RQWXdaUHJoWFdnemZ6alZFWWc3RVAwbzdTTW9VOUlPMVFBZDNSeXBSb0x2YkRVdTVrdDJiTkxPWlZkaW1sTU9Mel9Bd0FwdkpNUGFfZTNtdEYtc2hUTlRPeW1hTFFwazdxQ1Y1Q21zWkprU3FTMWJtS3hiOEdDcm1ZX2ZPMmZsTTg?oc=5",
     "source": "Le Club des Juristes"
+   },
+   {
+    "date": "2026-12-21",
+    "title": "\"On fait caca sur Bardella\" diffusée dans une école d'Orléans : l'association de parents d'élèves s'excuse",
+    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNNEhaazFtbTFlLVNUNGI4ZVBwMVBDY1FQZWhWa2h2eGNWaFpLOEltRy11cUVVT1lrTExBeU1IMkl1YmRJM0dGY0FXYjh1Z0RBMi1uWW9BTlJybWxtQlBfOEZpbDdFQkJsdVNGU245RVRaZ3pzM29NVFljOVVGc0VJNU5BRV9ES0RxdTJONlA2TzNpT0ltMHRiS0puQ3QyclNhaEVFQnBRN2VEWEhCN09LcVIyRlFzTlhPSXhVbEFSUGthVFFUbGN6a0ZkNG1JVWxLeVZzNmVRdHV2SkpVOTJ4a2VVZnJOOE5pRkp0bDVZT2NOTUFEX2pNU011Mkh1OVhIYmtVeQ?oc=5",
+    "source": "ici.fr"
+   },
+   {
+    "date": "2026-12-21",
+    "title": "Frédéric Chatillon a travaillé pour la campagne européenne de Jordan Bardella, malgré les promesses de Marine Le Pen",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNTmF3UVlUZzBJajExdi0yTjhuQnotS3JZd2kxa2IxU0Iwdl9nMWF4X2dEeFljV2J5TGxxSXhVSW9Za09zaUpCaWk5N0gwM1p2eDh1UU9lZ2l5TTlPNkhJcV9ZU3lqejB5d0J2S05yd2had2QtTnhlRDRCUWtLVktfM0JPckJZLWc1R0U1U2pqQ3kxckNOcldCU1dCMUFNVzJsbzJmWkhtSTZoQVNEWnplZTB6Ni1hbWIxTXBsYzZPNDFhbGxiV0dmbUZvUlJBcFQzYXpKcW1pdnNZTXlvMEszN0k2Z2M?oc=5",
+    "source": "Libération"
    },
    {
     "date": "2026-12-21",
@@ -170,22 +182,22 @@
     "date": "2026-12-18",
     "title": "David Lisnard, Jordan Bardella et Eric Ciotti critiquent Emmanuel Macron après que l'Elysée a contacté Hamza \"La Douane\" pour sa demande de stage",
     "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQQXBHT1B3R2hlWXo3S3hGc09vcWRrSGd1UWFVZF9icTlLdDRKdkZmNTdWeEFUMzBzOTNPeWVuVXNMQVhQSUpSWjVOUGRrTVRzWnkyUjhqeHhrbm4ybXN0QkxNaEp0UkRNMFN4MlFrcUhNU2pHeWxnMEdTQnJmODdrLVpjdFVWM2dCbkJJT2ZDZTN2MEhYTDNKbzhTZzVLRFdMb2J3WU9kbHBPV0NEMFpoNWpud1BQSnItZUJFNnhpUEhvelZzeG1YMG9fMmtMU3FSNU5NXzVkVUN1R1pCLTgzVTZYbDdtRzJCSTctYVVOUjVlSkZaZzh4V1Jid1MxSGxlZXFlWktmUzdGbnFNQ2xkZ0tneDBubVo3dU9zcW1OWlh4NlVHTFJvNW1TNWh6cld6?oc=5",
-    "source": "franceinfo"
-   },
-   {
-    "date": "2026-12-18",
-    "title": "«Travailler autant pour gagner moins» : heures sup, retraites, taxe foncière, Jordan Bardella étrille le programme de David Lisnard",
-    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQQjhjbllvV0wyU1dfYXdndkRUOFE0eEMyNUZBRlNZOHhNQlEzZDd3eTB6aHRldGpVYXlCY2RaS0lqTlM5R2gtMkhXY3lNS3pMWFJ0dGg0MC1jeTlYQUVVSjBZU2MySUdBQ1NNR2pGNXdtVUlaYURwQTdnSmNNZEc5VFVMczJpaE50ckJXQlVIWENhR3dfY1Fabm4xZTRWM1BNTEpGWjdaWmtUaHdzRmdtVVNzNDBmM0ZkTmlVMXhKZjhSRFhyU2poZDlIdm01YnB2OEZMTmZuTkNONkZlUElpSW5GYUhobml4M3Z6a29sd3c2eHlRVmd3YkFCR2JxT0t3SU9jQQ?oc=5",
-    "source": "Capital.fr"
-   },
-   {
-    "date": "2026-12-18",
-    "title": "Jordan Bardella et la princesse Maria Carolina fêtent Noël avant l’heure : les photos de leur soirée dans un sublime appartement de Paris avec vue sur la Tour Eiffel",
-    "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQTm8wX1MtUnJ0alpKWmJyOUdrSVljbVRRVmZTWTRVVXNKVU55Y1EybFZEdmwtS3ZZZnlBV0hqazc2a0xrX25fdlZpb0tvTTlteDdVdjY5MUJ4eHo1NUVYNWNnMnRUOWFLRU5aMnotRnN4UTZsU1l0V01ZeDVYc0Y5bFdxMm1aX1dWNzVxMzNSX0Rna1hXbGx3RWNfN0tPY2ZRMnF6SzB6ZldyT2xGOVU3cFRxLTdBdFRPU1ljQzk5cm8zV3lzdjNURUpJbEI2ZUtOOGdxQUJFdG84d3Z1SE1PZFJ5LWY4SVFxazJ6RWE5aGlhbC1oNVNESlF6TUs4Z0ZNVThqX25zOHdhTGZKRDA3cjYyS1MwYXZxV1BPMUxQR0VYY0NlQzNITE93?oc=5",
-    "source": "Gala"
+    "source": "Franceinfo"
    }
   ],
   "jean-luc-melenchon": [
+   {
+    "date": "2026-12-23",
+    "title": "Présidentielle 2027 : Jean-Luc Mélenchon veut limoger le gouverneur de la Banque de France en cas de victoire",
+    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPbWhMQkxORENSVmhhNGxrR3RrYW9MVUp3X21GcmdtX2Jlc3BCSmFhWlFWWXJiUENrQzVVc05tMXp4Wm84SzZaYktyOU13QUlxUFhibmp4QVN2MUhKNjJSQ2tKUVp1Z05fVDRBeHJ4V0ZWZ2hOUnBWek51YmdWazZNWVNWSkpFVERTV0otNnlTSGZjTnE3UGxGV0RUM2lLcjdHbE1MT3JGZzFxMXQ1dTZ1UEUtU1pNWmdtM3dkcFlWX1JhdDVaakdzTWM2RDM0S1RaY19jZlh4cGZDSTJiODRPaExnNG04U2h4eFRIUHVHajBZQ3VKRzMxUURn?oc=5",
+    "source": "Le Figaro"
+   },
+   {
+    "date": "2026-12-22",
+    "title": "Thibaut Bruttin : « Jean-Luc Mélenchon, critique des médias en chef »",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRnh5aHR1ejJ2V0RtdzlXTDZDQ0dYa1lidXk3b2F2cjhUMmoyZ0FlbW84ZVROUFRQakl0M2VadUJ4SDN1VlJVLTNIVjZwcUZ5NG41Nm5BM2kwYXV4MzA0anVRTTRYVjNUeFpQNVZxQ0ZTM2RZNDlBX2RtZi11QmtfMTF6YURPQUFfdlkyOHhENDZWdnpQa0xWbEVnQjFkWjJBdHdBLURHZnhrOVk?oc=5",
+    "source": "Le Figaro"
+   },
    {
     "date": "2026-12-22",
     "title": "État de droit: Jean-Luc Mélenchon estime que la police \"doit être profondément rééduquée\"",
@@ -200,15 +212,21 @@
    },
    {
     "date": "2026-12-22",
+    "title": "Le directeur général de Reporters sans frontières estime que Jean-Luc Mélenchon a \"déclaré la guerre aux médias\"",
+    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNTkdqb1VpdFZ5Nnl0b2w5ck83SU4yaHZacGhJSzdja1NXMVBhSzRVN3FuMFpmdU11bDZ5LWxraHpDc3dvR25ydkF2d2YyY1V4SnROTkI5M1BESUtWR2dDbjR6dFRHaWhZUlhFSzl5ZkRrdGQwMjNwUmR0TDYwaWwtT3hTdWw5RVV0VS1ZZ3I2NmlpTVpFMjRJOHQtcm1HMU4waWRqbHJCN3piOW5yanJLZmI3Y1NoQnM1TVV5V01iV1hOVm8xV1l2dVpudUxUdng1RVpWRzRrdktBUnZpME5lTE1Vc3VheGdBX3J2blVlVjRPdE1MUGkwQnU4WVNkQQ?oc=5",
+    "source": "Franceinfo"
+   },
+   {
+    "date": "2026-12-22",
     "title": "Garry Kasparov : « Marine Le Pen et Jean-Luc Mélenchon sont les deux finalistes favoris de Poutine pour la présidentielle, j’en suis convaincu »",
     "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNc2JTbEU2SzkxTUpmOVRTUGZPNHFwM1FXRnJXNmxLYUJFTzhMZGVFT1BrWTE5NzU0TVFmOG9VZnhSYTFFRVl4OVRCYUlPNUJ0SzBPYTZkY19obFRuU1NFeWxsd0dYU3pncmE5VU5tRHBQOWxQR1dmaUxuVzZybjJHdFZ0WGNOM0NTWjZMLUFHUXBHZ3ZrRjk4Ym9fQ21JcDBnOW9QcThpb3otVkFYMU05YnBMNW5VamtoT1Nrc3dXV3JXYzJXdUpMdTc3a0NrMUhPdWJ5Z2JhY2lickhlRDRiTHBqWXR3N3ZXQ012LS1fTTgyOWszU2IyeVdDbWdtUk9Eb042TURTVmRPV21ObjJoYXNMWWVkY1kwdlROZEF5YzJQVlRGOWRHbFhRQQ?oc=5",
     "source": "Le Monde.fr"
    },
    {
     "date": "2026-12-22",
-    "title": "Présidentielle 2027 : Jean-Luc Mélenchon veut limoger le gouverneur de la Banque de France en cas de victoire",
-    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPbWhMQkxORENSVmhhNGxrR3RrYW9MVUp3X21GcmdtX2Jlc3BCSmFhWlFWWXJiUENrQzVVc05tMXp4Wm84SzZaYktyOU13QUlxUFhibmp4QVN2MUhKNjJSQ2tKUVp1Z05fVDRBeHJ4V0ZWZ2hOUnBWek51YmdWazZNWVNWSkpFVERTV0otNnlTSGZjTnE3UGxGV0RUM2lLcjdHbE1MT3JGZzFxMXQ1dTZ1UEUtU1pNWmdtM3dkcFlWX1JhdDVaakdzTWM2RDM0S1RaY19jZlh4cGZDSTJiODRPaExnNG04U2h4eFRIUHVHajBZQ3VKRzMxUURn?oc=5",
-    "source": "Le Figaro"
+    "title": "Constituante, Banque de France, rétropantouflage, autonomie de la Corse… Jean-Luc Mélenchon explique son projet institutionnel au «Grand Continent",
+    "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPNzNoYWROUEhHdXhoV2xtZk1RV3d5M2dFNUc4SUxaT2xWVGJhcFlFVVpIa2tCMU9GSTh2Um1tNE9XMDVyWTJjc0treFVuOGpwQTVCVUo0YmR2NHpHMi05UkxlYm10NXE0VjdBbHpBOWFKUDZ2UkIyQjRuZzJTM1g2SXNxUDdQZlZGeWlzZmtJY1kwczE4Q0VOX2ZtLXVON0ZTVkpLanJKd0NVYW50Uzc4ME5IZTk0RUZTUzN5X08ycXFwQUtyM2pXQ2xMUmg3U0tIa1pKY0Y1bHlsUk1kZV94V2wxek85YTVIOVBSdWdwUkpTX0Y5bnBkTV9EX3h6OEo4MG1mVXVuYkh4V1JzbzE1MF95bDdLOV9hTXhySUprWXAzaEN2cmlBNVNpZWdPS3JBRk5NelpyUHE2Zw?oc=5",
+    "source": "Libération"
    },
    {
     "date": "2026-12-22",
@@ -224,15 +242,15 @@
    },
    {
     "date": "2026-12-22",
-    "title": "Constituante, Banque de France, rétropantouflage, autonomie de la Corse… Jean-Luc Mélenchon explique son projet institutionnel au «Grand Continent",
-    "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPNzNoYWROUEhHdXhoV2xtZk1RV3d5M2dFNUc4SUxaT2xWVGJhcFlFVVpIa2tCMU9GSTh2Um1tNE9XMDVyWTJjc0treFVuOGpwQTVCVUo0YmR2NHpHMi05UkxlYm10NXE0VjdBbHpBOWFKUDZ2UkIyQjRuZzJTM1g2SXNxUDdQZlZGeWlzZmtJY1kwczE4Q0VOX2ZtLXVON0ZTVkpLanJKd0NVYW50Uzc4ME5IZTk0RUZTUzN5X08ycXFwQUtyM2pXQ2xMUmg3U0tIa1pKY0Y1bHlsUk1kZV94V2wxek85YTVIOVBSdWdwUkpTX0Y5bnBkTV9EX3h6OEo4MG1mVXVuYkh4V1JzbzE1MF95bDdLOV9hTXhySUprWXAzaEN2cmlBNVNpZWdPS3JBRk5NelpyUHE2Zw?oc=5",
+    "title": "Projet d’attentat déjoué visant notamment LFI : Jean-Luc Mélenchon met Laurent Nuñez sous pression",
+    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOLWZveXZuRFBRSjBLOE5sOUVfMjYzOG8zNTFtMkFVUnlxb1NSMzlBYTl5dmYwRi1xb2xxb2hWZHJ6aTNEMGZXSm0zSXJpUEkyMWpuZE04WGJFMXRJQzRFVFZBVXNJMUdZdE9PTFNubEFST3R4RG9tcldYMWlQbXUteFVBakROU2prSTF3eWFjQ2p1aXZjTkVWSklURTVKZzJaUVI4NVB6Z1NISDlCVkxET1B6ZlRKSk9yU2VwSmJxSU11Y2RYTkJ3Wkw4dl9QY2pwcmZDMGJSTzI0SXlzcVd4blZpVTk4TTN4RTVDU1VwcVpDLWpTbS1QSHJSQkloWG9BbERUTDc2LXhQUQ?oc=5",
     "source": "Libération"
    },
    {
     "date": "2026-12-22",
-    "title": "Thibaut Bruttin : « Jean-Luc Mélenchon, critique des médias en chef »",
-    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRnh5aHR1ejJ2V0RtdzlXTDZDQ0dYa1lidXk3b2F2cjhUMmoyZ0FlbW84ZVROUFRQakl0M2VadUJ4SDN1VlJVLTNIVjZwcUZ5NG41Nm5BM2kwYXV4MzA0anVRTTRYVjNUeFpQNVZxQ0ZTM2RZNDlBX2RtZi11QmtfMTF6YURPQUFfdlkyOHhENDZWdnpQa0xWbEVnQjFkWjJBdHdBLURHZnhrOVk?oc=5",
-    "source": "Le Figaro"
+    "title": "« Il a commis une faute » : s’il est élu, Mélenchon demandera au gouverneur de la Banque de France « de s’en aller »",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQ1p6UmV1eE5FRl81RGtnYU1iVEhBTmNLYWNkZ2lSSXJkcWg2TnBSZVdzbEdzSTN0ZFRRSFphSGFlWDRFYkhlTmxpYUpyVkg0R01iTEt2MDBVaDlxTnpaR3BrSS1QamtmUGVoWmtHeE1nNmwxMFVERzQ3R1FDMW9xN19UbWpuNWFzakpIdzFLcEw3UHhieE10WUR6VEZvMmxIRTZsRmFOUXdBei1vd3FHUXZ5UXNOajYteGdDbnRNMmI3dTJYQkRkRWFyQklDUTIzdzdnN3ZGcXZqTGNCTERWQ2NuU09mNFk?oc=5",
+    "source": "Le HuffPost"
    },
    {
     "date": "2026-12-21",
@@ -254,35 +272,35 @@
    },
    {
     "date": "2026-12-20",
-    "title": "Projet d’attentat déjoué visant notamment LFI : Jean-Luc Mélenchon met Laurent Nuñez sous pression",
-    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOLWZveXZuRFBRSjBLOE5sOUVfMjYzOG8zNTFtMkFVUnlxb1NSMzlBYTl5dmYwRi1xb2xxb2hWZHJ6aTNEMGZXSm0zSXJpUEkyMWpuZE04WGJFMXRJQzRFVFZBVXNJMUdZdE9PTFNubEFST3R4RG9tcldYMWlQbXUteFVBakROU2prSTF3eWFjQ2p1aXZjTkVWSklURTVKZzJaUVI4NVB6Z1NISDlCVkxET1B6ZlRKSk9yU2VwSmJxSU11Y2RYTkJ3Wkw4dl9QY2pwcmZDMGJSTzI0SXlzcVd4blZpVTk4TTN4RTVDU1VwcVpDLWpTbS1QSHJSQkloWG9BbERUTDc2LXhQUQ?oc=5",
-    "source": "Libération"
-   },
-   {
-    "date": "2026-12-20",
     "title": "« Je ne cherche pas la lumière » : Matthieu Pigasse renonce à la présidentielle et soutient Jean-Luc Mélenchon",
     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOc0tNd3MzV0xZYzdpWUZ5SzJGSzd4YnVEU0dtUzYtaE1uUGZfZE5kbUltX2d6aTFQWGpyd1hwUThMa2lmaEdrWmwteHZVc0c3dlA0LTJwMGFSeU53MEx4Y2ZSMEJRcHB6R2hJZDRtcWdZaGVJNGdFTTZFU0dGSXRxaXdqbVJkRWhaaTZtVXh5bHdsSF9UY3Vkdkk2cEh5U2FzZFhyaWhqd0ZuSWJseWFCeEM5OVJUMnRlTktBakozNGx3RjdKaGtpdEtneHBKQjVPVTlrUQ?oc=5",
     "source": "l'Opinion"
-   },
-   {
-    "date": "2026-12-18",
-    "title": "Présidentielle 2027 : en Guadeloupe, Jean-Luc Mélenchon soigne les préoccupations locales et s’inquiète d’une élection « menacée de chaos »",
-    "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQdWJMZ09XUWQyOGNkcy1DU2JQUnVGSFloOURYMzk5aFJrM3BpaG5MTHNrV3RSVEtaRHRuZGRhaWMwckZSV1hweTFlemw1OWxvUVoxZXVIRTN1MlZlS1lkbmNxTlRYYlBJcWNFbHVNbGJjbGl3emhMcU1waEQ3VkhOR3NzSTBfUlZCaTlyTEVVTWdVUHI0SUVtUEFaRW53blFuZWVOdjkzbTdGMmNTRHZyMzBLVFc5aURyWTctSVFDZVdZeHZWMVhUa3F4bnJEdlJSQU1oTUZKTk9oMXNpMTlHcVo3Q1A0dWFvZnViMGlYRHNaUGtBWWFJQnRDa0JtOFBKQzE1QmtGSXNQck1EOXQ5U2JmcHJVbEt6MnRYRklJR1JKM1B3SzNGNzlPV3c?oc=5",
-    "source": "Le Monde.fr"
-   },
-   {
-    "date": "2026-12-18",
-    "title": "En meeting en Guadeloupe, Jean-Luc Mélenchon demande une clarification sur les dates de la présidentielle",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaFVwdHA2RU1Xa0pqU0t2SjVDeDZOaElfRURBRVk2ZTZ6WmF2WC1lQ1FSUENKb3B4eFdoRnk0bmp4MFJCUVFib1RUY2J1dmRhTldLREhFY01SNkdIZW1sTU9vWWx1RThfWkFxWFRoeEdwbTVlck9CSldpZHhwWjJ4UUtuVXpIZjZiWk5YTEpXSHhrd0VPSWo1ZlJ2clhldTJ4WTBNWHNnUWs2aFowbWpSbFBCcXF0NEtUeXdKa0M5dw?oc=5",
-    "source": "Radio France"
    }
   ],
   "david-lisnard": [
+   {
+    "date": "2026-12-23",
+    "title": "EDITO. David Lisnard n'en finit pas d'engranger les soutiens pour la présidentielle",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPOFVuQzBlcmhISmFXWl9PQkkwNmtzUjJSUXpwQ1VvVzJmS0hvOTB5bGRxaWpJUEw4ZWp4dWdKV2k5X2xLVHpESHkwNlFTU2kwWGhPVURUU1pWY0Q5VTJqUTFuMWZ1QVd2c2YtZFkwdVR6UmlaYTNELXFHb0VtYllvd2hkQl81dWFvWXhyTUlqZlVMNlNTanFOT3lhLXJtdkk5YWdiQlQyWHRlTDZKYWlyem5mbE1oQldpZzdGQXRMTlUyb280NUdfalJhLXBMNngwNHpadFpwX3p0d3B4OUlrYlpuUnJfNHc?oc=5",
+    "source": "Franceinfo"
+   },
+   {
+    "date": "2026-12-23",
+    "title": "Présidentielle 2027 : David Lisnard dénonce «ceux qui, désormais regardent vers moi et perdent leur temps à émettre des réserves»",
+    "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOU1FDRFh4T29ob3Z5bGwwNXBSS25jRDgzcFcxTWE2Yk42Z2txZU9LdEZtbU1wamhOSW5vSm5fNlFLOGtkOTREY2tlOHp2NkQzYVJ6cFB5cUhUUDlxcHoyc0J2Vy1kTEI4THdocUMwSWgxSWRrRG1tNjhITHpzOHppaS0wVU00cUhLYlprc2ZJOTRfVzhzWnRFVzliaFpuMkVsNFpsUFUxSTFEbW9xY2czNTRwSFZycUdNMlJhVjBuRW5oOUhwSmlJMEVxZ2E5cmtSZUVqMmhtekpiRjNnbmJmNW8xM2ZYa2N0MHMzcU9hYWswcWhxeE1wbmFBM2dDek03d0ttZUdvZWYxVTU2SHBNbQ?oc=5",
+    "source": "Le Figaro"
+   },
    {
     "date": "2026-12-22",
     "title": "Présidentielle 2027 : David Lisnard est cousin avec la femme de cet ancien James Bond",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU2Znd2s3YWo4U0xKUHRZMFVGOU81ZFd5cy1HdlNNcmIyNUcwaE9wenVINUEwVmhfOU5JdmdLSnctUG5WQjg4QmwxUllDN0hkSVJBVVVrdnBWMEZyX0FhdWV0STdIN2lHcXhCMzhEOUtXQVRYZG84QWo4M0VZSFVVdFZsTml2XzJvSnFCSkZ1bUJaNGRTYTZwYzVEcklnS29TbFYwNmw4Wl9CSlZfc1JXZV9jSXNCd1RQ?oc=5",
     "source": "CNews"
+   },
+   {
+    "date": "2026-12-22",
+    "title": "Vers Sarah Knafo ou Bruno Le Maire ? David Lisnard contraint à un grand écart scabreux",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNZWZYWDVmY0VJR3dPZ041WUxqblRHcmVEVm82Vk56aWN5YmZ1Zkd3dHluczZYdTV1S1FTSlVXSTlqUG5VYXdFdEhRMERoV3ZtU2JwV2UxZ1JmUEtnejdZUEh0dWwwTE1aeVdhaUwxWXhwdWVQcUcwdWZGZmhwUkZScUs5TjRwUUNaMGFVVWpIcEhVOWVHWUJnN05YYUwwWDQ4dVRxajVyMGRSc0xmbDBNSkpiOFdCQi1td3dzLTJ3RXU1TUhRZG16SFJIeEFxV2pVY0FaOVd0RVpNeGhCYnB6UkRyV2Y4NURSY0tmXzZ3?oc=5",
+    "source": "Libération"
    },
    {
     "date": "2026-12-22",
@@ -292,15 +310,15 @@
    },
    {
     "date": "2026-12-21",
-    "title": "« Aucun projet doctrinaire ne fonctionnera » : l’encouragement sous conditions de Bruno Le Maire à David Lisnard",
-    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUURTeVlvODRIY3lwZDl1N1ZZUnlTdUFReDR5NGxVekw2Sk5wVW1rRUhLb0Y3aEdzRWtvNGlRSi1DWVN6Y2s3aWdCdWMzTENRcXZfVTBreTdaZjRNTU9ZM3JWaUcxaWJnZl9kTGR0bHdnSm1lM29oOWJSVlc0eHI3cTRBbmk1a042QU5lTjd4MWdoMW0wRks5NFpETVR3MWlWbjBMQ0RiMFNlbFRYRV8zNkpfdmpVcnNXcVlrZHVxMWZ4STdxQ0t0azV4VUhVMmJkWUxLV0ctN0pSTnNFcExqUS1qa0xweURDMFZEeTlZT2NfTVhEV2loSQ?oc=5",
-    "source": "Le Figaro"
-   },
-   {
-    "date": "2026-12-21",
     "title": "David Lisnard, « divine surprise » du grand patronat",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONDc3SmdELTdCVHk5R3c3bjd6TWtaZ1lPLTdTMDlkeXEyT2RtS1RTd05TQkY4VXBNM3hGbnJvZDNuOE92VzhqNDY1WHloaUZseVJyOUd4eHZhQm4yQVlKN2NldlpuRGN6R29maVFFVXN4RHBldkprVHA2eDFrTl81XzRsdlJUV0pPcXh0dUtoWlBMZFZQdkZIQVBn?oc=5",
     "source": "Mediapart"
+   },
+   {
+    "date": "2026-12-21",
+    "title": "« Aucun projet doctrinaire ne fonctionnera » : l’encouragement sous conditions de Bruno Le Maire à David Lisnard",
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUURTeVlvODRIY3lwZDl1N1ZZUnlTdUFReDR5NGxVekw2Sk5wVW1rRUhLb0Y3aEdzRWtvNGlRSi1DWVN6Y2s3aWdCdWMzTENRcXZfVTBreTdaZjRNTU9ZM3JWaUcxaWJnZl9kTGR0bHdnSm1lM29oOWJSVlc0eHI3cTRBbmk1a042QU5lTjd4MWdoMW0wRks5NFpETVR3MWlWbjBMQ0RiMFNlbFRYRV8zNkpfdmpVcnNXcVlrZHVxMWZ4STdxQ0t0azV4VUhVMmJkWUxLV0ctN0pSTnNFcExqUS1qa0xweURDMFZEeTlZT2NfTVhEV2loSQ?oc=5",
+    "source": "Le Figaro"
    },
    {
     "date": "2026-12-21",
@@ -349,27 +367,45 @@
     "title": "Présidentielle 2027 : David Lisnard signe une spectaculaire progression dans l’opinion, selon un sondage",
     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZzlYcGgyRDB2WkRIMXlqWDBMNXphandBNWk3azdlMWU5NmVFX0tRUnhfeHcwem1rb0pOM2tkTzR0UFo2UFE4U2JoMHN3cjV1V1RMeDZfYW1wYmRZaG5oYTBWX2lTLXBfaWdldGxRaW9BVktfUFpROHdrVmoyeHowWUlSZ2dRcFZia2txWi1xb3RsTlZSU2I2YThZazVqQ3JqMkw5RnFuN2lUMTZycTh4VTNTTjFWY2lsZGlpTWVPbExMLUpBZUNtSVdVY3l1SXNaRGVZZ2JsRlRBd3c?oc=5",
     "source": "Valeurs actuelles"
-   },
-   {
-    "date": "2026-12-19",
-    "title": "Présidentielle 2027 : David Lisnard, une vision du monde à géométrie variable",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPaWlqd0YyeG1QYXY0dkxIQm1TRWN3ZHd0eERacG1OVjB1TVZvZFJSdnBPbkJManhkWnZReWltVnktcXdjaVJ3YkN4V1JFeWxGWTgtcm9yY1NOZS1yX21NMloyX0w2dkZuRGROTktQX3YwQVBoRjE3ckxlc3BHUDN0WWphQkZmaXptcFFNSkZSc1RrY0Y1dlI1Q1RHanZmaG4tRkt6SnFFMjZXaThIM0xyUDJPN1NJS2RjdmJJMTRfS2hPN2lLczVaeVhnMEViaTdPMUhTSTRPdDBxWlQwdUlj?oc=5",
-    "source": "Le Monde.fr"
-   },
-   {
-    "date": "2026-12-19",
-    "title": "Présidentielle 2027 : David Lisnard, la tentation d’un libéralisme autoritaire",
-    "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOZjk0TEhsVm5BMF9EM0J4N1VOM0Y4eWt5R0NQYkFfVUx4Q3pwbkROY3NqOV9WU0pac19DUHh1STRKZ2hlbjNPM2FEeTFGRXlJSkJqUDRTdW5wdm9tX0RjTGk5U3pKek43S2RzVGR6bmdNWS14dFFBLWlSSHZydER5cFM4RXljOVdoeXhMYW00SnNDSmpzcllCUkMxTGh5elNLNEVYakxrb0JuTXNkZERtRGFCcHZ3ZGF6b1EzQkg1SHNOd2NVa2FBOFZ1amN4MlJIZndycFZLUGdDZXJqVWRaMXljZ2M1QkEzNWdzX054VzBWMEhJTFI0NlpnVGxPLVVVd085M2VUcXh2WkhtRzNIMWoza1Y?oc=5",
-    "source": "Le Monde.fr"
-   },
-   {
-    "date": "2026-12-19",
-    "title": "Présidentielle 2027 : la candidature de David Lisnard rebat les cartes dans la fonction publique",
-    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNMEEzQ3g2ekxSZi1TVmtocGExbFVVSmdNU3Q4QkJoWFBwdjI5S3gyTm5xNG8ydVhNMzA0QkhiN3dtajlaR051NmtrN0p0R29GX2xGTTBnN2xOMUd0WTJYVVR3MmMxZEVGdUwtbXR4dTVTbjVQWl9qc0huVnRYanFnUVpxU1pFNGgtRDBCNWVfSUxvNEZJbGthdnhrRUZZYXhsaGNqVURTODVkdzVvdTJxMmFpTHpYWXI4eEVVcjE3cUNyTVdsdzVSRS1zTEhIeENIUGxwY2NqV082ZkR2ZEkyOUNTRXhQSFllbERhNEM0bW00em5vX0ZMMWdR?oc=5",
-    "source": "Le Monde.fr"
    }
   ],
   "raphael-glucksmann": [
+   {
+    "date": "2026-12-23",
+    "title": "\"La dynamique est de notre côté\" : la campagne de Raphaël Glucksmann peut-elle décoller après les ralliements d'Amine Kessaci et Bernard Cazeneuve",
+    "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPcXZ4Umtsalo3cERwT1pHRHBZMHpxal95WUswZjV3dGZ3M0NVQUNadTZmZzdNWndWTnhoM3BxYXhvVFVHaHgxNFotX2k3aVRSZU1oTXBsZGNHSkF5QlpBek1aY0hWSkRwMUVobVlMZzR0NU9Dc2pnT3p4RDI1UjVVMGpOSDZDR1pvZlhIV1BfVTA4ZjBTNm9aa3g3WUoxMEtXWE10TXNGU1Y2YnpDNnJjV1JWT1lKNFNhcll1X183WjlnUHRkWVQzQmRNZS1vTHV3N0tQU3U3RUtHTDVmVzMwN2xJZmI1N3NYaTdvbzJRai1VTWt3SnprLUs1TWdLX0lQQVZ5X3h5U1FaNVRUWl9UbFB6TFZla05HQlJ3?oc=5",
+    "source": "Franceinfo"
+   },
+   {
+    "date": "2026-12-23",
+    "title": "Présidentielle 2027 : à Marseille, Raphaël Glucksmann vient chercher de nouveaux soutiens",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPekdaNE1TYzY0RFdpM2tvRmZWRWR3ZmR4REFrMDZPb2dKRXYtM0VsQzR3aHdndWhaRW80Ykh0aERwRktnZEY3VDljMTRMLXI0ZG85RmFZcDZxYzVDX3JzYmRMRWZ2bTd6MVdHTkdyUWNqV2dqUUpjYjdSd0RFbzNaUmRfUFBoQUxsWmwwZnBBb1BnNW0zWDR4U1pEVDdRcHgxRVdnZmx6bUg1RVlWSmtzOWpueWpLUXZvWTlZalBmVUtOYXFQczFWMHlZOTVZMjg?oc=5",
+    "source": "mesinfos"
+   },
+   {
+    "date": "2026-12-23",
+    "title": "\"C'est bon pour les sondages\" : Raphaël Glucksmann soutenu par Amine Kessaci et Bernard Cazeneuve",
+    "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPSTIxOGItTGhBVEVqMnk0Yjl2SlJ6M3B2S2xCZUlhNUxGS255Vmt5UDg5TWZLQm5qc2RiS3UxVWRTaXU4NXhRcTY4VldlZ3FxWFJMWTRGeHo3V0Vaa1N2SS1pYWNBYVhqb2VDd0x1SUlBSy02c1NteUlUa1AxUWFLR1ZrMGJ1b1pGeTBBUzNYNGpTWU9JbGgzbmJ6Q2w1UF9GenZpMk85RWdHaTljX2dSSFRYWXhHMy1iUlJYU3RDb3N0clNWQkFkS19VSTFIM0stSXRXZDRWaGc5ZUtnUDJLdW5yQ2FJaENvQWtKN2Nsb0VNalJENjJSVVhPZFV5VWZ0eTc4OGVIUzhHci1zVlRVcnBSUlNDbW1XdXJvZ0pLanhnX3JwdWhWNk9B?oc=5",
+    "source": "TF1 Info"
+   },
+   {
+    "date": "2026-12-22",
+    "title": "Ralliement d'Amine Kessaci à Raphaël Glucksmann : \"Avec quelqu'un comme Kessaci, qui a subi ce qu'il a subi, on ne ment pas\", assure François Kalfon, eurodéputé PS",
+    "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPLWZUUEZ1UW1hdFZiTC1YRVVLeTlreWZya1VQX083cWc1aTRsdWhyMmlieENXcmFFUm80NGpaNXdXRGRaZE9sYW5lcGcxZzR4Szd5NGJmc3hwaGRXLWFlS3hPWkYxRVZMVnppbWpIeGJPVFpmd3lwanFYRkg1TjFmVkIyM2E4c0lQVnBRTEV6dUpqNXMwSTIta01NYmI2T3h3Mk4tajRVTkF4WDRRSnhPaHBjQlZqc3prellKT29nTW9DeGJ6VmNELUxRYnFxMHBfTUFQNk1sQjFLbF95OHpxYlNRTTZTOHNnaDFfRW5pS2kxUDRxZ09aRk4yU0hqTlF0ZEdtbXNreE03VlNXTE9GZWlRWnk4b2lMX2pqeklTNk9HRkN6Y21ILVg5RGdKMm5IY0pmYWtGRkJWWm91Tm1sMTEwelprdw?oc=5",
+    "source": "Franceinfo"
+   },
+   {
+    "date": "2026-12-22",
+    "title": "Présidentielle 2027 : à Marseille, Raphaël Glucksmann acte le ralliement d’Amine Kessaci pour lutter contre le narcotrafic",
+    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQZ0NFaTBwUS1wc2xoVVJlYVZrUnlYV2RGNnNaMF94dUpSczdtMUVkN2gwU0F1M0V1UE5fVFJidDNIOUdGemFLUlNYMGNxdVNReTA4WDhwcU9nVzdTV2JPTGdSZVNhZTU4cV9La3RCdUZOUGxVWmVwZGJVaFk5VWpqZjFyb0lLWUVjSk9vM3FBNGgwdlA4TTcwLTZ5Q1U3QTYzbk1NWVFhOW5Yem9mN2wxSElIQU5VRjhURTJEZmF1U3BmMnVHNGM3alF6Z3VfWW9JaDNxSXZiT2x6SmxGRmVVNWFNWUpYZjZhTmpUcVB6VXpoZV9NNVp4M1FXRGR5cGlF?oc=5",
+    "source": "Le Monde.fr"
+   },
+   {
+    "date": "2026-12-22",
+    "title": "A Marseille, Raphaël Glucksmann salue le ralliement d’Amine Kessaci et s’affirme en «garant de la sécurité républicaine",
+    "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPMWVWbF9TQ29rUTJvRllQeTNiVjluT3F5MEQxYWRPZFZIVHZSWDBKTEg0ejRXVEhlZ2hjcnByR1F6SnZIQVJoS3RsYS1LUzloamxTZVhDOHU0X3ZaZ0lRb3lDRENzMWo1alRERjljdFdIYXBERnpoR2pZcHNYRzM2T0NXeHFDMkxMZTh3REVUXzRqS1VRV1BOekgxWWtBUXUwZ0pBOXBXU0JySHVXREhWcHFxZDFVdkQ0THdRcGppZEhKQlB5ckVyRUozVmwzalY0TVh4UUwzelU2TFA4UnFVSzdWUlU0TlEwam1XdEFYZG9iMkZHcGotZlJVSm03QTEyRDlVc3BKWS1WZmlEYjVnMFlRMkpzdFVZMlo1SkZfQi1BRVZ4WEV2LVROWFJXYi00bERTZGE3dXBieGJmS3c5dFgtYjlFbVIwRzBpbW5BMA?oc=5",
+    "source": "Libération"
+   },
    {
     "date": "2026-12-22",
     "title": "Présidentielle 2027 : « C’est le début d’une deuxième campagne », comment Raphaël Glucksmann prépare sa rentrée",
@@ -381,6 +417,18 @@
     "title": "Présidentielle 2027 : Amine Kessaci annonce son soutien à Raphaël Glucksmann et quitte Les Ecologistes",
     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPemZubzcybF9GM3lJbzZrZ2xGS1BYMWVXemtKc1c3aVNhc2JiTWJvMU0tUGJMZ09wTTdWeC1QSzI2UEZMS1BhellRX0JCSnlfZmgzWnc3ZFc4UzBTeE1uZG1CMXRLMDZ0NkhqZzhHek1fSEZnVmZ3Q19oVTZxZWg3MVZzQWpUNFp4NlFlMWFwYXEzWlVmdk9lcDVZMWpHTWhXYUMtbEZqNEt2b1RIb2lmaXdwcS1DTS1CMll6bmhUajJCY0ZqdTRtT1JPNnRxUUNkVzczV1dWSlNsci02LUhNeUxrMHRoZV9LMGxDRmFzdzdtWTZEVjlmclh3NlFIQmh1TXc?oc=5",
     "source": "Le Monde.fr"
+   },
+   {
+    "date": "2026-12-22",
+    "title": "\"Je suis très fier\" : Amine Kessaci acte son soutien à Raphaël Glucksmann lors d'une visite dans une cité marseillaise",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcU9iSTdJRnQyalhHenB0SXNZdWdRR3FGeVloeU1WWFJjY1pEaEFxMHozZmZ2TFhTQVdfMVJkWU9RWUJ2cktHRTRjTG1oNVI3cVRqbUNoSHpGTHN6RkRUa0lHSWhGd3JkRjVLMG1lbFptZVZfU0pxZ0pvckdtQ3NnR29fZFVFbGJyZVdSODBoVnRnY1JneVpEZ0U5SXRnRVQycWp3X0VGTlBpbElQSTZPMnpKZy1IenVibThmRDNpMEd2azdWNWhQWlNR?oc=5",
+    "source": "Radio France"
+   },
+   {
+    "date": "2026-12-22",
+    "title": "Amine Kessaci annonce son soutien à Raphaël Glucksmann",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRTJtYlpKamtxa1JyZFpPZ3JNbDNuSnFSYXc3WW9GdzBtZnZoeFZFcU9CcTVXUnVudk90dGlYVkxsOWdJQkwyVlZ1d0xzUnNILXJXLW1OSTBwOHR3SW1YOFEzMTI5cllvZUZ2ZTRfLVhLNDI0TEpydDFLeDN1VWNnbko1U3dUeV90U0gxektHZDZmNDNGbnItS0pmMFRuZVRfWEx1UEdFWnRxcWYwSDk1czhVMVZZak5JRmZPWGYwOA?oc=5",
+    "source": "Franceinfo"
    },
    {
     "date": "2026-12-22",
@@ -396,72 +444,30 @@
    },
    {
     "date": "2026-12-22",
+    "title": "Amine Kessaci rejoint Raphaël Glucksmann: \"C'est aussi courageux de rallier le projet de Jean-Luc Mélenchon que celui de Raphaël Glucksmann\", pointe Benoît Biteau, député Écologiste et Social",
+    "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxPSXpCSXdyYnhnbWMtSEdXSnNHakhHRVNNbnJFek5kSDhId3MxT1U3TnJMQzhleHowemotcW4zNTM5T1FDNTBmdjN5RU5OZWlVMmpiU0pYcGN1V1hQTG1YV1I1eU8tOW92R1J5Mi1XczZ0RWs4c0hyMU1MaW9mcVFSc0xkWVVYVjl2SFFkX1RWeFpEdlp2QlRURHk3ZUdCbGIyQVZRY3REMV95cE12b29rRUUzbElvMHBacEJwd3JsaFktMXp2dmFyeTBHV1RtMkpnYk5XX1FhUlZ6Z1hNZ2VoZHVpSTdOSGlCSWN1RkdQb2hSdnVnQjBTbVk4ZGxIVTI2VjdGa19iSl8yc0RZZjhqdnRwUE84X3VBSzI3Q1EweWFHc04tcS13ZU5RemRFaV9NZjgxbDhuUFBpRnNwbjlXV2s0a1B0M2JnNnMyZ044V3htLU0xeTlOYnc2ZWx2c04xSVk2bFlIaGFGb1QwaVl2SnJkdmV1MXk1bzZpcGxGZlAxTlFB?oc=5",
+    "source": "BFM"
+   },
+   {
+    "date": "2026-12-22",
     "title": "Présidentielle 2027 : Amine Kessaci a officialisé son soutien à Raphaël Glucksmann dans un lieu symbolique",
     "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOa0xTaTNIaUsyN1NaSEEyd0Jrb2Z1dHczVjBUb2c1WGFHM0VwOEljOXg0b05OYm9DWnJ4M3hVY3ExM0RBYjhvcDdyYUdpYkwwUzN1QkFnWDhBRDcxc2hpaER1NG9Oa3NNQUFaVmxoS2tfMndUSW5najhCcHlMQTNpckhheDZWQXRGU2FZcTRVQnlRSTkxSFkyd0FLRl9wZmFsM2lNbzZ4dWlqdjNQdnFJaGs2WndaSUtkeE9RMV9RTHFZaDVCSXpVNDNscExINmVLV05nYXpva3UzOUdfTDBpbEVKQmF4REkxZXBwUlhwM3o4NFM4RnBJ?oc=5",
     "source": "Le HuffPost"
    },
    {
     "date": "2026-12-22",
-    "title": "Raphaël Glucksmann estime que la qualification de Jean-Luc Mélenchon au second tour de la présidentielle “serait en fait un marchepied pour l’extrême droite”",
-    "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxNMWRTTnhQTVZEb1JHT3N2R0o2dl9iZEVBTnVYVWRYMVA2RlRRNHZ0NDdZblljU0ZmMWZCamhHVFJ2a2o1aXJMa01fbnpYRGtCRVpCY3ktQTFtbDhiWWFPV1JZZVg3V1daRUFCOEtqWTdiNVE4bmFVRUpHMUd0QU5RaXVOZldsY0EyMDdNY0xVMkJiY3RxZWJCRTA3TkwwcG9UUUoxZEU4TW9halZ1X0ZjRkxNZHF2cDB3LVc5bGNaQ3Jaa2Mxc2NrWXZ0Mi1BLUVYT2F0QmdxeGx2ajd5b2FndkdUeEJKQmlyZU5RdE90V2JNblV3amlqWVdoelI3Zi01WThLTEs2ZUp6ZGZRbXJ1OC1LRFpQU2xZNUN4V1Z5QU1tSWhOa2hiTzR5cUtvM0xGV1J5WFE4QW8zaDROLVZpV2I0a0l0YUFLUkx2OTQ5bzB0YU9Zd3NQazRjWQ?oc=5",
-    "source": "BFM"
-   },
-   {
-    "date": "2026-12-22",
-    "title": "Présidentielle 2027 : A Marseille, Raphaël Glucksmann vient chercher de nouveaux soutiens",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPekdaNE1TYzY0RFdpM2tvRmZWRWR3ZmR4REFrMDZPb2dKRXYtM0VsQzR3aHdndWhaRW80Ykh0aERwRktnZEY3VDljMTRMLXI0ZG85RmFZcDZxYzVDX3JzYmRMRWZ2bTd6MVdHTkdyUWNqV2dqUUpjYjdSd0RFbzNaUmRfUFBoQUxsWmwwZnBBb1BnNW0zWDR4U1pEVDdRcHgxRVdnZmx6bUg1RVlWSmtzOWpueWpLUXZvWTlZalBmVUtOYXFQczFWMHlZOTVZMjg?oc=5",
-    "source": "mesinfos"
-   },
-   {
-    "date": "2026-12-22",
-    "title": "\"Ton soutien me va droit au cœur\" : Raphaël Glucksmann salue le ralliement du militant et élu marseillais Amine Kessaci",
-    "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPQ0JFRFVmd1pXM1pNYWRlU3pudG9DbU10Wi0wYWM4NFBZSFQ5U2lzV21YQXBwTDJNZGpOX3EyQko5SHd6NnVzNzVvN0FjVFdibmtaamNXLVlhMDhEcVBxb0VRMGNRaXhtNWxJUVlTVnNDVjQ0MnpmWDhwOEtjT3FGVWtscktBM2NNaEg4ZFNvY2NySFN6OTUwZWVCd2VFMFFqcDFueEJsRlNWMTZjZUVKclQ3ZV9Zcm1kc1l2RmhIY0ZXWEtGeDZLLWg3SzJPRTR4ZHBwS1hVMjh0czVFZkljWGNmcEZnTnhrMWIyMnBBRXYxbGNyYkJVdFk0RGhFQ1dzeTVHYWs3cTM3Ukw5X0Fpa2FxSzNIUDlMWW5aNzliWnlwVFhwZzNQYUxHeTFCQQ?oc=5",
-    "source": "TF1 Info"
-   },
-   {
-    "date": "2026-12-22",
-    "title": "Présidentielle : Amine Kessaci rejoint la campagne de Raphaël Glucksmann",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQaXNkZ3huWl93bWZFbFBvUkxMZkJvYXB4Tk1LaVJuZDR0cU5STm5iclRxXzBBNEZScmpKWlFtelJmRGM2VDVPUGVNUXFMV0dBak9sbXBtRHFUbUppZjlvemRGQk9LOGRGVDM1NHpaVjZNS1JoSU42cDc2S0VyT1l0dWRxLWdlenBDUGZJQ1V0R0thRm1ZamdyWk50a2M?oc=5",
-    "source": "Marsactu"
-   },
-   {
-    "date": "2026-12-22",
-    "title": "Présidentielle 2027: \"Je suis très fier de rejoindre Raphaël Glucksmann\", annonce Amine Kessaci",
-    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNNUk3WVhUcHhHS2VnTTR2QUhGcjVTYWRGTGl0YlpIMDR0U2tub25MbWFlWnpnUXBDN3NXNFNjMGwwWEhmWVI4R0pobUhmME9TdnNpby04VGMzT19HVDBkTm11cUZ1SlNuTW5LSzB6T2xseXdWNGxBd1RUUGZHZW4xTkNaYy1TWmZ6NnpvNnM2ZnpLRzUwYmx3anlLWEZJazdiRlRzZXpZSnQzekNpRndpOG5pSjhpWlJzaUFaNjFzSFZsbjQwZmNIQUZPUkkxa2pjY2s2cHFJd0JQaGVyVnVIV1pOazVCWDRMNUg3MWhCWWhhUWhYZ21yc2xVNjUzZzh1M0g5dU93?oc=5",
-    "source": "BFM"
-   },
-   {
-    "date": "2026-12-22",
-    "title": "Amine Kessaci annonce son soutien à Raphaël Glucksmann après avoir quitté Les Ecologistes",
-    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNcERJbnU3dHpZQkdERHdEMjJJUVljckkxcEtTQ2NpUkhZa2ZhNGw3cXR4dFBKaWFhUTI3NHJQVl9lSFpmcGhFajBPU0J4RnMxZXdITFRxZHl3SVlUNkVDcUxVemliSjBjYkRPVTBYN3VTWW9jNmdyU0lNdEtRWlNoaHZpVmlvY3dEQkd0NG5tcHV0MXhmR3NhUm5oaFFkNmZQeUJjS0dlbTQxTjFKU2F1dkdfMXpldENQcTdLd2VmdlUtZXA3aXZvaXNpSlEtMzViNjZyNEJkaUdNWDFBMUZPSXczUQ?oc=5",
-    "source": "Le Nouvel Obs"
-   },
-   {
-    "date": "2026-12-22",
-    "title": "Amine Kessaci annonce son soutien à Raphaël Glucksmann",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRTJtYlpKamtxa1JyZFpPZ3JNbDNuSnFSYXc3WW9GdzBtZnZoeFZFcU9CcTVXUnVudk90dGlYVkxsOWdJQkwyVlZ1d0xzUnNILXJXLW1OSTBwOHR3SW1YOFEzMTI5cllvZUZ2ZTRfLVhLNDI0TEpydDFLeDN1VWNnbko1U3dUeV90U0gxektHZDZmNDNGbnItS0pmMFRuZVRfWEx1UEdFWnRxcWYwSDk1czhVMVZZak5JRmZPWGYwOA?oc=5",
-    "source": "franceinfo"
-   },
-   {
-    "date": "2026-12-21",
-    "title": "Présidentielle 2027 : Amine Kessaci se rapproche de Raphaël Glucksmann",
-    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdGdlZlZzYVBJaGpMNk5JVXJTS1lMd2h3MWZqTXA5WkZJbDVfQlFVeklNbW1SOXEwN0J6bXNKZXBQZzVwRW9LSVQ2Vm1TMUNNYVJCMUJrWmtwVDJVX0xIazRxNUNMT1FiT21MdFg3bXNsMHZZRHRTaHNHUUpVVkRpMVJMNDN1QkFZXy1DNnV1V21xUU5PdW1hYW5jWlVpcEowUE9XenJTZXYySkhRbWg3UThvRkxRQkREdkZBYURZN3dLUE9VWlNadlVwbWpvSG5SbUdtQmVoTUlnQ0hwVXpEWjhmdmdxelhhWlZ5WURvVkRwQQ?oc=5",
-    "source": "Le Monde.fr"
-   },
-   {
-    "date": "2026-12-20",
-    "title": "Raphaël Glucksmann confie sa fascination pour le Christ, porteur du «message politique le plus révolutionnaire»",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOYkt4aGFmR1VTUUlkeFlZZnJfMk90TnlyU3AwYjN3eE8tTG84OTEyX3VRUEQwdDBBbWctZHhyWUpCSkJSNXRHUEJxdU1wUVgxN0pKbHRrc0hoSkR1MTlYSjFma0E4WnJ6eUVhTkFZRFQ1c2d4UGl4ejBrWVRocjRnSHIyd1FlYkdEMEo2Z0VCVEc4T29xZWk4YXJuUGtBRVQtYzh3ZkVGWWNOamNUNXo0cU5BdklwSzJteDVXMVJvVVBTaEZiY3M0YzVzRlFtTGVRRXdmVEZUTnctbjVGa1pJ?oc=5",
-    "source": "lejdd.fr"
-   },
-   {
-    "date": "2026-12-20",
-    "title": "Sondage : la popularité de Macron remonte, Lisnard et Glucksmann s'imposent comme des outsiders sérieux pour l'Élysée",
-    "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQWDdaUmZsTjE1NlBzUlNHaHJWNnB4VEpDOVhFeFcwS3JsaHFlaDlVOEoxSkgtcW9PSm5GZkpDUUw5S2ZzZlQ4aHRQODVSajBpZUhFR0d5MFhvUTFLcGVNcEFlODVTZ000TUJQV1QwdXN3aVRoNXJqbEM5NFlWb1V4LUhwQkRTXzhFNmtvOGVQOUdXUGRTdjBjc3NxTUlpeFJNS09DdXBKWDlfUEtvY2dRTFd5c0hFcGNBSThuSDRObEZuTnp5eE9UbXhCNnlJYUZ2MkhUN2QwLXdlVkdHd3FpSzZsal9XTWpmTG15SjdDWHh3RThVdTNIUzhtZlBRaktnS1VkbVZnSnpfbDFPVHZyeXhsdVZtSEE?oc=5",
-    "source": "La Provence"
+    "title": "Présidentielle 2027 : à Marseille, Raphaël Glucksmann et Amine Kessaci affichent leur entente",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTlZ5SHp1dEM5Mkx6ZnFSMkdZaUNVOURhaTU3UlZBenN4TEZvQnNzd0VHOHRSX3E0d2hmbExsekViX2tYTXZXOE13Vm9TTzlSb2NzLXdSM2Rmb2pXOFFxekxobE9jUTZHc25mRGpCSG5Hbk1MZHlfcjdJUEpjcGN2eUo4TTBYZ1RRQXloRjBuNk5OX0R1NnpILWgzaW1BcHlQRzhjQ1NJMHJOVXMxOFdQN19maTg5blVNajdHSFpkemJTaXpQRktjcklEODRXRTQ?oc=5",
+    "source": "La Croix"
    }
   ],
   "edouard-philippe": [
+   {
+    "date": "2026-12-23",
+    "title": "Édouard Philippe : « Tout dire avant, c’est pouvoir tout faire après »",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWkl4TUJ2Ny1pU0Z3VUl4RzVCLS1jSHNyd193dVRlb2g3X0RVdU5oMW1JUFJleUlHRkJiQVhHdkZFNFk4MGhpR3g4NjJKcEhuUWRta2ZyUktqS0YzdHhXMndKTUZwUThqbDJtZ1lmT3piRFJUSU43dWROS0xKVmF3U3VmallTeTNRTnZJN0VjeXBFVzRub1lueTY3dFExNDllUnc?oc=5",
+    "source": "RCF"
+   },
    {
     "date": "2026-12-22",
     "title": "Édouard Philippe espère une « remontada », mais tous ces précédents ne disent rien de bon",
@@ -494,15 +500,15 @@
    },
    {
     "date": "2026-12-21",
-    "title": "Sapin de Noël, gants de boxe, jeu: Édouard Philippe, candidat Horizons à la présidentielle, veut mener une campagne active sur les réseaux sociaux",
-    "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQbWE1bl9vS1B1OGwwY1k3N0wyMUZSY0dnYk5vVkJZRkk0TTVlSVAxa0M3Y2RQcFB6STg0WVNNbXp4QmpCOGJ3MXFEZmVYSWdyTU54NEJReDhGY3Z5c0U0eGEteG0wdnptRWhYcFhpSzJwQkwtX0xYX3JtV3NDcHZyWG1MTEJIYTNwNkpnVlI0UUoxcDVvQmN2Z0gwS1ByYUFjaUNOWHpzNGlfZDc0SkdlbXFRRlN1VVZiSVhvUllmekJFQVkwMWVXQTByLTVCcWE2UEhteUJvRk80bW5tTWRVZFhrYUMzek9YTnhmSUl1aHBFenBGV3VBMXJ6T1MyYzJwenRkam9lUmFZQWVhMDdEVmtPaDEyVmc5T3JhZTBCY3lUd085Z0dvd1VoRDRXZGdLZlg4akx1SWdFb3VmTjRwc2RLSEp0ZEk4?oc=5",
-    "source": "BFM"
-   },
-   {
-    "date": "2026-12-21",
     "title": "Présidentielle 2027. En déplacement en Alsace, Édouard Philippe a fait campagne dans le centre-ville d'Altkirch",
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTnpPeVFVSHpFSUl5TENTcEZTd3FZd3FMZzR6MW5md1U0UWpXYk9yMW93R09LaGVTUW1WRWVVZzZ6S0gyaE9mSC00TVVubDctbW5XcE9Nd3BORmdBZ2R0OC13RmVJWGNuN0lnMDdiWC1OdUh4a1VjazAwUlVZeEhPb3FFRU8tdFlRTWJxSTNYU0IyaXYzWVRlajAwLThFYlFZS1l1eURlLVo?oc=5",
     "source": "L'Alsace"
+   },
+   {
+    "date": "2026-12-21",
+    "title": "Sapin de Noël, gants de boxe, jeu: Édouard Philippe, candidat Horizons à la présidentielle, veut mener une campagne active sur les réseaux sociaux",
+    "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxQbWE1bl9vS1B1OGwwY1k3N0wyMUZSY0dnYk5vVkJZRkk0TTVlSVAxa0M3Y2RQcFB6STg0WVNNbXp4QmpCOGJ3MXFEZmVYSWdyTU54NEJReDhGY3Z5c0U0eGEteG0wdnptRWhYcFhpSzJwQkwtX0xYX3JtV3NDcHZyWG1MTEJIYTNwNkpnVlI0UUoxcDVvQmN2Z0gwS1ByYUFjaUNOWHpzNGlfZDc0SkdlbXFRRlN1VVZiSVhvUllmekJFQVkwMWVXQTByLTVCcWE2UEhteUJvRk80bW5tTWRVZFhrYUMzek9YTnhmSUl1aHBFenBGV3VBMXJ6T1MyYzJwenRkam9lUmFZQWVhMDdEVmtPaDEyVmc5T3JhZTBCY3lUd085Z0dvd1VoRDRXZGdLZlg4akx1SWdFb3VmTjRwc2RLSEp0ZEk4?oc=5",
+    "source": "BFM"
    },
    {
     "date": "2026-12-20",
@@ -530,27 +536,21 @@
    },
    {
     "date": "2026-12-20",
-    "title": "De Giscard à Édouard Philippe, la malédiction des livres politiques qui osent dire « la vérité » aux Français",
-    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUTEtMDlvcFRXd2Y0Tkp5OGZfS2lyT0RQcl83d0UxTndvbjNJN3p4NWhQSnN0WUI2S1l1bDJ6OVVjenNsU25HaW9XRWlrWE5FU3IyOGh4OWxLSV92LWhnYURxa3BGR05ZYTNNMDdOS0RNYU51MFdHQzZ4X1ZwOHp1cHZwVUNFeHhRWmNaNXk4YkYzY3lTWUhUb0xBcDRqenNESVZncjU1UkhyblRHOWZFMDZZM1dTa3dxdEhqbWZyOHMwV3dETUU4WERtWXpsVi1NS2Q5dUg2N1dQc2pSS0o0V3NOYmV0ZWhraF9aZg?oc=5",
-    "source": "Le Point"
-   },
-   {
-    "date": "2026-12-20",
     "title": "Secoué par la percée de David Lisnard, Édouard Philippe peut-il encore inverser la tendance ?",
     "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOT2duUTU2bDY0VnVERjhFZF92NXdvYU9MdVdKWjlFRW9rTklmVEkzS3ZsRUtRdE5nWHFwTHh3SDQ4X1dsWFJVSEstY3RVeFJtakczVnRNa2IxZmtKeW1iX2lWWi1ObEphVUZmNjlYWVVuSGRNSnR2aWNHUThjdlBjWVZ4a2Q3YXRzZ1kwUUdzVTFBZVpyNWFrOTlKaUx3NzdWbmhuNE41QzBlSmgwVWhjTmlHdkVjekVmeTRHOUtCOVFwVWpwSFJPM3dEZTdXcWx3cVdEcG9vTlE5TDJBbWk1VkphTnk?oc=5",
     "source": "Le HuffPost"
    },
    {
     "date": "2026-12-20",
+    "title": "De Giscard à Édouard Philippe, la malédiction des livres politiques qui osent dire « la vérité » aux Français",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOUTEtMDlvcFRXd2Y0Tkp5OGZfS2lyT0RQcl83d0UxTndvbjNJN3p4NWhQSnN0WUI2S1l1bDJ6OVVjenNsU25HaW9XRWlrWE5FU3IyOGh4OWxLSV92LWhnYURxa3BGR05ZYTNNMDdOS0RNYU51MFdHQzZ4X1ZwOHp1cHZwVUNFeHhRWmNaNXk4YkYzY3lTWUhUb0xBcDRqenNESVZncjU1UkhyblRHOWZFMDZZM1dTa3dxdEhqbWZyOHMwV3dETUU4WERtWXpsVi1NS2Q5dUg2N1dQc2pSS0o0V3NOYmV0ZWhraF9aZg?oc=5",
+    "source": "Le Point"
+   },
+   {
+    "date": "2026-12-20",
     "title": "«Nous n'aurons plus de deuxième chance» : Édouard Philippe redoute une crise financière après la présidentielle",
     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVENTN1dYd0JoMW44NWN2Q3k2U0xYT1NPSjhjazJ5cnE5YVlMVTh6c1A0aFVNc2RfTHF5QkpvOUZKaEJqd01la3Noa1NsUjZZYVUzTmtER0hobWtudHVxb0tZNE5SVnhPQXJHZTZjRGU4Q1NoeVVyRUNMaE91UkRoUXFpUXRxVHUyLThDdWlDQWRwWFF2eVJiX1pkV3ZKUXNfVXdXSlFFdl8ySnY4NDRiMFdQeDdaNTRYS0JoSW1EVDA1RHgwMEJ6WFN6RnpoMU5rS1pHLTM4UU8zNUZwYXhiRXJQR1lzdnp3cHI2T2Jn?oc=5",
     "source": "Capital.fr"
-   },
-   {
-    "date": "2026-12-19",
-    "title": "Édouard Philippe : « J’ai trois mois pour démontrer ma capacité à rompre »",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQN0cwRDFvaXYtY3dIZ0xlQ2dlcVZScXhPWWxENmtLSjNwcjFPdk5DeTBLUmN0N2hnaGtEUjFRSVM2YWJWSzJwRV9ZaWh2WVNTQ216SnE0aUQ1Sl9Ta3lJMlR0cmhrdzA0ZDB1ak1QcFhhaGNVaHFHWExNcDVtdExFUHh6am5JWm1ZeTk1c3pRN2ZaWkpXZlVOdUEtekgxMXpNX0lGNGlLN1BtV0lPQUxaenVIN09xQ3ZYb3FzRF9KS2dqT1FwWnVjQ2dFLUlESS1Ic2xJX2ZkUV8tWGVXX2Vz?oc=5",
-    "source": "La Tribune"
    }
   ],
   "gabriel-attal": [
@@ -580,14 +580,14 @@
    },
    {
     "date": "2026-12-21",
-    "title": "Trois jours en Ukraine : le récit du déplacement de Gabriel Attal à Kyiv",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWjYtLUtHUzdRUmxZX1Z1Y1JfUWdheUd1eHB3a2ozZVR3UHEtNkx3dGdvYklkRGdQSk1qNHZ0TXFqV0pHTXB3YWFpVTI0M2NRZFU1MW9Ic2RiU0lEX3JzX01aNUhpLVp4OGlmWWR4alM5YXNIdmxqb3BEd2JEX3N1Slg4c1Q0WGpH?oc=5",
+    "title": "Joël, le robot IA de Gabriel Attal, disponible dans l'appli…",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYTB6WHR1NEJiZUhsWTNCRFpGN29SU2pPTHpzdWNFQ3gtYTQwSTJ1RzFFbzdxUmlVNnVWSEFpd3F3OFdZYVJEdXE4M09JRlRIZVR4TFFJcHA3R3dkOGZlOWxKaFFNeG12cjhINGFOMUJSYURmcWg2SUptcThrRzNfWnpzUms?oc=5",
     "source": "attalpresident.fr"
    },
    {
     "date": "2026-12-21",
-    "title": "Joël, le robot IA de Gabriel Attal, disponible dans l'appli…",
-    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYTB6WHR1NEJiZUhsWTNCRFpGN29SU2pPTHpzdWNFQ3gtYTQwSTJ1RzFFbzdxUmlVNnVWSEFpd3F3OFdZYVJEdXE4M09JRlRIZVR4TFFJcHA3R3dkOGZlOWxKaFFNeG12cjhINGFOMUJSYURmcWg2SUptcThrRzNfWnpzUms?oc=5",
+    "title": "Trois jours en Ukraine : le récit du déplacement de Gabriel Attal à Kyiv",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWjYtLUtHUzdRUmxZX1Z1Y1JfUWdheUd1eHB3a2ozZVR3UHEtNkx3dGdvYklkRGdQSk1qNHZ0TXFqV0pHTXB3YWFpVTI0M2NRZFU1MW9Ic2RiU0lEX3JzX01aNUhpLVp4OGlmWWR4alM5YXNIdmxqb3BEd2JEX3N1Slg4c1Q0WGpH?oc=5",
     "source": "attalpresident.fr"
    },
    {
@@ -634,14 +634,14 @@
    },
    {
     "date": "2026-12-19",
-    "title": "Médecin, école, justice : l'intelligence artificielle au service des Français selon Gabriel Attal",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcjBJUW5iNEQ4elYwQVAxcmZ4UXpfVkV2ZXFreDdJc09nR0Q4M1g4T2I1OFZEVVVmWjNGNXpMQ1NsUjJqbnZtLTNIQ0YtclVoMTh3OFpUVS1GNkZmYkZIejdacUJablJISkFxdkNDRy1IQzZGc1VPaTB5X2MwUGh2VWhUc3JLQ19mOVlvWnA2T2paWnJwcTJqaA?oc=5",
+    "title": "Inscrire une règle d'or budgétaire dans la Constitution",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9NTXMxNElwa0hUQ2pCNFpJVVZFY1dFOG1NMTY3VmNFUmg1NGRNSFpRRlYxd2cybzY4MUk1eWFYd2dTNnBMeGFYTzBLdWJjMTZfTG9WSzY4LXBDMkZESlBpdncwV09xSld1czJlcC1WVUZoNkZ2eEE?oc=5",
     "source": "attalpresident.fr"
    },
    {
     "date": "2026-12-19",
-    "title": "Inscrire une règle d'or budgétaire dans la Constitution",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9NTXMxNElwa0hUQ2pCNFpJVVZFY1dFOG1NMTY3VmNFUmg1NGRNSFpRRlYxd2cybzY4MUk1eWFYd2dTNnBMeGFYTzBLdWJjMTZfTG9WSzY4LXBDMkZESlBpdncwV09xSld1czJlcC1WVUZoNkZ2eEE?oc=5",
+    "title": "Flécher la moitié de l'intéressement vers l'épargne retraite",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORFptSUVnOTNMcjJCWWhZb0QzTDNIS0tGRmU2cVpDQU50TWl4SHJVc29KaXBBVmFGeXF6MDItakRSU21tbWFEc3U2QW5VYUYtaTNjeDBnY21wUGp4R3JmeGNXRS1EanJkQ0JydVFHdUFsNm1iSlQ3dld3Y2k2RDczV2dNUE5EZw?oc=5",
     "source": "attalpresident.fr"
    }
   ],
@@ -653,22 +653,10 @@
     "source": "Europe 1"
    },
    {
-    "date": "2026-12-22",
-    "title": "Quand je m’engage sur un chemin, je vais au bout.",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOXzNXT3ZhRFZJRDJibzNmSUtkcENyRXJXUExscGphY3lhUGdCcEFYbkhzWldIWExhT0NOV3dUMVdpYjViaFVZZjh6S2t1SS1mS3B3eTU0ckV5UnZvZnBjUjBEblFXVDFCMmlfQ0d0Q0lQb0owSDhvQS1MemFyWVhYMG5veWR6RzRDLVdVT0ZiYTRSOF9YTFZGdQ?oc=5",
-    "source": "Les Républicains"
-   },
-   {
     "date": "2026-12-21",
     "title": "\"Fossé identitaire\" : Bruno Retailleau invité à partager un repas avec une famille pour une émission, l'édito de Christophe Barbier",
     "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxNNlNkdzc1QjNoVHVyeDhPcVdDaUY4d3QzbWV3MDNCZnhjbjVpQUJCNHRPLUpYTkZ0VGVGV2dDVUowR3VyUUMza3M5Qmk4Q2EtMFlyUWZYS2Z2aUl2ckpmblJFMS01OXcycjlmRmFfZGNNSVdUbURHTUhiQTlXaDRIZnFKSzNUSlN2X2xFMzJOSExhRFB3am9BOVdxSldqN0pPMkNJLURwckxpVXVjSGFZeWgxX2Q1YXJjc3djS2NVNkVJd0dWY2podmRIeVhxZlRzcHNRWnlfcUNyV0lOV2tWYnV4T2tKUEdITFZqZzZmQWVqNkplTXJ0bzF6TkFnaGUyeWRFMHRQaWVJT0xCZ0JoLUhKcW5XZ2pIaXAydEtpdTZnQ3prMjBHQmp1bWt5TVJqWXlZZ09wanN3bkVFd0JfVExtbXMxUHY4bVF0X0ctR3Y0UQ?oc=5",
     "source": "TF1 Info"
-   },
-   {
-    "date": "2026-12-21",
-    "title": "Devine qui vient dîner ? Bruno Retailleau ! L'édito de Christophe Barbier",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNN1U3Z052cE1ycTl3RHo2TFM2UmQyVzdUY2dUVXczZDZPdmNQSVhYR0lhSVNNM3hvVU0wb2xSbmxlODd6VXRHQ1ZyMGxmbHJmV2ZLaVkyYTNsanlCdkpKRGk2eFdxNVN5cnRhdXVOSmE1amJWVXVqNkpxWmZhUUQ3cDY3X3QzMkNKanYtS3RGVERjUnd3VE4ySTJPMHA0X0JLQWRXR0hNNjhSbFB6T3ZIRkt0ZjZfMWtORVZsMjFIb004TnhwZDdKSHVhd1k5cFgzLVE?oc=5",
-    "source": "TF1+"
    },
    {
     "date": "2026-12-21",
@@ -689,6 +677,12 @@
     "source": "mesinfos"
    },
    {
+    "date": "2026-12-21",
+    "title": "Bruno RETAILLEAU / Nathalie ARTHAUD : comparer les programmes - Présidentielle 2027 - mesinfos",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdWlrMkthcmVLeU4tOVJVY2Fnd0M1MXV4ZG13dHFwMmtWRWRVTVpCQmpWTldzcGNJRVdBYVhYVXRFSlJzY1dhNDV0cGxWQVVyMjdQTXF5bXgtOWhBdjJhMFpHOUwwYS1RNC1sdm5NY1BKM1NyVTBEaTY0c0t6S3hCdUpBZGczZTJiWVhQQ29oRkZPUjl6THk0MjlsQQ?oc=5",
+    "source": "mesinfos"
+   },
+   {
     "date": "2026-12-20",
     "title": "Présidentielle 2027 : « Pas lui ! », Bruno Retailleau, invité surprise d’une famille musulmane à Marseille",
     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZ2Q4N0ppejBZYnpMc0E1UG5lVXZ6dGRtR0xHRXpENFN1R2lrejhiV0dPZ0p3d2NfSTROa2U3YzloMEVYOTlpVWdaRnZxcldTMzRINFRWVTRBQ3FtcV9YTndaQ1N1WWh3ekI5Q2tyX0xUUG1Kd25zQ2xEN0l6ME13M0xvY2ZaMnBrcHVuWmJQYkV4aW9IQVJUTnJOaXFjZVNjMWFsbnZtZ3lBalMwb1BfNmZNa0VXdWI5dFh3THlfN1R3c2JzNjVpQU91aGlTWGU0bjJlNQ?oc=5",
@@ -702,14 +696,8 @@
    },
    {
     "date": "2026-12-20",
-    "title": "Bruno RETAILLEAU / Marine LE PEN : comparer les programmes - Présidentielle 2027 - mesinfos",
+    "title": "Bruno RETAILLEAU / Marine LE PEN : comparer les programmes - Présidentielle 2027",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbGpIQll0clpndVlIeUllcWNObE5aY1lpcWtmQlExczB6OGxIQndKcGlLX2cyNHBURXhTMEU5ZkFQak0tWXhOQXpYeXVLcUlwbUFreC1hLUFheWg2VnY4Smt4Z25fNHBNdzVvbHNvWkUyczVlWERtY0RNN1F2czVKeFFSUld1d1BtXzRYekM5XzJDQUdOLTVF?oc=5",
-    "source": "mesinfos"
-   },
-   {
-    "date": "2026-12-20",
-    "title": "Bruno RETAILLEAU / David LISNARD : comparer les programmes - Présidentielle 2027 - mesinfos",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNemhqUU1Ea2hqdHEwOTZXZVozcmlNYTkyM053V2JYTjhQSmNzWHgyamtLNTFSTUJ5Sk9LX3VUSGY2cVRqMktKT2hFMldDRmJOaW91TXg3Z1pQY2xoWmlFYzFzbjhZVEpRZ3FKbVR0bmQycEhYY0xvc3UtOVIyR2MzVnVoX2drNzFrejcwWEJjX0dZdDRteUhB?oc=5",
     "source": "mesinfos"
    },
    {
@@ -719,10 +707,10 @@
     "source": "mesinfos"
    },
    {
-    "date": "2026-12-19",
-    "title": "\"Devine qui vient dîner\" : à Marseille, Bruno Retailleau invité surprise d'une famille d'origine algérienne sur LCI",
-    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQRF82WlZ3ejItZmlDaUVRZ1VpOGNYVW9xb3ZmTl9RVE4xVTJDb20zZ1ZkOXluVUJjNWpNaGpRQVlRV3MxZ3dIQjhUdFFHLUluc1RUMTdMZnVqaTFZX3hNRHpIVDRUVy1ydTY5bWZTcG9LcmxxV2E4SWREVVl1WENueXJEcWV3dzJtR1A5OG1vM3pEZUxSS2RPNFd4Z01VSDl6aFMtUlZoRXVwM282aVBYRDZ5c25aQ1BQZ2JtUVVkNDRUd0lVa1A2Zy1SU0QyQmhjc3c1UTF0cGdOSUU4NlJNWElQRnRyMF9wVEdULUpVWXhwcHFKbmFmcA?oc=5",
-    "source": "La Provence"
+    "date": "2026-12-20",
+    "title": "Bruno RETAILLEAU / David LISNARD : comparer les programmes - Présidentielle 2027",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNemhqUU1Ea2hqdHEwOTZXZVozcmlNYTkyM053V2JYTjhQSmNzWHgyamtLNTFSTUJ5Sk9LX3VUSGY2cVRqMktKT2hFMldDRmJOaW91TXg3Z1pQY2xoWmlFYzFzbjhZVEpRZ3FKbVR0bmQycEhYY0xvc3UtOVIyR2MzVnVoX2drNzFrejcwWEJjX0dZdDRteUhB?oc=5",
+    "source": "mesinfos"
    },
    {
     "date": "2026-12-19",
@@ -732,12 +720,36 @@
    },
    {
     "date": "2026-12-19",
+    "title": "\"Devine qui vient dîner\" : à Marseille, Bruno Retailleau invité surprise d'une famille d'origine algérienne sur LCI",
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQRF82WlZ3ejItZmlDaUVRZ1VpOGNYVW9xb3ZmTl9RVE4xVTJDb20zZ1ZkOXluVUJjNWpNaGpRQVlRV3MxZ3dIQjhUdFFHLUluc1RUMTdMZnVqaTFZX3hNRHpIVDRUVy1ydTY5bWZTcG9LcmxxV2E4SWREVVl1WENueXJEcWV3dzJtR1A5OG1vM3pEZUxSS2RPNFd4Z01VSDl6aFMtUlZoRXVwM282aVBYRDZ5c25aQ1BQZ2JtUVVkNDRUd0lVa1A2Zy1SU0QyQmhjc3c1UTF0cGdOSUU4NlJNWElQRnRyMF9wVEdULUpVWXhwcHFKbmFmcA?oc=5",
+    "source": "La Provence"
+   },
+   {
+    "date": "2026-12-19",
     "title": "Présidentielle 2027 : « On a le voile, ça ne vous dérange pas ? », quand Bruno Retailleau est l’invité surprise d’une famille d’origine algérienne",
     "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNcW9SZU9LLW9ZVDQ1d0pYOUdtbkF0d3dTc0hFYm02aF9ZTUppVG9xUXIxem5wTWdLWXB5V1RWdkozUF9SMllqQV9nalM5bXJiVUpTTncwRnF2bk5NTkExZmVsWVNaTi1lSkVDXzJnSzNpMC1NZTZVbmFxeVhHSEJOZndTdDlmYUNnT252QTNyN1V5TTBOWEVKX1I1aUg0NzVZS0s0azdXc1MxSU9SVl9EU1NpT2hUUWRLN3g5d29UV0ZiOGJ6SGRoelR6TGJlODdNWkxBZGhhaUZmUEJpcnowQnoyd2M2MDhHVUxyUHdnT3NLVU9VZWl1LUczalhBYlZWZ3VkWDJnS2hoM1ZRYUxQOUJfWGg1Ym1CaXd0NHU3WndudnAzRzNHVXBaamplQ0ZfUDlPTFZJN1RsYXlxVC00c2piMXBxR29JVUE?oc=5",
     "source": "Le Parisien"
+   },
+   {
+    "date": "2026-12-19",
+    "title": "David Lisnard et Bruno Retailleau : après la trêve de Noël, les enjeux d’un rapprochement attendu à droite",
+    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQbHpKSnpBTDZKQTktQVhhaGpYYXVjZTZQeW15T3d6a1R4bWFoVGZGOUlTbl93R05NRXVtS3pmT3F4cFVRQVA3VTg5dEpKc1k4TWdUSTRrdEtXZjNKMTNOMnNhQVpTWTJzRzg0NXIzb3JVOGduYUZJSTNSTUhOOWxsZnhrS1B5RlNfSnBaYTg5UWhNeDBERFdMYkVQU1ZuNE1xQ0lFemR4d3ByNnhMV3RLLVpFbjBNWEphTzE1ckNaRURZRmlXQ1lETGdFX1lVXzdoNExpTm9od3BoYnNlUzJpR2lKLXhlOUZxUVN4bFpmeFdmLVNE?oc=5",
+    "source": "Le Figaro"
    }
   ],
   "eric-zemmour": [
+   {
+    "date": "2026-12-23",
+    "title": "Éric Zemmour : lecture psychanalytique d’une figure publique. Notre série Les candidats à l’Elysée sur le divan de Rodolphe Oppenheimer, psychanalyste",
+    "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNUHdONHNmVTgzOEF3LXdiSnNMQy1UaUJHemJOa0duOUZQRzJTZUx0bUxycm9hZDZGZmswWHVKZW1lVnRIWVBiTnJWVDJKTjBXaGxBRzFac2ZUMy10aV9jN3Nwb0s5OHFvRWRFOWllb0NYY094MVo4eVRUTUJ0SXF6UUlPYTF3NThQc3k1ejNEeXBzdEwzN2NPME1nbzJQcGNPUjlDUXJHa0xBTGRBSWpKQ2w5Y04tR2JFVG5CUWxtQUdFUWRLSnIwaFZGc2JqZklaUFhoOHVpeDE3cmdNZWROeWliRVRLVVNwSGpFME96TmpaUXBRQVlpeDFQWkhEdFNUeHJ6eWtnSjBEX0pPUVZ1MGhxMlBHWmtKQk9BSzJ0S2xHM2xaMWhEenF5WVRpOVE?oc=5",
+    "source": "Opinion Internationale"
+   },
+   {
+    "date": "2026-12-22",
+    "title": "Edouard PHILIPPE / Éric ZEMMOUR : comparer les programmes - Présidentielle 2027",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLWUydkw1TTdSNFlXQmZLTGhmazBWSGQzOXdpY0hpak8yNjlwbEVhVEMwLTdLUmJPajRLMjFqRFIySFUwYlpQaWNMbjdNUnRqeUdVRUpQbEdwak03OWtKMlFsVkZldVFkSFEtMlBIZmZEUTlVZllKRGJQQ1RUQ2VibnVJbW5UeVFkcU9UNk9XcmFsU0l1b1E?oc=5",
+    "source": "mesinfos"
+   },
    {
     "date": "2026-12-21",
     "title": "Éric ZEMMOUR / Gabriel ATTAL : comparer les programmes - Présidentielle 2027",
@@ -746,13 +758,13 @@
    },
    {
     "date": "2026-12-21",
-    "title": "David LISNARD / Éric ZEMMOUR : comparer les programmes - Présidentielle 2027 - mesinfos",
+    "title": "David LISNARD / Éric ZEMMOUR : comparer les programmes - Présidentielle 2027",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMjExOVZUYk5CTnVIbmMtMjRUdTRuTnlGRkgxX3FDaGJ2aXRTYkIxTlc5elJ1ZDVjLUF3dGRDV3dST2llUlp0SGVMSU5ybjlXZGk0N1p0b2ZMcHc1QUkyMElfMmFadUdHRTFyTzhwQ2Z6RS1lR1BRaTlLdUNGODhibFN2T3cxX212VXB4YktQNTRiZw?oc=5",
     "source": "mesinfos"
    },
    {
     "date": "2026-12-21",
-    "title": "Éric ZEMMOUR / Raphaël GLUCKSMANN : comparer les programmes - Présidentielle 2027 - mesinfos",
+    "title": "Éric ZEMMOUR / Raphaël GLUCKSMANN : comparer les programmes - Présidentielle 2027",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQR3hmOEd1a1Y3VFhrS0pGclJmRXE5TzBZbHZmaEVULWpOSmdSZmU1M09xX0J4Y3ZZRTV2Z2ozeTJDdldFdHh0N0p3OUhrcHU4R1pycFhiTm50SG5vcmRRR2JZZUV4OTFHck1sY2ZUNnpHeExTZlBIQ21mSDJMZ05jVE5YNzJDQy1oUXdYdmJyR3JYeWM1NWNaUA?oc=5",
     "source": "mesinfos"
    },
@@ -782,6 +794,12 @@
    },
    {
     "date": "2026-12-20",
+    "title": "Éric Zemmour présidentielle 2027 : programme, sondages et actualité",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5PLTJ1S1pNVkZ2bVJaRzFwdXVQalZkUTNMNFlmcjhud1Q1MFgzOC1xYWdUcTZEbVgwX2J3S3ZrLTZLeHBGaGNUWm9MUktkcThoOE9jemc0c20?oc=5",
+    "source": "L'Hémicycle"
+   },
+   {
+    "date": "2026-12-20",
     "title": "«Je serai toujours loyale à Éric Zemmour» : Sarah Knafo dément un rapprochement avec David Lisnard",
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSEVkVXZMR3ItSHlIdEZrbkpSSk16TGdsVk00YzB4cXY2SmJCOV9hOTFxcXZXMUdLMm4yeHJyV0Q2WVJzblI1eTh5b202Ump2RWlhWklraHdsZzZ5V3ZYUGtpakFFWUp4dTFaeWpEQ2VkdE16UG5WX3J4UGFfZWlNRkFYeUpRZTUxSF9sYjhmbF9SMDBqcDJjeEZWN1hLdFcwMk52N0NvMlN4M1hQSzYwNXIzUkljckhY?oc=5",
     "source": "CNews"
@@ -800,32 +818,14 @@
    },
    {
     "date": "2026-12-20",
-    "title": "Delphine BATHO / Éric ZEMMOUR : comparer les programmes - Présidentielle 2027 - mesinfos",
+    "title": "Delphine BATHO / Éric ZEMMOUR : comparer les programmes - Présidentielle 2027",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNODFNVXBnZWIzM3NPYlRoczVaRTdNV3IyRWFIMUM3d21LOFNPMF9DNm5GZGN1MThZd2NtSVFNUTJMdmxOR25wNm55R01KTy1aMHZPenZsYkdVYmlGdGZtUzF5THlGWS1YTXlnNFBmZ1hYTHI2MjltTllGbFlTcXE5NmhSV1E3Umt0LXg1Znl2bWpadzQ?oc=5",
     "source": "mesinfos"
    },
    {
     "date": "2026-12-20",
-    "title": "Éric ZEMMOUR / Nathalie ARTHAUD : comparer les programmes - Présidentielle 2027 - mesinfos",
+    "title": "Éric ZEMMOUR / Nathalie ARTHAUD : comparer les programmes - Présidentielle 2027",
     "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOalBvQjd5ai1aVEl2c3RnYVRXWG9YeWdqZ0VFcmpEbTBEelowNG5Zbmhnd21qaWIwdzhmOHJmNTZ4NTBWRU1RUTZuX0RLOEhnMVBDMGY3dmFpWi1kZzRhblFwNjc0YmNJOV9qcUVOZURGaGw1V3lNcWc0UG5VVW81TmtBdUE3aDhsUXhFd0lnU0pUeTNOa0E?oc=5",
-    "source": "mesinfos"
-   },
-   {
-    "date": "2026-12-20",
-    "title": "Éric ZEMMOUR / Nicolas DUPONT-AIGNAN : comparer les programmes - Présidentielle 2027 - mesinfos",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbWhIbmRYWTl5bV8wQ1drZEZaVFJVVUswclJoaHlZZS1yc2J3SDA5VExlWWxaNW42RlFnUHgxSDFfTlpSeWpYVkJwdzhwajVFeTIxUG5ZNGx2cVNGdkw1LVBwVm14SmZQWXUyckNpMjhpWS1oTTBMV0RBVE01V3dRVDhkelBFMGU4TnhLaVJLTGQ0NGNGQnZrbEtHLVI?oc=5",
-    "source": "mesinfos"
-   },
-   {
-    "date": "2026-12-20",
-    "title": "Bruno RETAILLEAU / Éric ZEMMOUR : comparer les programmes - Présidentielle 2027 - mesinfos",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWFVJOWhPVTktMkRfMkwtZXk5M2hicmFlRzg2ZndzQm10eVBuWkQ0a0VNakJ1WTNRS2QwTlpoR3lxLWN4RmFwcUxBZ2NTdnU3WHo2R0ozaEFnT3NLR0Y0Y3YzQTAzV2V3VGN4R0NCbUJsZkpldFVodnpLNk9pZXBpZEdfVk9HTHd2eVhPWEZJRnRKZzU2Zmc?oc=5",
-    "source": "mesinfos"
-   },
-   {
-    "date": "2026-12-20",
-    "title": "Edouard PHILIPPE / Éric ZEMMOUR : comparer les programmes - Présidentielle 2027 - mesinfos",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLWUydkw1TTdSNFlXQmZLTGhmazBWSGQzOXdpY0hpak8yNjlwbEVhVEMwLTdLUmJPajRLMjFqRFIySFUwYlpQaWNMbjdNUnRqeUdVRUpQbEdwak03OWtKMlFsVkZldVFkSFEtMlBIZmZEUTlVZllKRGJQQ1RUQ2VibnVJbW5UeVFkcU9UNk9XcmFsU0l1b1E?oc=5",
     "source": "mesinfos"
    }
   ],
@@ -841,6 +841,18 @@
     "title": "« Je veux tenir mon cap » : à Paris, le discret déplacement de campagne de Teddy Riner",
     "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQVXpUbE5EbjFmeXV5M3ZLYXVJLW1HeTdrVDViVzkwWVRCc1c4bGJGX0MzdFBaeDlUelB0R3B6TE8xdlZyQmFib1pWLVpQU202anRSQzNQWTRxeHprRXR4MmhEblN4RGhndi1mVmNiSWNSeE5JeS1KMzI5SnEtbW40TWJyY0tLWmQ2RWhWLS1uMHpNX2ZWRFpkMS1IRFNfc21VVkpSYXNuQnJVUXNtN25sX2liMUpvZUhadGpSWjNQSThQLTd1Q1M3eGtzYXhzTjc5VndlaF9BM21ZVm5JYXNFMkNwSjBuaXFhWVplQUNGUWdLWmN6THFHRjY3bndqUQ?oc=5",
     "source": "Le Parisien"
+   },
+   {
+    "date": "2026-12-21",
+    "title": "Paul Belmondo juge la candidature de Teddy Riner",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOMW9MbnhKQU5tOFZxWlpTNl94QnI4cmtRdk42UDFGWFlNN2FaUktZTnEtTUtpYXdkLTNlc3BVOFRYaUFxYWdFX0JMakhoNG5CMUpzYkp6bktZdDlsdUxRVDFKWE1QRTdWRXVZXzNZZnZPTWJBRlpfZnEzRV9tYmxSd3B1V1BvaU5wWm1vLWNrZUdlTnNoYktDWHpn?oc=5",
+    "source": "Sports.fr"
+   },
+   {
+    "date": "2026-12-21",
+    "title": "Présidentielle : en coulisses, la candidature de Teddy Riner ne convainc pas du tout",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdEl2Y18zYk80SUs2cHlOa1Jkd3BQMWJiTlJOQ1I1N1VmMVloTjd1YVBoNGZEVkhtQjFFdUpBVWpTcTljVE00UkphNjh2WUJHbFdjMWRESDVGMzVOU3A0U21pSV85SXJtNThOSlVWWVFJUWVTN3VJbGRlNE1Ta0VTSnVSbmpkbjJfZWxGRmU5TFczb3RiZURLejJsa1VBc01oRXB4Y0Q5T3dqaW45WGpLUXhPZWpBREtEWXJzWWN3WkJRVmt6QVc5ag?oc=5",
+    "source": "Frontières"
    },
    {
     "date": "2026-12-20",
@@ -859,6 +871,12 @@
     "title": "Responsables virés, Riner «en pause», résultats en berne : à dix-huit mois des JO de Los Angeles, le judo français pique sa crise",
     "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOWTktWk5CYTB5MzZyR1NkdGoxVWl0bU1LYi1mZ3FObkdOblFpNzBLeHM0NUF2R2NValQ4SEZseEFkOTF2ZEpDRHVyUXhKeVJZalFRVnRva1dYREtWZ2VmTjExMlp4NWF4MUU5NnItQ0NyWXNvNG44MTB5UXgza3B5M2lwVVBmeThvVWRsdUFDX0xPYlJKazJqYzg5aHZnZnYtbWtva3hHR0ZfQmpwcnVDSUtTRm1uVDd3MjMtblB0Y3JWOG5FTVJWamZoMzFDOGhKT0FmQTgwWFpBR1ZqYzQ5RmtLalRQSE53Z0N0UURMd20yaVpaaDdJZ1lkaTE2TGQxckRNTkZkLVRST2ZGeXMwNlNyZS1KOEFzelhsRQ?oc=5",
     "source": "Libération"
+   },
+   {
+    "date": "2026-12-18",
+    "title": "Pour éviter tout malaise, Teddy Riner ne parlera pas politique pendant les fêtes",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVzVmZF80S0lVdklDTmNzcWlRUkhJYVBMU0RzZ2xBRnVZbW96Yml3bUVUc0ZTUWtmMDBkNzZTRURVN0xlV2ktQ2dlckpHTVBlZzZXY1pHM0hZWlV4MUVUdTFYcjdSR1haaFpSdWNSLXZLQmV1TWNZNlFoUnFKQ2RYalEtYm9sLVZHQVlUclluSjRXVEx6S3BSdlpEXzBzX3d2SE81MVdrUHVEa2JmNUt6YU1CNk5sZ9IBvgFBVV95cUxPZ1FVV0hJNU1Zd1BnUUVvYWx1NkVQSVRXWnl6VTl1aGozbkRjWDNvZ1hra0N6VjdpbUkxVUlDcVgwdUFya0tLZ01EbTJ6NVE5QjJTaURZX1k0ZVd2VUxwZW5fQTJMX1FNNHlZZEZwdXkwai1QeWlJanVVdEtOZXpBMVhiSTVzdkExeGtHaFJrYXFDN0F6bzIyRExHbTJKT21qTUVGZkJLSzFRREZiTzlWekpiam9xWVRBTFY3Zk5R?oc=5",
+    "source": "Le Gorafi.fr Gorafi News Network"
    },
    {
     "date": "2026-12-17",
@@ -886,39 +904,21 @@
    },
    {
     "date": "2026-12-16",
-    "title": "A Toulouse, Teddy Riner réapparaît dans la campagne… au fin fond d’une cave",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQ2JLQjVVN05zMWg1VlEtTi1MQ3N0YktISWpxM1JPMDl0QnRkM1RYT3VKREtFM0hkX2wxR0xmU25XTXVHcVdaRnpHdHRKYm1DT1VHcFlsLW1TTExUUnJSRlotVVNkV2VCY2dnRm5QN00xcTlPODZnMHRqaFRQV2FGQ2YtQUlxUE9faW95R0JWbTBMX3oyTWVRcHJic0J3SWN5LVh0VjJMNTkxdmJxcEM5TXl6V19yaXY5djNUdGk1c3FLZThFTHNYYWI5VW5VbHRaOHpLOFA3Z3dBNm9sMFE?oc=5",
-    "source": "Libération"
-   },
-   {
-    "date": "2026-12-16",
     "title": "Teddy Riner à Toulouse pour relancer le Cachou (et sa campagne)",
     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOanlpRHhQQzI4TVBrTXN0WnZRQnMxeVJtRHd5XzZEUk4xWXJXLVd5MG9Ga0luSXdLU1NMNzFBOEhLbkllOUJkWUNvdE9zLU5DYnpwcEVGVmdpNkF1ZFRhTTdPbll5a1ZWWnpuV1lLLUVJRnppTWxJcFZrT0lWZ096bXFBQ2hZbmR3MTFsMExHTnhtSmFSN1ZBeHJJSjlLU1JLSGkwTlhEVWRJSXZHVF9GNFM2UVptMm14SXk1T052VHFWQ3p2VFFCQk05Z1JZZy03Wjc0NW12Tm5ldw?oc=5",
     "source": "20 Minutes"
    },
    {
     "date": "2026-12-16",
+    "title": "A Toulouse, Teddy Riner réapparaît dans la campagne… au fin fond d’une cave",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQ2JLQjVVN05zMWg1VlEtTi1MQ3N0YktISWpxM1JPMDl0QnRkM1RYT3VKREtFM0hkX2wxR0xmU25XTXVHcVdaRnpHdHRKYm1DT1VHcFlsLW1TTExUUnJSRlotVVNkV2VCY2dnRm5QN00xcTlPODZnMHRqaFRQV2FGQ2YtQUlxUE9faW95R0JWbTBMX3oyTWVRcHJic0J3SWN5LVh0VjJMNTkxdmJxcEM5TXl6V19yaXY5djNUdGk1c3FLZThFTHNYYWI5VW5VbHRaOHpLOFA3Z3dBNm9sMFE?oc=5",
+    "source": "Libération"
+   },
+   {
+    "date": "2026-12-16",
     "title": "Présidentielle 2027 : comment l’ex-chouchou des Français Teddy Riner s’est effondré dans la course à l’Élysée",
     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVVQ4VWlKYnh1c1pUdjRZaEdreUZYNGF0cGw5eWRVOThNZ2hCVnMtcTZ1S3NuNTc3YUxZaXloSm9iR1o0b1U5Skh4UEtTQjZBclAzU2VtaFhPVHhkZkFrRHVxZGNYSmI2VjQ1djRnYVFJLTEweWRVRUcxMm1FY3lhT3lhZDNaeHFYY1oxSmVSWmIybE5wQUxZVk1zUkFsaTRYSjMzX21pQU1fUlprUDFUSjJIRndnLU9RekFWb3pVd05TWkRtNXpGYkpFUUxHUE12RmtJUU0xMFJEdGZrNmVMaFF4Ui1sWUJF?oc=5",
     "source": "Midi Libre"
-   },
-   {
-    "date": "2026-12-16",
-    "title": "SONDAGE. Présidentielle 2027 : Teddy Riner dévisse dans l’opinion, David Lisnard poursuit son ascension",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOajBYNkxsd2JyOWx0Mjh5RTZSSHV2Vi1QU3pZUkRya2J0V1ptbUczSUxCMEhoNkNHVkNuRHpaSkdFVlJlQTBHRUZmRGxJMVA1dXY0MWVvOS1TQ1gySUctaDdvTVc3WlpfbUdkaGtzYVVMWkE0Rmc0RGd0MzMzbzg5RW1ud3VncVdIR2JoVUpaSG1uYWVXaENJTHdJVkFkV0pST1BXS0x6YnpRUjhZTHpoVVpLWnZYR1lsVm5nc0hEelpEdGJmOTBqOGw4RE9Ud1RIOVE?oc=5",
-    "source": "lejdd.fr"
-   },
-   {
-    "date": "2026-12-16",
-    "title": "\"C'est terminé\", \"Ça l'a touché\"... Pour contrer les rumeurs et bruits de couloir, Teddy Riner publie une nouvelle lettre pour s'adresser aux Français",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVldWQkhvODJHdFFyVGg4dUZnUkRVc25RLXdkeWxGRE5GbWN0NHFBVXhUWEg5TmtmaVRiWmRTcEpZbnJxNUFuVEgtX2lFQXQwTHUyNlZFSXNFakY5QjRMMk4yNEdxMjZvcVV2c2ZfYjdPemVkVkRkY1R6M1o5eHN2LUxNb3ZoUGNyQzdDa3Fkb05wZVlTMEppUG5EMElLRHVEeTJmcGduRUpxbDZtUG1ydlBGd2h2T1p6ektNelV0RmV2Um95d1lEMHJFQ3RUamxpeHc?oc=5",
-    "source": "Linternaute.com"
-   },
-   {
-    "date": "2026-12-16",
-    "title": "Teddy Riner en coup de vent place du Capitole",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvVTZodGJvd3l3M1ljRl81bllrNEpCUWUtclJoTFNNc2hzcFpIWC1tbXNkeENDdVZRb2tnOWpyQkMtRUJHZ2VMQUUtdzI5R0ZKaHNsNWNMajRMZWJ5c0NfeUJycTg5UHFtTTE4WmJqanJyYVFibGNob25pOTF2V1k?oc=5",
-    "source": "ToulÉco"
    }
   ],
   "dominique-de-villepin": [
@@ -927,6 +927,12 @@
     "title": "Dominique DE VILLEPIN / Edouard PHILIPPE : comparer les programmes - Présidentielle 2027",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMHVBWm9qbjhyRHZiNVZTalBIVG5lU29sOVpVdElBT3F4WC0xUlNvbHdZV2lmZkQ2dG1od0RQUTl2eFExYjBrTnFZT1M5XzFlVWtucE53cjFzYkZhaDRBbVZBSFZSNGJudlZFMVU1cktpd09tc1ZUeTFGSHNXdkk3WmhlLUxoRERPX2o0blgwOFNtSnFJaEtCNUNaaWJkSmNQeEE?oc=5",
     "source": "mesinfos"
+   },
+   {
+    "date": "2026-12-21",
+    "title": "Dominique de Villepin présidentielle 2027 : programme, sondages et actualité",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TR2dmUDZEcUdfaWN2S1M4eXdfbExYcDY2cm9ybHM0amVTNnhfcDBpOWc0VGlnb3dfSHVIeTFweE8tUmNmYjlubDY2SV85WUJGZW5YeV9jZHUzRF9CRklCYy1yNjY?oc=5",
+    "source": "L'Hémicycle"
    },
    {
     "date": "2026-12-21",
@@ -948,32 +954,32 @@
    },
    {
     "date": "2026-12-21",
-    "title": "Dominique DE VILLEPIN / François ASSELINEAU : comparer les programmes - Présidentielle 2027 - mesinfos",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNl94dGJPNjFZdlQ0bGRISERsTEVIVHNjVVJubzQxV1g5TUZtQ09WU0ZRRmFoczQ1ZmtuS1NWVU1JSkVtZndadThFS3IzVl85c0xLMHpfaW5WTXVUNTRqY01GTUVyZEtHNmpia1pmUjhNRmZ0NmxWRHlWeUE5Mloyekttb0Q4VUJEdVNqVlVlOWRsUTVyZFhpS2xGRkt6N211VzZuXzN3?oc=5",
-    "source": "mesinfos"
-   },
-   {
-    "date": "2026-12-21",
-    "title": "Dominique DE VILLEPIN / Nathalie ARTHAUD : comparer les programmes - Présidentielle 2027 - mesinfos",
+    "title": "Dominique DE VILLEPIN / Nathalie ARTHAUD : comparer les programmes - Présidentielle 2027",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdTdKRjZhQjdqWVlEYTZQR2hKODdWakdLbFc2MlNzaEdBVlc3X2ZqS2ZKaV9WRjNocldsalgyN1pMSnpOc2N1UXdrVWpXU21GRWpBR0RVN042Q2ZNNVE5Sm80Um1oWHRfVlE3NWZDZUVmM21CMDVEMTNzZmRwTk1wX1haQ2JHak55VjdqMTVWZVhrZzBkM3hlTEp0ZndJMGsweFE?oc=5",
     "source": "mesinfos"
    },
    {
     "date": "2026-12-21",
-    "title": "Dominique DE VILLEPIN / Natacha POLONY : comparer les programmes - Présidentielle 2027 - mesinfos",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVURSMG0yM1VwSGVCeWxHeE92V0xKUHBXVGl0TVJ1Yy1UWXlfeHBoeFM3cTJVLUpvMnpZSk1vRHVMcnpJUVlVbjJySHdjc1ZGa1lwTTNBcU5yRGtweDNuUE1TRkhOMTc1RXJJR2FPaHJPWDlMTjF4U0N6NFdUcXhEZGFJZzdRSGtkN255RUozd1huU21sUm1Ga3FleURMN00?oc=5",
+    "title": "Dominique DE VILLEPIN / François ASSELINEAU : comparer les programmes - Présidentielle 2027",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNl94dGJPNjFZdlQ0bGRISERsTEVIVHNjVVJubzQxV1g5TUZtQ09WU0ZRRmFoczQ1ZmtuS1NWVU1JSkVtZndadThFS3IzVl85c0xLMHpfaW5WTXVUNTRqY01GTUVyZEtHNmpia1pmUjhNRmZ0NmxWRHlWeUE5Mloyekttb0Q4VUJEdVNqVlVlOWRsUTVyZFhpS2xGRkt6N211VzZuXzN3?oc=5",
     "source": "mesinfos"
    },
    {
     "date": "2026-12-21",
-    "title": "Dominique DE VILLEPIN / Fabien ROUSSEL : comparer les programmes - Présidentielle 2027 - mesinfos",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY2pKY0FjMHkwWlhIVS1vZlBOcjR3d0hwTmo3bGJjeUVXS0E1TTBjRUowSjJuVm1lNHJmQVd6X3hrMDlnQWdtc21KRnlWRGI1MHR0YW9mbFd4d3F4WVVGdXJMdUU1S05xZUtvWGJ3bll1alRDeF9YUW5NVEk3YmJaTm5DdTc3NEE1VG9oa2VsVDhMeDBJRVJTQ1MzdGpmT3c?oc=5",
+    "title": "Dominique DE VILLEPIN / Natacha POLONY : comparer les programmes - Présidentielle 2027",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVURSMG0yM1VwSGVCeWxHeE92V0xKUHBXVGl0TVJ1Yy1UWXlfeHBoeFM3cTJVLUpvMnpZSk1vRHVMcnpJUVlVbjJySHdjc1ZGa1lwTTNBcU5yRGtweDNuUE1TRkhOMTc1RXJJR2FPaHJPWDlMTjF4U0N6NFdUcXhEZGFJZzdRSGtkN255RUozd1huU21sUm1Ga3FleURMN00?oc=5",
     "source": "mesinfos"
    },
    {
     "date": "2026-12-21",
     "title": "Dominique DE VILLEPIN / Éric ZEMMOUR : comparer les programmes - Présidentielle 2027 - mesinfos",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNODJBaU9YOTNweWlwalJYZ0c3WFk3WjgzQ2NyTWlYdjctdkVsWUs5SWRobjBxMHN3ZXRsZGUyWDBpaUZIRDZHWDZneGtMU093Z1A5NU4zS09Ra3lxV0VFNERKTmVsNUNIWDBaSG1TT2JPOE5QNXVHd1lRZ0lvY2FOZTN1VFo5eXdnZVIwY0J2NEo4bHFWTzRWT2RfaXc?oc=5",
+    "source": "mesinfos"
+   },
+   {
+    "date": "2026-12-21",
+    "title": "Dominique DE VILLEPIN / Fabien ROUSSEL : comparer les programmes - Présidentielle 2027",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY2pKY0FjMHkwWlhIVS1vZlBOcjR3d0hwTmo3bGJjeUVXS0E1TTBjRUowSjJuVm1lNHJmQVd6X3hrMDlnQWdtc21KRnlWRGI1MHR0YW9mbFd4d3F4WVVGdXJMdUU1S05xZUtvWGJ3bll1alRDeF9YUW5NVEk3YmJaTm5DdTc3NEE1VG9oa2VsVDhMeDBJRVJTQ1MzdGpmT3c?oc=5",
     "source": "mesinfos"
    },
    {
@@ -1002,12 +1008,6 @@
    },
    {
     "date": "2026-12-19",
-    "title": "Dominique de Villepin présidentielle 2027 : programme, sondages et actualité",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TR2dmUDZEcUdfaWN2S1M4eXdfbExYcDY2cm9ybHM0amVTNnhfcDBpOWc0VGlnb3dfSHVIeTFweE8tUmNmYjlubDY2SV85WUJGZW5YeV9jZHUzRF9CRklCYy1yNjY?oc=5",
-    "source": "L'Hémicycle"
-   },
-   {
-    "date": "2026-12-19",
     "title": "Dominique DE VILLEPIN / Marine LE PEN : comparer les programmes - Présidentielle 2027 - mesinfos",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUzFCczZpNWpCbUZuUk5zdEtnMEV1Y3Q0VHZlVElyc0N5cGUyM0plVGcwRS1tZTluRkkxalZpUXN0NFZWNW1iMXhiVms5TG5aLUMzdzlSMm1rVEo5VHBqVTFWMmQwdkliT1BhM29sTHV5YlVSdVAyX3FsWlgtWnRabU91YXZRUVJnbHFMUmxKbzEtV3hiQllKNVdMOE5fdw?oc=5",
     "source": "mesinfos"
@@ -1016,9 +1016,21 @@
   "fabien-roussel": [
    {
     "date": "2026-12-22",
+    "title": "Edouard PHILIPPE / Fabien ROUSSEL : comparer les programmes - Présidentielle 2027",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQc2MteEpkcFg3REpOdVFmelJhZVh1VzVyT2d0UzFnU2h2Q3dVbXlIUHhPaUF1emZRRXBkV05HWEJYT1lZcm1MQXl3SVF3WTJPTTJFZVI1Z2wxUE1KV0ZINHN0dVN4UmhEQmxqVEwtNXB2MGFGQjRCT1B0T0ozWDRXMUxWU3g0RTh3eHpDZTZ1NHR1cVJnaTJGSw?oc=5",
+    "source": "mesinfos"
+   },
+   {
+    "date": "2026-12-22",
     "title": "Présidentielle 2027 : qui est Fabien Roussel ? Parcours politique, prises de position, dates clés... tout ce qu’il faut savoir sur le candidat du PCF",
     "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPMVo1RnF5ZncySXlyem1lNlhTX3hUcnpiSzNUcHI5Q0kwMXJqczZWaVVLcW82ZjQ1aXplUmk4U2Y0RFpMNkEyNUhVRWl6RklmSkUxa3hxb0IzSV9XZG1FZEdlU1pEUTR3NzNlbHlQWW84My1telV4U2E2WEQtN0RueFpsa3R6RkhIQ0pmMC1mWVlIMnhLbXU5Wm1ZUzZEdjd4bzNYdmlUa1NGZ1QzMktNZ2J5WGxjQnBVbXFjSnE4S0J5RmJfeDBVcEpQb2t5LVNFN2Eyby04Zl92eHQ3TEwzR29zNHF2ZlROQnFaZHRrX2tJTG4xYVJIUFdpUDlSOEUySHJ2QXdyM0NXYjItRmZuUnRIWlpka3M?oc=5",
     "source": "Midi Libre"
+   },
+   {
+    "date": "2026-12-21",
+    "title": "Fabien Roussel: lecture psychanalytique d’une figure publique. Notre série Les candidats à l’Elysée sur le divan de Rodolphe Oppenheimer, psychanalyste",
+    "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOTlRhVldQbXN1MGEzb0xQWnJ5aUJFNmQxWE5MS0Uwa2Q4ckZfSDJJMkZqelRiTjBPUmpycVhTSW94TkxrY0RSWUJhZFNmNHFVR3ctZFU1MTBJZHFRMmQ1RURHMzVaaGJiOFlPV3ZKS1B0RVZkeE81TU1TdjJ3ZjVzR0g3eDg0R2k0b05UZklBajhlaGdFNDJFZVU2cFR0U2x2T1FwcTZQNFBQSUJ5MzR2ek1SSGhsZ1RBdml2QzJVN3J2dmd1RGZFSENyczhfaDNEeGRQaGRmRVlxSktyM1hyUHpUcDBuSGpXVHdCdFphRTBPcTJjYTJsOUZyRU0zaDRBbWdRSThMSkJ1RVdwYjVSUDJISnFsNzN5MU41a1E4bVYxbW1uQUxoTzVZZzItVVQ2V2c?oc=5",
+    "source": "Opinion Internationale"
    },
    {
     "date": "2026-12-21",
@@ -1036,12 +1048,6 @@
     "date": "2026-12-21",
     "title": "Bruno RETAILLEAU / Fabien ROUSSEL : comparer les programmes - Présidentielle 2027 - mesinfos",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQjdOZjQxVDNsTmpEZW5fOVVrdlItekdrb1lLcWpNbWZaUVA1YXZpU2hsdlpDNy1iRTZrX092WnNVSkZ2Ry1iTkMxeDhQSG1yajI4Nk1Pc1ZHUjh0QkJNX1hKeXYtU1AxMFRFUXJkUl9zRmd1UEFQbHFmTlBWY3BTdW1ram5sMktRQl9qTEd3cENWVms4aUFwbw?oc=5",
-    "source": "mesinfos"
-   },
-   {
-    "date": "2026-12-21",
-    "title": "Edouard PHILIPPE / Fabien ROUSSEL : comparer les programmes - Présidentielle 2027 - mesinfos",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQc2MteEpkcFg3REpOdVFmelJhZVh1VzVyT2d0UzFnU2h2Q3dVbXlIUHhPaUF1emZRRXBkV05HWEJYT1lZcm1MQXl3SVF3WTJPTTJFZVI1Z2wxUE1KV0ZINHN0dVN4UmhEQmxqVEwtNXB2MGFGQjRCT1B0T0ozWDRXMUxWU3g0RTh3eHpDZTZ1NHR1cVJnaTJGSw?oc=5",
     "source": "mesinfos"
    },
    {
@@ -1082,8 +1088,8 @@
    },
    {
     "date": "2026-12-20",
-    "title": "Présidentielle: Fabien Roussel espère \"bousculer la gauche\" et faire une \"percée\" dans les sondages en s'inspirant de celle de David Lisnard",
-    "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNVlp6U1o1cmxtYTRabXRUclV4REVzOW8tT0hrdFFTVGlrTl9nOXJNa1Bid3hjb2tIYkliNmJyQl83MDRYRDBnZS1NVHRVRWZXZEtyUUlkbVVacDRkazN0eDFiOVZBb3VRdmw4c3VTbTJOVk1jXzdpUVUzM21nZ3JzR2M3ZlpkTk5RcUdMN2dRcjk1ZlBrc3p0MXJPZU1qS0pzMVIwUUdpcVg3OTNiZFBqVkdzSU9vMG1MNlRyejJYUEF4VUt1bHlhOVdPZGhfQVdwS01xcEJPeEhDT3RXY29BaUNKdjlfcjdMMjItYUp1VHFsX2k4T2tmOGVCRlprWDNLd3B2QWdPMVFOWWIzVF9KaVhreDVmOFlCMFljQVBVQjY0Zko0dnFKQ0g3N2JhOW1kT1NHRXg5ck4?oc=5",
+    "title": "Invité : Fabien Roussel, candidat du parti communiste à la présidentielle",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNU1pvNzk2ay1BVE0wdGQtdUFsc2ZQdEI5LUxpcllMd2U2enZtMlR0SWR3WW5PeEcwajVvZ25wYUNlQy1VSks1TDBQR2xQdGxzQ01haVV3ZGtJS0V1VmlvbHVjbFdsSkd4WUIyUTh2b2JPcW5kd2lsVnZwTkFGc0tiX0xUUkRCclhOS2tpQk5sYXFQSEVjNVBjT0tHdTQtcnFITkRKWDN4ejN2bVBzVHE0azljM1cydEZwLXhTb1pxWUI4ZTM4UDNiYmQ3RTd4ckpINk5falRGOG5pSW1hVWxzcFNmd0w?oc=5",
     "source": "BFM"
    },
    {
@@ -1097,15 +1103,21 @@
     "title": "Budget : “La santé n’a pas de prix”, affirme Fabien Roussel, candidat à l’élection présidentielle et secrétaire national du PCF",
     "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNQXVJaHV2ZlF5dGV6RUxHMENyclpLZDRkVjFrRGpYVFl5UWplZHpsV2pGVWpRVk1zVFJma1gyT2xEbUdhWHFaT2JKZ1VlcnZBRDVNbGlsUDF5VDZTdEZsQkU1Q3h6aGs4Nkhmc3BHLWF2TEFlOEhtWHFva3ZmMFlONHVLa3IwU3c2SGlGOHdWU3Ric2I0WWI2dlZyQlY4RUVwUVJlUldVcWlId3psaWlUWTFHMVJZZjFwaXZOYTN4QjhEcURXM3NvTkZGSWl6QTNvSmQ0anpDSnQzZVl0MXpaSTNRRnZmUmFJMVJfc3NEN2xseGlDMS1XTzJFeGMyNFhBVkVFTzdvb1J4QmJLUjN1RWNkT2tvRGFwUlZHckNRckRCTUowLVpjUk5hU09zQQ?oc=5",
     "source": "BFM"
-   },
-   {
-    "date": "2026-12-20",
-    "title": "Fabien Roussel, candidat à l’élection présidentielle et secrétaire national du PCF: \"Nous soutenons les commerçants\", qui subissent aussi \"la perte de pouvoir d'achat\"",
-    "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOQzVIOTQyWDJGRjh0Vks5VkZjbTNLamZFQUJTaU1XQmFWQldFR3ZoRFpOdkdDbFpsblloUy11VzV1SjJjdHhNNEItU2tvaTUzbDVyay1JZVp3a1VZTEJMczZoeThpa29qaXAxMktZOGFOSzV5REM2UXRTUGRJczh1ZjdyQW9YbFRUYUZMbGVWeEZwOUtRZk1kMkFxWEVjVzJqWmR5Y1lqVGVVNHo0VlRSRjhQZHlra3Bid1prWTdDM19tOEVyN3BzVkdIWUFIdmhjeHpvTll6dkh1VWxHX0Y3aE1JWVVOV1I3RENDM3B5WGtjNWZicXRWVHJzVHZPRmZmWjdfX3hUVzB0eU9nS0M1TGRBZWVIQXU0MjhfMFpMMTNrSi1XV0dhOUh6Nkx1RUJtWllfS1c3WG04Rld2bExhODdrck9vcFpWdTNsTngzTU16TGJXckRLb0NuaXN3dUhrVGc?oc=5",
-    "source": "BFM"
    }
   ],
   "nicolas-dupont-aignan": [
+   {
+    "date": "2026-12-23",
+    "title": "Nicolas Dupont-Aignan : lecture psychanalytique d’une figure publique. Notre série Les candidats à l’Elysée sur le divan de Rodolphe Oppenheimer, psychanalyste",
+    "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQc2hWeEpOcGVIQS1wb1VjaTNVc0JNWkUydUdIQk9YZG5TQ3BpTlNuVTZLYTlZcGJaZjZXaGtyR3RvZG00WFRxQkFFaHplX3pBa3dPYnowQUprWmxxWWxoenUweE4yU1RHT3RNYXI2MTZZVGJ0ZnVFb245ME1nQkNCWDVKMElid3UydDhWWm9jYmMtR3p6bkpNYWJyT0NvSnBIUmVZc0xKV291WF9uY05KXzdrRU5uNEMyaS1nY0xxRVI4ZndLQ0lqMDBRQ2VvUlF1WEhqbFA1SGplNjQwc2RJTUJIckJxM2lsMVVrTGo1ODNVOFhKQ2pSbXFQdWUtekloUHZjLW9xb29jZzJZeFdlTEl6czBCS0czOVJlUGFtVWNtX1Rxc0dvTEVRWTNoOUI0blBFQjVwT2JMbG8?oc=5",
+    "source": "Opinion Internationale"
+   },
+   {
+    "date": "2026-12-23",
+    "title": "« Je n’en peux plus ! » Nicolas Dupont-Aignan pète les plombs sur LCI",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbXVrNXVHckpaSTlObzlTTGJwRXRfdzBQZHlvVVRnT1BFdjBiSzQ0Wk9NbWlDREZnaF9PazhoaVdZcWk2U05xVV8yTE1GVjdmYzk2R3dZM04wQS00WFVsUFM3VC0xZHdwVWlOSHppZVpJVThpSEFibS1kYTI3Q0ZJRThrQzJFUGVaZU5IbU5nZlBhcFozcWF2Wjh0SzZLcnB5ckdiamc4Umw1UQ?oc=5",
+    "source": "Toutelatele"
+   },
    {
     "date": "2026-12-21",
     "title": "Nicolas Dupont-Aignan : «Il y a une espèce de machine ...",
@@ -1138,19 +1150,19 @@
    },
    {
     "date": "2026-12-21",
-    "title": "Bruno RETAILLEAU / Nicolas DUPONT-AIGNAN : comparer les programmes - Présidentielle 2027 - mesinfos",
+    "title": "Bruno RETAILLEAU / Nicolas DUPONT-AIGNAN : comparer les programmes - Présidentielle 2027",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQendlR25HMWlRUVpWTTA5TGY3QkQyV1JqLW1sUU9zZTN4S09Zb2N1V2EtYnZhZUVVdGdCQ2xTVVhwdENUTjNaVnVWVUFBaG5EM2VuTERRd25ZNDU2QlQwakhFOTFfQnhwMDE2QnZrazd4WjhrU1dJcmtuSllJYkpjOTBKUmVxTHBxUjVpMFZfMmNuaG1nSHA5UEotcjZ0SFFRV2c?oc=5",
     "source": "mesinfos"
    },
    {
     "date": "2026-12-21",
-    "title": "David LISNARD / Nicolas DUPONT-AIGNAN : comparer les programmes - Présidentielle 2027 - mesinfos",
+    "title": "David LISNARD / Nicolas DUPONT-AIGNAN : comparer les programmes - Présidentielle 2027",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLWNqOEwxdjdNY0k4azc3RG9aOEh5OGhpRWdXVXZLN3B3T050bVVNRDg1XzZQUjhlWmM0NG1wUnV3WU1fbGdTanhoRkFkczRUVElsVGFlSE95UXJjcXJNLUZwbmMzcTBOdEV3OGZmRnFHTXRzZGtKc0p6R0xrRVFuMjZaVTJUM0pILVFrSDAtcF90Uzk3VzhTSXpQalhzdw?oc=5",
     "source": "mesinfos"
    },
    {
     "date": "2026-12-21",
-    "title": "Gabriel ATTAL / Nicolas DUPONT-AIGNAN : comparer les programmes - Présidentielle 2027 - mesinfos",
+    "title": "Gabriel ATTAL / Nicolas DUPONT-AIGNAN : comparer les programmes - Présidentielle 2027",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNREdYbzRXZUhRT0NoSnpZTDVmNDRTX3E0Szc5WGtWV1Y1bWplazljZGl5VV9DUE5IOWwtZnBpamt1eGFHV1QwOEJMT2pWd2R0ZDc0d2FIRlFNTW5KX3BJN21ZMk5ZcURpZ2hhY1RZR3hMZFN6cGduT1YyN2o5akJsUTJjc0FJcXRjY181bmJLTkxENWpRWGJvaEVJSlFPZw?oc=5",
     "source": "mesinfos"
    },
@@ -1173,12 +1185,6 @@
     "source": "Entrevue.fr"
    },
    {
-    "date": "2026-12-21",
-    "title": "Rondefontaine (25) : élection présidentielle 2027 - mesinfos",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdVNzeC1qdURvYWNfWV9GU3ZweTU3Rld3dF8xdXdSRHdPT3o1QmV4Vi10UEU2V2VOVWJ1bHU0TG9faDJsbFE3SWxOcGhUMVhfY0xTTzZ6aXdJZVdfRVZfVVZVTHFZY0V2c0kwM3ZOVk9mZ3hQWmZPTEh1TG5sMjgtLQ?oc=5",
-    "source": "mesinfos"
-   },
-   {
     "date": "2026-12-20",
     "title": "Edouard PHILIPPE / Nicolas DUPONT-AIGNAN : comparer les programmes - Présidentielle 2027 - mesinfos",
     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVWZHWUw4VkM1RkJrNDVUVkJ0SEhRdWhIc0hxZU5mZWJzTGxqbUd6VW9hSFZzbGNCWHpTSWU4VzhWSGZPUTFXdjRyNkViMzF3SWc3OWo0d0hhMEtXZWVnWDMxMWRCRldnZkNpdzlEN1ZWb3dKTnhJZlJtT0pRdzZjN2twTFNndWZWOXBWbmdkVW1Lb2ZsZjhKamxJUWlab2pnakE?oc=5",
@@ -1188,12 +1194,6 @@
     "date": "2026-12-20",
     "title": "Marine LE PEN / Nicolas DUPONT-AIGNAN : comparer les programmes - Présidentielle 2027 - mesinfos",
     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeC1xbV9ON25YeTBnMTBLQXBBeW5fZUtrZUVYSXZPRVhKYVpDSHExQkhqcVl6LV9EWFlsUHgzSVh6al9ocDJSQUdpbk9TckN0Ym13ZUs3dGdkU0hnVk02NWVjMmlWWXh4OGVMWGRhUUQ5ME1uS24wajdWQ3I1S2tEX2YzbkVqbEpoYW00MmE1R0ZnNWRZT00xMkdzTXlWUQ?oc=5",
-    "source": "mesinfos"
-   },
-   {
-    "date": "2026-12-20",
-    "title": "Nathalie ARTHAUD / Nicolas DUPONT-AIGNAN : comparer les programmes - Présidentielle 2027",
-    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObzBnMnlUTXRBV3EweURHZlU0dEp3MUpabjFtTFJTWkhXcEg0Y3R4aGc4MTRSbVJUNGNDX2lkVFlSRERaUTg2VXdVa3h2Q1F5Q3Y3SUxBeXdPMFFFdUlJbXZTWkJ4N1lQRDlhNHI5SGw2MFBUTnJZNE14eGVvdllYSGJITEdtN09PSHB4OTF5dDhkQXdDNjBHYkJSNnZINHpCRFE?oc=5",
     "source": "mesinfos"
    }
   ],
@@ -1280,13 +1280,13 @@
     "date": "2026-12-13",
     "title": "Miss France 2027. De Xavier Bertrand à Iris Mittenaere, les réactions au sacre de Shana Mendès",
     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWnprSjZ5M2tKaVk2UzZJTU93aDZ1S1VFM0dDZUpFOEl6ZU5jREtFQ2JFV1RPVHAzeXdrWTU5OV9rZUdta1hJVV9mVUFPTVp2enNGM2JqWklnQmhEU3BVZ0UwRGRkS1I2UUwwTmNyWG5DakpZUzRQLVRoVHhtaHU0MFNLNDJMNlVMT1hjUzhKSjJPYVZFRW1rNlhvcnZTaDVEemZWdGZ6Q2dhNldzMGQ2eEx4S0NNMDBuZFNMVE5aeU5qM3h0YW93NjVLRW4ya1M3?oc=5",
-    "source": "HorizonActu.fr"
+    "source": "horizonactu.fr"
    },
    {
-    "date": "2026-12-10",
-    "title": "« Ça va être compliqué » : Xavier Bertrand sur le pas de tir de la présidentielle",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcG5BU1BFa3h3aVF3XzE3QmVJMGJaUHhIUkRrMFR3NC0xakNiOWpIbkQxQzA5UjB3cDlnSnlGM1pyMWpicGFZaEswR3VKYUVLeXMxR3pCOUh6Q2tEdXBqS2VuOGQ1V3NyTHhiU1JXcDhzcDl4UXUwUktHb2M2VHEtLWNmSDIwVVNtQlBpRnFyTlN0dUF4MlNsS2Rua0NiWWwtSDU4OEdIRjczekUwb3c?oc=5",
-    "source": "l'Opinion"
+    "date": "2026-12-11",
+    "title": "Riner, Lagarde, Bertrand, Le Maire... le nombre de candidats potentiels à la présidentielle explose à droite",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSC1JajdXZHRFOTZLZFpLYlI4dk9zWGRidWwxUFpvaWFfNGFJNDBubUlPNUdxSGpLdk56S0d4bGh6WHNwZG5xQ2RPLW1paElJeGRDT0F4U3k0STB5aUI4YW8teFdpODlIWHo4b2o5RkI4cVhiUFZSaThYT0daV09JNVc2aG9rSWlXYnpRREp1T0JiX2d5empHZTg5VWd5M0pzMEZOTjlMa2ZRZTBvTnFuMHZUNjNha3M5UVhQbnZDLW05VGtPZnFaSXFn?oc=5",
+    "source": "La Provence"
    }
   ]
  }

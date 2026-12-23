@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22",
+ "updatedAt": "2026-12-23",
  "since": "2026-12-08",
  "last": {
   "marine-le-pen": {
@@ -31,7 +31,7 @@
    }
   },
   "jean-luc-melenchon": {
-   "eco": -9,
+   "eco": -9.2,
    "soc": -8,
    "issues": {
     "retraite_62": 2,
@@ -138,7 +138,7 @@
    }
   },
   "gabriel-attal": {
-   "eco": 4.1,
+   "eco": 4.3,
    "soc": 2,
    "issues": {
     "retraite_62": -2,
@@ -193,7 +193,7 @@
    }
   },
   "eric-zemmour": {
-   "eco": 5.2,
+   "eco": 5.1,
    "soc": 10,
    "issues": {
     "retraite_62": -1,
@@ -274,7 +274,7 @@
    }
   },
   "nicolas-dupont-aignan": {
-   "eco": -1.1,
+   "eco": -1,
    "soc": 8.1,
    "issues": {
     "retraite_62": 1,
@@ -299,6 +299,22 @@
   }
  },
  "changes": [
+  {
+   "date": "2026-12-23",
+   "id": "jean-luc-melenchon",
+   "kind": "eco",
+   "from": -9,
+   "to": -9.2,
+   "note": "Il accentue son interventionnisme économique en exigeant le départ du gouverneur de la Banque de France, tandis que son appel à « profondément rééduquer » la police reste conforme à son programme sociétal progressiste."
+  },
+  {
+   "date": "2026-12-23",
+   "id": "gabriel-attal",
+   "kind": "eco",
+   "from": 4.1,
+   "to": 4.3,
+   "note": "Gabriel Attal réaffirme l'absence de hausse d'impôts sur cinq ans et propose d'inscrire une règle d'or budgétaire dans la Constitution, ce qui accentue légèrement son cap libéral budgétaire par rapport à son programme ; aucune prise de position récente ne modifie son positionnement sociétal."
+  },
   {
    "date": "2026-12-21",
    "id": "eric-zemmour",

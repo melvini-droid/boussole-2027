@@ -370,8 +370,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Aucune proposition économique ou sociétale nouvelle n’apparaît dans les titres récents, qui concernent surtout sa situation judiciaire, des sondages ou des polémiques de campagne sans contenu programmatique (banquet de Colmar, critiques contre LFI). Ses prises de position récentes restent donc conformes à son programme établi (éco=-2, soc=8).",
-    "updatedAt": "2026-12-22",
+    "note": "Aucune nouvelle mesure économique n’a été annoncée récemment ; ses interventions récentes (banquet de Noël à Colmar, critiques de LFI) restent dans le registre identitaire et conservateur déjà inscrit dans son programme, sans modifier son positionnement sociétal.",
+    "updatedAt": "2026-12-23",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -692,10 +692,10 @@
     }
    ],
    "drift": {
-    "eco": 0,
+    "eco": -0.2,
     "soc": 0,
-    "note": "Aucune des prises de position récentes citées n'introduit de nouvelle mesure fiscale, budgétaire ou sociétale ; ses réaffirmations sur la taxation des grandes fortunes et ses interventions institutionnelles restent conformes à son programme très interventionniste et très progressiste.",
-    "updatedAt": "2026-12-22",
+    "note": "Il accentue son interventionnisme économique en exigeant le départ du gouverneur de la Banque de France, tandis que son appel à « profondément rééduquer » la police reste conforme à son programme sociétal progressiste.",
+    "updatedAt": "2026-12-23",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -884,8 +884,8 @@
    "drift": {
     "eco": 0,
     "soc": 0.1,
-    "note": "Ses récentes interventions (soutien du grand patronat, référence aux réseaux Madelin, réduction de la fonction publique, déclaration « ne plus squatter la République ») confirment son programme libéral et conservateur-authoritaire sans nouvelle mesure ni inflexion notable.",
-    "updatedAt": "2026-12-22",
+    "note": "Sa récente proposition d'introduire de la concurrence dans la Sécurité sociale (Les Echos, 22/12/2026) prolonge son programme de réduction de l'État et de libéralisation sans en modifier le positionnement, et aucune prise de position sociétale récente ne vient infléchir son axe conservateur.",
+    "updatedAt": "2026-12-23",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1080,8 +1080,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Ses récents développements institutionnels (proportionnelle régionale, saut fédéral européen au Grand Continent) et son entretien sur la présidence prolongent son programme sans nouvelle mesure économique ou sociétale ; les sondages, soutiens et déclarations sur le Christ n'apportent pas de marqueur programmatique.",
-    "updatedAt": "2026-12-22",
+    "note": "Aucune nouvelle mesure économique n'est annoncée ; les récents ralliements et déclarations sur la sécurité républicaine relèvent de la communication de campagne et des alliances, sans contenu programmatique de nature à déplacer les axes.",
+    "updatedAt": "2026-12-23",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1266,8 +1266,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Récemment, Édouard Philippe a surtout insisté sur une campagne « sans renverser la table » et « changer sans tout casser », tout en alertant sur une crise financière, sans avancer de nouvelle mesure économique ou sociétale ; ces prises de position restent conformes à son programme libéral modéré et conservateur tempéré.",
-    "updatedAt": "2026-12-22",
+    "note": "Les récents titres concernent surtout la campagne, les sondages, la communication ou des affaires judiciaires, sans nouvelle proposition économique ou sociétale ; ses déclarations comme « changer sans tout casser » ou son positionnement anti-populiste restent conformes à son programme initial.",
+    "updatedAt": "2026-12-23",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1449,10 +1449,10 @@
     }
    ],
    "drift": {
-    "eco": 0.1,
+    "eco": 0.3,
     "soc": 0,
-    "note": "Ses récentes propositions — aucune hausse d'impôts pendant cinq ans, règle d'or budgétaire constitutionnelle, fléchage de la moitié de l'intéressement vers l'épargne retraite et « droit au brut » — déclinent son cap libéral existant sans en modifier le curseur, tandis qu'aucun récent marqueur sociétal ne fait évoluer l'axe soc.",
-    "updatedAt": "2026-12-22",
+    "note": "Gabriel Attal réaffirme l'absence de hausse d'impôts sur cinq ans et propose d'inscrire une règle d'or budgétaire dans la Constitution, ce qui accentue légèrement son cap libéral budgétaire par rapport à son programme ; aucune prise de position récente ne modifie son positionnement sociétal.",
+    "updatedAt": "2026-12-23",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1638,8 +1638,8 @@
    "drift": {
     "eco": 0.1,
     "soc": 0.1,
-    "note": "Les récents titres portent sur des rencontres symboliques (repas avec une famille à Marseille) et des spéculations sur des alliances à droite, sans nouvelle mesure économique ni durcissement ou assouplissement sur l'immigration et l'autorité ; son positionnement reste conforme à son programme.",
-    "updatedAt": "2026-12-22",
+    "note": "Les récents titres portent sur des rapprochements stratégiques et des visites sans contenu programmatique nouveau. Retailleau n'a formulé aucune proposition modifiant son positionnement économique libéral ou sa ligne conservatrice sur l'autorité et l'immigration.",
+    "updatedAt": "2026-12-23",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1805,10 +1805,10 @@
     }
    ],
    "drift": {
-    "eco": 0.2,
+    "eco": 0.1,
     "soc": 0,
-    "note": "Aucune des récentes publications n'énonce de nouvelle mesure économique ou sociétale ; l'accusation de « féminiser » la société prolonge son combat préexistant contre le « wokisme », et les articles sur Sarah Knafo relèvent de la vie privée sans contenu programmatique.",
-    "updatedAt": "2026-12-22",
+    "note": "Les éléments récents sont des comparaisons de programmes, des profils psychologiques ou des informations sur la vie privée, sans nouvelle proposition économique ou sociétale ; ses positions récentes restent donc conformes à son programme (éco=5, soc=10).",
+    "updatedAt": "2026-12-23",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1946,8 +1946,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Ses récents déplacements et déclarations (Made in France, défense de l’industrie française, « tenir mon cap ») n’apportent pas de nouvelles mesures programmatiques et restent conformes à son positionnement initial de centre droit modéré. Aucun infléchissement notable sur les axes économique ou sociétal n’est identifiable.",
-    "updatedAt": "2026-12-22",
+    "note": "Lors de son déplacement à Toulouse, Teddy Riner a défendu le « Made in France » et l'industrie française, sans annoncer de nouvelle mesure fiscale ni de position sur l'immigration ou la justice ; ces prises de position restent conformes à son programme centre-droit sans inflexion mesurable.",
+    "updatedAt": "2026-12-23",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -2103,8 +2103,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Aucun des titres récents ne contient de nouvelle proposition ou de discours modifiant ses axes ; les contenus recensés (comparaisons de programmes, visite en Martinique pour parrainages, article psychanalytique) ne font apparaître aucune inflexion, ses positions restant conformes à son programme (éco=-1, soc=-2).",
-    "updatedAt": "2026-12-22",
+    "note": "Les éléments récents fournis (comparaisons de programmes, visite en Martinique pour les parrainages) ne contiennent aucune nouvelle proposition programmatique ; ses récents discours restent conformes à son programme : rigueur budgétaire avec fiscalité redistributive, démocratie délibérative et immigration traitée par concertation plutôt qu'objectif chiffré de réduction.",
+    "updatedAt": "2026-12-23",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -2274,8 +2274,8 @@
    "drift": {
     "eco": 0,
     "soc": 0.1,
-    "note": "Ses récents déclarations confirment son programme : maintien des investissements nucléaires, reconstruction d'une filière industrielle et défense de la santé et du pouvoir d'achat. Aucun nouveau marqueur fiscal ou sociétal ne signale d'inflexion sur les deux axes.",
-    "updatedAt": "2026-12-22",
+    "note": "Roussel réaffirme récemment son soutien au nucléaire, à la reconstruction industrielle et aux dépenses de santé, des positions déjà inscrites dans son programme ; ses critiques envers LFI, le PS ou Glucksmann n'apportent aucun nouveau contenu programmatique ni déplacement sur les deux axes.",
+    "updatedAt": "2026-12-23",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -2431,10 +2431,10 @@
     }
    ],
    "drift": {
-    "eco": -0.1,
+    "eco": 0,
     "soc": 0.1,
-    "note": "Ses récentes prises de parole (critique du budget 2027 sur les arrêts maladie et indemnités de départ, soutien aux artisans, comparaisons de programmes) restent dans son cadre souverainiste et conservateur sans nouvelle mesure programmatique marquante, ni sur l’axe économique ni sur l’axe sociétal.",
-    "updatedAt": "2026-12-22",
+    "note": "Ses récentes déclarations sur les économies budgétaires et le soutien aux artisans ne proposent aucune nouvelle mesure fiscale ou sociale et restent conformes à son programme souverainiste ; aucun titre récent ne signale d'infléchissement sur les axes économique ou sociétal.",
+    "updatedAt": "2026-12-23",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
