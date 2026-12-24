@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23",
+ "updatedAt": "2026-12-24",
  "since": "2026-12-08",
  "last": {
   "marine-le-pen": {
@@ -31,7 +31,7 @@
    }
   },
   "jean-luc-melenchon": {
-   "eco": -9.2,
+   "eco": -9.3,
    "soc": -8,
    "issues": {
     "retraite_62": 2,
@@ -85,7 +85,7 @@
   },
   "raphael-glucksmann": {
    "eco": -4,
-   "soc": -5,
+   "soc": -4.7,
    "issues": {
     "retraite_62": 1,
     "smic_hausse": 1,
@@ -138,7 +138,7 @@
    }
   },
   "gabriel-attal": {
-   "eco": 4.3,
+   "eco": 4.2,
    "soc": 2,
    "issues": {
     "retraite_62": -2,
@@ -299,6 +299,14 @@
   }
  },
  "changes": [
+  {
+   "date": "2026-12-24",
+   "id": "raphael-glucksmann",
+   "kind": "soc",
+   "from": -5,
+   "to": -4.7,
+   "note": "À Marseille, il a placé la lutte contre le narcotrafic au cœur de sa campagne et s'est présenté comme « garant de la sécurité républicaine », accentuant le volet autorité déjà présent dans son programme ; aucune nouvelle proposition économique n'apparaît dans ses récents déplacements."
+  },
   {
    "date": "2026-12-23",
    "id": "jean-luc-melenchon",
