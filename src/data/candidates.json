@@ -370,8 +370,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Les récents éléments portent principalement sur sa situation judiciaire et des polémiques sans contenu programmatique. Aucune nouvelle proposition fiscale, sociale ou sociétale n'infléchit ses axes (eco=-2, soc=8).",
-    "updatedAt": "2026-12-24",
+    "note": "Les récents titres portent principalement sur le calendrier électoral, la situation judiciaire ou des polémiques sans mesure programmatique précise. Aucune nouvelle proposition économique ou sociétale n'apparaît, de sorte que ses positions récentes restent conformes à son programme (eco=-2, soc=8).",
+    "updatedAt": "2026-12-25",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -692,10 +692,10 @@
     }
    ],
    "drift": {
-    "eco": -0.3,
+    "eco": -0.4,
     "soc": 0,
-    "note": "Sur le plan économique, sa volonté affichée de limoger le gouverneur de la Banque de France et son offensive renouvelée contre l'indépendance de l'institution accentuent son interventionnisme déjà très marqué par rapport à son programme. Sur le plan sociétal, son appel à ce que la police « soit profondément rééduquée » reste conforme à son programme existant (désarmement partiel, rejet du tout car",
-    "updatedAt": "2026-12-24",
+    "note": "Sa proposition de limoger le gouverneur de la Banque de France en cas de victoire accentue son interventionnisme économique (eco -0,5), tandis que son appel à ce que la police « soit profondément rééduquée » reste conforme à son programme sociétal existant (soc 0).",
+    "updatedAt": "2026-12-25",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -883,9 +883,9 @@
    ],
    "drift": {
     "eco": 0,
-    "soc": 0.1,
-    "note": "Les récents articles commentent des mesures déjà programmées (plan de 270 Md€ d'économies, concurrence sur la Sécu) ou relèvent de polémiques sans contenu programmatique ; aucune nouvelle proposition ne décale ses axes eco ou soc.",
-    "updatedAt": "2026-12-24",
+    "soc": 0.3,
+    "note": "Aucune nouvelle proposition économique ne modifie son positionnement libéral. Sa confirmation de vouloir expulser de leur HLM les familles de délinquants (20 Minutes, 24/12/2026) accentue légèrement sa ligne sécuritaire et conservatrice déjà présente dans son programme.",
+    "updatedAt": "2026-12-25",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1079,9 +1079,9 @@
    ],
    "drift": {
     "eco": 0,
-    "soc": 0.3,
-    "note": "À Marseille, il a placé la lutte contre le narcotrafic au cœur de sa campagne et s'est présenté comme « garant de la sécurité républicaine », accentuant le volet autorité déjà présent dans son programme ; aucune nouvelle proposition économique n'apparaît dans ses récents déplacements.",
-    "updatedAt": "2026-12-24",
+    "soc": 0.4,
+    "note": "Aucune proposition économique récente ne modifie son positionnement. Ses déclarations à Marseille sur la lutte contre le narcotrafic et son affirmation comme « garant de la sécurité républicaine » accentuent son marqueur autorité, déjà présent dans son programme.",
+    "updatedAt": "2026-12-25",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1266,8 +1266,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Les récents titres portent sur sa stratégie de campagne, ses déplacements et sa communication, sans nouvelle mesure économique ou sociétale. Ses prises de position restent donc conformes à son programme libéral-conservateur initial.",
-    "updatedAt": "2026-12-24",
+    "note": "Les récents déplacements (viticulture en Alsace) et déclarations (« changer sans tout casser », ligne anti-populiste) ne contiennent aucune nouvelle proposition économique ou sociétale. Ils confirment son cap libéral modéré et conservateur tempéré déjà fixé par son programme.",
+    "updatedAt": "2026-12-25",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1449,10 +1449,10 @@
     }
    ],
    "drift": {
-    "eco": 0.2,
+    "eco": 0.1,
     "soc": 0,
-    "note": "Ses récentes interventions sur le plan nucléaire et l'électrification de la France, ainsi que le projet de sécurité sociale porté par Annie Vidal, prolongent son programme sans nouvelle mesure fiscale ni durcissement sociétal ; aucun signal récent ne modifie son positionnement sur les deux axes.",
-    "updatedAt": "2026-12-24",
+    "note": "Ses récentes interventions (retraites par capitalisation, plan nucléaire, formation professionnelle devant le Medef, sécurité sociale) reprennent les piliers déjà annoncés de son programme. Aucun nouveau marqueur fiscal, migratoire, pénal ou sociétal n’apparaît, donc aucun infléchissement notable des axes eco et soc.",
+    "updatedAt": "2026-12-25",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1637,9 +1637,9 @@
    ],
    "drift": {
     "eco": 0.1,
-    "soc": 0.1,
-    "note": "Les récents titres portent sur des alliances, le calendrier électoral et une polémique médiatique, sans nouvelle mesure programmatique sur l'économie ou la société ; ses déclarations restent donc conformes à son programme initial (eco=5, soc=8).",
-    "updatedAt": "2026-12-24",
+    "soc": 0.3,
+    "note": "Aucune mesure économique récente ne modifie son positionnement libéral. Sa proposition d'inscrire les « racines judéo-chrétiennes » dans la Constitution (décembre 2026) accentue son marqueur conservateur et identitaire déjà présent dans son programme.",
+    "updatedAt": "2026-12-25",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1807,8 +1807,8 @@
    "drift": {
     "eco": 0.1,
     "soc": 0,
-    "note": "Les titres récents ne contiennent aucune nouvelle mesure programmatique : il s'agit de comparaisons de programmes, de contenus sur la vie privée ou d'analyses médiatiques, sans proposition sur la fiscalité, l'immigration ou les normes. Éric Zemmour maintient donc ses positions libérales sur l'éco et conservatrices sur le soc, conformes à son programme initial.",
-    "updatedAt": "2026-12-24",
+    "note": "Les récents titres renvoient principalement à des comparaisons de programmes, une lecture psychanalytique et des éléments de vie privée, sans nouvelle proposition économique ou sociétale ; ses prises de position récentes restent conformes à son programme (éco=5, soc=10).",
+    "updatedAt": "2026-12-25",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1946,8 +1946,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Aucune nouvelle mesure programmatique n'est rapportée dans les titres récents, qui portent sur son meeting en Guadeloupe et son retour dans la campagne ; sa déclaration vouloir « tenir son cap » signale une continuité avec ses positions déjà annoncées.",
-    "updatedAt": "2026-12-24",
+    "note": "Les récents articles se limitent à l'annonce de son premier meeting en Guadeloupe et à des commentaires sur la viabilité de sa candidature, sans aucune nouvelle mesure économique ou sociale. Aucun signal récent ne vient donc infléchir son positionnement programme (éco modérément libéral, soc proche du centre autoritaire).",
+    "updatedAt": "2026-12-25",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -2103,8 +2103,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Les récents éléments (comparateurs de programmes, déplacement en Martinique sur les sargasses, visite pour les parrainages) ne rapportent aucune nouvelle proposition fiscale, sociale ou sociétale ; ils ne signalent donc aucun écart par rapport au programme gaulliste-social (rigueur budgétaire, fiscalité redistributive, immigration concertée, démocratie délibérative).",
-    "updatedAt": "2026-12-24",
+    "note": "Ses récents déplacements Outre-mer et sa critique du désengagement de l'État (« L'État ne considère plus les Outre-mer comme une priorité ») s'inscrivent dans la continuité de son programme « retour de l'État » sans nouvelle mesure fiscale ou sociétale susceptible de déplacer les axes eco ou soc.",
+    "updatedAt": "2026-12-25",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -2274,8 +2274,8 @@
    "drift": {
     "eco": 0,
     "soc": 0.1,
-    "note": "Roussel réaffirme récemment son soutien au nucléaire et le maintien des investissements annoncés, moi président de la République (BFM, 20/12/2026), déjà prévu dans son programme ; ses autres déclarations récentes ne contiennent pas de nouvelle mesure économique ou sociale, ses axes restent donc conformes à son programme.",
-    "updatedAt": "2026-12-24",
+    "note": "Aucune proposition économique récente ni nouveau marqueur sociétal ne modifie son positionnement : ses interventions portent sur sa différenciation vis-à-vis de LFI, du PS ou de Glucksmann, et son commentaire sur Mayotte ne constitue pas une mesure programmatique nouvelle, restant conforme à son programme.",
+    "updatedAt": "2026-12-25",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -2431,10 +2431,10 @@
     }
    ],
    "drift": {
-    "eco": 0,
+    "eco": -0.2,
     "soc": 0.1,
-    "note": "Ses récents propos (100 milliards d'économies budgétaires, soutien aux artisans, critique du budget 2027) ne constituent pas de nouvelles mesures programmatiques et restent conformes à son positionnement souverainiste légèrement interventionniste et socialement conservateur.",
-    "updatedAt": "2026-12-24",
+    "note": "Il propose une TVA à 0 % sur les produits de première nécessité après 2027, une mesure fiscale interventionniste qui accentue légèrement son profil protectionniste et redistributeur par rapport à son programme. Aucun récent positionnement programmatique ne fait évoluer son axe sociétal conservateur (immigration, sécurité, école).",
+    "updatedAt": "2026-12-25",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
