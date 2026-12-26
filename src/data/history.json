@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25",
+ "updatedAt": "2026-12-26",
  "since": "2026-12-08",
  "last": {
   "marine-le-pen": {
@@ -31,7 +31,7 @@
    }
   },
   "jean-luc-melenchon": {
-   "eco": -9.4,
+   "eco": -9.2,
    "soc": -8,
    "issues": {
     "retraite_62": 2,
@@ -60,7 +60,7 @@
   },
   "david-lisnard": {
    "eco": 8,
-   "soc": 6.3,
+   "soc": 6.4,
    "issues": {
     "retraite_62": -2,
     "smic_hausse": -1,
@@ -85,7 +85,7 @@
   },
   "raphael-glucksmann": {
    "eco": -4,
-   "soc": -4.6,
+   "soc": -4.5,
    "issues": {
     "retraite_62": 1,
     "smic_hausse": 1,
@@ -166,7 +166,7 @@
   },
   "bruno-retailleau": {
    "eco": 5.1,
-   "soc": 8.3,
+   "soc": 8.4,
    "issues": {
     "retraite_62": -2,
     "smic_hausse": -1,
@@ -274,7 +274,7 @@
    }
   },
   "nicolas-dupont-aignan": {
-   "eco": -1.2,
+   "eco": -1.3,
    "soc": 8.1,
    "issues": {
     "retraite_62": 1,
@@ -299,6 +299,14 @@
   }
  },
  "changes": [
+  {
+   "date": "2026-12-26",
+   "id": "jean-luc-melenchon",
+   "kind": "eco",
+   "from": -9.4,
+   "to": -9.2,
+   "note": "Ses récents propos sur la police (« profondément rééduquée ») et sur le recours à l'article 11 pour la VIe République prolongent ses orientations programmatiques sans en modifier le curseur. Aucun titre récent ne contient de nouvelle proposition économique ou sociétale susceptible de déplacer son positionnement."
+  },
   {
    "date": "2026-12-25",
    "id": "david-lisnard",
