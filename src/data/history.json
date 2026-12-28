@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27",
+ "updatedAt": "2026-12-28",
  "since": "2026-12-08",
  "last": {
   "marine-le-pen": {
@@ -31,7 +31,7 @@
    }
   },
   "jean-luc-melenchon": {
-   "eco": -9.1,
+   "eco": -9,
    "soc": -8,
    "issues": {
     "retraite_62": 2,
@@ -85,7 +85,7 @@
   },
   "raphael-glucksmann": {
    "eco": -4,
-   "soc": -4.7,
+   "soc": -4.8,
    "issues": {
     "retraite_62": 1,
     "smic_hausse": 1,
