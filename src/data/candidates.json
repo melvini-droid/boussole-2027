@@ -370,8 +370,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "La récente insistance sur la retraite par capitalisation reprend une mesure déjà présente dans son programme ; les autres titres concernent le calendrier électoral, la situation judiciaire ou des polémiques sans proposition programmatique nouvelle, sans inflexion mesurable sur les deux axes.",
-    "updatedAt": "2026-12-28",
+    "note": "Son récent soutien à la retraite par capitalisation reprend une mesure déjà inscrite à son programme. Les autres actualités portent sur le calendrier judiciaire ou des polémiques sans proposition économique ou sociale nouvelle.",
+    "updatedAt": "2026-12-29",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -694,8 +694,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Ses déclarations récentes sur la Banque de France, Cuba et l'article 11 ne contiennent aucune nouvelle mesure économique ou sociétale et restent conformes à son programme existant ; aucun signal récent ne justifie un infléchissement sur les axes eco ou soc.",
-    "updatedAt": "2026-12-28",
+    "note": "Ses récentes interventions portent sur Cuba (soutien au régime castriste, refus de parler de dictature, proposition d'envoyer la marine nationale) et sur la Banque de France, sans nouvelle mesure économique intérieure ou sociétale. Elles ne modifient donc ni son positionnement interventionniste/redistributif, ni son profil progressiste/libertaire.",
+    "updatedAt": "2026-12-29",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -882,10 +882,10 @@
     }
    ],
    "drift": {
-    "eco": 0,
+    "eco": -0.2,
     "soc": 0.5,
-    "note": "Aucune récente proposition économique ne vient infléchir sa ligne libérale (éco = 0). En revanche, sa confirmation de vouloir expulser des HLM les familles de délinquants (20 Minutes, 24/12/2026) accentue son volet sécuritaire et conservateur déjà présent dans son programme (soc = +0,5).",
-    "updatedAt": "2026-12-28",
+    "note": "Son renoncement à privatiser France 2, invoquant l'impossibilité du marché publicitaire, adoucit son volet libéral (eco -0,5), tandis que son projet d'interdiction des « tenues manifestement politiques » accentue sa ligne conservatrice sur les libertés individuelles (soc +0,5).",
+    "updatedAt": "2026-12-29",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1079,9 +1079,9 @@
    ],
    "drift": {
     "eco": 0,
-    "soc": 0.2,
-    "note": "Ses récents discours sur la menace russe et la « soumission » à Poutine relèvent de la politique étrangère et ne contiennent aucune nouvelle mesure économique ou sociétale ; les polémiques sur LFI et le RN n'apportent pas non plus de contenu programmatique. Son positionnement reste donc conforme à son programme initial.",
-    "updatedAt": "2026-12-28",
+    "soc": 0.1,
+    "note": "Ses récentes interventions portent sur les parrainages d'élus, la fermeté face à la Russie et Vladimir Poutine, et des polémiques internes sans contenu programmatique ; aucune nouvelle mesure économique ou socioculturelle ne modifie son positionnement par rapport à son programme.",
+    "updatedAt": "2026-12-29",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1266,8 +1266,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Édouard Philippe réaffirme récemment sa réforme des retraites (65 ans, 45 annuités) en accusant ses rivaux de l'esquiver, sans nouvelle mesure ; ce discours conforte son programme existant sans en modifier les curseurs eco ou soc.",
-    "updatedAt": "2026-12-28",
+    "note": "Il réaffirme récemment la nécessité de réformer les retraites et accuse ses rivaux de les éluder, position conforme à son programme prévoyant le départ à 65 ans et 45 annuités. Aucun titre récent ne fait état d'une nouvelle mesure économique ou sociétale de nature à déplacer son positionnement.",
+    "updatedAt": "2026-12-29",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1449,10 +1449,10 @@
     }
    ],
    "drift": {
-    "eco": 0.1,
+    "eco": -0.2,
     "soc": 0,
-    "note": "Ses annonces récentes (voiture électrique à 10 000 €, formation professionnelle devant le Medef, vidéo sur le « droit au brut ») prolongent la ligne libérale-industrielle de son programme sans en infléchir le curseur. Aucun signal récent sur l’immigration, la pénalité ou les questions de société ne vient modifier son positionnement sociétal.",
-    "updatedAt": "2026-12-28",
+    "note": "Plusieurs annonces récentes (plan de 200 Md€ pour l'IA, « PAC » de l'IA, voiture électrique à 10 000 €, obligation de placer la moitié de l'intéressement et de la participation pour la retraite) accentuent l'interventionnisme sectoriel et l'encadrement de l'épargne sans rompre avec le cap libéral global ; sur le plan sociétal, les quotas migratoires révisés tous les deux ans restent conformes au p",
+    "updatedAt": "2026-12-29",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1638,8 +1638,8 @@
    "drift": {
     "eco": 0.1,
     "soc": 0.5,
-    "note": "Aucune proposition économique récente ne modifie son positionnement libéral. Sa proposition d'inscrire les « racines judéo-chrétiennes » dans la Constitution accentue son marqueur conservateur identitaire, déjà très présent dans son programme.",
-    "updatedAt": "2026-12-28",
+    "note": "Aucune inflexion économique n'est détectée dans ses prises de position récentes. Sur le plan sociétal, sa proposition d'inscrire les « racines judéo-chrétiennes » dans la Constitution (24/12/2026) accentue son marqueur conservateur existant sans constituer un virage.",
+    "updatedAt": "2026-12-29",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1807,8 +1807,8 @@
    "drift": {
     "eco": 0.1,
     "soc": 0,
-    "note": "Les titres récents ne contiennent aucune nouvelle mesure économique ou sociétale : ils portent sur la vie personnelle, les sondages, les alliances ou des comparaisons de programmes. Ses positions récentes restent donc conformes à son programme (libéral intérieur/protectionniste commercial et ligne sociétale très conservatrice).",
-    "updatedAt": "2026-12-28",
+    "note": "Aucun des éléments récents cités ne propose de nouvelle mesure économique ou sociétale ; ils se rapportent à son programme établi (libéralisme intérieur, protectionnisme commercial, fermeté migratoire et sociétale), sans inflexion détectable.",
+    "updatedAt": "2026-12-29",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1946,8 +1946,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Lors de son premier meeting en Guadeloupe, Teddy Riner a fait de l'eau et de l'égalité des territoires ses priorités, sans nouvelle mesure fiscale ni durcissement sociétal ; ces propos prolongent son programme existant sur les Outre-mer et le centre droit, sans déplacer son positionnement.",
-    "updatedAt": "2026-12-28",
+    "note": "Lors de ses premiers meetings en Guadeloupe et Martinique (décembre 2026), Riner a présenté un plan eau, des mesures contre la vie chère et sur l'éducation et la sécurité, des thèmes déjà présents dans son programme (égalité des Outre-mer face à la vie chère, autorité de l'État et sanction des blocages scolaires) sans nouvelle proposition programmatique modérant ou accentuant ces axes.",
+    "updatedAt": "2026-12-29",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -2103,8 +2103,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Les récents articles concernent principalement des tribunes de soutien et l'annonce de candidature, sans nouvelle proposition fiscale, sociale ou sociétale ; ils ne modifient donc ni l'axe économique ni l'axe sociétal par rapport au programme.",
-    "updatedAt": "2026-12-28",
+    "note": "Les récents articles et tribunes portent principalement sur des soutiens de personnalités et des présentations de profil, sans nouvelle mesure fiscale, sociale ou sociétale ; aucune inflexion n'est donc détectable par rapport au programme (eco=-1, soc=-2).",
+    "updatedAt": "2026-12-29",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -2274,8 +2274,8 @@
    "drift": {
     "eco": 0,
     "soc": 0.1,
-    "note": "Ses récents soutiens aux salariés d'Eurocast/GMD et ses interpellations du gouvernement sur l'industrie prolongent son programme interventionniste sans nouvelle mesure. Ses déclarations sur Cuba et Mayotte n'apportent pas de modification sensible de ses axes économique ou sociétal.",
-    "updatedAt": "2026-12-28",
+    "note": "Ses interventions récentes sur la fermeture d'Eurocast et de GMD Eurocast, où il soutient les salariés et interpelle le ministre de l'Industrie, prolongent son programme interventionniste sans nouveau marqueur économique ; ses déclarations sur Cuba et les États-Unis relèvent de la politique étrangère et n'infléchissent ni l'axe eco ni l'axe soc.",
+    "updatedAt": "2026-12-29",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -2431,10 +2431,10 @@
     }
    ],
    "drift": {
-    "eco": -0.4,
+    "eco": -0.2,
     "soc": 0.1,
-    "note": "La proposition de TVA à 0 % sur les produits de première nécessité accentue légèrement son interventionnisme économique, tandis que la suspension des aides communales aux délinquants à Yerres confirme sa ligne sécuritaire sans modifier son positionnement sociétal.",
-    "updatedAt": "2026-12-28",
+    "note": "Ses récentes déclarations sur 100 milliards d'économies publiques sans toucher les Français et le soutien aux artisans s'inscrivent dans la continuité de son programme économique souverainiste. La suspension des aides communales aux délinquants à Yerres confirme son positionnement conservateur et sécuritaire sans modifier son équilibre idéologique.",
+    "updatedAt": "2026-12-29",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },

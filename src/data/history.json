@@ -59,7 +59,7 @@
    }
   },
   "david-lisnard": {
-   "eco": 8,
+   "eco": 7.8,
    "soc": 6.5,
    "issues": {
     "retraite_62": -2,
@@ -85,7 +85,7 @@
   },
   "raphael-glucksmann": {
    "eco": -4,
-   "soc": -4.8,
+   "soc": -4.9,
    "issues": {
     "retraite_62": 1,
     "smic_hausse": 1,
@@ -138,7 +138,7 @@
    }
   },
   "gabriel-attal": {
-   "eco": 4.1,
+   "eco": 3.8,
    "soc": 2,
    "issues": {
     "retraite_62": -2,
@@ -274,7 +274,7 @@
    }
   },
   "nicolas-dupont-aignan": {
-   "eco": -1.4,
+   "eco": -1.2,
    "soc": 8.1,
    "issues": {
     "retraite_62": 1,
@@ -299,6 +299,30 @@
   }
  },
  "changes": [
+  {
+   "date": "2026-12-29",
+   "id": "david-lisnard",
+   "kind": "eco",
+   "from": 8,
+   "to": 7.8,
+   "note": "Son renoncement à privatiser France 2, invoquant l'impossibilité du marché publicitaire, adoucit son volet libéral (eco -0,5), tandis que son projet d'interdiction des « tenues manifestement politiques » accentue sa ligne conservatrice sur les libertés individuelles (soc +0,5)."
+  },
+  {
+   "date": "2026-12-29",
+   "id": "gabriel-attal",
+   "kind": "eco",
+   "from": 4.1,
+   "to": 3.8,
+   "note": "Plusieurs annonces récentes (plan de 200 Md€ pour l'IA, « PAC » de l'IA, voiture électrique à 10 000 €, obligation de placer la moitié de l'intéressement et de la participation pour la retraite) accentuent l'interventionnisme sectoriel et l'encadrement de l'épargne sans rompre avec le cap libéral global ; sur le plan sociétal, les quotas migratoires révisés tous les deux ans restent conformes au p"
+  },
+  {
+   "date": "2026-12-29",
+   "id": "nicolas-dupont-aignan",
+   "kind": "eco",
+   "from": -1.4,
+   "to": -1.2,
+   "note": "Ses récentes déclarations sur 100 milliards d'économies publiques sans toucher les Français et le soutien aux artisans s'inscrivent dans la continuité de son programme économique souverainiste. La suspension des aides communales aux délinquants à Yerres confirme son positionnement conservateur et sécuritaire sans modifier son équilibre idéologique."
+  },
   {
    "date": "2026-12-27",
    "id": "raphael-glucksmann",
