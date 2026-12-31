@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30",
+ "updatedAt": "2026-12-31",
  "since": "2026-12-08",
  "last": {
   "marine-le-pen": {
@@ -32,7 +32,7 @@
   },
   "jean-luc-melenchon": {
    "eco": -9,
-   "soc": -8,
+   "soc": -8.2,
    "issues": {
     "retraite_62": 2,
     "smic_hausse": 2,
@@ -59,7 +59,7 @@
    }
   },
   "david-lisnard": {
-   "eco": 7.7,
+   "eco": 7.9,
    "soc": 6.5,
    "issues": {
     "retraite_62": -2,
@@ -138,7 +138,7 @@
    }
   },
   "gabriel-attal": {
-   "eco": 3.7,
+   "eco": 3.9,
    "soc": 2,
    "issues": {
     "retraite_62": -2,
@@ -166,7 +166,7 @@
   },
   "bruno-retailleau": {
    "eco": 5.1,
-   "soc": 8.5,
+   "soc": 8.3,
    "issues": {
     "retraite_62": -2,
     "smic_hausse": -1,
@@ -274,7 +274,7 @@
    }
   },
   "nicolas-dupont-aignan": {
-   "eco": -1.1,
+   "eco": -1,
    "soc": 8.1,
    "issues": {
     "retraite_62": 1,
@@ -299,6 +299,38 @@
   }
  },
  "changes": [
+  {
+   "date": "2026-12-31",
+   "id": "jean-luc-melenchon",
+   "kind": "soc",
+   "from": -8,
+   "to": -8.2,
+   "note": "Aucune annonce économique récente ne modifie son positionnement très interventionniste et redistributif. Sa proposition de congé parental unique obligatoire de 20 semaines, remplaçant les congés maternité et paternité, accentue légèrement son marqueur progressiste sur l'égalité femmes-hommes, cohérente avec son programme."
+  },
+  {
+   "date": "2026-12-31",
+   "id": "david-lisnard",
+   "kind": "eco",
+   "from": 7.7,
+   "to": 7.9,
+   "note": "Ses récentes annonces économiques (200 Md€ d'économies publiques, différentiel de 500 € entre un salarié et un inactif) prolongent son programme libéral sans inflexion, tandis que sa proposition d'interdire les \"tenues manifestement politiques\" et ses durcissements sur l'immigration accentuent légèrement son positionnement conservateur."
+  },
+  {
+   "date": "2026-12-31",
+   "id": "gabriel-attal",
+   "kind": "eco",
+   "from": 3.7,
+   "to": 3.9,
+   "note": "Ses récentes annonces (juger plus vite, placement d'une partie de l'intéressement et de la participation dans l'épargne retraite, PAC de l'intelligence artificielle) prolongent les orientations déjà inscrites dans son programme (durcissement pénal, pilier de capitalisation, volontarisme industriel) sans en modifier le curseur."
+  },
+  {
+   "date": "2026-12-31",
+   "id": "bruno-retailleau",
+   "kind": "soc",
+   "from": 8.5,
+   "to": 8.3,
+   "note": "Les titres récents évoquent l'entourage de campagne, le calendrier électoral, d'éventuelles alliances ou une polémique sans contenu programmatique ; aucune nouvelle mesure économique ou sociétale n'est annoncée. Ses prises de position récentes restent donc conformes à son programme (éco=5, soc=8)."
+  },
   {
    "date": "2026-12-29",
    "id": "david-lisnard",
