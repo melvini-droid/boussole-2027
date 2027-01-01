@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31",
+ "updatedAt": "2027-01-01",
  "since": "2026-12-08",
  "last": {
   "marine-le-pen": {
@@ -32,7 +32,7 @@
   },
   "jean-luc-melenchon": {
    "eco": -9,
-   "soc": -8.2,
+   "soc": -8.1,
    "issues": {
     "retraite_62": 2,
     "smic_hausse": 2,
@@ -59,7 +59,7 @@
    }
   },
   "david-lisnard": {
-   "eco": 7.9,
+   "eco": 8.2,
    "soc": 6.5,
    "issues": {
     "retraite_62": -2,
@@ -138,7 +138,7 @@
    }
   },
   "gabriel-attal": {
-   "eco": 3.9,
+   "eco": 4,
    "soc": 2,
    "issues": {
     "retraite_62": -2,
@@ -166,7 +166,7 @@
   },
   "bruno-retailleau": {
    "eco": 5.1,
-   "soc": 8.3,
+   "soc": 8.2,
    "issues": {
     "retraite_62": -2,
     "smic_hausse": -1,
@@ -274,7 +274,7 @@
    }
   },
   "nicolas-dupont-aignan": {
-   "eco": -1,
+   "eco": -1.2,
    "soc": 8.1,
    "issues": {
     "retraite_62": 1,
@@ -299,6 +299,22 @@
   }
  },
  "changes": [
+  {
+   "date": "2027-01-01",
+   "id": "david-lisnard",
+   "kind": "eco",
+   "from": 7.9,
+   "to": 8.2,
+   "note": "Il réaffirme sa ligne libérale par une allocation unique plafonnée et un écart de 500 euros entre un salarié à temps plein et un inactif, tout en ajoutant l'interdiction des « tenues manifestement politiques » et des propositions d'immigration présentées comme plus radicales, marquant un léger durcissement conservateur."
+  },
+  {
+   "date": "2027-01-01",
+   "id": "nicolas-dupont-aignan",
+   "kind": "eco",
+   "from": -1,
+   "to": -1.2,
+   "note": "Sa proposition de TVA à 0 % sur les produits de première nécessité accentue légèrement son interventionnisme économique par rapport à un programme déjà proche du centre. La suspension des aides communales aux délinquants à Yerres et ses déclarations sur l'immigration restent conformes à son positionnement conservateur et sécuritaire existant."
+  },
   {
    "date": "2026-12-31",
    "id": "jean-luc-melenchon",
