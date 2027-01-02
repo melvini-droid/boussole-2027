@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01",
+ "updatedAt": "2027-01-02",
  "since": "2026-12-08",
  "last": {
   "marine-le-pen": {
@@ -32,7 +32,7 @@
   },
   "jean-luc-melenchon": {
    "eco": -9,
-   "soc": -8.1,
+   "soc": -8,
    "issues": {
     "retraite_62": 2,
     "smic_hausse": 2,
@@ -59,7 +59,7 @@
    }
   },
   "david-lisnard": {
-   "eco": 8.2,
+   "eco": 8.1,
    "soc": 6.5,
    "issues": {
     "retraite_62": -2,
@@ -166,7 +166,7 @@
   },
   "bruno-retailleau": {
    "eco": 5.1,
-   "soc": 8.2,
+   "soc": 8.1,
    "issues": {
     "retraite_62": -2,
     "smic_hausse": -1,
@@ -274,7 +274,7 @@
    }
   },
   "nicolas-dupont-aignan": {
-   "eco": -1.2,
+   "eco": -1.1,
    "soc": 8.1,
    "issues": {
     "retraite_62": 1,

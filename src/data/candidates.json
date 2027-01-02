@@ -370,8 +370,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Les récents vœux et déclarations de campagne ne contiennent aucune nouvelle mesure économique ou sociétale de nature à déplacer son positionnement ; l'éventuelle référence à la retraite par capitalisation figure déjà dans son programme, de même que ses marqueurs sur l'immigration et la fermeté pénale.",
-    "updatedAt": "2027-01-01",
+    "note": "Les récents vœux de Marine Le Pen et les débats sur le financement de sa campagne ne comportent aucune nouvelle mesure économique ou sociétale. Son discours reste conforme à son programme, sans inflexion notable sur les deux axes.",
+    "updatedAt": "2027-01-02",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -693,9 +693,9 @@
    ],
    "drift": {
     "eco": 0,
-    "soc": -0.1,
-    "note": "Ses récentes déclarations (défense de Cuba, proposition d’un congé parental unique obligatoire) ne modifient pas son positionnement. Elles prolongent son interventionnisme économique et son sociétal progressiste sans les infléchir.",
-    "updatedAt": "2027-01-01",
+    "soc": 0,
+    "note": "Les récentes prises de position de Jean-Luc Mélenchon (défense de Cuba, proposition de congé parental unique obligatoire) n'infléchissent ni son économie très interventionniste ni son sociétal progressiste. Elles restent conformes à son programme écrit, sans virage libéral ni conservateur.",
+    "updatedAt": "2027-01-02",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -882,10 +882,10 @@
     }
    ],
    "drift": {
-    "eco": 0.2,
+    "eco": 0.1,
     "soc": 0.5,
-    "note": "Il réaffirme sa ligne libérale par une allocation unique plafonnée et un écart de 500 euros entre un salarié à temps plein et un inactif, tout en ajoutant l'interdiction des « tenues manifestement politiques » et des propositions d'immigration présentées comme plus radicales, marquant un léger durcissement conservateur.",
-    "updatedAt": "2027-01-01",
+    "note": "Ses récentes propositions (capitalisation obligatoire, allocation unique plafonnée, interdiction des tenues manifestement politiques) prolongent son programme libéral et conservateur sans en modifier le cap ; seule la mesure sur les tenues marque un léger durcissement sociétal.",
+    "updatedAt": "2027-01-02",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1080,8 +1080,8 @@
    "drift": {
     "eco": 0,
     "soc": 0.1,
-    "note": "Les titres récents portent principalement sur des parrainages d'élus, des réunions publiques et des comparaisons de programmes, sans nouvelle mesure fiscale, sociale ou sociétale ; aucune inflexion détectable sur les axes eco ou soc par rapport au programme initial.",
-    "updatedAt": "2027-01-01",
+    "note": "Les récents titres portent principalement sur sa campagne (parrainages, réunions publiques, soutiens) et sa politique étrangère (Estonie, Cuba), sans nouvelle mesure économique ou sociétale ; ses prises de position restent donc conformes à son programme (éco=-4, soc=-5).",
+    "updatedAt": "2027-01-02",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1266,8 +1266,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Les récents titres portent sur la stratégie de campagne, le style de communication et la vie personnelle, sans nouvelle mesure fiscale, sociale ou sociétale. Aucune inflexion n'est détectable : Édouard Philippe reste conforme à son programme initial (eco=5, soc=4).",
-    "updatedAt": "2027-01-01",
+    "note": "Ses récents vœux à Toulon sur l'ordre des comptes publics et son agenda de campagne ne comportent aucune nouvelle mesure fiscale, migratoire ou sociétale ; ils restent conformes à son programme libéral modéré et conservateur sur l'autorité.",
+    "updatedAt": "2027-01-02",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1451,8 +1451,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Ses récentes prises de position (justice plus rapide, Europe capable de peser, vœux de campagne) prolongent son programme sans nouvelle mesure fiscale, migratoire ou sociétale de nature à déplacer les curseurs ; elles restent conformes à son cap économique libéral et à son positionnement sociétal centre-droit.",
-    "updatedAt": "2027-01-01",
+    "note": "Ses récentes interventions (efficacité judiciaire, « PAC de l'intelligence artificielle », Europe capable de peser) prolongent les orientations déjà inscrites à son programme (durcissement pénal, volontarisme industriel, fédéralisme européen) sans en modifier l'équilibre, ni sur l'axe économique, ni sur l'axe sociétal.",
+    "updatedAt": "2027-01-02",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1637,9 +1637,9 @@
    ],
    "drift": {
     "eco": 0.1,
-    "soc": 0.2,
-    "note": "Aucun des récents titres ne contient de proposition économique ou sociétale nouvelle : ils traitent d'un éventuel retrait, d'alliances ou d'une controverse sans contenu programmatique, donc son positionnement reste inchangé (eco=5, soc=8).",
-    "updatedAt": "2027-01-01",
+    "soc": 0.1,
+    "note": "Les récents titres portent principalement sur l'avenir de sa candidature, des ralliements internes et une polémique sans contenu programmatique ; aucune proposition économique ou sociétale nouvelle n'est rapportée, ses prises de position restent donc conformes à son programme.",
+    "updatedAt": "2027-01-02",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1807,8 +1807,8 @@
    "drift": {
     "eco": 0.1,
     "soc": 0,
-    "note": "Les titres récents ne rapportent aucune nouvelle proposition d'Éric Zemmour sur les axes économique ou sociétal, se concentrant sur son entourage, des rumeurs d'alliance ou des questions personnelles ; son positionnement reste donc conforme à son programme (libéral-douanier intérieur, fermeté migratoire et sociétale).",
-    "updatedAt": "2027-01-01",
+    "note": "Les éléments récents portent surtout sur son entourage, d'éventuelles alliances ou sa vie privée, sans nouvelle mesure économique ou sociétale ; Zemmour maintient donc son libéralisme intérieur tempéré par le protectionnisme et sa fermeté sociétale maximale, conformément à son programme.",
+    "updatedAt": "2027-01-02",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -1946,8 +1946,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Ses récentes annonces sur le plan eau, la vie chère et l'éducation en Guadeloupe, ainsi que ses déplacements en Outre-mer, restent conformes à son programme initial sans nouvelle inflexion économique ou sociétale notable.",
-    "updatedAt": "2027-01-01",
+    "note": "Ses récents déplacements en Guyane sur la vie chère et l'égalité des Outre-mer, ainsi que sa réaction aux frappes sur Cuba, n'apportent aucune nouvelle proposition sur les axes économique ou sociétal et restent conformes à son programme de centre droit modéré.",
+    "updatedAt": "2027-01-02",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -2103,8 +2103,8 @@
    "drift": {
     "eco": 0,
     "soc": 0,
-    "note": "Ses récentes interventions sur Cuba et Washington relèvent de la politique étrangère et ne modifient pas ses axes économique et sociétal ; les articles sur les parrainages ne contiennent aucune nouvelle proposition, son positionnement reste conforme à son programme (eco=-1, soc=-2).",
-    "updatedAt": "2027-01-01",
+    "note": "Ses récentes déclarations portent sur la politique étrangère (appel à sanctionner les États-Unis après les frappes à Cuba) et sur des soutiens de personnalités, sans nouvelle proposition économique ou sociétale ; son positionnement reste donc conforme à son programme.",
+    "updatedAt": "2027-01-02",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -2274,8 +2274,8 @@
    "drift": {
     "eco": 0,
     "soc": 0.1,
-    "note": "Roussel réaffirme récemment son projet de nationalisation des grands groupes (Total, ArcelorMittal) et son hostilité à la finance, conformément à son programme économique interventionniste ; aucune prise de position récente sur l'immigration, la sécurité ou les mœurs ne modifie son positionnement sociétal, ses déclarations sur Cuba et Trump relevant de la politique étrangère.",
-    "updatedAt": "2027-01-01",
+    "note": "Ses récents propos sur Cuba, sa critique de Macron qualifié de « trop pour la finance » et les articles sur les nationalisations de grands groupes restent conformes à son programme interventionniste et internationaliste, sans nouvelle mesure économique ou sociétale de nature à déplacer son positionnement.",
+    "updatedAt": "2027-01-02",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
@@ -2431,10 +2431,10 @@
     }
    ],
    "drift": {
-    "eco": -0.2,
+    "eco": -0.1,
     "soc": 0.1,
-    "note": "Sa proposition de TVA à 0 % sur les produits de première nécessité accentue légèrement son interventionnisme économique par rapport à un programme déjà proche du centre. La suspension des aides communales aux délinquants à Yerres et ses déclarations sur l'immigration restent conformes à son positionnement conservateur et sécuritaire existant.",
-    "updatedAt": "2027-01-01",
+    "note": "Ses récents discours sur l'immigration comme sujet fondamental du débat et la suspension des aides communales aux délinquants à Yerres réaffirment son programme conservateur et sécuritaire sans en déplacer le curseur ; ses déclarations sur 100 milliards d'économies budgétaires prolongent sa logique souverainiste déjà annoncée.",
+    "updatedAt": "2027-01-02",
     "model": "nvidia/nemotron-3.5-super-vl-120b-a12b"
    }
   },
